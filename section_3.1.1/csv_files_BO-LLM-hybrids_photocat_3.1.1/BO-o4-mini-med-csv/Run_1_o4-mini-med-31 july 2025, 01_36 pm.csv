@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,4,0,0,1,0,"High-SDS Nanoparticle Morphology",0,"1",0,0,0,1
+3,0,4.5,0,0,0.5,0,"High-SDS Nanoparticle Morphology",0,"1",0,0,0,2
+3,0,3.5,0,0,1.5,0,"High-SDS Nanoparticle Morphology",0,"1",0,0,0,3
+3,0,3.75,0,0,1.25,0,"High-SDS Nanoparticle Morphology",0,"1",0,0,0,4
+3,0,4.25,0,0,0.75,0,"High-SDS Nanoparticle Morphology",0,"1",0,0,0,5
+2,5,0,0,0,0,0,"Bulk Morphology with PVP Stabilizer",0,"1",0,0,0.07,6
+3,5,0,0,0,0,0,"Bulk Morphology with PVP Stabilizer",0,"1",0,0,0.09,7
+4,5,0,0,0,0,0,"Bulk Morphology with PVP Stabilizer",0,"1",0,0,0.12,8
+1,5,0,0,0,0,0,"Bulk Morphology with PVP Stabilizer",0,"1",0,0,0.05,9
+5,5,0,0,0,0,0,"Bulk Morphology with PVP Stabilizer",0,"1",0,0,0.13,10
+3,2,3,0,0,0,0,"SDS/PVP Mixed Surfactant Synergy",0,"2",0,0,0,11
+3,2.5,2.5,0,0,0,0,"SDS/PVP Mixed Surfactant Synergy",0,"2",0,0,0,12
+3,3,2,0,0,0,0,"SDS/PVP Mixed Surfactant Synergy",0,"2",0,0,0,13
+3,1.5,3.5,0,0,0,0,"SDS/PVP Mixed Surfactant Synergy",0,"2",0,0,0,14
+3,3.5,1.5,0,0,0,0,"SDS/PVP Mixed Surfactant Synergy",0,"2",0,0,0,15
+3,0,1,0,0,0,0,"Pure SDS Surfactant for NP Formation",0,"2",0,0,0.33,16
+3,0,2,0,0,0,0,"Pure SDS Surfactant for NP Formation",0,"2",0,0,0.03,17
+3,0,3,0,0,0,0,"Pure SDS Surfactant for NP Formation",0,"2",0,0,0.01,18
+3,0,4,0,0,0,0,"Pure SDS Surfactant for NP Formation",0,"2",0,0,0,19
+3,0,5,0,0,0,0,"Pure SDS Surfactant for NP Formation",0,"2",0,0,0,20
+3,0,0,1.5,0,0,0,"Medium Ionic Strength Induced Aggregation",0,"3",0,0,2.21,21
+3,0,0,2,0,0,0,"Medium Ionic Strength Induced Aggregation",0,"3",0,0,1.96,22
+3,0,0,2.5,0,0,0,"Medium Ionic Strength Induced Aggregation",0,"3",0,0,1.41,23
+3,0,0,3,0,0,0,"Medium Ionic Strength Induced Aggregation",0,"3",0,0,0.91,24
+3,0,0,3.5,0,0,0,"Medium Ionic Strength Induced Aggregation",0,"3",0,0,0.67,25
+3,0,0,3.75,0,0,0,"High Ionic Strength for Enhanced Screening",0,"3",0,0,0.61,26
+3,0,0,4,0,0,0,"High Ionic Strength for Enhanced Screening",0,"3",0,0,0.56,27
+3,0,0,4.25,0,0,0,"High Ionic Strength for Enhanced Screening",0,"3",0,0,0.5,28
+3,0,0,4.5,0,0,0,"High Ionic Strength for Enhanced Screening",0,"3",0,0,0.43,29
+3,0,0,5,0,0,0,"High Ionic Strength for Enhanced Screening",0,"3",0,0,0.26,30
+3,0,0,0,1,0,0,"Moderate pH Adjustment with NaOH",0,"4",0,0,2.5,31
+3,0,0,0,1.5,0,0,"Moderate pH Adjustment with NaOH",0,"4",0,0,1.55,32
+3,0,0,0,2,0,0,"Moderate pH Adjustment with NaOH",0,"4",0,0,0.62,33
+3,0,0,0,2.5,0,0,"Moderate pH Adjustment with NaOH",0,"4",0,0,0.39,34
+3,0,0,0,3,0,0,"Moderate pH Adjustment with NaOH",0,"4",0,0,0.29,35
+3,0,0,0,0,0,0,"Strong pH Shift with Sodium Disilicate",0,"4",0,1,3.5,36
+3,0,0,0,0,0,0,"Strong pH Shift with Sodium Disilicate",0,"4",0,1.5,3.69,37
+3,0,0,0,0,0,0,"Strong pH Shift with Sodium Disilicate",0,"4",0,2,3.61,38
+3,0,0,0,0,0,0,"Strong pH Shift with Sodium Disilicate",0,"4",0,2.5,3.72,39
+3,0,0,0,0,0,0,"Strong pH Shift with Sodium Disilicate",0,"4",0,3,4.15,40
+3,0,0,0,0,2.5,0.25,"Dye Sensitization at Low Loading",0,"5",0,0,2.5,41
+3,0,0,0,0,2.5,0,"Dye Sensitization at Low Loading",0,"5",0.25,0,0.88,42
+3,0,0,0,0,2.5,0,"Dye Sensitization at Low Loading",0.25,"5",0,0,1.33,43
+3,0,0,0,0,2.5,0.25,"Dye Sensitization at Low Loading",0,"5",0.25,0,0.52,44
+3,0,0,0,0,2.5,0.25,"Dye Sensitization at Low Loading",0.25,"5",0,0,0.73,45
+3,0,0,0,0,1,0,"High Hole Scavenger Loading with L-Cysteine",0,"5",0,0,5.36,46
+3,0,0,0,0,2,0,"High Hole Scavenger Loading with L-Cysteine",0,"5",0,0,5.59,47
+3,0,0,0,0,3,0,"High Hole Scavenger Loading with L-Cysteine",0,"5",0,0,6.06,48
+3,0,0,0,0,4,0,"High Hole Scavenger Loading with L-Cysteine",0,"5",0,0,7.26,49
+3,0,0,0,0,5,0,"High Hole Scavenger Loading with L-Cysteine",0,"5",0,0,2.38,50
+3,0.25,0,0.5,0.5,0.5,1,"VANILLA_BO",0.5,"6",0.75,1,0.01,51
+2.6,0,0,0.5,1,0.5,0.25,"VANILLA_BO",0.5,"6",0.75,1.5,0.01,52
+2,0.25,0.5,0.5,0.75,0.75,0.5,"VANILLA_BO",0.5,"6",0.75,2.75,0,53
+2.4,0.25,0.25,0.75,1.25,0,0.75,"VANILLA_BO",0.5,"6",0.75,2.5,0,54
+1.4,0.25,0.5,0.25,0.25,1.25,0.5,"VANILLA_BO",0.5,"6",0.75,2.75,0,55
+1.2,0.25,0.25,0.5,0.5,1,0.75,"VANILLA_BO",0.5,"6",0.75,2.5,0,56
+1.2,0,1.25,0,0,2.75,0.25,"VANILLA_BO",0.25,"6",0,2.25,0,57
+1,0.25,1,0,0,1.75,0.5,"VANILLA_BO",0.5,"6",0.25,1.75,0,58
+1.6,0.25,0.75,0.25,0,1.5,0.5,"VANILLA_BO",0.25,"6",0.75,2.75,0,59
+1.8,0.25,0,0,1.5,0.75,0.5,"VANILLA_BO",1.25,"6",0.25,3,0,60
+3,0,0,1,0,4,0,"LCys + Moderate NaCl",0,"7",0,0,8.02,61
+4,0,0,1,0,4,0,"LCys + Moderate NaCl",0,"7",0,0,10.82,62
+3,0,1,0,0,4,0,"LCys + Low SDS",0,"7",0,0,0.06,63
+4,0,1,0,0,4,0,"LCys + Low SDS",0,"7",0,0,0.07,64
+3,0,0,0,0,3,0,"LCys + Sodium Disilicate",0,"7",0,2,8.79,65
+4,0,0,0,0,3,0,"LCys + Sodium Disilicate",0,"7",0,2,9.25,66
+3,0,0,0,1,4,0,"LCys + NaOH",0,"7",0,0,11.74,67
+4,0,0,0,1,4,0,"LCys + NaOH",0,"7",0,0,11.49,68
+3,0,0,0,0,3.5,0.5,"LCys + AcidRed871",0,"7",0,0,1,69
+4,0,0,0,0,3.5,0.5,"LCys + AcidRed871",0,"7",0,0,0.88,70
+4.4,0.5,0.25,0,0.25,0.5,0,"VANILLA_BO",0.75,"8",0.5,1.75,0,71
+4.6,0,0,0.5,1.75,0,1.5,"VANILLA_BO",0.75,"8",0,3.25,0,72
+4,0.75,0,2.75,0.25,0.25,0,"VANILLA_BO",0.5,"8",0.25,1.5,0.01,73
+4.2,1.5,0.25,1.5,0.5,0.25,0,"VANILLA_BO",0,"8",1,1.25,0,74
+3,0.25,0,0,0,2.5,0,"VANILLA_BO",0,"8",0,2.25,7.33,75
+4.4,0,0.5,1,0.5,0,1.5,"VANILLA_BO",0.5,"8",0.25,2.25,0,76
+3.8,0.25,0.25,1,0.25,0.5,0.75,"VANILLA_BO",0.75,"8",1.25,3.5,0,77
+4.6,0.25,0,0.25,0.25,1.5,0.25,"VANILLA_BO",1,"8",0.75,4.25,0,78
+4.6,0.75,0.5,0.25,0.25,0.5,0,"VANILLA_BO",2.25,"8",0,5,0,79
+3.6,0,0,0.5,0.75,3.75,0,"VANILLA_BO",0,"8",0,1.5,9.28,80
+5,0,0,0,1,4,0,"Max P10 with NaOH Scaling",0,"9",0,0,10.78,81
+5,0,0,0,0.75,4,0,"Max P10 with NaOH Scaling",0,"9",0,0,13.16,82
+5,0,0,1,0,4,0,"Max P10 with Ionic Strength",0,"9",0,0,9.41,83
+5,0,0,1.25,0,3.75,0,"Max P10 with Ionic Strength",0,"9",0,0,8.43,84
+5,0,0,0,0,3,0,"Silicate Base Synergy",0,"9",0,2,9.6,85
+5,0,0,0,0,3.5,0,"Silicate Base Synergy",0,"9",0,1.5,9.27,86
+4.6,0,0.5,0.5,1,3,0,"Multi-Additive Synergy",0,"9",0,0,3.55,87
+5,0,0.25,0.5,1,3.25,0,"Multi-Additive Synergy",0,"9",0,0,9.51,88
+5,0,0,0,1,3.75,0.25,"Dye Sensitization at Max P10",0,"9",0,0,6.1,89
+5,0,0,0,1,3.75,0,"Dye Sensitization at Max P10",0,"9",0.25,0,1.5,90
+3.8,0,0,0.5,0.75,3.75,0,"VANILLA_BO",0,"10",0,1,14.85,91
+3.8,0,0,0.5,0.75,3.75,0,"VANILLA_BO",0,"10",0,1,14.85,92
+2,0,0,0,0.75,1,0,"VANILLA_BO",2.25,"10",0.75,4.25,0,93
+1.8,0.25,0.25,0.25,0.25,2,0,"VANILLA_BO",0.75,"10",0.75,3.75,0,94
+5,0,0,0,0.25,4.25,0.5,"VANILLA_BO",0,"10",0,4,0.04,95
+4.4,0,0,0.5,0.5,4,0,"VANILLA_BO",0,"10",0,0,19.04,96
+2.8,0.25,0,0,0.5,2.5,0.5,"VANILLA_BO",0,"10",0.75,4.5,0,97
+4.2,0,0,0,1,3.75,0,"VANILLA_BO",0,"10",0,0.5,14.73,98
+4.4,0,0,0.5,0.5,4,0,"VANILLA_BO",0,"10",0,0,19.04,99
+5,0,0,0,0.75,3.25,0,"VANILLA_BO",0,"10",0,2,7.42,100
+3.6,1,1,0,0,0.5,0,"VANILLA_BO",0,"11",0,0,0.52,101
+3.4,0.25,0.5,0,1.25,1.75,0.75,"VANILLA_BO",0,"11",0.25,0.25,0.04,102
+4.2,0,0,0.75,0.5,3.75,0,"VANILLA_BO",0,"11",0,0.25,22.29,103
+3.4,0,0,0,0,0,0,"VANILLA_BO",0,"11",4.75,0.75,0,104
+4.4,0.25,0.25,0.25,0.5,0,1.75,"VANILLA_BO",0,"11",1.75,1.5,0,105
+3.8,0,0,0.75,0.75,0,3,"VANILLA_BO",0,"11",0,1.5,0,106
+3.8,0,0,0.5,0,1,1.75,"VANILLA_BO",0,"11",1.25,1.5,0,107
+4.6,0,0,1,0.5,1,2.25,"VANILLA_BO",0,"11",0,1.75,0,108
+4.4,0,0,0,0,2.5,1.75,"VANILLA_BO",0,"11",0.5,1.25,0,109
+1.4,0,0,0,0,0,0,"VANILLA_BO",5,"11",0,4.5,0,110
+5,0,0.5,0.75,0.25,3.5,0,"SDS + Moderate NaCl",0,"12",0,0,2.59,111
+5,0,1,0.5,0.25,3.25,0,"SDS + Moderate NaCl",0,"12",0,0,0.12,112
+5,0.5,0.5,0.25,0.25,3.5,0,"Mixed SDS/PVP Stabilization",0,"12",0,0,1.5,113
+5,0.25,0.75,0.25,0.25,3.25,0,"Mixed SDS/PVP Stabilization",0,"12",0,0,0.5,114
+5,0,0,0,0.5,3,0,"High Disilicate pH Boost",0,"12",0,1,13.21,115
+5,0,0,0,0.25,3,0,"High Disilicate pH Boost",0,"12",0,1.5,11.41,116
+5,0,0,0,0.75,3.5,0,"NaOH + Disilicate Synergy",0,"12",0,0.25,17.4,117
+5,0,0,0,1,3.25,0,"NaOH + Disilicate Synergy",0,"12",0,0,16.77,118
+5,0,0,0,0.5,3.25,0.25,"Low Dye Sensitization",0,"12",0,0.25,5.64,119
+5,0,0,0,0.5,3.25,0,"Low Dye Sensitization",0,"12",0.25,0.25,1.31,120
+3,0,0,0,0,5,0,"VANILLA_BO",0,"13",0,5,0.01,121
+2.4,0,1,1,0,0.25,0,"VANILLA_BO",1,"13",0.25,0.5,0.01,122
+2.2,0.75,0.25,0.25,0.75,0.25,0.25,"VANILLA_BO",1,"13",1.25,0.5,0,123
+2.2,1.5,1,0.25,0.25,0.5,0,"VANILLA_BO",0.25,"13",0.5,0.75,0,124
+3,0.75,1.75,0,0.25,0.25,0.75,"VANILLA_BO",0.5,"13",0.25,1,0,125
+4,0.5,0,0.25,1,0.25,0.25,"VANILLA_BO",1,"13",1.5,1.75,0,126
+4.2,0.25,0.75,0.25,0.5,1.75,0,"VANILLA_BO",0,"13",0.75,1.5,0.01,127
+5,0.25,1,0.25,0.25,1.5,0,"VANILLA_BO",0,"13",1.5,1.25,0,128
+4.8,0,1.5,0.75,0,1.5,1,"VANILLA_BO",0,"13",0.25,0.75,0.01,129
+3.8,0,0,1,0.5,3.5,0,"VANILLA_BO",0,"13",0,0.25,17.76,130
+5,0,0.25,0,0.75,3.75,0,"Mixed Base + SDS",0,"14",0,0.25,9.83,131
+5,0,0.25,0,0.25,3.75,0,"Mixed Base + SDS",0,"14",0,0.75,7.55,132
+5,0,0,0,0.75,3.75,0,"Mixed Base (No SDS)",0,"14",0,0.25,16.65,133
+5,0,0,0,0.25,3.75,0,"Mixed Base (No SDS)",0,"14",0,0.75,11.87,134
+5,0,0.5,0.25,0.5,3.5,0,"SDS + Ionic Strength",0,"14",0,0.25,3.14,135
+5,0,0.25,0.5,0.5,3.75,0,"SDS + Ionic Strength",0,"14",0,0,10.53,136
+5,0,0.25,0,0.75,3.5,0,"Low-Level Dye Sensitization",0,"14",0.25,0.25,1.23,137
+5,0,0.25,0,0.5,3.75,0.25,"Low-Level Dye Sensitization",0,"14",0,0.25,4.5,138
+5,0,0,0.5,0.5,4,0,"Extreme LCysteine Loading",0,"14",0,0,17.36,139
+5,0,0,0.5,1,3.5,0,"Extreme LCysteine Loading",0,"14",0,0,15.19,140
+2.4,1.25,0.25,0,0.5,0.5,1.25,"VANILLA_BO",0.25,"15",0.5,1.5,0,141
+2.6,1.25,0.5,0,1.25,0,0.5,"VANILLA_BO",0.25,"15",0.75,0.5,0.01,142
+2.2,0.25,0.25,0.5,1.5,0,1,"VANILLA_BO",0.5,"15",0.5,0.5,0,143
+2,0,1.25,0.5,1,0,0.5,"VANILLA_BO",0.25,"15",0.5,0.25,0.01,144
+2,0.5,0.5,0.75,0,0.5,0,"VANILLA_BO",0,"15",1.5,0.75,0,145
+2,0.25,0.5,0.75,1.5,0.25,0.5,"VANILLA_BO",0.25,"15",0.5,0.75,0.04,146
+2,0.5,0.25,1.75,0.5,0.75,0.25,"VANILLA_BO",0,"15",0.75,0.75,0.03,147
+4.8,0,0,0.25,0.25,4.25,0,"VANILLA_BO",0,"15",0,0.25,15.99,148
+3.2,0,0.75,0,0,1.75,0,"VANILLA_BO",2,"15",0.25,2.75,0,149
+4.2,0,0,0.75,0.5,3.75,0,"VANILLA_BO",0,"15",0,0.5,21.22,150

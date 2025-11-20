@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0,0,0,0,0,0,"Additive-free P10 sweep",0,1,0,0,1.18,1
+2,0,0,0,0,0,0,"Additive-free P10 sweep",0,1,0,0,1.73,2
+3,0,0,0,0,0,0,"Additive-free P10 sweep",0,1,0,0,1.93,3
+4,0,0,0,0,0,0,"Additive-free P10 sweep",0,1,0,0,1.92,4
+5,0,0,0,0,0,0,"Additive-free P10 sweep",0,1,0,0,1.93,5
+2.6,0,0,0.25,0,0,0,"Micro-ionic strength (NaCl 0.25 mL)",0,1,0,0,1.99,6
+3,0,0,0.25,0,0,0,"Micro-ionic strength (NaCl 0.25 mL)",0,1,0,0,2.02,7
+3.4,0,0,0.25,0,0,0,"Micro-ionic strength (NaCl 0.25 mL)",0,1,0,0,2.01,8
+3.8,0,0,0.25,0,0,0,"Micro-ionic strength (NaCl 0.25 mL)",0,1,0,0,1.99,9
+4.2,0,0,0.25,0,0,0,"Micro-ionic strength (NaCl 0.25 mL)",0,1,0,0,2,10
+2.6,0,0,0,0,0.25,0,"Micro L-cysteine (0.25 mL)",0,2,0,0,2.93,11
+3,0,0,0,0,0.25,0,"Micro L-cysteine (0.25 mL)",0,2,0,0,2.97,12
+3.4,0,0,0,0,0.25,0,"Micro L-cysteine (0.25 mL)",0,2,0,0,2.93,13
+3.8,0,0,0,0,0.25,0,"Micro L-cysteine (0.25 mL)",0,2,0,0,2.87,14
+4.2,0,0,0,0,0.25,0,"Micro L-cysteine (0.25 mL)",0,2,0,0,2.83,15
+2.2,0,0,0.5,0,0,0,"Higher ionic strength (NaCl 0.5 mL)",0,2,0,0,1.9,16
+2.6,0,0,0.5,0,0,0,"Higher ionic strength (NaCl 0.5 mL)",0,2,0,0,2.01,17
+3,0,0,0.5,0,0,0,"Higher ionic strength (NaCl 0.5 mL)",0,2,0,0,2.06,18
+3.4,0,0,0.5,0,0,0,"Higher ionic strength (NaCl 0.5 mL)",0,2,0,0,2.05,19
+3.8,0,0,0.5,0,0,0,"Higher ionic strength (NaCl 0.5 mL)",0,2,0,0,2.04,20
+2.6,0,0,0.25,0,0.25,0,"Combined micro-additives (NaCl 0.25 + L-cys 0.25)",0,3,0,0,3.09,21
+3,0,0,0.25,0,0.25,0,"Combined micro-additives (NaCl 0.25 + L-cys 0.25)",0,3,0,0,3.13,22
+3.4,0,0,0.25,0,0.25,0,"Combined micro-additives (NaCl 0.25 + L-cys 0.25)",0,3,0,0,3.08,23
+3.8,0,0,0.25,0,0.25,0,"Combined micro-additives (NaCl 0.25 + L-cys 0.25)",0,3,0,0,3,24
+4.2,0,0,0.25,0,0.25,0,"Combined micro-additives (NaCl 0.25 + L-cys 0.25)",0,3,0,0,2.96,25
+2.6,0,0,0,0.25,0,0,"Minimal base (NaOH 0.25 mL)",0,3,0,0,2.49,26
+3,0,0,0,0.25,0,0,"Minimal base (NaOH 0.25 mL)",0,3,0,0,2.56,27
+3.4,0,0,0,0.25,0,0,"Minimal base (NaOH 0.25 mL)",0,3,0,0,2.56,28
+3.8,0,0,0,0.25,0,0,"Minimal base (NaOH 0.25 mL)",0,3,0,0,2.52,29
+4.2,0,0,0,0.25,0,0,"Minimal base (NaOH 0.25 mL)",0,3,0,0,2.47,30
+3.6,0,0,0,0,0,0,"Fine grid near high P10 (clean)",0,4,0,0,1.92,31
+3.8,0,0,0,0,0,0,"Fine grid near high P10 (clean)",0,4,0,0,1.92,32
+4,0,0,0,0,0,0,"Fine grid near high P10 (clean)",0,4,0,0,1.92,33
+4.2,0,0,0,0,0,0,"Fine grid near high P10 (clean)",0,4,0,0,1.92,34
+4.6,0,0,0,0,0,0,"Fine grid near high P10 (clean)",0,4,0,0,1.94,35
+3.6,0,0,0,0,0,0,"Minimal sodium disilicate (0.25 mL)",0,4,0,0.25,2.32,36
+3.8,0,0,0,0,0,0,"Minimal sodium disilicate (0.25 mL)",0,4,0,0.25,2.3,37
+4,0,0,0,0,0,0,"Minimal sodium disilicate (0.25 mL)",0,4,0,0.25,2.28,38
+4.2,0,0,0,0,0,0,"Minimal sodium disilicate (0.25 mL)",0,4,0,0.25,2.26,39
+4.6,0,0,0,0,0,0,"Minimal sodium disilicate (0.25 mL)",0,4,0,0.25,2.22,40
+2.6,0,0,0,0,0.5,0,"Higher L-cysteine (0.5 mL)",0,5,0,0,4.07,41
+3,0,0,0,0,0.5,0,"Higher L-cysteine (0.5 mL)",0,5,0,0,4.12,42
+3.4,0,0,0,0,0.5,0,"Higher L-cysteine (0.5 mL)",0,5,0,0,4.02,43
+3.8,0,0,0,0,0.5,0,"Higher L-cysteine (0.5 mL)",0,5,0,0,3.84,44
+4.2,0,0,0,0,0.5,0,"Higher L-cysteine (0.5 mL)",0,5,0,0,3.64,45
+1.4,0,0,0.25,0,0,0,"Low P10 with micro-NaCl (0.25 mL)",0,5,0,0,1.49,46
+1.8,0,0,0.25,0,0,0,"Low P10 with micro-NaCl (0.25 mL)",0,5,0,0,1.72,47
+2.2,0,0,0.25,0,0,0,"Low P10 with micro-NaCl (0.25 mL)",0,5,0,0,1.89,48
+2.6,0,0,0.25,0,0,0,"Low P10 with micro-NaCl (0.25 mL)",0,5,0,0,1.99,49
+3,0,0,0.25,0,0,0,"Low P10 with micro-NaCl (0.25 mL)",0,5,0,0,2.02,50
+3.4,2,0,0.25,0,1,0.75,"VANILLA_BO",0,6,1,1.25,0,51
+3.6,0.75,1,0.25,1,0.75,0.25,"VANILLA_BO",0.75,6,0.25,1.5,0.01,52
+3,0,0,0.5,0.25,0.5,0,"VANILLA_BO",0,6,0,0,7.01,53
+2.8,0,0,0.5,0,0.5,0,"VANILLA_BO",0,6,0,0,4.48,54
+3,0,0,0.25,0.25,0.5,0,"VANILLA_BO",0,6,0.25,0.25,1.22,55
+2.6,0.25,0.75,0,1.5,1,0,"VANILLA_BO",1.25,6,0,1,0,56
+2.8,0,0,0.25,0,0.5,0,"VANILLA_BO",0,6,0,0.25,5.36,57
+4,0.75,0.25,0.25,1.5,0.25,0.25,"VANILLA_BO",1.25,6,0.5,1.25,0,58
+3.2,1.5,0.25,0.25,0.75,0.75,0,"VANILLA_BO",0.75,6,0.5,0.75,0,59
+3.2,2.5,0.25,0,0.25,0.5,0,"VANILLA_BO",0.5,6,0.25,0.75,0,60
+2.6,0,0,0.5,0.25,0.5,0,"Triad synergy optimization (LCys+NaCl+NaOH)",0,7,0,0,6.55,61
+2.8,0,0,0.25,0.25,0.5,0,"Triad synergy optimization (LCys+NaCl+NaOH)",0,7,0,0,6.39,62
+2.8,0,0,0.5,0.25,0.5,0,"Triad synergy optimization (LCys+NaCl+NaOH)",0,7,0,0,6.82,63
+3,0,0,0.75,0.25,0.5,0,"Triad synergy optimization (LCys+NaCl+NaOH)",0,7,0,0,7.41,64
+3,0,0,0.5,0.5,0.5,0,"Triad synergy optimization (LCys+NaCl+NaOH)",0,7,0,0,8.81,65
+2.8,0,0,0.5,0.25,0.25,0,"L-cysteine level tuning at triad conditions",0,7,0,0,4.67,66
+3,0,0,0.5,0.25,0.25,0,"L-cysteine level tuning at triad conditions",0,7,0,0,4.77,67
+2.8,0,0,0.5,0.25,0.75,0,"L-cysteine level tuning at triad conditions",0,7,0,0,8.55,68
+3,0,0,0.5,0.25,0.75,0,"L-cysteine level tuning at triad conditions",0,7,0,0,8.84,69
+3.2,0,0,0.5,0.25,0.75,0,"L-cysteine level tuning at triad conditions",0,7,0,0,9.02,70
+1.8,0.25,0.5,0.75,0.75,0.25,1,"VANILLA_BO",0.75,8,0.5,0.5,0,71
+2.4,0.25,0,0.75,0.25,0.5,1.25,"VANILLA_BO",0.75,8,1.25,0.25,0,72
+2.8,0.25,0.25,0.5,0,0.25,1.75,"VANILLA_BO",0.25,8,0.5,0.75,0,73
+3.2,0.25,0.25,0.25,1.25,0,2,"VANILLA_BO",0,8,0,0.5,0,74
+3.8,0.25,1,0.75,0.25,0.5,0.5,"VANILLA_BO",0.5,8,1,0.5,0.01,75
+3.6,0,0,1.5,0.5,0.75,0,"VANILLA_BO",0,8,0,0,15.42,76
+4,1,1,1.25,0,1.5,0,"VANILLA_BO",0.25,8,0,0.75,0.1,77
+4.2,0.5,0.75,1.25,0,0.75,0,"VANILLA_BO",0.5,8,0.25,0.75,0.03,78
+4.4,0.75,0.25,1,0,1.5,0.25,"VANILLA_BO",1,8,0,2,0.01,79
+4.8,0.25,0.5,0.25,0.5,0,1.25,"VANILLA_BO",0.75,8,1,3,0,80
+4.2,0.25,1.5,0.5,0.5,0.25,0.25,"VANILLA_BO",0.25,9,1.25,1.75,0,81
+4.4,0,0,0.25,2.25,1,0,"VANILLA_BO",0,9,1.5,3.25,0,82
+4.2,0.25,0,0,0.25,1.5,0.25,"VANILLA_BO",1,9,0.25,2.5,0,83
+4.6,0,0,0,0,0.25,0.5,"VANILLA_BO",1.75,9,2.25,4.25,0,84
+2.8,0,0.5,0.5,1.75,0.25,1.75,"VANILLA_BO",0,9,0,1.5,0.01,85
+5,0.75,0.5,0.25,0.25,0,1.5,"VANILLA_BO",0.25,9,1.25,0.5,0,86
+2.8,0,0.25,0.25,0,0.25,1.5,"VANILLA_BO",0.5,9,1.75,3,0,87
+4.8,0.25,0.25,0,0.25,0.25,0,"VANILLA_BO",1.25,9,0.5,1.5,0,88
+4.2,0,0,2,0.5,1,0,"VANILLA_BO",0,9,0,0,14.66,89
+5,0.5,0,0,0.25,1.75,0.5,"VANILLA_BO",0.5,9,0.75,2.5,0,90
+3.6,0,0,1.25,0.5,0.75,0,"Synergy ridge refinement around incumbent best",0,10,0,0,15.67,91
+3.6,0,0,1.75,0.5,0.75,0,"Synergy ridge refinement around incumbent best",0,10,0,0,14.5,92
+3.6,0,0,1.5,0.5,1,0,"Synergy ridge refinement around incumbent best",0,10,0,0,16.45,93
+3.6,0,0,1.75,0.5,1,0,"Synergy ridge refinement around incumbent best",0,10,0,0,15.63,94
+3.6,0,0,1.5,0.25,0.75,0,"Base optimization at best salt",0,10,0,0,10.7,95
+3.6,0,0,1.5,0.75,0.75,0,"Base optimization at best salt",0,10,0,0,18.46,96
+3.4,0,0,2,0.5,1,0,"P10 tuning at high-salt composition",0,10,0,0,13.76,97
+3.8,0,0,2,0.5,1,0,"P10 tuning at high-salt composition",0,10,0,0,14.61,98
+3.6,0,0,2.25,0.5,1,0,"Higher-salt edge probe",0,10,0,0,12.52,99
+3.6,0,0,2.5,0.5,1,0,"Higher-salt edge probe",0,10,0,0,10.45,100
+2.6,0,0.75,0.5,0.25,0.75,0.75,"VANILLA_BO",0.25,11,1.5,0.75,0,101
+3.2,0,0.75,0.25,0,2.25,0,"VANILLA_BO",1.25,11,0.25,1,0,102
+3,0.25,0.25,0,0.25,2.25,0.5,"VANILLA_BO",0.75,11,0.75,0.5,0,103
+3.8,0,0,1,1,1,0.25,"VANILLA_BO",0,11,0,0.5,8.95,104
+2,0.5,0.25,0.25,1,1.25,1,"VANILLA_BO",0.25,11,0.5,2.25,0,105
+2.8,0,1.5,0,0,1,1,"VANILLA_BO",1,11,0,2.75,0,106
+3.2,0.75,0.75,0.5,0.5,0,0,"VANILLA_BO",1,11,1.25,2.5,0,107
+3,1.25,1.75,0.5,0,0.75,0.25,"VANILLA_BO",0.25,11,0,2.25,0.01,108
+2.6,1.5,0.25,0.75,0,0.25,0.25,"VANILLA_BO",0.5,11,0,3,0.01,109
+3.6,0.75,1.25,0.25,0.5,0.75,0.5,"VANILLA_BO",0.25,11,0.5,2.5,0,110
+3.6,0,0,1.5,0.75,1,0,"Base–cysteine enhancement at best salt",0,12,0,0,20.28,111
+3.6,0,0,1.5,1,0.75,0,"Base–cysteine enhancement at best salt",0,12,0,0,17.69,112
+3.6,0,0,1.5,1,1,0,"Base–cysteine enhancement at best salt",0,12,0,0,20.16,113
+3.6,0,0,1.25,0.75,0.75,0,"Salt fine‑tuning under elevated base",0,12,0,0,18.47,114
+3.6,0,0,1.25,0.75,1,0,"Salt fine‑tuning under elevated base",0,12,0,0,20.4,115
+3.6,0,0,1.5,0.75,1,0,"Salt fine‑tuning under elevated base",0,12,0,0,20.28,116
+3.2,0,0,1.5,0.75,0.75,0,"P10 mass re‑optimization at improved chemistry",0,12,0,0,16.67,117
+3.8,0,0,1.5,0.75,0.75,0,"P10 mass re‑optimization at improved chemistry",0,12,0,0,18.95,118
+3.4,0,0,1.5,0.75,1,0,"P10 mass re‑optimization at improved chemistry",0,12,0,0,19.42,119
+3.6,0,0,1,0.75,1,0,"Lower‑salt hedge under elevated base",0,12,0,0,19.68,120
+2.6,0,0.75,0.5,0.25,0.75,0.75,"VANILLA_BO",0.25,13,1.5,0.75,0,121
+2.8,0,1.5,0,0,1,1,"VANILLA_BO",1,13,0,2.75,0,122
+2.4,0.25,0.25,0.5,0,0.25,1.75,"VANILLA_BO",0.25,13,0.5,0,0.01,123
+2.4,0.25,0.25,0.5,0,0.25,1.75,"VANILLA_BO",0.25,13,0.5,0,0.01,124
+2.4,0.25,0.25,0.5,0,0.25,1.75,"VANILLA_BO",0.25,13,0.5,0.25,0.01,125
+4.8,0.25,0.75,0,0,0,2,"VANILLA_BO",0,13,0.75,4,0,126
+3.2,0.75,0.75,0.5,0.5,0,0.25,"VANILLA_BO",1,13,1,2.5,0,127
+3,1.25,1.5,0.5,0.25,0.25,0.25,"VANILLA_BO",0.5,13,0,2.25,0,128
+2.6,1.5,0.75,0.5,0.25,0,0.5,"VANILLA_BO",0.5,13,0.25,2.5,0,129
+3.6,0.75,1.25,0.25,0.5,0.75,0.5,"VANILLA_BO",0.25,13,0.25,2.25,0.01,130
+3.6,0,0,1.25,0.75,1.25,0,"Elevate cysteine slightly at optimum base and salt",0,14,0,0,19.57,131
+3.6,0,0,1.5,0.75,1.25,0,"Elevate cysteine slightly at optimum base and salt",0,14,0,0,19.79,132
+4,0,0,1.25,0.75,1,0,"Increase catalyst mass at optimum chemistry",0,14,0,0,21.25,133
+4,0,0,1.5,0.75,1,0,"Increase catalyst mass at optimum chemistry",0,14,0,0,21.07,134
+3.8,0,0,1,0.75,1,0,"Salt-edge check under elevated base",0,14,0,0,20.21,135
+3.8,0,0,1.75,0.75,1,0,"Salt-edge check under elevated base",0,14,0,0,19.99,136
+3.6,0,0,1.25,0.5,1.25,0,"Slightly lower base with higher cysteine",0,14,0,0,15.84,137
+3.6,0,0,1.5,0.5,1.25,0,"Slightly lower base with higher cysteine",0,14,0,0,16.35,138
+3.4,0,0,1.25,0.75,1,0,"P10 micro‑tuning around 3.6 mg",0,14,0,0,19.51,139
+3.8,0,0,1.25,0.75,1,0,"P10 micro‑tuning around 3.6 mg",0,14,0,0,21,140
+1.8,0.5,0.5,0,0.5,0.75,0.5,"VANILLA_BO",0.5,15,1,4.25,0,141
+1.6,0,0,1.75,1.5,1.25,0,"VANILLA_BO",0,15,0,2.5,1.13,142
+4.2,0,0,1.25,1,1,0,"VANILLA_BO",0,15,0,0,20.57,143
+1.4,0.75,0.5,1.75,0,1,0,"VANILLA_BO",0,15,0.25,2.25,0.09,144
+1.2,0.5,0,1.25,0,0,1,"VANILLA_BO",0.25,15,0.5,1.75,0,145
+1.8,0.25,0.75,1,0.5,0.5,0,"VANILLA_BO",0.25,15,1,1.5,0.01,146
+1.8,0.75,0.25,0.25,0,1.25,0.25,"VANILLA_BO",0.5,15,1.5,1,0,147
+2,1.5,0.5,0,1,0.25,0.5,"VANILLA_BO",1,15,0,1.25,0,148
+1.6,1,0.25,0.75,0.25,1,1,"VANILLA_BO",0.25,15,0,2.5,0.02,149
+2.8,0.25,0.25,0,0.25,1.5,1.75,"VANILLA_BO",0,15,0.75,1.75,0,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+2,0,0,0,0,4.5,0,"High LCysteine (SED-dominant)",0,1,0,0,4.77,1
+3,0,0,0,0,4,0,"High LCysteine (SED-dominant)",0,1,0,0,7.26,2
+1,0,0,0,0,5,0,"High LCysteine (SED-dominant)",0,1,0,0,1.19,3
+4,0,0,0,0,3.5,0,"High LCysteine (SED-dominant)",0,1,0,0,5.25,4
+2,0.25,0,0,0,4.25,0,"High LCysteine (SED-dominant)",0,1,0,0,4.74,5
+2.4,1,0,0,1,1,0,"Dye-sensitized (methylene blue ± dyes)",0,1,1,0,0,6
+3,1,0,0,0,0,0,"Dye-sensitized (methylene blue ± dyes)",1,1,2,0,0,7
+2.8,1,0,0,1,0,1,"Dye-sensitized (methylene blue ± dyes)",0,1,1,0,0,8
+3.2,0,0,0,0,1,1,"Dye-sensitized (methylene blue ± dyes)",0,1,1.5,0,0.01,9
+2,1,1,0,0,1,0,"Dye-sensitized (methylene blue ± dyes)",0.5,1,0.5,0,0,10
+3,1,2,0,0,1.5,0,"Surfactant-stabilized (SDS + PVP)",0,2,0,0,0.21,11
+2,2,1,0,0,0,0,"Surfactant-stabilized (SDS + PVP)",0,2,1,0,0,12
+1.8,1,2.5,0,0,1,0,"Surfactant-stabilized (SDS + PVP)",0,2,0,0,0.01,13
+2.6,1,1.5,0,0,1,0,"Surfactant-stabilized (SDS + PVP)",0,2,1.5,0,0,14
+4,0.5,0.5,0,0,1,0,"Surfactant-stabilized (SDS + PVP)",0,2,1.5,0,0,15
+2,0,0,3,0,1.5,0,"High ionic strength + SED (NaCl + LCysteine)",0,2,0,0,2.13,16
+1.2,0,0,4,0,1,0,"High ionic strength + SED (NaCl + LCysteine)",0,2,0,0,0.34,17
+3.2,0.5,0,2.5,0,2,0,"High ionic strength + SED (NaCl + LCysteine)",0,2,0,0,2.25,18
+2.4,0,0,3.5,0,1,0,"High ionic strength + SED (NaCl + LCysteine)",0,2,0.5,0,0.05,19
+4,1,0,2,0,2,0,"High ionic strength + SED (NaCl + LCysteine)",0,2,0,0,1.39,20
+5,0,0,0,0,1,0,"High P10 loading",0,3,0,0,3.29,21
+4.8,0.5,0.5,0,0,0,0,"High P10 loading",0,3,1,0,0.01,22
+5,0,0,0,0,0.5,0,"High P10 loading",0,3,0.5,0,0.78,23
+4.6,0.5,0.5,0,0,1,0,"High P10 loading",0,3,1,0,0.01,24
+5,0.5,0,1,0,0,0,"High P10 loading",0,3,0,0,3.33,25
+4,0,0,0,0,0.5,0,"Minimal liquids, high P10",0,3,0.5,0,0.59,26
+3.6,0.25,0.25,0,0,0,0,"Minimal liquids, high P10",0,3,0,0,1.62,27
+3.8,0.25,0.25,0,0,0.25,0,"Minimal liquids, high P10",0,3,0.25,0,0.57,28
+4.4,0,0,0,0,0.5,0,"Minimal liquids, high P10",0,3,0,0,3.54,29
+3.2,0,0,0,0,0.5,0,"Minimal liquids, high P10",0,3,0.5,0,0.36,30
+2,0,0,0,0.5,1.5,0,"Alkaline / silicate promoted",0,4,0,2.5,11.34,31
+2.6,0,0,0,0.5,1,0,"Alkaline / silicate promoted",0,4,0,3,12.55,32
+3,0,0,0,1,1.5,0,"Alkaline / silicate promoted",0,4,0,2,11.98,33
+2.4,0,0,0,0.5,1,0,"Alkaline / silicate promoted",0,4,0,3.5,10.61,34
+3.2,0.5,0,0,1,0,0,"Alkaline / silicate promoted",0,4,0,2.5,0.99,35
+2,1,0,0,0,0,1,"Dye cocktails (multiple sensitizers)",1,4,1,0,0,36
+3,0.5,0,0,0,0,1.5,"Dye cocktails (multiple sensitizers)",1,4,1,0,0,37
+2.4,1,1,0,0,0,0.5,"Dye cocktails (multiple sensitizers)",0.5,4,0.5,0,0,38
+3.2,0.5,0,0,0,0,1,"Dye cocktails (multiple sensitizers)",0.5,4,1.5,0,0,39
+3.2,1,1,0,0,0,0.75,"Dye cocktails (multiple sensitizers)",0.75,4,0.75,0,0,40
+2,0,0,0,0,4.5,0,"Positive control (SED-dominant replicates)",0,5,0,0,4.77,41
+2,0.25,0,0,0,4.25,0,"Positive control (SED-dominant replicates)",0,5,0,0,4.74,42
+2.4,0,0,0,0,4.5,0,"Positive control (SED-dominant replicates)",0,5,0,0,5.27,43
+2,0.5,0,0,0,4,0,"Positive control (SED-dominant replicates)",0,5,0,0,3.54,44
+2,0.5,0,0,0,3.75,0,"Positive control (SED-dominant replicates)",0,5,0,0,3.99,45
+1.8,1,0.5,0,0,1,0,"Exploratory mixed low-dose",1,5,0.5,0,0,46
+2.2,1,0,1,0,1,0.5,"Exploratory mixed low-dose",0,5,0.5,0,0.05,47
+2,0.5,0.25,0.5,0,1,0,"Exploratory mixed low-dose",0,5,0.25,0,0.59,48
+2.4,0.5,0,0,0,1,0.5,"Exploratory mixed low-dose",0.5,5,0.5,0,0.09,49
+2.6,0.5,0.5,0,0.5,1,0,"Exploratory mixed low-dose",0,5,0.5,0,0.09,50
+5,0,0,0,3.75,1.25,0,"VANILLA_BO",0,6,0,2.5,0.16,51
+4,0,0,0,0,1.25,0,"VANILLA_BO",0,6,0,2.25,10.63,52
+4.4,0,0,0,0.5,1.25,0,"VANILLA_BO",0,6,0.75,2.5,0.01,53
+1.4,5,0,0,0,0,0,"VANILLA_BO",0,6,0,0.25,0.06,54
+4.2,0,0,1.75,0,1,0,"VANILLA_BO",2.25,6,0,2.25,0,55
+3.8,0,0,1.25,0,1,0,"VANILLA_BO",2.5,6,0,2.75,0,56
+2.8,0.25,0,1.75,0.5,1.25,0,"VANILLA_BO",0,6,0,2.25,3.35,57
+1,0,0,0,4,1,0,"VANILLA_BO",0,6,0,2.25,0.03,58
+4.8,0,0,0,0,1.25,0,"VANILLA_BO",3.75,6,0,2.5,0,59
+3.4,1,0,0,0,1.25,0,"VANILLA_BO",2.5,6,0.25,2.5,0,60
+2.6,0,0,0,1,1,0,"NaOH–Silicate tuning",0,7,0,2.75,7.52,61
+2.6,0,0,0,1.5,1,0,"NaOH–Silicate tuning",0,7,0,2.5,4.04,62
+2.6,0,0,0,0.5,2,0,"Higher LCysteine with silicate",0,7,0,2.5,11.27,63
+2.6,0,0,0,0.5,3,0,"Higher LCysteine with silicate",0,7,0,1.5,12.88,64
+2.6,0,0,0,2,1,0,"Alkalinity only (no silicate)",0,7,0,0,5.96,65
+2.2,0,0,0,3,1,0,"Alkalinity only (no silicate)",0,7,0,0,1.62,66
+3.2,0,0,0,0.5,1,0,"Higher P10 with silicate",0,7,0,2.5,13.25,67
+3.8,0,0,0,0.5,0.5,0,"Higher P10 with silicate",0,7,0,3,11.24,68
+2.6,0.25,0,0,0.5,1,0,"Small PVP stabilization with silicate",0,7,0,3,8.92,69
+2.6,0.5,0,0,0.5,1,0,"Small PVP stabilization with silicate",0,7,0,3,4.25,70
+3,0,0,0,1,2.25,0,"VANILLA_BO",0,8,0,1,13.47,71
+2.6,0,0.25,0,0.5,1.5,0,"VANILLA_BO",0,8,0,3,7.81,72
+2.8,0,4,0,0.25,0.75,0,"VANILLA_BO",0,8,0,2.75,0,73
+2.8,0,0,0,0.25,1,0.25,"VANILLA_BO",0,8,0,2.25,4.97,74
+3.4,0,1.75,0,0.25,1,0.25,"VANILLA_BO",0,8,0,2.75,0.01,75
+2.8,0,0,0,0.25,0.5,2.75,"VANILLA_BO",0,8,0,2.75,0,76
+2.2,0,2,0.25,0.25,0.75,1.75,"VANILLA_BO",0,8,0,3,0,77
+1.8,0,3.25,0,0,0,1.75,"VANILLA_BO",0,8,0,3.25,0,78
+3.2,0.25,0.25,0,1,0.75,0.25,"VANILLA_BO",1,8,0.25,3.5,0,79
+2.6,0,0,0,0,0,0,"VANILLA_BO",0,8,0,3,3.89,80
+3,0,0,0,1.5,2,0,"NaOH–Silicate tradeoff",0,9,0,0.5,15.38,81
+3,0,0,0,2,1.75,0,"NaOH–Silicate tradeoff",0,9,0,0.25,17.65,82
+2.8,0,0,0,0.5,3,0,"Higher LCysteine with moderate silicate",0,9,0,1,13.6,83
+2.6,0,0,0,0.5,3.5,0,"Higher LCysteine with moderate silicate",0,9,0,0.5,12.64,84
+3.2,0,0,0,2.5,1,0,"Alkalinity only (no silicate)",0,9,0,0,5.08,85
+2.8,0,0,0,3,1,0,"Alkalinity only (no silicate)",0,9,0,0,2.13,86
+3.6,0,0,0,0.5,1.25,0,"Higher P10 in silicate media",0,9,0,2,14.43,87
+4,0,0,0,0.5,0.75,0,"Higher P10 in silicate media",0,9,0,3,13.43,88
+3,0.25,0,0,0.5,1.5,0,"Low-dose PVP stabilization",0,9,0,2,9.55,89
+3,0.5,0,0,0.5,1.5,0,"Low-dose PVP stabilization",0,9,0,2,5.47,90
+4.2,0,0.25,0,2,0.5,0,"VANILLA_BO",0.25,10,0.25,0,0.16,91
+4.2,0.25,0.25,0.5,0.25,0.5,0,"VANILLA_BO",0.75,10,2.25,3.75,0,92
+4.4,0,0.25,0,2,2.25,0,"VANILLA_BO",0,10,0.25,3.5,0.18,93
+3.4,1,0.25,0.5,0.25,0,0.5,"VANILLA_BO",0,10,2.25,3,0,94
+3.6,0,1,0.5,0.75,0,0,"VANILLA_BO",0.5,10,1.75,2.75,0,95
+3.6,0,1.25,0,0.25,0,0.25,"VANILLA_BO",0.5,10,2,2.75,0,96
+3.6,0,1,0.75,0.25,0.5,0.25,"VANILLA_BO",0.25,10,1.5,2.75,0,97
+2.6,0,0,0,2,2.25,0,"VANILLA_BO",0,10,0,0.5,15.09,98
+2,0,1.25,0,2.25,0.5,0,"VANILLA_BO",0,10,0.25,4.25,0,99
+4.2,0,0,0,2,2,0,"VANILLA_BO",0,10,0,0.5,17.48,100
+3,0,0,0,2.5,1.5,0,"NaOH–Silicate tradeoff",0,11,0,0,12.31,101
+3.2,0,0,0,1.75,2,0,"NaOH–Silicate tradeoff",0,11,0,0.5,17.2,102
+3,0,0,0,3.5,1,0,"Alkalinity-only (no silicate)",0,11,0,0,1.1,103
+3.2,0,0,0,3,0.5,0,"Alkalinity-only (no silicate)",0,11,0,0,0.96,104
+2.8,0,0,0,0.5,2.5,0,"Higher LCysteine with moderate silicate",0,11,0,1.5,12.32,105
+2.6,0,0,0,0.5,3,0,"Higher LCysteine with moderate silicate",0,11,0,0.75,12.63,106
+4.2,0,0,0,1,1,0,"Higher P10 in moderate alkaline/silicate",0,11,0,1,11.94,107
+4.6,0,0,0,1,0.5,0,"Higher P10 in moderate alkaline/silicate",0,11,0,0.5,6.89,108
+3,0.25,0,0,2,1.5,0,"Low-dose PVP stabilization",0,11,0,0,11.42,109
+3,0.5,0,0,1.5,1.5,0,"Low-dose PVP stabilization",0,11,0,0.25,6.71,110
+3.8,1.75,0,0.75,0,1.5,0.75,"VANILLA_BO",0,12,0.25,1.5,0.03,111
+3.8,1,0.5,0.75,0,0.5,1.25,"VANILLA_BO",0.75,12,0,2.5,0,112
+4.2,0,0.25,0.5,0.25,1.25,0,"VANILLA_BO",1.25,12,0.25,2.25,0,113
+4.2,0,1,0,0,0.5,2.25,"VANILLA_BO",0.75,12,0.25,2.5,0,114
+3.2,0.5,0.5,0,1.75,1,0,"VANILLA_BO",0,12,0.25,1.5,0.31,115
+3.6,0.25,0.75,0,1.75,0.75,0,"VANILLA_BO",0,12,0.5,1.75,0.01,116
+3.6,0,0.5,0,2.25,1.5,0,"VANILLA_BO",0,12,0.25,2.25,0.27,117
+4.2,0,0.25,0,2,2,0,"VANILLA_BO",0,12,0,0,11.37,118
+4.8,0,1.5,0.25,0.75,1.5,0.5,"VANILLA_BO",0.25,12,0,1.25,0.02,119
+4.2,0,0,0,2,1.75,0,"VANILLA_BO",0.75,12,0,0,0.01,120
+3.2,0,0,0,2,1.75,0,"Local refinement around best",0,13,0,0.25,17.48,121
+2.8,0,0,0,2,2,0,"Local refinement around best",0,13,0,0.25,18.04,122
+3,0,0,0,1.75,1.5,0,"Local refinement around best",0,13,0,0.5,15.26,123
+3,0,0,0,2.75,1.5,0,"High-alkalinity (NaOH-only) probe",0,13,0,0,9.98,124
+3.4,0,0,0,3,1.25,0,"High-alkalinity (NaOH-only) probe",0,13,0,0,4.93,125
+2.8,0,0,0,2.5,2,0,"High-alkalinity (NaOH-only) probe",0,13,0,0,15.22,126
+2.6,0,0,0,0.5,3,0,"SED saturation with silicate synergy",0,13,0,1.25,13.43,127
+2.4,0,0,0,0.5,3.5,0,"SED saturation with silicate synergy",0,13,0,1,10.46,128
+3.4,0.25,0,0,2,1.75,0,"Low-dose PVP stabilization at higher P10",0,13,0,0.25,12.23,129
+3.6,0.5,0,0,2,1.5,0,"Low-dose PVP stabilization at higher P10",0,13,0,0,5.78,130
+4,1,0.5,0.5,0,0.5,1.25,"VANILLA_BO",0.75,14,0,2.5,0,131
+2.8,0.5,1.25,0.25,0.5,1,1.25,"VANILLA_BO",0.25,14,0,0.5,0.01,132
+3.2,0.5,0.5,0.25,0.25,0.75,1.25,"VANILLA_BO",0.25,14,0.25,2,0.01,133
+3.8,0.25,0.5,0,0.5,0.75,1.25,"VANILLA_BO",0.25,14,0.25,1.5,0.01,134
+3.8,0.25,0.5,0.25,0.5,0.5,1.25,"VANILLA_BO",0.25,14,0.25,1,0.02,135
+3,0.5,0.75,0.25,0.25,0.75,1.5,"VANILLA_BO",0,14,0.5,1.75,0,136
+2.8,0,0.25,0.5,0.5,0.25,1.5,"VANILLA_BO",0.5,14,0,1,0.03,137
+3.2,0,0.5,0.75,0.25,0.75,1.25,"VANILLA_BO",0,14,0,1.75,0.04,138
+2.4,0.25,0.25,1.25,0.25,0,1.5,"VANILLA_BO",0,14,0.25,1.25,0.01,139
+1.8,0.25,0.5,2.5,0,0,1.5,"VANILLA_BO",0,14,0,3.75,0,140
+3,0,0,0,2,2.25,0,"Local refinement around best",0,15,0,0.25,16.86,141
+2.6,0,0,0,2,2.5,0,"Local refinement around best",0,15,0,0.25,14.66,142
+3.4,0,0,0,2,2.25,0,"Local refinement around best",0,15,0,0.25,16.63,143
+3,0,0,0,2.25,1.75,0,"Higher-alkalinity (no silicate)",0,15,0,0,16.79,144
+2.8,0,0,0,2.5,1.5,0,"Higher-alkalinity (no silicate)",0,15,0,0,11.51,145
+3.2,0,0,0,2.25,2.25,0,"Higher-alkalinity (no silicate)",0,15,0,0,17.22,146
+2.8,0,0,0,0.5,3,0,"SED saturation + moderate silicate",0,15,0,0.5,12.14,147
+3,0,0,0,1,3.5,0,"SED saturation + moderate silicate",0,15,0,0.5,14.27,148
+2.8,0,0,0,0.5,3.5,0,"SED saturation + moderate silicate",0,15,0,1,11.44,149
+3.2,0,0,0,1,3,0,"SED saturation + moderate silicate",0,15,0,0.5,16.67,150

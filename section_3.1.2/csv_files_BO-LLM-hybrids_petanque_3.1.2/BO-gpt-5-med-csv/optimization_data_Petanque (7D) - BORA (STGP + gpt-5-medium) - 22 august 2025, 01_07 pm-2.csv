@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,28,10,31.41,0,0,22,"Heavy ballistic, minimal Magnus",1,0,1
+2,28,10,17.81,0,0,24,"Heavy ballistic, minimal Magnus",1,0,2
+2,30,10,2.2,0,0,26,"Heavy ballistic, minimal Magnus",1,0,3
+2,32,10,0.23,0,0,28,"Heavy ballistic, minimal Magnus",1,0,4
+2,34,10,0.02,0,0,30,"Heavy ballistic, minimal Magnus",1,0,5
+2,28,10,24.68,0,400,20,"Heavy with mild backspin (range extension)",1,-90,6
+2,28,10,5.93,0,700,22,"Heavy with mild backspin (range extension)",1,-90,7
+2,28,10,1.37,0,1000,24,"Heavy with mild backspin (range extension)",1,-90,8
+2,30,10,0.11,0,1300,22,"Heavy with mild backspin (range extension)",1,-90,9
+2,30,10,0.02,0,1600,24,"Heavy with mild backspin (range extension)",1,-90,10
+2,27,3,0.84,0,1500,18,"Moderate mass, strong backspin (lift-assisted)",2,-90,11
+2,27,3,0.08,0,1800,20,"Moderate mass, strong backspin (lift-assisted)",2,-90,12
+2,29,3,0,0,2000,22,"Moderate mass, strong backspin (lift-assisted)",2,-90,13
+2,31,3,0,0,2300,24,"Moderate mass, strong backspin (lift-assisted)",2,-90,14
+2,33,3,0,0,2500,26,"Moderate mass, strong backspin (lift-assisted)",2,-90,15
+2,24,1,0.49,0,1800,16,"Light mass, aggressive lift",2,-90,16
+2,26,1,0,0,2200,18,"Light mass, aggressive lift",2,-90,17
+2,28,1,0,0,2600,20,"Light mass, aggressive lift",2,-90,18
+2,30,1,0.01,0,2800,22,"Light mass, aggressive lift",2,-90,19
+2,32,1,0.05,0,3000,24,"Light mass, aggressive lift",2,-90,20
+0,34,10,0.04,0,0,30,"Heavy, no spin: release height sweep",3,0,21
+0.5,34,10,0.06,0,0,28,"Heavy, no spin: release height sweep",3,0,22
+1,32,10,0.6,0,0,26,"Heavy, no spin: release height sweep",3,0,23
+1.5,30,10,4.8,0,0,24,"Heavy, no spin: release height sweep",3,0,24
+2,28,10,31.41,0,0,22,"Heavy, no spin: release height sweep",3,0,25
+2,34,10,0.26,0,800,30,"Heavy with topspin (range suppression)",3,90,26
+2,34,10,0.44,0,1200,32,"Heavy with topspin (range suppression)",3,90,27
+2,36,10,0.18,0,1600,34,"Heavy with topspin (range suppression)",3,90,28
+2,38,10,0.08,0,2000,36,"Heavy with topspin (range suppression)",3,90,29
+2,40,10,0.04,0,2400,38,"Heavy with topspin (range suppression)",3,90,30
+2,30,3,0,0,2000,22,"Spin-axis sweep at high spin (moderate mass)",4,-120,31
+2,30,3,0,0,2000,22,"Spin-axis sweep at high spin (moderate mass)",4,-90,32
+2,30,3,0,0,2000,22,"Spin-axis sweep at high spin (moderate mass)",4,-60,33
+2,30,3,15.82,0,2000,22,"Spin-axis sweep at high spin (moderate mass)",4,0,34
+2,30,3,9.85,0,2000,22,"Spin-axis sweep at high spin (moderate mass)",4,90,35
+2,30,3,6.9,0,0,24,"Backspin RPM sweep (moderate mass)",4,-90,36
+2,30,3,0.95,0,500,24,"Backspin RPM sweep (moderate mass)",4,-90,37
+2,30,3,0.08,0,1000,24,"Backspin RPM sweep (moderate mass)",4,-90,38
+2,30,3,0,0,2000,24,"Backspin RPM sweep (moderate mass)",4,-90,39
+2,30,3,0,0,3000,24,"Backspin RPM sweep (moderate mass)",4,-90,40
+2,22,0.1,29.53,0,2000,15,"Ultra-light, extreme lift exploration",5,-90,41
+2,24,0.1,0.01,0,2400,17,"Ultra-light, extreme lift exploration",5,-90,42
+2,26,0.1,0,0,2600,19,"Ultra-light, extreme lift exploration",5,-90,43
+2,28,0.1,0,0,2800,21,"Ultra-light, extreme lift exploration",5,-90,44
+2,30,0.1,0,0,3000,23,"Ultra-light, extreme lift exploration",5,-90,45
+2,28,5,0.41,-1.5,1200,24,"Mid-heavy with yaw trims",5,-90,46
+2,30,5,0.03,-0.5,1200,25,"Mid-heavy with yaw trims",5,-90,47
+2,32,5,0,0,1200,26,"Mid-heavy with yaw trims",5,-90,48
+2,34,5,0,0.5,1200,27,"Mid-heavy with yaw trims",5,-90,49
+2,36,5,0,1.5,1200,28,"Mid-heavy with yaw trims",5,-90,50
+1.59,33.33,9.68,0.01,-6.81,2217.73,-13.38,"VANILLA_BO",6,21.94,51
+0.61,4.76,9.54,0.01,6.42,2776.61,30.09,"VANILLA_BO",6,-63.73,52
+0.39,26.74,1.7,0.05,-48.64,24.36,71.98,"VANILLA_BO",6,-105.82,53
+0.36,31.08,1.16,0.97,24.32,378.79,18.25,"VANILLA_BO",6,-14.38,54
+0.59,18.28,4.98,0,-85.97,2297.58,55.1,"VANILLA_BO",6,123.22,55
+1.77,2.94,2.14,0,-39.83,926.87,79.16,"VANILLA_BO",6,-143.63,56
+1.86,21.04,3.08,0.01,-77.84,229.3,-30.28,"VANILLA_BO",6,105.64,57
+1.6,23.57,2.41,0,64.75,1683.7,15.68,"VANILLA_BO",6,-17.2,58
+0.31,4.42,4.33,0.01,46.74,1354.12,78.95,"VANILLA_BO",6,22.5,59
+1.2,31.07,9.63,0,-86.39,1581.68,2.84,"VANILLA_BO",6,-73.7,60
+2,27,10,88.18,0,0,20,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,61
+2,28,10,60.37,0,0,20,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,62
+2,27,10,83.89,0,0,21,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,63
+2,28,10,44.36,0,0,21,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,64
+2,27.5,10,52.67,0,0,21.5,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,65
+2,26,10,73.86,0,0,21.5,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,66
+2,27,10,62.65,0,0,22,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,67
+2,29,10,16.23,0,0,22,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,68
+2,27,10,54.32,0,0,22.5,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,69
+2,28,10,27.16,0,0,22.5,"Heavy ballistic fine-tune near (22°, 28 m/s)",7,0,70
+1.29,0,4.69,0,-78.64,328.78,75.58,"VANILLA_BO",8,39.05,71
+2,26.62,10,60.51,-0.3,0,19.49,"VANILLA_BO",8,11.89,72
+0,0,9.79,0,70.92,103.9,90,"VANILLA_BO",8,13.27,73
+1.01,31.47,1.86,0.1,-28.1,1857.22,48.49,"VANILLA_BO",8,20.12,74
+1.2,1.84,3.23,0.01,-23.04,895.53,-19.59,"VANILLA_BO",8,7.39,75
+0.84,39.99,6.53,0,-5.88,1051.04,48.04,"VANILLA_BO",8,-101.1,76
+0.2,34.9,9.31,0,84.8,1686.81,3.91,"VANILLA_BO",8,79.81,77
+1.97,32.99,4.94,0,85.12,90.96,-24.55,"VANILLA_BO",8,-7.17,78
+0.93,10.69,6.31,0.01,-65.43,2244.05,-35.5,"VANILLA_BO",8,166.38,79
+0.82,48.35,6.07,0.01,-28.41,348.22,-21.81,"VANILLA_BO",8,90.53,80
+2,26.6,10,62.63,0,0,19.6,"Heavy ballistic micro-sweep (no Magnus)",9,0,81
+2,26.4,10,57.85,0,0,19.8,"Heavy ballistic micro-sweep (no Magnus)",9,0,82
+2,26.6,10,64.8,0,0,19.8,"Heavy ballistic micro-sweep (no Magnus)",9,0,83
+2,26.8,10,72.63,0,0,19.8,"Heavy ballistic micro-sweep (no Magnus)",9,0,84
+2,26.4,10,62.53,0,0,20,"Heavy ballistic micro-sweep (no Magnus)",9,0,85
+2,26.6,10,70.09,0,0,20,"Heavy ballistic micro-sweep (no Magnus)",9,0,86
+2,26.8,10,78.59,0,0,20,"Heavy ballistic micro-sweep (no Magnus)",9,0,87
+2,26.4,10,64.66,0,0,20.2,"Heavy ballistic micro-sweep (no Magnus)",9,0,88
+2,26.6,10,72.48,0,0,20.2,"Heavy ballistic micro-sweep (no Magnus)",9,0,89
+2,26.8,10,84.94,0,0,20.2,"Heavy ballistic micro-sweep (no Magnus)",9,0,90
+1.5,4,9.76,0.01,71,1524.04,30.74,"VANILLA_BO",10,-5.63,91
+2,26.35,10,0.07,-90,1463.11,90,"VANILLA_BO",10,98.99,92
+1.19,47.33,0.85,0.01,50.67,240.23,-36.96,"VANILLA_BO",10,-86.05,93
+1.08,26.39,10,0.01,13.89,521.41,-45,"VANILLA_BO",10,98.39,94
+0.21,37.7,5.74,0.01,48.56,959.59,-5.93,"VANILLA_BO",10,-157.2,95
+0.03,41.87,8.34,0,32.86,2364.24,23.17,"VANILLA_BO",10,-60.98,96
+1.4,47.49,7.8,0.01,-68.31,688.44,-6.16,"VANILLA_BO",10,-86.88,97
+1.83,22.67,3.49,6.56,16,1063.98,20.82,"VANILLA_BO",10,-51.56,98
+0.34,20.67,5.47,0.02,14.36,1876.46,84.91,"VANILLA_BO",10,5.52,99
+0.06,44.42,3,0.15,26.31,2252.07,82.06,"VANILLA_BO",10,43.73,100
+2,27,10,88.37,0,0,19.95,"Heavy ballistic hyperfine (no Magnus)",11,0,101
+2,27,10,91.81,0,0,20.05,"Heavy ballistic hyperfine (no Magnus)",11,0,102
+2,26.95,10,86.62,0,0,20,"Heavy ballistic hyperfine (no Magnus)",11,0,103
+2,27.05,10,89.74,0,0,20,"Heavy ballistic hyperfine (no Magnus)",11,0,104
+2,26.9,10,81.82,0,0,19.9,"Heavy ballistic hyperfine (no Magnus)",11,0,105
+2,26.9,10,84.67,0,0,20.1,"Heavy ballistic hyperfine (no Magnus)",11,0,106
+2,27.1,10,91.8,0,0,19.9,"Heavy ballistic hyperfine (no Magnus)",11,0,107
+2,27.1,10,97.88,0,0,20.1,"Heavy ballistic hyperfine (no Magnus)",11,0,108
+2,26.98,10,87.49,0,0,19.98,"Heavy ballistic hyperfine (no Magnus)",11,0,109
+2,27.02,10,88.83,0,0,20.02,"Heavy ballistic hyperfine (no Magnus)",11,0,110
+1.91,7.82,0.72,0,79.09,2666.65,-26.18,"VANILLA_BO",12,-177.55,111
+0.3,47.39,2.47,0,72.01,2974.33,85.76,"VANILLA_BO",12,-64.7,112
+1.53,11.67,9.03,0.01,21.37,2309.54,-28.4,"VANILLA_BO",12,-64.38,113
+0.02,24.72,8.12,0.01,-82.11,661.2,88.46,"VANILLA_BO",12,130.61,114
+0.34,48.88,1.11,0,45.88,2884.41,83.96,"VANILLA_BO",12,175,115
+1.09,11.28,8.95,0.01,-56.62,1259.87,-45,"VANILLA_BO",12,110.68,116
+0.84,45.65,4.69,0,-87.29,2083.64,-22.55,"VANILLA_BO",12,173.04,117
+0.22,7.52,2.59,0.01,33.55,2788.58,-12.01,"VANILLA_BO",12,-161.29,118
+2,28.31,0.01,0.01,-71.69,2321.18,29.28,"VANILLA_BO",12,21.27,119
+1.16,16.89,0.27,0.55,16.68,2507.89,48.29,"VANILLA_BO",12,-3.02,120
+2,27.09,10,94.69,0,0,20.1,"Heavy ballistic hyperfine (no Magnus)",13,0,121
+2,27.11,10,98.07,0,0,20.1,"Heavy ballistic hyperfine (no Magnus)",13,0,122
+2,27.1,10,95.08,0,0,20.09,"Heavy ballistic hyperfine (no Magnus)",13,0,123
+2,27.1,10,98.03,0,0,20.11,"Heavy ballistic hyperfine (no Magnus)",13,0,124
+2,27.08,10,94.36,0,0,20.1,"Heavy ballistic hyperfine (no Magnus)",13,0,125
+2,27.12,10,98.2,0,0,20.1,"Heavy ballistic hyperfine (no Magnus)",13,0,126
+2,27.1,10,95.13,0,0,20.08,"Heavy ballistic hyperfine (no Magnus)",13,0,127
+2,27.1,10,98.17,0,0,20.12,"Heavy ballistic hyperfine (no Magnus)",13,0,128
+2,27.09,10,94.75,0,0,20.09,"Heavy ballistic hyperfine (no Magnus)",13,0,129
+2,27.11,10,98.23,0,0,20.11,"Heavy ballistic hyperfine (no Magnus)",13,0,130
+1.13,5.68,5.43,0.01,-48.44,2773.78,-42.26,"VANILLA_BO",14,-90.55,131
+1.77,20.33,3.87,0.72,-16.83,1067.93,15.47,"VANILLA_BO",14,-41.05,132
+0.65,3.29,1.18,0,31.83,1871.09,-42.78,"VANILLA_BO",14,5.91,133
+1.83,15.12,2.12,0.31,21.61,1211.29,24.66,"VANILLA_BO",14,-36.34,134
+1.27,9,8.75,0.01,71.6,1095.54,-8.31,"VANILLA_BO",14,103.55,135
+0.62,35.1,1.43,0.07,-4.52,513.04,30.37,"VANILLA_BO",14,179,136
+1.32,14.72,1.3,0.03,-51.74,1288.59,37.27,"VANILLA_BO",14,75.98,137
+0.94,4.81,4,0.01,-50.85,1931.78,6.87,"VANILLA_BO",14,55.07,138
+0.41,1.13,0.06,0,-85.61,322.64,45.97,"VANILLA_BO",14,-104.67,139
+0.91,39.73,3.71,0,33.46,68.92,65.73,"VANILLA_BO",14,-7.85,140
+2,27.11,10,98.14,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,141
+2,27.11,10,98.19,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,142
+2,27.11,10,98.27,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,143
+2,27.11,10,98.31,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,144
+2,27.11,10,98.15,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,145
+2,27.11,10,98.31,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,146
+2,27.11,10,98.06,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,147
+2,27.11,10,98.4,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,148
+2,27.11,10,98.25,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,149
+2,27.11,10,98.23,0,0,20.11,"Heavy ballistic hyperfine (no Magnus) around (27.11 m/s, 20.11°)",15,0,150

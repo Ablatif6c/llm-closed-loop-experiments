@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,2,0,0.5,2.5,0,"High L-Cysteine and SDS",0,1,0,0,0.01,1
+4,0,2,0,1,2,0,"High L-Cysteine and SDS",0,1,0,0,0.01,2
+3.2,0,0.5,1,0.5,3,0,"High L-Cysteine, Low SDS",0,1,0,0,2.71,3
+4.2,0,0.5,1,1,2.5,0,"High L-Cysteine, Low SDS",0,1,0,0,3.8,4
+3.4,0,3,1,0.5,0.5,0,"Low L-Cysteine, High SDS",0,1,0,0,0.01,5
+4.4,0,2.5,1,1,0.5,0,"Low L-Cysteine, High SDS",0,1,0,0,0.01,6
+3.6,2.5,0,1,0.5,1,0,"Varying PVP concentration",0,1,0,0,0.09,7
+4.6,2,0,1,1,1,0,"Varying PVP concentration",0,1,0,0,0.23,8
+3.8,0.5,1.5,1,0.5,1.5,0,"Baseline with mid-range values",0,1,0,0,0.16,9
+4.8,0.5,1,1,1,1.5,0,"Baseline with mid-range values",0,1,0,0,0.54,10
+3,0,0.5,0.5,3,1,0,"High NaOH, low Sodium Disilicate",0,2,0,0,0.79,11
+4,0,1,0.5,2.5,1,0,"High NaOH, low Sodium Disilicate",0,2,0,0,0.09,12
+3.2,0,0.5,0.5,0.5,1,0,"Low NaOH, high Sodium Disilicate",0,2,0,2.5,3.03,13
+4.2,0,0.5,0.5,1,1,0,"Low NaOH, high Sodium Disilicate",0,2,0,2,3.01,14
+3.4,0,0,0.5,2,0.5,0,"High NaOH and Sodium Disilicate",0,2,0,2,1.59,15
+4.4,0,0.5,0.5,1.5,0.5,0,"High NaOH and Sodium Disilicate",0,2,0,2,0.87,16
+3.6,0,1.5,1,0.5,2,0,"Low NaOH and Sodium Disilicate",0,2,0,0,0.04,17
+4.6,0,1.5,1,0,2,0,"Low NaOH and Sodium Disilicate",0,2,0,0.5,0.03,18
+3.8,0,1.5,1,1.5,1,0,"Mid-range NaOH and Sodium Disilicate",0,2,0,0,0.03,19
+4.8,0,1,1,1,1,0,"Mid-range NaOH and Sodium Disilicate",0,2,0,1,0.57,20
+3,0,0,2,0.5,2.5,0,"High NaCl and L-Cysteine",0,3,0,0,8.07,21
+4,0,0,2.5,0.5,2,0,"High NaCl and L-Cysteine",0,3,0,0,9.42,22
+3.2,0,0,4,0.5,0.5,0,"High NaCl, low L-Cysteine",0,3,0,0,1.09,23
+4.2,0,0,3.5,0.5,1,0,"High NaCl, low L-Cysteine",0,3,0,0,3.14,24
+3.4,0,0,0.5,0.5,4,0,"Low NaCl, high L-Cysteine",0,3,0,0,16.44,25
+4.4,0,0,1,0.5,3.5,0,"Low NaCl, high L-Cysteine",0,3,0,0,17.59,26
+3.6,3,0,0.5,0.5,0.5,0,"Low NaCl and L-Cysteine",0,3,0,0,0.17,27
+4.6,2.5,0,1,0.5,1,0,"Low NaCl and L-Cysteine",0,3,0,0,0.07,28
+3.8,0.5,0,2,0.5,2,0,"Mid-range NaCl and L-Cysteine",0,3,0,0,6.67,29
+4.8,0.5,0,1.5,0.5,2.5,0,"Mid-range NaCl and L-Cysteine",0,3,0,0,6.71,30
+5,2.5,0,1,0.5,1,0,"High P10 and PVP",0,4,0,0,0.07,31
+4.8,2.5,0,1,0.5,1,0,"High P10 and PVP",0,4,0,0,0.07,32
+5,0.5,1.5,1,0.5,1.5,0,"High P10, low PVP",0,4,0,0,0.12,33
+4.8,0.5,1.5,1,0.5,1.5,0,"High P10, low PVP",0,4,0,0,0.13,34
+1.2,1.5,0,1,0.5,2,0,"Low P10, high PVP",0,4,0,0,0.74,35
+1.4,1.5,0,1,0.5,2,0,"Low P10, high PVP",0,4,0,0,0.8,36
+1,0.5,0.5,1,0.5,2.5,0,"Low P10 and PVP",0,4,0,0,1.3,37
+1.2,0.5,0.5,1,0.5,2.5,0,"Low P10 and PVP",0,4,0,0,1.41,38
+3,1.5,0.5,1,0.5,1.5,0,"Mid-range P10 and PVP",0,4,0,0,1.02,39
+3.2,1.5,0.5,1,0.5,1.5,0,"Mid-range P10 and PVP",0,4,0,0,1.04,40
+5,0,1,1,1,1.5,0,"High everything",0,5,0,0.5,0.5,41
+4.8,0.5,1,1,1,1,0,"High everything",0,5,0,0.5,0.94,42
+1.2,0,0.5,0.5,0,0.5,0,"Minimalist approach",0,5,0,0,0.92,43
+1.4,0,0,0.5,0.5,0.5,0,"Minimalist approach",0,5,0,0,4.68,44
+4,0,1.5,0,1.5,2,0,"High L-Cysteine, NaOH, and SDS",0,5,0,0,0.01,45
+4.2,0,1.5,0,2,1.5,0,"High L-Cysteine, NaOH, and SDS",0,5,0,0,0.01,46
+4.4,0,1.5,0,0,2,0,"High L-Cysteine, Sodium Disilicate, and SDS",0,5,0,1.5,0.03,47
+4.6,0,1.5,0,0,1.5,0,"High L-Cysteine, Sodium Disilicate, and SDS",0,5,0,2,0.03,48
+3,0.5,1,1,0.5,1,0,"Balanced composition",0,5,0,1,1.08,49
+3.2,1,1,0.5,1,1,0,"Balanced composition",0,5,0,0.5,0.49,50
+2.2,0,0,0,0.25,1.75,1.75,"VANILLA_BO",0,6,0.25,1.5,0,51
+3.4,0,0,0.75,0.25,1.75,1.75,"VANILLA_BO",0,6,0.25,1.25,0,52
+4,0,0.25,2.5,0,2,0,"VANILLA_BO",0,6,0,1.25,2.26,53
+2.4,0,0.25,1.75,0.25,2,0,"VANILLA_BO",0,6,0,1.75,3.23,54
+3,0.25,0.75,0.5,0.75,0.25,0.25,"VANILLA_BO",0,6,0,3.25,0.16,55
+3.4,0,0,0.75,0.25,1.75,1.75,"VANILLA_BO",0,6,0.25,1.25,0,56
+3.4,0,0.25,0.25,0.25,2.25,0.75,"VANILLA_BO",0,6,0.5,3,0,57
+3.2,0.25,0.5,0,0.5,0.75,1,"VANILLA_BO",0.25,6,0.25,3,0.01,58
+3.2,0,0.25,0.5,0.25,1.5,0.75,"VANILLA_BO",0.25,6,0,2.75,0.04,59
+5,0,0.25,2.25,0,1.75,0.75,"VANILLA_BO",0,6,0,1,0.05,60
+5,0,0,0.5,0,4.5,0,"Pushing L-Cysteine and P10 to the limits",0,7,0,0,6.48,61
+4.8,0,0,0.5,0.5,4,0,"Pushing L-Cysteine and P10 to the limits",0,7,0,0,18.21,62
+4.6,0,0,0.75,0.25,3.75,0,"Investigating the role of NaOH",0,7,0,0.25,19.07,63
+4.4,0,0,1,0,3.5,0,"Investigating the role of NaOH",0,7,0,0.5,10.28,64
+4.2,0,0,0.75,0,3.25,0,"Investigating the role of Sodium Disilicate",0,7,0,1,9.47,65
+4,0,0,1,0,3,0,"Investigating the role of Sodium Disilicate",0,7,0,1,8,66
+4,0,0,1.75,0.5,2.75,0,"Exploring the interaction between L-Cysteine and NaCl",0,7,0,0,8.32,67
+4.2,0,0,2,0.5,2.5,0,"Exploring the interaction between L-Cysteine and NaCl",0,7,0,0,9.23,68
+4.6,0,0,1,0.5,3.5,0,"A new baseline",0,7,0,0,16.89,69
+4.2,0,0,0.5,0.5,4,0,"A new baseline",0,7,0,0,19.02,70
+2.2,0,0,0,2,0.75,0,"VANILLA_BO",1.5,8,0.25,1,0,71
+2.2,0,0.25,0,4.75,0,0,"VANILLA_BO",0,8,0,1.25,0.03,72
+2.4,0,0.25,0.25,2,0.25,0,"VANILLA_BO",1.5,8,0,1,0,73
+3.8,0,0.5,0.5,1.75,0.5,0,"VANILLA_BO",0.5,8,0,1.75,0.04,74
+2.6,0,0.25,0.25,2,0.25,0,"VANILLA_BO",1.5,8,0,1,0,75
+2.6,0,0.25,0.25,2,0.25,0,"VANILLA_BO",1.5,8,0,1,0,76
+1,0,0,0,2.25,0.75,0,"VANILLA_BO",2,8,0,1.25,0,77
+2.2,0,0.5,0,1.5,0,0.25,"VANILLA_BO",2.75,8,0,1.5,0,78
+2.2,0,0,0,2.25,0.5,0,"VANILLA_BO",2.25,8,0,1,0,79
+1,0,0,0,2.25,0,0,"VANILLA_BO",2.5,8,0,0.25,0,80
+5,0,0,0.5,0.5,4,0,"Pushing P10 and LCysteine to the limit",0,9,0,0,17.36,81
+4.8,0,0,0.5,0.25,4.25,0,"Pushing P10 and LCysteine to the limit",0,9,0,0,14.58,82
+4.6,0,0,0.25,0.5,4,0,"Exploring the effect of NaCl",0,9,0,0.25,19.41,83
+4.4,0,0,1,0.25,3.75,0,"Exploring the effect of NaCl",0,9,0,0,18.04,84
+4.6,0,0,0.5,0.5,4,0,"Investigating the role of NaOH vs Sodium Disilicate",0,9,0,0,18.77,85
+4.6,0,0,0.5,0,4,0,"Investigating the role of NaOH vs Sodium Disilicate",0,9,0,0.5,11.35,86
+5,0,0,1,0.5,3.5,0,"High P10, slightly lower LCysteine",0,9,0,0,14.69,87
+4.8,0,0,1,0.5,3.25,0,"High P10, slightly lower LCysteine",0,9,0,0.25,13.55,88
+4.4,0,0,0.75,0.25,4,0,"A new baseline in the promising region",0,9,0,0,17.69,89
+4.2,0,0,0.5,0.25,4.25,0,"A new baseline in the promising region",0,9,0,0,15.17,90
+3.8,0,0,0,4.5,0,0,"VANILLA_BO",0,10,0.25,2,0.01,91
+2.8,0,0,0,4.5,0,0,"VANILLA_BO",0,10,0.25,2,0.01,92
+2.6,0,0,0,0,0.75,0,"VANILLA_BO",0,10,4,0,0,93
+3,0,0,1,0.25,2.5,0.5,"VANILLA_BO",0,10,0,3.5,0.26,94
+2,0,0,0,4.5,0,0,"VANILLA_BO",0,10,0,2.5,0.01,95
+3.4,0,0,0,4,0.25,0,"VANILLA_BO",0,10,0.5,1,0,96
+3.2,0,0.75,0,3.5,0,0,"VANILLA_BO",0,10,0,0,0.03,97
+3.4,0.25,0.75,0.5,2.5,0.5,0,"VANILLA_BO",0,10,0.25,1,0.05,98
+2.6,0,0.5,0.25,0.25,3,0,"VANILLA_BO",0,10,0.25,1.75,0.43,99
+5,0,0,0,0.5,3.75,0,"VANILLA_BO",0,10,0,4.25,0.28,100
+5,0,0,0.25,0.5,4,0,"Pushing P10 to Maximum",0,11,0,0.25,18.38,101
+5,0,0,0.25,0.5,4.25,0,"Pushing P10 to Maximum",0,11,0,0,15.56,102
+4.6,0,0,0.25,0.25,4,0,"Fine-tuning Base Composition (NaOH vs. Sodium Disilicate)",0,11,0,0.5,17.09,103
+4.6,0,0,0.25,0.75,4,0,"Fine-tuning Base Composition (NaOH vs. Sodium Disilicate)",0,11,0,0,15.62,104
+4.6,0,0,0,0.75,4,0,"Exploring the Lower Limit of NaCl",0,11,0,0.25,15.32,105
+4.8,0,0,0,0.5,4.25,0,"Exploring the Lower Limit of NaCl",0,11,0,0.25,16.19,106
+4.4,0,0,0.25,0.25,4.5,0,"Interaction between P10 and L-Cysteine at the Boundary",0,11,0,0,11.94,107
+4.8,0,0,0.25,0.5,3.75,0,"Interaction between P10 and L-Cysteine at the Boundary",0,11,0,0.5,19.46,108
+4.8,0,0,0.25,0.5,3.75,0,"Systematic Exploration Around the Best Point",0,11,0,0.25,18.36,109
+4.4,0,0,0.25,0.5,4.25,0,"Systematic Exploration Around the Best Point",0,11,0,0,16.88,110
+2.6,1.25,0,0,1.75,0,0.5,"VANILLA_BO",0.5,12,0,0.5,0.01,111
+1.2,1,0,0,1.25,0,0.5,"VANILLA_BO",2.25,12,0,0.5,0,112
+1.2,0,0.5,0,0.25,0.75,3.5,"VANILLA_BO",0,12,0,0.75,0.02,113
+1.2,0,1,0,0,1.5,2.5,"VANILLA_BO",0,12,0,0.5,0,114
+1.2,0,0,0.25,0,0.25,4.5,"VANILLA_BO",0,12,0,2.75,0,115
+1.2,1,0,0,1.25,0,0.25,"VANILLA_BO",2.25,12,0,0.5,0,116
+1.6,0.75,0,0,1.75,0,2,"VANILLA_BO",0.25,12,0.25,0.25,0,117
+2.4,0,0.25,0,1.25,0.75,1.25,"VANILLA_BO",0,12,1.5,1.75,0,118
+2.8,1.25,0,0,1.75,0,0.5,"VANILLA_BO",0.5,12,0,0.5,0.01,119
+1,0,0,0,1,0,4,"VANILLA_BO",0,12,0,0,0,120
+5,0,0,0.25,0.5,3.75,0,"Pushing P10 to Maximum",0,13,0,0.5,18.52,121
+5,0,0,0.25,0.25,4,0,"Pushing P10 to Maximum",0,13,0,0.5,16.02,122
+4.8,0,0,0.25,0.25,3.75,0,"Fine-tuning Base Composition (NaOH vs. Sodium Disilicate)",0,13,0,0.75,14.66,123
+4.8,0,0,0.25,0.75,3.75,0,"Fine-tuning Base Composition (NaOH vs. Sodium Disilicate)",0,13,0,0.25,19.74,124
+4.8,0,0,0,0.5,4,0,"Exploring the Lower Limit of NaCl",0,13,0,0.5,17.64,125
+5,0,0,0,0.5,4.25,0,"Exploring the Lower Limit of NaCl",0,13,0,0.25,15.59,126
+4.6,0,0,0.25,0.25,4.25,0,"Interaction between P10 and L-Cysteine at the Boundary",0,13,0,0.25,16.32,127
+5,0,0,0.25,0.5,3.5,0,"Interaction between P10 and L-Cysteine at the Boundary",0,13,0,0.75,15.42,128
+4.8,0,0,0.25,0.25,4,0,"Systematic Exploration Around the Best Point",0,13,0,0.5,16.72,129
+5,0,0,0.25,0.25,3.75,0,"Systematic Exploration Around the Best Point",0,13,0,0.75,13.95,130
+3.2,0,0.75,1.5,0.25,2.5,0,"VANILLA_BO",0,14,0,0.25,0.7,131
+3.6,0,0.5,1.25,0.5,2.5,0,"VANILLA_BO",0,14,0,0,3.21,132
+4.2,0,1.75,0,1.25,2,0,"VANILLA_BO",0,14,0,0,0.01,133
+1.4,0.25,0.75,0,2.5,1.25,0,"VANILLA_BO",0,14,0,1.25,0.24,134
+5,0,1,0.75,2.5,0.5,0,"VANILLA_BO",0,14,0.25,0,0.02,135
+3.2,0.75,1.75,0.5,0.25,1.25,0,"VANILLA_BO",0,14,0,0,0.54,136
+1.4,0.25,0.75,0,2.5,1.25,0,"VANILLA_BO",0,14,0,1.25,0.24,137
+5,0,0,0,2.25,2.75,0,"VANILLA_BO",0,14,0,1.75,3.78,138
+5,0.25,0.75,0.25,1.75,0,0.75,"VANILLA_BO",1,14,0.25,0.5,0,139
+4.2,0.25,0.25,0.5,1.75,0.5,0.25,"VANILLA_BO",0.5,14,1,0.5,0,140
+5,0,0,0,0.75,3.75,0,"Push P10 to Maximum by Adjusting L-Cysteine and Bases",0,15,0,0.5,17.36,141
+5,0,0,0,0.75,4,0,"Push P10 to Maximum by Adjusting L-Cysteine and Bases",0,15,0,0.25,14.88,142
+4.8,0,0,0.25,1,3.75,0,"Fine-Tuning Base Composition at Near-Peak P10",0,15,0,0,14.95,143
+4.8,0,0,0.25,1,3.5,0,"Fine-Tuning Base Composition at Near-Peak P10",0,15,0,0.25,18.43,144
+4.6,0,0,0,0.5,4,0,"Exploring Zero NaCl with Varied Compositions",0,15,0,0.5,17.9,145
+4.8,0,0,0,0.75,4,0,"Exploring Zero NaCl with Varied Compositions",0,15,0,0.25,15.23,146
+5,0,0,0,0.5,3.75,0.75,"High-Risk, High-Reward Additive Tests",0,15,0,0,0.13,147
+4.8,0,0.25,0.25,0.75,3.5,0,"High-Risk, High-Reward Additive Tests",0,15,0,0.25,11.6,148
+5,0,0,0.25,0.75,3.5,0,"Systematic Exploration of the Optimal Region",0,15,0,0.5,19.68,149
+4.8,0,0,0.25,0.5,4.25,0,"Systematic Exploration of the Optimal Region",0,15,0,0,16.25,150

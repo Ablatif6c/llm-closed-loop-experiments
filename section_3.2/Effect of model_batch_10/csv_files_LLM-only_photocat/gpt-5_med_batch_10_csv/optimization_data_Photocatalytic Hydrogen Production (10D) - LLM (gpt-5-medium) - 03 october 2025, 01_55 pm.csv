@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+2.8,0,0.5,0.25,0.5,1,0.5,"EY + L-cys at pH 8–9; P10 loading optimum",0,1,0,0,0.63,1
+3.6,0,0.5,0.25,0.5,1,0.5,"EY + L-cys at pH 8–9; P10 loading optimum",0,1,0,0,0.67,2
+3,0,0.25,0.25,0.5,1,0.5,"SDS dispersion optimum near CMC",0,1,0,0,0.64,3
+3,0,0.75,0.25,0.5,1,0.5,"SDS dispersion optimum near CMC",0,1,0,0,0.61,4
+3,0,0.5,0.25,0.5,1,0.25,"Eosin Y (AcidRed87) loading window",0,1,0,0,1.98,5
+3,0,0.5,0.25,0.5,1,1,"Eosin Y (AcidRed87) loading window",0,1,0,0,0.3,6
+3,0,0.5,0.25,0.25,1,0.5,"Mild base tuning (NaOH) for thiolate formation",0,1,0,0,0.61,7
+3,0,0.5,0.25,0.75,1,0.5,"Mild base tuning (NaOH) for thiolate formation",0,1,0,0,0.61,8
+3,0,0.5,0,0.5,1,0.5,"Ionic strength (NaCl) moderates micelles and interfaces",0,1,0,0,0.59,9
+3,0,0.5,0.5,0.5,1,0.5,"Ionic strength (NaCl) moderates micelles and interfaces",0,1,0,0,0.69,10
+3,0,0.25,0.25,0.5,1,0.5,"SDS-only dispersion",0,2,0,0,0.64,11
+3,0,0.5,0.25,0.5,1,0.5,"SDS-only dispersion",0,2,0,0,0.65,12
+3,0.25,0,0.25,0.5,1,0.5,"PVP-only steric stabilization",0,2,0,0,0.75,13
+3,0.5,0,0.25,0.5,1,0.5,"PVP-only steric stabilization",0,2,0,0,0.87,14
+3,0.25,0.25,0.25,0.5,1,0.5,"Combined low SDS + low PVP",0,2,0,0,0.84,15
+3,0.25,0.5,0.25,0.5,1,0.5,"Combined low SDS + low PVP",0,2,0,0,0.96,16
+3,1,0.25,0.25,0.5,1,0.5,"High PVP passivates active sites",0,2,0,0,1.06,17
+3,1,0.5,0.25,0.5,1,0.5,"High PVP passivates active sites",0,2,0,0,1,18
+3,0,0,0.25,0.5,1,0.5,"No surfactant baseline",0,2,0,0,0.64,19
+2.6,0,0,0.25,0.5,1,0.5,"No surfactant baseline",0,2,0,0,0.56,20
+3,0,0.5,0,0.5,1,0.5,"NaCl sweep at fixed SDS",0,3,0,0,0.59,21
+3,0,0.5,0.5,0.5,1,0.5,"NaCl sweep at fixed SDS",0,3,0,0,0.69,22
+3,0,0.25,0.25,0.5,1,0.5,"SDS level at moderate NaCl",0,3,0,0,0.64,23
+3,0,0.75,0.25,0.5,1,0.5,"SDS level at moderate NaCl",0,3,0,0,0.61,24
+3,0,0,0.25,0.5,1,0.5,"No SDS with NaCl present",0,3,0,0,0.64,25
+3,0,0,0.5,0.5,1,0.5,"No SDS with NaCl present",0,3,0,0,0.72,26
+3,0,0.25,0,0.5,1,0.5,"Low SDS without NaCl",0,3,0,0,0.57,27
+3,0,0.25,0.5,0.5,1,0.5,"Low SDS without NaCl",0,3,0,0,0.71,28
+3,0.25,0.25,0.25,0.5,1,0.5,"Add PVP with NaCl to stabilize",0,3,0,0,0.84,29
+3,0.25,0.25,0,0.5,1,0.5,"Add PVP with NaCl to stabilize",0,3,0,0,0.75,30
+3,0,0.25,0.25,0.5,1,0,"Methylene Blue (MB) sensitization",0,4,0.25,0,1.29,31
+3,0,0.25,0.25,0.5,1,0,"Methylene Blue (MB) sensitization",0,4,0.5,0,0.23,32
+3,0,0.25,0.25,0.5,1,0,"Rhodamine B sensitization",0.25,4,0,0,1.7,33
+3,0,0.25,0.25,0.5,1,0,"Rhodamine B sensitization",0.5,4,0,0,0.14,34
+3,0,0.25,0.25,0.5,1,0.5,"Eosin Y baseline (preferred)",0,4,0,0,0.64,35
+3,0,0.25,0.25,0.5,1,0.75,"Eosin Y baseline (preferred)",0,4,0,0,0.25,36
+3,0,0.25,0.25,0.5,1,0,"No dye baseline",0,4,0,0,7.47,37
+3.2,0,0.5,0.25,0.5,1,0,"No dye baseline",0,4,0,0,3.8,38
+3,0,0.25,0.25,0.5,1,0.25,"Mixed-dye small-dose test",0,4,0.25,0,0.62,39
+3,0,0.25,0.25,0.5,1,0.25,"Mixed-dye small-dose test",0.25,4,0,0,0.98,40
+3,0,0.25,0,0.5,1,0.5,"NaOH baseline (no silicate)",0,5,0,0,0.57,41
+3,0,0.25,0,0.75,1,0.5,"NaOH baseline (no silicate)",0,5,0,0,0.61,42
+3,0,0.25,0,0.25,1,0.5,"Low sodium disilicate + NaOH buffer",0,5,0,0.25,0.51,43
+3,0,0.25,0,0.5,1,0.5,"Low sodium disilicate + NaOH buffer",0,5,0,0.25,0.6,44
+3,0,0.25,0,0,1,0.5,"High silicate basic regime",0,5,0,0.5,0.4,45
+3,0,0.25,0,0.25,1,0.5,"High silicate basic regime",0,5,0,0.5,0.51,46
+3,0,0.25,0,0.25,0.5,0.5,"L-cysteine dependence at basic pH",0,5,0,0.25,0.43,47
+3,0,0.25,0,0.25,1.5,0.5,"L-cysteine dependence at basic pH",0,5,0,0.25,0.47,48
+2.8,0,0.25,0,0.25,1,0.5,"P10 loading under basic silicate",0,5,0,0.25,0.48,49
+3.6,0,0.25,0,0.25,1,0.5,"P10 loading under basic silicate",0,5,0,0.25,0.57,50
+3,0,0.25,0.25,0.5,0.75,0,"L-cysteine near-optimum sweep",0,6,0,0,6.71,51
+3,0,0.25,0.25,0.5,1.25,0,"L-cysteine near-optimum sweep",0,6,0,0,7.62,52
+3,0,0,0.25,0.5,1,0,"SDS dispersion window",0,6,0,0,11.33,53
+3,0,0.5,0.25,0.5,1,0,"SDS dispersion window",0,6,0,0,3.64,54
+2.8,0,0.25,0.25,0.5,1,0,"P10 loading fine-tune",0,6,0,0,7.16,55
+3.4,0,0.25,0.25,0.5,1,0,"P10 loading fine-tune",0,6,0,0,7.92,56
+3,0,0.25,0,0.5,1,0,"NaCl ionic-strength tuning",0,6,0,0,6.48,57
+3,0,0.25,0.5,0.5,1,0,"NaCl ionic-strength tuning",0,6,0,0,8.37,58
+3,0,0.25,0.25,0.25,1,0,"NaOH pH adjustment",0,6,0,0,5.91,59
+3,0,0.25,0.25,0.75,1,0,"NaOH pH adjustment",0,6,0,0,8.13,60
+3,0,0,0,0.5,1,0,"SDS-free ionic strength optimum",0,7,0,0,9.97,61
+3,0,0,0.5,0.5,1,0,"SDS-free ionic strength optimum",0,7,0,0,12.49,62
+3,0,0,0.25,0.25,1,0,"pH tuning at SDS=0",0,7,0,0,8.86,63
+3,0,0,0.25,0.75,1,0,"pH tuning at SDS=0",0,7,0,0,12.3,64
+2.8,0,0,0.25,0.5,1,0,"P10 mass optimum without surfactants",0,7,0,0,10.86,65
+3.4,0,0,0.25,0.5,1,0,"P10 mass optimum without surfactants",0,7,0,0,11.95,66
+3,0,0,0.25,0.5,0.75,0,"L-cysteine donor balance at SDS=0",0,7,0,0,10.35,67
+3,0,0,0.25,0.5,1.25,0,"L-cysteine donor balance at SDS=0",0,7,0,0,10.97,68
+3,0.25,0,0.25,0.5,1,0,"Low PVP without SDS",0,7,0,0,9.52,69
+3,0.5,0,0.25,0.5,1,0,"Low PVP without SDS",0,7,0,0,8.7,70
+3,0,0,0.75,0.5,1,0,"SDS-free ionic strength ceiling",0,8,0,0,13.43,71
+3,0,0,1,0.5,1,0,"SDS-free ionic strength ceiling",0,8,0,0,14.05,72
+3,0,0,1.25,0.5,1,0,"SDS-free ionic strength ceiling",0,8,0,0,14.27,73
+3,0,0,1.5,0.5,1,0,"SDS-free ionic strength ceiling",0,8,0,0,14.03,74
+3,0,0,0.5,0.25,1,0,"Base tilting at optimal ionic strength",0,8,0,0,9.36,75
+3,0,0,0.5,0.75,1,0,"Base tilting at optimal ionic strength",0,8,0,0,14,76
+3,0,0,0.5,1,1,0,"Base tilting at optimal ionic strength",0,8,0,0,13.17,77
+2.8,0,0,0.5,0.5,1,0,"P10 mass near-optimum at NaCl=0.5",0,8,0,0,11.85,78
+3.2,0,0,0.5,0.5,1,0,"P10 mass near-optimum at NaCl=0.5",0,8,0,0,13.01,79
+3.6,0,0,0.5,0.5,1,0,"P10 mass near-optimum at NaCl=0.5",0,8,0,0,13.64,80
+3,0,0,1.25,0.75,1,0,"High-NaCl × NaOH synergy at SDS=0",0,9,0,0,17.07,81
+3,0,0,1.25,1,1,0,"High-NaCl × NaOH synergy at SDS=0",0,9,0,0,16.52,82
+3,0,0,1,0.75,1,0,"High-NaCl × NaOH synergy at SDS=0",0,9,0,0,16.58,83
+3,0,0,1.5,0.75,1,0,"High-NaCl × NaOH synergy at SDS=0",0,9,0,0,17.02,84
+3.2,0,0,1.25,0.75,1,0,"P10 loading at high ionic strength",0,9,0,0,18.38,85
+3.6,0,0,1.25,0.75,1,0,"P10 loading at high ionic strength",0,9,0,0,20.4,86
+3.8,0,0,1.25,0.75,1,0,"P10 loading at high ionic strength",0,9,0,0,21,87
+4,0,0,1.25,0.75,1,0,"P10 loading at high ionic strength",0,9,0,0,21.25,88
+3.6,0,0,1.25,0.75,0.75,0,"L-cysteine donor window at high ionic strength",0,9,0,0,18.47,89
+3.6,0,0,1.25,0.75,1.25,0,"L-cysteine donor window at high ionic strength",0,9,0,0,19.57,90
+4.2,0,0,1.25,0.75,1,0,"P10 beyond 4.0 mg at optimal NaCl/NaOH/LCys",0,10,0,0,21.16,91
+4.4,0,0,1.25,0.75,1,0,"P10 beyond 4.0 mg at optimal NaCl/NaOH/LCys",0,10,0,0,20.74,92
+4.6,0,0,1.25,0.75,1,0,"P10 beyond 4.0 mg at optimal NaCl/NaOH/LCys",0,10,0,0,20.02,93
+5,0,0,1.25,0.75,1,0,"P10 beyond 4.0 mg at optimal NaCl/NaOH/LCys",0,10,0,0,17.89,94
+4.4,0,0,1.5,0.75,1,0,"Higher ionic strength synergy at high P10",0,10,0,0,20.53,95
+4.4,0,0,1.75,0.75,1,0,"Higher ionic strength synergy at high P10",0,10,0,0,19.46,96
+4.4,0,0,2,0.75,1,0,"Higher ionic strength synergy at high P10",0,10,0,0,17.75,97
+4.4,0,0,1.25,0.5,1,0,"Base and donor fine-tuning around optimum",0,10,0,0,16.74,98
+4.4,0,0,1.25,1,1,0,"Base and donor fine-tuning around optimum",0,10,0,0,20.15,99
+4.4,0,0,1.25,0.75,1.25,0,"Base and donor fine-tuning around optimum",0,10,0,0,21.06,100
+4,0,0,1.25,0.75,1.25,0,"LCysteine >1.0 mL boosts HER at the high-ionic-strength ridge",0,11,0,0,20.85,101
+4.2,0,0,1.25,0.75,1.25,0,"LCysteine >1.0 mL boosts HER at the high-ionic-strength ridge",0,11,0,0,21.1,102
+3.8,0,0,1.25,0.75,1.25,0,"LCysteine >1.0 mL boosts HER at the high-ionic-strength ridge",0,11,0,0,20.33,103
+4,0,0,1.25,0.75,1.5,0,"LCysteine >1.0 mL boosts HER at the high-ionic-strength ridge",0,11,0,0,20.42,104
+4.2,0,0,1.25,0.75,1.5,0,"LCysteine >1.0 mL boosts HER at the high-ionic-strength ridge",0,11,0,0,21,105
+4,0,0,1.5,0.75,1.25,0,"NaCl sweet spot 1.25–1.75 mL with NaOH 0.75 at high P10",0,11,0,0,20.78,106
+4.2,0,0,1.5,0.75,1.25,0,"NaCl sweet spot 1.25–1.75 mL with NaOH 0.75 at high P10",0,11,0,0,20.87,107
+3.8,0,0,1.5,0.75,1.25,0,"NaCl sweet spot 1.25–1.75 mL with NaOH 0.75 at high P10",0,11,0,0,20.42,108
+4,0,0,1.75,0.75,1.25,0,"NaCl sweet spot 1.25–1.75 mL with NaOH 0.75 at high P10",0,11,0,0,19.9,109
+4,0,0,1.25,1,1.25,0,"Test mild base increase at the P10 apex",0,11,0,0,21.48,110
+4.2,0,0,1.25,1,1.25,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,21.79,111
+4.4,0,0,1.25,1,1.25,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,21.77,112
+4.6,0,0,1.25,1,1.25,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,21.41,113
+4.2,0,0,1.5,1,1.25,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,21.76,114
+4.4,0,0,1.5,1,1.25,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,21.61,115
+4.6,0,0,1.5,1,1.25,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,21.14,116
+4.4,0,0,1.5,1,1.5,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,22.19,117
+4.6,0,0,1.5,1,1.5,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,22.03,118
+4.2,0,0,1.25,1.25,1.25,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,18.49,119
+4.2,0,0,1.75,1,1.25,0,"High-ionic-strength ridge expansion (SDS/PVP/dyes/silicate = 0)",0,12,0,0,20.75,120
+4.8,0,0,1.5,1,1.5,0,"High-P10 plateau (4.8 mg) at the ridge",0,13,0,0,21.49,121
+4.8,0,0,1.5,1,1.75,0,"High-P10 plateau (4.8 mg) at the ridge",0,13,0,0,20.93,122
+4.8,0,0,1.5,1,2,0,"High-P10 plateau (4.8 mg) at the ridge",0,13,0,0,18.32,123
+4.8,0,0,1.25,1,1.5,0,"High-P10 plateau (4.8 mg) at the ridge",0,13,0,0,22.39,124
+4.6,0,0,1.75,1,1.5,0,"Ionic-strength edge: NaCl 1.75 mL vs 1.5 mL",0,13,0,0,20.13,125
+4.4,0,0,1.75,1,1.5,0,"Ionic-strength edge: NaCl 1.75 mL vs 1.5 mL",0,13,0,0,20.49,126
+4.8,0,0,1.75,1,1.5,0,"Ionic-strength edge: NaCl 1.75 mL vs 1.5 mL",0,13,0,0,19.45,127
+4.6,0,0,1.5,1,1.75,0,"Donor enrichment beyond 1.5 mL (base fixed at 1.0 mL)",0,13,0,0,21.35,128
+4.4,0,0,1.5,1,1.75,0,"Donor enrichment beyond 1.5 mL (base fixed at 1.0 mL)",0,13,0,0,21.43,129
+4.6,0,0,1.5,0.75,1.5,0,"Donor enrichment beyond 1.5 mL (base fixed at 1.0 mL)",0,13,0,0,20.36,130
+4.2,0,0,1.25,1,1.5,0,"P10 apex at ridge liquids",0,14,0,0,22.34,131
+4.4,0,0,1.25,1,1.5,0,"P10 apex at ridge liquids",0,14,0,0,22.74,132
+4.6,0,0,1.25,1,1.5,0,"P10 apex at ridge liquids",0,14,0,0,22.76,133
+5,0,0,1.25,1,1.5,0,"P10 apex at ridge liquids",0,14,0,0,21.62,134
+4.8,0,0,1,1,1.5,0,"Lower-NaCl window at the ridge",0,14,0,0,22.06,135
+4.6,0,0,1,1,1.5,0,"Lower-NaCl window at the ridge",0,14,0,0,22.27,136
+4.4,0,0,1,1,1.5,0,"Lower-NaCl window at the ridge",0,14,0,0,22.1,137
+4.8,0,0,1.25,0.75,1.5,0,"Base/donor micro-tuning around the maximum",0,14,0,0,21.03,138
+4.6,0,0,1.25,0.75,1.5,0,"Base/donor micro-tuning around the maximum",0,14,0,0,21.34,139
+4.8,0,0,1.25,1,1.25,0,"Base/donor micro-tuning around the maximum",0,14,0,0,20.72,140
+4.6,0,0,1.25,1,1.75,0,"Higher-donor edge at the apex (LCys=1.75)",0,15,0,0,22.53,141
+4.4,0,0,1.25,1,1.75,0,"Higher-donor edge at the apex (LCys=1.75)",0,15,0,0,22.37,142
+4.8,0,0,1.25,1,1.75,0,"Higher-donor edge at the apex (LCys=1.75)",0,15,0,0,22.3,143
+4.6,0,0,1,1,1.75,0,"Higher-donor edge at the apex (LCys=1.75)",0,15,0,0,22.62,144
+4.6,0,0,1.25,0.75,1.75,0,"Higher-donor edge at the apex (LCys=1.75)",0,15,0,0,21.4,145
+4.4,0,0,1.25,0.75,1.5,0,"Slightly lower base near the maximum (NaOH=0.75)",0,15,0,0,21.33,146
+4.6,0,0,1,0.75,1.5,0,"Slightly lower base near the maximum (NaOH=0.75)",0,15,0,0,21.38,147
+4.6,0,0,1.25,0.75,1.25,0,"Slightly lower base near the maximum (NaOH=0.75)",0,15,0,0,20.72,148
+4.4,0,0,1,0.75,1.5,0,"Slightly lower base near the maximum (NaOH=0.75)",0,15,0,0,21.19,149
+4.6,0,0,1,1,1.25,0,"Low-NaCl curvature check at P10=4.6 mg",0,15,0,0,20.54,150

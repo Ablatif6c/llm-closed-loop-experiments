@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+2.6,0,0,0,0,0,0,"Baseline P10-only mass sweep",0,1,0,0,1.9,1
+4.2,0,0,0,0,0,0,"Baseline P10-only mass sweep",0,1,0,0,1.92,2
+3.4,0,0,0,0,0.25,0,"Low cysteine (neutral) as hole scavenger",0,1,0,0,2.93,3
+3.8,0,0,0,0,0.5,0,"Low cysteine (neutral) as hole scavenger",0,1,0,0,3.84,4
+3.6,0.25,0,0,0,0,0,"PVP micro-dosing for dispersion",0,1,0,0,2.11,5
+3.8,0.5,0,0,0,0,0,"PVP micro-dosing for dispersion",0,1,0,0,2.17,6
+3.6,0,0.25,0,0,0,0,"SDS micro-dosing for dispersion",0,1,0,0,1.44,7
+3.8,0,0.5,0,0,0,0,"SDS micro-dosing for dispersion",0,1,0,0,0.87,8
+3.6,0,0,0,0,0.25,0.25,"Eosin Y + low cysteine (no base)",0,1,0,0,1.33,9
+3.8,0,0,0,0,0.25,0.5,"Eosin Y + low cysteine (no base)",0,1,0,0,0.25,10
+3.6,0,0,0,0,0.75,0,"Cysteine titration (no base)",0,2,0,0,4.67,11
+4,0,0,0,0,1,0,"Cysteine titration (no base)",0,2,0,0,4.23,12
+3.6,0,0,0,0.25,0.5,0,"Mildly basic with cysteine (NaOH 0.25)",0,2,0,0,5.77,13
+4,0,0,0,0.25,0.5,0,"Mildly basic with cysteine (NaOH 0.25)",0,2,0,0,5.51,14
+3.6,0.25,0,0,0,0.25,0,"PVP + cysteine synergy",0,2,0,0,3.1,15
+3.8,0.25,0,0,0,0.5,0,"PVP + cysteine synergy",0,2,0,0,4.09,16
+3.6,0,0.25,0,0,0.25,0,"SDS + cysteine synergy",0,2,0,0,2.09,17
+3.8,0,0.25,0,0,0.5,0,"SDS + cysteine synergy",0,2,0,0,2.7,18
+3.6,0,0,0,0,0.25,0,"Minimal cationic dye sensitization",0,2,0.25,0,0.65,19
+3.6,0,0,0,0,0.25,0,"Minimal cationic dye sensitization",0.25,2,0,0,0.72,20
+1,0,0,0,0,0,0,"P10 mass extremes",0,3,0,0,1.18,21
+5,0,0,0,0,0,0,"P10 mass extremes",0,3,0,0,1.93,22
+3.8,0,0,0.25,0,0,0,"NaCl ionic strength stress",0,3,0,0,1.99,23
+4.2,0,0,0.5,0,0,0,"NaCl ionic strength stress",0,3,0,0,2.05,24
+3.8,0,0.25,0,0,0,0,"SDS with/without NaCl",0,3,0,0,1.43,25
+3.8,0,0.25,0.25,0,0,0,"SDS with/without NaCl",0,3,0,0,1.54,26
+3.6,0,0,0,0.25,0.25,0,"Base identity with cysteine",0,3,0,0,4.04,27
+3.6,0,0,0,0,0.25,0,"Base identity with cysteine",0,3,0,0.25,3.53,28
+3.6,0,0,0,0,0.25,0.25,"Eosin Y with/without mild base",0,3,0,0,1.33,29
+3.6,0,0,0,0.25,0.25,0.25,"Eosin Y with/without mild base",0,3,0,0,1.94,30
+3.8,0,0,0,0,0.25,0.25,"Eosin Y loading sweep (with cysteine)",0,4,0,0,1.33,31
+4,0,0,0,0,0.25,0.5,"Eosin Y loading sweep (with cysteine)",0,4,0,0,0.26,32
+3.8,0.25,0,0,0,0.25,0.25,"Eosin Y + dispersant identity",0,4,0,0,1.44,33
+3.8,0,0.25,0,0,0.25,0.25,"Eosin Y + dispersant identity",0,4,0,0,1.05,34
+3.6,0.25,0,0,0,0,0,"PVP dosage baseline",0,4,0,0,2.11,35
+4,0.5,0,0,0,0,0,"PVP dosage baseline",0,4,0,0,2.24,36
+3.6,0,0.25,0,0,0,0,"SDS dosage baseline",0,4,0,0,1.44,37
+4,0,0.5,0,0,0,0,"SDS dosage baseline",0,4,0,0,0.87,38
+3.8,0.25,0,0,0,0.5,0,"Cysteine mid vs higher with dispersant",0,4,0,0,4.09,39
+3.8,0,0.25,0,0,0.5,0,"Cysteine mid vs higher with dispersant",0,4,0,0,2.7,40
+3.6,0,0,0,0,0.25,0,"Local optimum: cysteine only (neutral)",0,5,0,0,2.9,41
+3.8,0,0,0,0,0.5,0,"Local optimum: cysteine only (neutral)",0,5,0,0,3.84,42
+3.6,0.25,0,0,0,0.25,0,"Local optimum: +PVP",0,5,0,0,3.1,43
+4,0.25,0,0,0,0.5,0,"Local optimum: +PVP",0,5,0,0,4.11,44
+3.6,0,0.25,0,0,0.25,0,"Local optimum: +SDS",0,5,0,0,2.09,45
+3.8,0,0.25,0,0,0.5,0,"Local optimum: +SDS",0,5,0,0,2.7,46
+3.6,0.25,0,0,0,0.25,0.25,"Sensitized: EY + donor + dispersant",0,5,0,0,1.4,47
+3.8,0,0.25,0,0,0.25,0.25,"Sensitized: EY + donor + dispersant",0,5,0,0,1.05,48
+3.8,0.25,0,0,0,0.5,0,"Robustness to ionic strength",0,5,0,0,4.09,49
+3.8,0.25,0,0.25,0,0.5,0,"Robustness to ionic strength",0,5,0,0,4.46,50
+3.2,0,0,0,0.25,0.5,0,"P10 fine sweep at optimal chemistry",0,6,0,0,5.88,51
+4.2,0,0,0,0.25,0.5,0,"P10 fine sweep at optimal chemistry",0,6,0,0,5.35,52
+3.6,0,0,0,0.5,0.5,0,"Base level optimization with cysteine",0,6,0,0,6.99,53
+3.6,0,0,0,0.75,0.5,0,"Base level optimization with cysteine",0,6,0,0,7.3,54
+3.6,0,0,0,0.25,0.75,0,"Donor level optimization under mild base",0,6,0,0,7.21,55
+3.6,0,0,0,0.25,1,0,"Donor level optimization under mild base",0,6,0,0,7.86,56
+3.6,0.25,0,0,0.25,0.5,0,"PVP synergy under donor+base",0,6,0,0,6.1,57
+3.6,0.5,0,0,0.25,0.5,0,"PVP synergy under donor+base",0,6,0,0,6.46,58
+3.6,0,0,0.25,0.25,0.5,0,"Ionic strength robustness at optimum",0,6,0,0,6.49,59
+3.6,0,0,0.5,0.25,0.5,0,"Ionic strength robustness at optimum",0,6,0,0,7.18,60
+3.6,0,0,0,0.5,1,0,"Base ramp at high donor",0,7,0,0,10.4,61
+3.6,0,0,0,0.75,1,0,"Base ramp at high donor",0,7,0,0,11.32,62
+3.4,0,0,0,0.25,1,0,"P10 mass refinement at high donor",0,7,0,0,8.02,63
+3.2,0,0,0,0.25,1,0,"P10 mass refinement at high donor",0,7,0,0,8.1,64
+3.6,0,0,0.25,0.25,1,0,"Ionic strength augmentation at new optimum",0,7,0,0,8.82,65
+3.6,0,0,0.5,0.25,1,0,"Ionic strength augmentation at new optimum",0,7,0,0,9.62,66
+3.6,0.25,0,0,0.25,1,0,"Low PVP synergy at new optimum",0,7,0,0,7.46,67
+3.6,0.5,0,0,0.25,1,0,"Low PVP synergy at new optimum",0,7,0,0,7.64,68
+3.6,0,0,0,0.25,1.25,0,"Donor overshoot and alternative base probe",0,7,0,0,7.93,69
+3.6,0,0,0,0,1,0,"Donor overshoot and alternative base probe",0,7,0,0.25,5.88,70
+3.6,0,0,0,1,1,0,"Base overshoot near the new optimum",0,8,0,0,10.62,71
+3.6,0,0,0,1.25,1,0,"Base overshoot near the new optimum",0,8,0,0,9.2,72
+3.6,0,0,0.25,0.75,1,0,"Ionic strength synergy at high base/high donor",0,8,0,0,13.55,73
+3.6,0,0,0.5,0.75,1,0,"Ionic strength synergy at high base/high donor",0,8,0,0,15.88,74
+3.4,0,0,0,0.75,1,0,"P10 mass refinement under optimal chemistry",0,8,0,0,11.17,75
+3.8,0,0,0,0.75,1,0,"P10 mass refinement under optimal chemistry",0,8,0,0,11.37,76
+3.6,0,0,0,0.75,0.75,0,"Donor sweep at high base",0,8,0,0,9.93,77
+3.6,0,0,0,0.75,1.25,0,"Donor sweep at high base",0,8,0,0,11.55,78
+3.6,0,0,0.25,0.5,1,0,"Base–salt trade-off at slightly lower base",0,8,0,0,12.07,79
+3.6,0,0,0.5,0.5,1,0,"Base–salt trade-off at slightly lower base",0,8,0,0,13.64,80
+3.6,0,0,0.75,0.75,1,0,"Refine NaCl around synergy point",0,9,0,0,18.07,81
+3.6,0,0,1,0.75,1,0,"Refine NaCl around synergy point",0,9,0,0,19.68,82
+3.6,0,0,0.5,1,1,0,"Base overshoot with salt present",0,9,0,0,14.84,83
+3.6,0,0,0.75,1,1,0,"Base overshoot with salt present",0,9,0,0,17.02,84
+3.6,0,0,0.5,0.75,1.25,0,"Donor overshoot under best base+salt",0,9,0,0,15.59,85
+3.6,0,0,0.75,0.75,1.25,0,"Donor overshoot under best base+salt",0,9,0,0,17.41,86
+3.4,0,0,0.5,0.75,1,0,"P10 mass refinement under enhanced chemistry",0,9,0,0,15.42,87
+3.8,0,0,0.5,0.75,1,0,"P10 mass refinement under enhanced chemistry",0,9,0,0,16.15,88
+3.6,0,0,0.75,0.5,1,0,"Salt push at slightly lower base",0,9,0,0,15,89
+3.6,0,0,1,0.5,1,0,"Salt push at slightly lower base",0,9,0,0,16.02,90
+3.6,0,0,1.25,0.75,1,0,"Extend NaCl synergy beyond 1.0 mL",0,10,0,0,20.4,91
+3.6,0,0,1.5,0.75,1,0,"Extend NaCl synergy beyond 1.0 mL",0,10,0,0,20.28,92
+3.6,0,0,1.75,0.75,1,0,"Extend NaCl synergy beyond 1.0 mL",0,10,0,0,19.53,93
+3.6,0,0,2,0.75,1,0,"Extend NaCl synergy beyond 1.0 mL",0,10,0,0,18.31,94
+3.8,0,0,1,0.75,1,0,"Refine P10 mass under best chemistry",0,10,0,0,20.21,95
+3.4,0,0,1,0.75,1,0,"Refine P10 mass under best chemistry",0,10,0,0,18.86,96
+4,0,0,1,0.75,1,0,"Refine P10 mass under best chemistry",0,10,0,0,20.43,97
+3.6,0,0,1,1,1,0,"Check base optimum at higher salt",0,10,0,0,18.77,98
+3.6,0,0,1.25,0.5,1,0,"Check base optimum at higher salt",0,10,0,0,16.56,99
+3.6,0,0,1.25,1,1,0,"Check base optimum at higher salt",0,10,0,0,19.8,100
+4,0,0,1.25,0.75,1,0,"Optimize NaCl at the new mass optimum",0,11,0,0,21.25,101
+4,0,0,1.5,0.75,1,0,"Optimize NaCl at the new mass optimum",0,11,0,0,21.07,102
+3.8,0,0,1.25,0.75,1,0,"Optimize NaCl at the new mass optimum",0,11,0,0,21,103
+4.2,0,0,1.25,0.75,1,0,"Optimize NaCl at the new mass optimum",0,11,0,0,21.16,104
+4.2,0,0,1.5,0.75,1,0,"Optimize NaCl at the new mass optimum",0,11,0,0,20.96,105
+3.8,0,0,1.5,0.75,1,0,"Optimize NaCl at the new mass optimum",0,11,0,0,20.84,106
+4,0,0,1.25,0.5,1,0,"Check base optimum at high salt",0,11,0,0,17.08,107
+4,0,0,1.25,1,1,0,"Check base optimum at high salt",0,11,0,0,20.66,108
+4,0,0,1.25,0.75,0.75,0,"Fine-tune donor at the top",0,11,0,0,19.04,109
+4,0,0,1.25,0.75,1.25,0,"Fine-tune donor at the top",0,11,0,0,20.85,110
+4.4,0,0,1.25,0.75,1,0,"P10-up sweep at best chemistry",0,12,0,0,20.74,111
+4.6,0,0,1.25,0.75,1,0,"P10-up sweep at best chemistry",0,12,0,0,20.02,112
+4.8,0,0,1.25,0.75,1,0,"P10-up sweep at best chemistry",0,12,0,0,19.05,113
+4.2,0,0,1.25,0.5,1,0,"Base/salt robustness at P10=4.2 mg",0,12,0,0,17.01,114
+4.2,0,0,1.25,1,1,0,"Base/salt robustness at P10=4.2 mg",0,12,0,0,20.57,115
+4.2,0,0,1,0.75,1,0,"Base/salt robustness at P10=4.2 mg",0,12,0,0,20.32,116
+4,0.25,0,1.25,0.75,1,0,"Minimal dispersant probe at the top",0,12,0,0,18.34,117
+4,0.5,0,1.25,0.75,1,0,"Minimal dispersant probe at the top",0,12,0,0,14.81,118
+4,0,0,1.75,0.75,1,0,"Salt overshoot boundary at P10=4.0 mg",0,12,0,0,20.13,119
+4.4,0,0,1.25,0.5,1,0,"Base shift check at higher P10",0,12,0,0,16.74,120
+4.2,0,0,1.25,0.75,1.25,0,"NaCl–LCys co-plateau at fixed base (NaOH=0.75)",0,13,0,0,21.1,121
+4.2,0,0,1.25,0.75,1.5,0,"NaCl–LCys co-plateau at fixed base (NaOH=0.75)",0,13,0,0,21,122
+4,0,0,1.25,0.75,1.5,0,"NaCl–LCys co-plateau at fixed base (NaOH=0.75)",0,13,0,0,20.42,123
+3.8,0,0,1.25,0.75,1.25,0,"NaCl–LCys co-plateau at fixed base (NaOH=0.75)",0,13,0,0,20.33,124
+4,0,0,1.5,0.75,1.25,0,"Shift LCys with higher salt (NaCl=1.5, NaOH=0.75)",0,13,0,0,20.78,125
+4.2,0,0,1.5,0.75,1.25,0,"Shift LCys with higher salt (NaCl=1.5, NaOH=0.75)",0,13,0,0,20.87,126
+4,0,0,1.5,0.75,1.5,0,"Shift LCys with higher salt (NaCl=1.5, NaOH=0.75)",0,13,0,0,20.25,127
+3.8,0,0,1.5,0.75,1.25,0,"Shift LCys with higher salt (NaCl=1.5, NaOH=0.75)",0,13,0,0,20.42,128
+4,0,0,1.5,1,1,0,"Does higher salt move the base optimum?",0,13,0,0,20.92,129
+4,0,0,2,0.75,1,0,"Upper-salt boundary mapping",0,13,0,0,18.62,130
+4.2,0,0,1.25,0.75,0.75,0,"Tight LCys sweep at NaOH 0.75, NaCl 1.25",0,14,0,0,18.84,131
+4.2,0,0,1.25,0.75,1.75,0,"Tight LCys sweep at NaOH 0.75, NaCl 1.25",0,14,0,0,20.93,132
+4,0,0,1.25,0.75,1.75,0,"Tight LCys sweep at NaOH 0.75, NaCl 1.25",0,14,0,0,20.31,133
+4,0,0,1,0.75,1.25,0,"Shift LCys under NaCl 1.0 vs 1.5",0,14,0,0,20.13,134
+4.2,0,0,1,0.75,1.25,0,"Shift LCys under NaCl 1.0 vs 1.5",0,14,0,0,20.45,135
+4,0,0,1.5,0.75,0.75,0,"Shift LCys under NaCl 1.0 vs 1.5",0,14,0,0,19.12,136
+3.8,0,0,1.5,0.75,0.75,0,"Shift LCys under NaCl 1.0 vs 1.5",0,14,0,0,18.95,137
+3.8,0,0,1,0.75,1.25,0,"Confirm P10 mass effect at the plateau",0,14,0,0,19.55,138
+4.2,0,0,1.75,0.75,1,0,"Confirm P10 mass effect at the plateau",0,14,0,0,19.95,139
+4,0,0,1.25,0.5,1,0,"Low-risk co-base probe",0,14,0,0.25,19.36,140
+4,0,0,1.25,0.75,1,0,"Co-base micro-dosing synergy at the plateau",0,15,0,0.25,24.75,141
+4.2,0,0,1.25,0.75,1,0,"Co-base micro-dosing synergy at the plateau",0,15,0,0.25,24.54,142
+3.8,0,0,1.25,0.75,1,0,"Co-base micro-dosing synergy at the plateau",0,15,0,0.25,24.5,143
+4,0,0,1.25,0.75,1,0,"Co-base micro-dosing synergy at the plateau",0,15,0,0.5,27.34,144
+4,0,0,1.25,0.75,1.25,0,"Donor optimum shift under co-base",0,15,0,0.25,23.03,145
+4,0,0,1.25,0.75,0.75,0,"Donor optimum shift under co-base",0,15,0,0.25,22.59,146
+4,0,0,1.5,0.75,1,0,"Salt optimum shift under co-base",0,15,0,0.25,23.7,147
+4,0,0,1,0.75,1,0,"Salt optimum shift under co-base",0,15,0,0.25,24.32,148
+4,0,0,1.5,1,1,0,"Base tolerance with co-base",0,15,0,0.25,22.91,149
+4,0,0,1.25,1,1,0,"Base tolerance with co-base",0,15,0,0.25,23.32,150

@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,24,10,92.8,0,0,30,"Heavy, zero-spin ballistic sweep",1,0,1
+2,25.5,10,16.51,0,0,34,"Heavy, zero-spin ballistic sweep",1,0,2
+2,26.5,10,5.8,0,0,36,"Heavy, zero-spin ballistic sweep",1,0,3
+2,24.8,10,37.89,0,0,32,"Heavy, zero-spin ballistic sweep",1,0,4
+2,27.8,10,1.52,0,0,38,"Heavy, zero-spin ballistic sweep",1,0,5
+2,26,10,10.64,-2,0,34,"Heavy, tiny yaw calibration",1,0,6
+2,26,10,10.91,-1,0,34,"Heavy, tiny yaw calibration",1,0,7
+2,26,10,10.91,1,0,34,"Heavy, tiny yaw calibration",1,0,8
+2,25.8,10,14.73,-0.5,0,33,"Heavy, tiny yaw calibration",1,0,9
+2,25.8,10,14.73,0.5,0,33,"Heavy, tiny yaw calibration",1,0,10
+2,25.5,10,42.08,0,600,34,"Heavy, lift tuning (±90°)",2,90,11
+2,25.5,10,5.9,0,600,34,"Heavy, lift tuning (±90°)",2,-90,12
+2,25,10,88,0,800,33,"Heavy, lift tuning (±90°)",2,90,13
+2,26,10,2.32,0,800,35,"Heavy, lift tuning (±90°)",2,-90,14
+2,24.8,10,68.42,0,400,32,"Heavy, lift tuning (±90°)",2,90,15
+2,26,10,11.32,0,600,34,"Heavy, lateral Magnus (0°/180°)",2,0,16
+2,26,10,11.32,0,600,34,"Heavy, lateral Magnus (0°/180°)",2,180,17
+2,25.5,10,19.22,0,800,33,"Heavy, lateral Magnus (0°/180°)",2,0,18
+2,25.5,10,19.22,0,800,33,"Heavy, lateral Magnus (0°/180°)",2,180,19
+2,26.5,10,6.45,0,400,35,"Heavy, lateral Magnus (0°/180°)",2,0,20
+2,27,1,15.56,0,0,34,"Medium mass, zero spin",3,0,21
+2,26.5,1,28.18,0,0,32,"Medium mass, zero spin",3,0,22
+2,28.5,1,4.48,0,0,36,"Medium mass, zero spin",3,0,23
+2,28,1,13.29,0,0,30,"Medium mass, zero spin",3,0,24
+2,29.5,1,1.88,0,0,38,"Medium mass, zero spin",3,0,25
+2,26,1,21.25,0,1000,32,"Medium mass, lift assist",3,90,26
+2,26,1,1.21,0,1000,32,"Medium mass, lift assist",3,-90,27
+2,25.5,1,8.9,0,1500,34,"Medium mass, lift assist",3,90,28
+2,25.5,1,0.68,0,1500,34,"Medium mass, lift assist",3,-90,29
+2,26.5,1,13.34,0,1200,30,"Medium mass, lift assist",3,90,30
+1.8,28,0.75,10.21,0,0,34,"Realistic boule mass, spin exploration",4,0,31
+1.8,28.5,0.75,77.96,0,800,32,"Realistic boule mass, spin exploration",4,90,32
+1.8,29,0.75,0.2,0,800,36,"Realistic boule mass, spin exploration",4,-90,33
+1.8,27.5,0.75,17.9,0,1000,33,"Realistic boule mass, spin exploration",4,0,34
+1.8,29.5,0.75,69.45,0,1200,35,"Realistic boule mass, spin exploration",4,90,35
+2,23,10,76.06,0,0,33,"Very heavy, minimal v0",4,0,36
+2,24,10,49.38,0,0,35,"Very heavy, minimal v0",4,0,37
+2,22.5,10,42.19,0,0,31,"Very heavy, minimal v0",4,0,38
+2,24.5,10,29.93,0,0,36,"Very heavy, minimal v0",4,0,39
+2,22.8,10,45.07,0,0,30,"Very heavy, minimal v0",4,0,40
+1,26.5,10,9.54,0,0,34,"Heavy, lower release height sensitivity",5,0,41
+1,26,10,18.94,0,0,32,"Heavy, lower release height sensitivity",5,0,42
+1,27.5,10,3.05,0,0,36,"Heavy, lower release height sensitivity",5,0,43
+1,26.8,10,14.67,0,0,30,"Heavy, lower release height sensitivity",5,0,44
+1,28.5,10,1.01,0,0,38,"Heavy, lower release height sensitivity",5,0,45
+2,25.8,10,12.5,-2,0,34,"Heavy, yaw sweep at mid settings",5,0,46
+2,25.8,10,12.83,-1,0,34,"Heavy, yaw sweep at mid settings",5,0,47
+2,25.8,10,12.95,0,0,34,"Heavy, yaw sweep at mid settings",5,0,48
+2,25.8,10,12.83,1,0,34,"Heavy, yaw sweep at mid settings",5,0,49
+2,25.8,10,12.5,2,0,34,"Heavy, yaw sweep at mid settings",5,0,50
+0.37,37.1,1.48,0,50.53,2246.58,1.37,"VANILLA_BO",6,-2.6,51
+0,8.52,6.22,0.01,41.08,505.94,52.63,"VANILLA_BO",6,96.94,52
+1.15,48.78,8.01,0,82.78,316.37,77.05,"VANILLA_BO",6,138.02,53
+1.1,15.63,4.4,0.58,-16.73,2058.38,25.39,"VANILLA_BO",6,-74.89,54
+0.23,44.94,5.52,0,-38.38,912.69,-36.99,"VANILLA_BO",6,-83.59,55
+1.55,14.98,7.81,0.3,-10.72,495.82,26.97,"VANILLA_BO",6,-126.06,56
+0.42,41.51,7.4,0,19.29,1208.46,46.76,"VANILLA_BO",6,-57.84,57
+1.1,21.14,9.44,0,85.11,2201.13,-37.44,"VANILLA_BO",6,-36.13,58
+1.96,24.54,10,69.67,0.55,840.5,32.21,"VANILLA_BO",6,87.28,59
+0.79,37.54,8.91,0,64.61,1667.76,15.74,"VANILLA_BO",6,117.46,60
+2,23.9,10,97.14,0,0,29.75,"Heavy, zero-spin micro-tuning",7,0,61
+2,24.05,10,89.46,0,0,29.85,"Heavy, zero-spin micro-tuning",7,0,62
+2,23.85,10,97.11,0,0,30,"Heavy, zero-spin micro-tuning",7,0,63
+2,24.1,10,83.53,0,0,30.1,"Heavy, zero-spin micro-tuning",7,0,64
+2,24,10,88.24,0,0,30.25,"Heavy, zero-spin micro-tuning",7,0,65
+2,23.9,10,74.45,0,200,29.9,"Heavy, gentle backspin lift tweak (+90°)",7,90,66
+2,24,10,68.25,0,300,29.8,"Heavy, gentle backspin lift tweak (+90°)",7,90,67
+2,23.95,10,85.78,0,150,30.1,"Heavy, gentle backspin lift tweak (+90°)",7,90,68
+2,24.1,10,80.38,0,250,30,"Heavy, gentle backspin lift tweak (+90°)",7,90,69
+2,24.05,10,65.55,0,350,29.7,"Heavy, gentle backspin lift tweak (+90°)",7,90,70
+1.43,7.48,9.39,0.01,-18.04,289.44,61.56,"VANILLA_BO",8,-84.67,71
+1.66,28.05,2.55,0.14,-4.84,2816.48,21.88,"VANILLA_BO",8,-149.71,72
+0.36,15.47,4.62,0.01,-9.11,2779.13,-5.95,"VANILLA_BO",8,-26.38,73
+1.84,28.84,0.84,20.91,7.68,1108.42,31.04,"VANILLA_BO",8,98.17,74
+1.31,17.88,0.54,0.01,63.84,1578.29,74.82,"VANILLA_BO",8,169.98,75
+0.85,43.56,1.1,0,-86.05,1856.67,-20.32,"VANILLA_BO",8,132.17,76
+1.4,13.72,1.85,0.01,-73.63,1822.72,-26.14,"VANILLA_BO",8,18.38,77
+0.25,34.93,1.4,0,-82.89,405.75,80.56,"VANILLA_BO",8,60.17,78
+0.46,35.85,7.58,0,-71.55,2434.9,17.5,"VANILLA_BO",8,-59.29,79
+1.86,5.12,4.4,0.01,-15.35,1797.03,21.77,"VANILLA_BO",8,-23.6,80
+2,23.73,10,91.53,0,0,30.17,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,81
+2,23.74,10,92.17,0,0,30.12,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,82
+2,23.72,10,90.82,0,0,30.22,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,83
+2,23.76,10,90.3,0,0,30.07,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,84
+2,23.7,10,89.71,0,0,30.27,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,85
+2,23.78,10,91.79,0,0,29.97,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,86
+2,23.68,10,91.23,0,0,30.37,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,87
+2,23.82,10,93.89,0,0,29.87,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,88
+2,23.64,10,89.06,0,0,30.47,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,89
+2,23.86,10,93.44,0,0,29.73,"Zero-spin heavy micro-tuning around quadratic optimum",9,0,90
+1.89,25.19,9.86,0.03,43.98,663.1,-1.02,"VANILLA_BO",10,160.47,91
+1.74,9.41,4.12,0.01,21.94,33.9,-20.88,"VANILLA_BO",10,45.37,92
+1.02,4.95,3.36,0,85.23,2956.39,48.19,"VANILLA_BO",10,-119.09,93
+0.67,26.45,5.78,0,83.24,1253.41,69.26,"VANILLA_BO",10,-10.69,94
+1.72,26.08,7.84,0.01,-76.71,286.26,-33.56,"VANILLA_BO",10,-67.25,95
+1.45,9.39,5.01,0,86,661.57,-10.5,"VANILLA_BO",10,35.69,96
+1.74,40.33,6.56,0,-71.34,2204.33,21.96,"VANILLA_BO",10,-150.36,97
+0.38,36.29,2.69,0.03,-21.78,2124.02,75.65,"VANILLA_BO",10,31.84,98
+0.44,46.62,3.88,0,-36.07,436.35,11.66,"VANILLA_BO",10,-46.74,99
+0.15,13.89,7.65,0.05,23.33,2773.46,29.94,"VANILLA_BO",10,113.53,100
+2,23.91,10,95.29,0,0,29.72,"Ultra-fine zero-spin ridge micro-tuning",11,0,101
+2,23.91,10,95.76,0,0,29.69,"Ultra-fine zero-spin ridge micro-tuning",11,0,102
+2,23.89,10,97.15,0,0,29.78,"Ultra-fine zero-spin ridge micro-tuning",11,0,103
+2,23.89,10,96.98,0,0,29.81,"Ultra-fine zero-spin ridge micro-tuning",11,0,104
+2,23.9,10,95.09,0,0,29.73,"Ultra-fine zero-spin ridge micro-tuning",11,0,105
+2,23.9,10,97.14,0,0,29.77,"Ultra-fine zero-spin ridge micro-tuning",11,0,106
+2,23.86,10,97.16,0,0,29.97,"Ultra-fine zero-spin ridge micro-tuning",11,0,107
+2,23.86,10,95.17,0,0,29.94,"Ultra-fine zero-spin ridge micro-tuning",11,0,108
+2,23.84,10,96.93,0,0,30.03,"Ultra-fine zero-spin ridge micro-tuning",11,0,109
+2,23.84,10,96.6,0,0,30.06,"Ultra-fine zero-spin ridge micro-tuning",11,0,110
+0.34,38.8,0.9,0.01,50.53,2246.58,-5.88,"VANILLA_BO",12,5.36,111
+0.03,6.01,5.81,0.01,46.43,321.76,53.69,"VANILLA_BO",12,115,112
+1.07,47.59,7.69,0,82.78,316.37,76.05,"VANILLA_BO",12,138.02,113
+0.92,0,3.1,0,-32.58,1854.61,24.77,"VANILLA_BO",12,-76.51,114
+0.23,44.21,5.3,0.01,-38.38,912.69,-25.81,"VANILLA_BO",12,-72.17,115
+1.75,9.31,9.05,0.04,4.52,624.85,41.14,"VANILLA_BO",12,-169.72,116
+0.19,38.41,7.85,0,22.27,1248.65,26.04,"VANILLA_BO",12,-39.38,117
+1.13,0,10,0,83.61,2184.29,-13.68,"VANILLA_BO",12,-57.81,118
+2,24.68,10,86.16,-0.84,913.11,34.25,"VANILLA_BO",12,93.93,119
+0.73,43.73,8.93,0,39.73,1483.31,33.85,"VANILLA_BO",12,71.47,120
+2,23.85,10,97.13,0,0,29.98,"Ultra-fine zero-spin around incumbent ridge",13,0,121
+2,23.86,10,97.15,0,0,29.95,"Ultra-fine zero-spin around incumbent ridge",13,0,122
+2,23.86,10,97.56,0,0,29.98,"Ultra-fine zero-spin around incumbent ridge",13,0,123
+2,23.85,10,94.63,0,0,29.95,"Ultra-fine zero-spin around incumbent ridge",13,0,124
+2,23.67,10,92.84,0,0,31.61,"Higher-pitch, lower-v0 coupled ridge (zero spin)",13,0,125
+2,23.68,10,92.63,0,0,31.63,"Higher-pitch, lower-v0 coupled ridge (zero spin)",13,0,126
+2,23.66,10,92.99,0,0,31.6,"Higher-pitch, lower-v0 coupled ridge (zero spin)",13,0,127
+2,23.7,10,92.32,0,0,31.64,"Higher-pitch, lower-v0 coupled ridge (zero spin)",13,0,128
+2,23.86,10,88.67,0,50,29.97,"Ultra-low spin polarity probes at incumbent",13,90,129
+2,23.86,10,95.08,0,50,29.97,"Ultra-low spin polarity probes at incumbent",13,-90,130
+0.4,49.35,8.22,0.01,-0.39,448.55,-26.89,"VANILLA_BO",14,-122.62,131
+0.01,32.65,6.7,0.22,-35.92,1637.18,22.55,"VANILLA_BO",14,39.93,132
+0.49,16.65,1.66,0.01,47.07,20.36,-2.1,"VANILLA_BO",14,-74.52,133
+0.15,0,2.27,0,21.13,924.53,61.89,"VANILLA_BO",14,-172.86,134
+1.23,21.8,4.31,0.01,80.09,1069.18,-9.73,"VANILLA_BO",14,46.92,135
+1.51,28.62,7.65,0.58,-25.96,1431.76,36.92,"VANILLA_BO",14,89.46,136
+1.54,31.46,9.77,0.93,-26.29,1525.13,20.52,"VANILLA_BO",14,23.08,137
+1.81,20.15,9.04,0.1,38.01,2765.67,4.74,"VANILLA_BO",14,-27.14,138
+1.54,0,3.55,0,-17.07,772.99,10.16,"VANILLA_BO",14,64.14,139
+0.14,30.9,1.63,0,-90,2128.8,-45,"VANILLA_BO",14,130.78,140
+2,23.81,10,96.57,0,0,30.48,"Zero-spin heavy quadratic optimum (exploit)",15,0,141
+2,23.82,10,96.44,0,0,30.48,"Zero-spin heavy quadratic optimum (exploit)",15,0,142
+2,23.8,10,96.66,0,0,30.48,"Zero-spin heavy quadratic optimum (exploit)",15,0,143
+2,23.81,10,96.84,0,0,30.49,"Zero-spin heavy quadratic optimum (exploit)",15,0,144
+2,23.81,10,96.29,0,0,30.46,"Zero-spin heavy quadratic optimum (exploit)",15,0,145
+2,23.82,10,96.66,0,0,30.49,"Zero-spin heavy quadratic optimum (exploit)",15,0,146
+2,23.81,10,96.83,0,0,30.49,"Zero-spin heavy quadratic optimum (exploit)",15,0,147
+2,23.82,10,96.3,0,0,30.47,"Zero-spin heavy quadratic optimum (exploit)",15,0,148
+2,23.81,10,98.8,0,0,30.47,"Zero-spin heavy quadratic optimum (exploit)",15,0,149
+2,23.82,10,96.71,0,0,30.5,"Zero-spin heavy quadratic optimum (exploit)",15,0,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0.5,2.5,0,"P10 + LCysteine + Na2Si2O5 + NaOH (literature-optimal)",0,1,0,1,11.89,1
+3.2,0,0,0,0.5,2.5,0,"P10 + LCysteine + Na2Si2O5 + NaOH (literature-optimal)",0,1,0,1,11.96,2
+3.6,0,0,0,0.5,2.5,0,"P10 + LCysteine + Na2Si2O5 + NaOH (literature-optimal)",0,1,0,1,12.06,3
+4,0,0,0,1,2,0,"P10 + LCysteine + Na2Si2O5 + NaOH (literature-optimal)",0,1,0,1,15.81,4
+4.8,0,0,0,0.5,3,0,"P10 + LCysteine + Na2Si2O5 + NaOH (literature-optimal)",0,1,0,0.5,13.22,5
+1,0,0,0,0,0,0,"Controls and single-additive baselines",0,1,0,0,1.18,6
+2,0,0,0,0,2,0,"Controls and single-additive baselines",0,1,0,0,4.33,7
+3,0,0,0,1,0,0,"Controls and single-additive baselines",0,1,0,0,2.5,8
+4,0,0,1,0,0,0,"Controls and single-additive baselines",0,1,0,0,2.36,9
+5,0,0,0,0,0,0,"Controls and single-additive baselines",0,1,0,0,1.93,10
+3,0,0,0,0,1,0,"Dye-sensitization (MB / RhB / AcidRed)",0,2,1,0,0.03,11
+3.2,0,0,0,0,1,0,"Dye-sensitization (MB / RhB / AcidRed)",1,2,0,0,0.02,12
+3.4,0,0,0,0,1,1,"Dye-sensitization (MB / RhB / AcidRed)",0,2,0,0,0.05,13
+3.6,0,0,0,0,0.5,0,"Dye-sensitization (MB / RhB / AcidRed)",0,2,1.5,0,0.01,14
+3.8,0,0,0,0,0.5,0,"Dye-sensitization (MB / RhB / AcidRed)",1.5,2,0,0,0.01,15
+3,0,0,0,0,2.5,0,"Dye + SED combos (transient boost)",0,2,0.5,0,0.22,16
+3.2,0,0,0,0,2.5,0,"Dye + SED combos (transient boost)",0.5,2,0,0,0.14,17
+3.4,0,0,0,0,2.5,0.5,"Dye + SED combos (transient boost)",0,2,0,0,0.38,18
+3.6,0,0,0,0.5,3,0,"Dye + SED combos (transient boost)",0,2,0.5,0,0.42,19
+3.8,0,0,0,0.5,3,0,"Dye + SED combos (transient boost)",0.5,2,0,0,0.21,20
+3,0.5,0,0,0,2,0,"Low-concentration surfactant/PVP improves dispersion",0,3,0,0,3.67,21
+3.2,0,0.5,0,0,2,0,"Low-concentration surfactant/PVP improves dispersion",0,3,0,0,1.6,22
+3.4,1,0,0,0,2,0,"Low-concentration surfactant/PVP improves dispersion",0,3,0,0,2.88,23
+3.6,0,1,0,0,1.5,0,"Low-concentration surfactant/PVP improves dispersion",0,3,0,0,0.37,24
+3.8,0.5,0.5,0,0,2,0,"Low-concentration surfactant/PVP improves dispersion",0,3,0,0,1.53,25
+3,3,0,0,0,1,0,"High surfactant loads harm activity",0,3,0,0,0.3,26
+3.2,0,3,0,0,1,0,"High surfactant loads harm activity",0,3,0,0,0,27
+3.4,2.5,1,0,0,0.5,0,"High surfactant loads harm activity",0,3,0,0,0.04,28
+3.6,2,2,0,0,0,0,"High surfactant loads harm activity",0,3,0,0,0,29
+3.8,1.5,1.5,0,0,1,0,"High surfactant loads harm activity",0,3,0,0,0.08,30
+3,0,0,1,0,2,0,"Moderate NaCl improves adsorption/charge screening",0,4,0,0,8.32,31
+3.2,0,0,2,0,2,0,"Moderate NaCl improves adsorption/charge screening",0,4,0,0,6.27,32
+3.4,0,0,1.5,0,2.5,0,"Moderate NaCl improves adsorption/charge screening",0,4,0,0,6.42,33
+3.6,0,0,2.5,0,1.5,0,"Moderate NaCl improves adsorption/charge screening",0,4,0,0,4.74,34
+3.8,0,0,0.5,0,3,0,"Moderate NaCl improves adsorption/charge screening",0,4,0,0,7.86,35
+3,0,0,0,1,2,0,"High pH / silicate effects (NaOH + Na2Si2O5)",0,4,0,1,12.67,36
+3.2,0,0,0,0.5,2,0,"High pH / silicate effects (NaOH + Na2Si2O5)",0,4,0,1.5,8.14,37
+3.4,0,0,0,1.5,2,0,"High pH / silicate effects (NaOH + Na2Si2O5)",0,4,0,0.5,16.59,38
+3.6,0,0,0,2,1,0,"High pH / silicate effects (NaOH + Na2Si2O5)",0,4,0,0.5,8.1,39
+3.8,0,0,0,0.5,1.5,0,"High pH / silicate effects (NaOH + Na2Si2O5)",0,4,0,2,13.06,40
+5,0,0,0,0.5,1,0,"High P10 loading (maximize catalyst mass)",0,5,0,0.5,11.6,41
+4.8,0,0,0.5,0,2,0,"High P10 loading (maximize catalyst mass)",0,5,0,0,6.55,42
+4.6,0,0,0,0,2.5,0,"High P10 loading (maximize catalyst mass)",0,5,0,0.5,6.75,43
+4.4,0,0,0,0.5,3,0,"High P10 loading (maximize catalyst mass)",0,5,0,0,11.98,44
+5,0,0,0,0,0,0,"High P10 loading (maximize catalyst mass)",0,5,0,0,1.93,45
+1,0,0,0,1,3.5,0,"Low P10 with excess SED (mass-normalized activity)",0,5,0,0.5,9.83,46
+1.2,0,0,0.5,0,4,0,"Low P10 with excess SED (mass-normalized activity)",0,5,0,0.5,4.56,47
+1,0,0,0,1.5,3,0,"Low P10 with excess SED (mass-normalized activity)",0,5,0,0,12.28,48
+1.4,0,0,0.5,0,4.5,0,"Low P10 with excess SED (mass-normalized activity)",0,5,0,0,3.54,49
+1.6,0,0,0,0,5,0,"Low P10 with excess SED (mass-normalized activity)",0,5,0,0,1.57,50
+1.4,0.5,0.25,1.5,1,1.5,0.25,"VANILLA_BO",0,6,0,0,1.92,51
+1.2,0.25,0,0,0,0,0,"VANILLA_BO",3,6,1.5,1.5,0,52
+1.2,0.25,0.75,0.75,0.25,0.25,1,"VANILLA_BO",1.75,6,0,1,0,53
+4.8,0.25,0,0,1,1,0,"VANILLA_BO",0,6,0,1.5,10.88,54
+4.8,0,0,0.25,1.25,2.25,0,"VANILLA_BO",0,6,0,0.5,18.91,55
+1,0,0.75,0.25,0.75,0.75,0.5,"VANILLA_BO",1.25,6,0.5,0.25,0,56
+1.4,0,0.75,0,0.25,0.5,1,"VANILLA_BO",0.25,6,2.25,2,0,57
+5,0,0,0,1,0.25,0,"VANILLA_BO",0,6,0,2,3.43,58
+2.4,0,0.5,1.5,0.25,0,0.5,"VANILLA_BO",1.5,6,0,2.75,0,59
+4,0.25,1,0.25,0.25,0,1,"VANILLA_BO",0.25,6,0.25,3,0,60
+2.8,0,0,0.5,1.5,0,1.25,"VANILLA_BO",1.75,7,0,1,0,61
+5,0,0,0,1,2,0,"VANILLA_BO",0,7,0,2.5,9.87,62
+3.6,0,0,0,1.25,0.5,0.25,"VANILLA_BO",2.5,7,0.25,2.5,0,63
+2,0.25,0.5,0.5,0,0.25,3,"VANILLA_BO",0.25,7,0,0.5,0,64
+3.8,0.25,0,0.25,1.25,0,0,"VANILLA_BO",2.75,7,0,0,0,65
+5,0.25,0,0.25,1,1,0,"VANILLA_BO",0,7,0,1,12.27,66
+5,0.25,0,0,0.25,1.75,0,"VANILLA_BO",0,7,0,2.75,9.29,67
+4.6,0.5,0,2,0.25,1.25,0,"VANILLA_BO",0.25,7,0.5,0.75,0.06,68
+4.6,0,0.25,2,0.75,1.25,0.25,"VANILLA_BO",0.25,7,0,0.75,1.3,69
+4.6,0.5,0.25,2.25,0.5,1,0,"VANILLA_BO",0,7,0,0.5,6.3,70
+4.8,0,0,0.25,1.25,2.5,0,"Local hill-climb near best-known point",0,8,0,0.25,17.6,71
+4.6,0,0,0.25,1.75,2.25,0,"Local hill-climb near best-known point",0,8,0,0.5,18.13,72
+5,0,0,0,1.25,2.25,0,"Local hill-climb near best-known point",0,8,0,0.5,16.82,73
+4.8,0,0,0,1.5,2,0,"Local hill-climb near best-known point",0,8,0,0.5,17.66,74
+4.4,0,0,0.25,1.25,2.5,0,"Local hill-climb near best-known point",0,8,0,0.5,18,75
+1.2,0,0,0,0.5,4.5,0,"Low-P10, high-SED / silicate (avoid light attenuation)",0,8,0,0,4.77,76
+1,0,0,0,0.25,4,0,"Low-P10, high-SED / silicate (avoid light attenuation)",0,8,0,0.5,5.47,77
+1.4,0,0,0,0,5,0,"Low-P10, high-SED / silicate (avoid light attenuation)",0,8,0,0,1.44,78
+1.6,0,0,0,1,3.5,0,"Low-P10, high-SED / silicate (avoid light attenuation)",0,8,0,0,12.85,79
+1.8,0,0,0,0.5,4,0,"Low-P10, high-SED / silicate (avoid light attenuation)",0,8,0,0,9.07,80
+4,0.25,2.25,0,0.75,1.25,0,"VANILLA_BO",0,9,0,2.25,0.01,81
+4,0.25,1.75,0,0.5,1.25,0,"VANILLA_BO",0.25,9,0,2.25,0.01,82
+4.6,0.25,0,1.75,0.25,0.25,0,"VANILLA_BO",1.25,9,1,2.25,0,83
+4.8,0,1.75,0,0.5,1.25,0,"VANILLA_BO",0.25,9,0,2.25,0.01,84
+4.8,0,2.5,0,0.5,1.25,0,"VANILLA_BO",0,9,0,2.25,0,85
+4.2,0.75,0.5,0.25,0.25,0.5,0.75,"VANILLA_BO",0.25,9,0.75,3,0,86
+5,0,0,0,0.5,1.25,0,"VANILLA_BO",0,9,0.25,2.25,2.05,87
+4.8,0.75,0.5,0.25,0.5,1,0.25,"VANILLA_BO",0.75,9,0.25,3.75,0,88
+4,0.5,0.25,0,0.75,1.25,0.25,"VANILLA_BO",0.25,9,0.75,3.75,0,89
+3.8,0.75,1.25,0.5,0,0.5,0,"VANILLA_BO",0.25,9,1.5,2.5,0,90
+5,0,0,0.25,1.25,2.25,0,"Local hill-climb near current best",0,10,0,0.5,18.81,91
+4.6,0,0,0.25,1.5,2.5,0,"Local hill-climb near current best",0,10,0,0.25,17.57,92
+4.8,0,0,0,1.75,2,0,"Local hill-climb near current best",0,10,0,0.5,17.92,93
+4.4,0,0,0.5,1.25,2.5,0,"Local hill-climb near current best",0,10,0,0.25,16.71,94
+4.8,0,0,0.25,1,2.25,0,"Local hill-climb near current best",0,10,0,0.5,18.08,95
+1.4,0,0,0,0.5,4.5,0,"Low-P10, high-SED exploratory",0,10,0,0,5.34,96
+1,0,0,0,0,5,0,"Low-P10, high-SED exploratory",0,10,0,0,1.19,97
+1.6,0,0,0,0.5,4,0,"Low-P10, high-SED exploratory",0,10,0,0,8.61,98
+1.2,0,0,0,0.25,4,0,"Low-P10, high-SED exploratory",0,10,0,0.5,5.93,99
+1.8,0,0,0,1,3.5,0,"Low-P10, high-SED exploratory",0,10,0,0,13.64,100
+2.4,0.25,1.25,1,0.25,0.25,1,"VANILLA_BO",0.5,11,0,4.25,0,101
+2,0,0,0.5,0.25,1,1.75,"VANILLA_BO",0.25,11,0.75,5,0,102
+2.4,0.25,0.25,1,0.25,0.25,0,"VANILLA_BO",1.25,11,1.5,4.5,0,103
+2.4,0,0.25,0.75,0.25,0.5,0.5,"VANILLA_BO",1.75,11,0.25,3.75,0,104
+2.2,0,0.25,0.75,0.25,0.75,0.5,"VANILLA_BO",1.75,11,0.25,3.75,0,105
+2.6,0.25,0.75,0.5,0.25,0.25,0.25,"VANILLA_BO",2,11,0.25,4,0,106
+4,0.25,0,1.25,0,0.75,0,"VANILLA_BO",1.75,11,0.5,4.5,0,107
+3.8,0.25,0.25,1.5,1,0.25,1,"VANILLA_BO",0,11,0,5,0,108
+4.4,1.5,0.25,1,0,0.5,0.5,"VANILLA_BO",0,11,0,4,0.02,109
+3.2,2,0,0,0,0.75,0.75,"VANILLA_BO",0.25,11,0.25,4,0,110
+2.6,0.25,0.5,1,0.5,0.25,0.75,"VANILLA_BO",0.75,12,0.25,4,0,111
+3.6,0.5,0.5,0.5,0,0.25,0,"VANILLA_BO",0,12,1.5,3.75,0,112
+3.6,0.5,0.5,0.5,0,0.25,0,"VANILLA_BO",0,12,1.5,3.75,0,113
+4.2,0.75,1,0.25,0.25,1,0.75,"VANILLA_BO",0.25,12,0.25,4.25,0,114
+3.8,0.75,1.25,0.25,0,0.5,0,"VANILLA_BO",0.25,12,1.5,2.5,0,115
+4.8,0,0.25,0.25,1.5,0,0.25,"VANILLA_BO",0.25,12,2.5,2.75,0,116
+4.6,0,0.75,2.25,0,0.25,0,"VANILLA_BO",0,12,1.25,2.5,0,117
+5,0.25,0.25,0.5,1,0.25,0.5,"VANILLA_BO",0.25,12,1.5,4.75,0,118
+3.8,0.25,0,1,0,0.25,0,"VANILLA_BO",0,12,1.5,4.25,0,119
+4.8,0,0,0,1,1.75,0.25,"VANILLA_BO",1,12,0.5,4.25,0,120
+4.8,0,0,0.25,1.5,2.75,0,"Local hill-climb near current best",0,13,0,0.5,16.08,121
+4.6,0,0,0,1.75,2.75,0,"Local hill-climb near current best",0,13,0,0.5,15.18,122
+5,0,0,0,1.75,2.5,0,"Local hill-climb near current best",0,13,0,0.5,16.69,123
+4.8,0,0,0.25,2,2.25,0,"Local hill-climb near current best",0,13,0,0.5,17.19,124
+4.4,0,0,0.25,1.25,2.75,0,"Local hill-climb near current best",0,13,0,0.5,17.11,125
+4.8,0,0,0.5,1.25,2.5,0,"Local hill-climb near current best",0,13,0,0.25,16.91,126
+1.8,0,0,0.25,1,3.5,0,"Low-P10, excess SED (alternative regime)",0,13,0,0,14.42,127
+1.6,0,0,0.25,0.75,4,0,"Low-P10, excess SED (alternative regime)",0,13,0,0,7.42,128
+2,0,0,0.5,0.5,3.75,0,"Low-P10, excess SED (alternative regime)",0,13,0,0,11.27,129
+1.4,0,0,0.25,0.5,4.25,0,"Low-P10, excess SED (alternative regime)",0,13,0,0,7,130
+1.8,1,0.5,0.5,0.25,0,0.75,"VANILLA_BO",1.25,14,0.5,3.25,0,131
+1.8,0.5,0.25,0.5,0.25,0.5,1,"VANILLA_BO",0.75,14,0.25,1.5,0.01,132
+2,0.5,1,0.25,0.25,0.75,0.25,"VANILLA_BO",0.25,14,0.75,1.75,0.01,133
+1.4,0.25,0.25,0.25,0,0,0.5,"VANILLA_BO",0.75,14,2.25,1,0,134
+1,0.25,0.25,0.25,0,0,0.5,"VANILLA_BO",0.75,14,2.25,1,0,135
+2.8,0.25,0.25,0.75,0.25,1,0.25,"VANILLA_BO",0,14,0.75,1.25,0.04,136
+4.6,0,0,0,0,0.25,0.75,"VANILLA_BO",1.25,14,2.5,0.75,0,137
+3.4,0,0,0.25,0,0.25,0.25,"VANILLA_BO",4,14,0,0.75,0,138
+3.6,0,0.25,0.25,0.25,0.25,0.75,"VANILLA_BO",0.5,14,0.75,0,0.02,139
+2.6,0.25,0.75,0,0,0.5,1.75,"VANILLA_BO",0.25,14,1.5,0.5,0,140
+1,0,0.25,4,0,0,0,"VANILLA_BO",0,15,0,4.75,0.01,141
+1,0,0,0,0,0,0,"VANILLA_BO",0,15,5,5,0,142
+1,0,0,0,0,0,5,"VANILLA_BO",0,15,0,0,0,143
+4.8,0,0,0,0,0,0,"VANILLA_BO",5,15,0,5,0,144
+5,0,0,0,0,0,5,"VANILLA_BO",0,15,0,0,0.02,145
+1.6,0,0,0,0.5,3.75,0,"VANILLA_BO",0,15,0,0.25,8.67,146
+1,0,0,0,0,0.75,0,"VANILLA_BO",0,15,0,3.25,5.1,147
+3.2,0.25,0.75,0.5,0.5,1,0.25,"VANILLA_BO",0.75,15,0.75,3.5,0,148
+3.2,0,0.25,0.75,1,1.25,0.25,"VANILLA_BO",0.25,15,0.75,3.5,0,149
+2.4,1,0,1,0.25,1.5,0,"VANILLA_BO",0.25,15,0.5,3.75,0,150

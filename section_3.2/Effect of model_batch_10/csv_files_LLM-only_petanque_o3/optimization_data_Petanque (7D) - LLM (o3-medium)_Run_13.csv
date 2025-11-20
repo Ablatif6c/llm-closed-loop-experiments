@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1,22,3,37.29,0,0,45,"Heavy no spin baseline",1,0,1
+1,24,3,75.45,0,0,50,"Heavy no spin baseline",1,0,2
+1,26,3,30.29,0,0,55,"Heavy no spin baseline",1,0,3
+1,28,3,19.08,0,0,60,"Heavy no spin baseline",1,0,4
+1,23,3,53.24,0,0,52,"Heavy no spin baseline",1,0,5
+1,18,0.5,1.76,0,0,45,"Light no spin baseline",1,0,6
+1,20,0.5,4.77,0,0,50,"Light no spin baseline",1,0,7
+1,22,0.5,10.29,0,0,55,"Light no spin baseline",1,0,8
+1,24,0.5,15.93,0,0,60,"Light no spin baseline",1,0,9
+1,21,0.5,7.55,0,0,52,"Light no spin baseline",1,0,10
+1,22,2,27.18,0,800,45,"Heavy moderate backspin",2,0,11
+1,24,2,43.31,0,800,50,"Heavy moderate backspin",2,0,12
+1,26,2,23.39,0,800,55,"Heavy moderate backspin",2,0,13
+1,24,2,58.56,0,800,40,"Heavy moderate backspin",2,0,14
+1,23,2,39.94,0,800,48,"Heavy moderate backspin",2,0,15
+1,20,0.7,5.29,0,800,45,"Light moderate backspin",2,0,16
+1,22,0.7,12.47,0,800,50,"Light moderate backspin",2,0,17
+1,24,0.7,17.43,0,800,55,"Light moderate backspin",2,0,18
+1,22,0.7,17.34,0,800,40,"Light moderate backspin",2,0,19
+1,21,0.7,8.3,0,800,48,"Light moderate backspin",2,0,20
+1,22,2,17.68,0,1500,35,"Heavy high backspin low pitch",3,0,21
+1,23,2,33.19,0,1500,40,"Heavy high backspin low pitch",3,0,22
+1,24,2,30.62,0,1500,45,"Heavy high backspin low pitch",3,0,23
+1,24,2,21.96,0,1500,50,"Heavy high backspin low pitch",3,0,24
+1,22,2,19.86,0,1500,38,"Heavy high backspin low pitch",3,0,25
+1,18,0.7,1.27,0,1500,35,"Light high backspin low v0",3,0,26
+1,20,0.7,4.11,0,1500,40,"Light high backspin low v0",3,0,27
+1,21,0.7,6.02,0,1500,45,"Light high backspin low v0",3,0,28
+1,22,0.7,6.61,0,1500,50,"Light high backspin low v0",3,0,29
+1,19,0.7,2.39,0,1500,38,"Light high backspin low v0",3,0,30
+1,24,2,25.25,-3,1000,48,"Right-drift correction",4,10,31
+1,23,2,19.02,-3,1000,50,"Right-drift correction",4,10,32
+1,22,2,11.25,-3,1000,52,"Right-drift correction",4,10,33
+1,25,2,23.02,-3,1000,46,"Right-drift correction",4,10,34
+1,24,2,24.13,-3,1000,49,"Right-drift correction",4,10,35
+1,24,2,56.72,3,1000,48,"Left-drift correction",4,-10,36
+1,23,2,46.65,3,1000,50,"Left-drift correction",4,-10,37
+1,22,2,21.35,3,1000,52,"Left-drift correction",4,-10,38
+1,25,2,28.53,3,1000,46,"Left-drift correction",4,-10,39
+1,24,2,56.92,3,1000,49,"Left-drift correction",4,-10,40
+1,24,5,22.96,0,2500,45,"Very heavy high spin",5,0,41
+1,26,5,8.36,0,2500,50,"Very heavy high spin",5,0,42
+1,28,5,2.72,0,2500,55,"Very heavy high spin",5,0,43
+1,30,5,0.98,0,2500,60,"Very heavy high spin",5,0,44
+1,27,5,4.77,0,2500,52,"Very heavy high spin",5,0,45
+1,20,0.1,0.43,0,2500,45,"Ultra light high spin",5,0,46
+1,22,0.1,0.45,0,2500,50,"Ultra light high spin",5,0,47
+1,24,0.1,0.36,0,2500,55,"Ultra light high spin",5,0,48
+1,26,0.1,0.23,0,2500,60,"Ultra light high spin",5,0,49
+1,23,0.1,0.44,0,2500,52,"Ultra light high spin",5,0,50
+1,25,3,33.52,0,0,49,"Local no-spin refinement",6,0,51
+1,25,3,38.91,0,0,51,"Local no-spin refinement",6,0,52
+1,25,3.2,34.68,0,0,50,"Local no-spin refinement",6,0,53
+1.5,25,3,33.68,0,0,50,"Local no-spin refinement",6,0,54
+1,26,3,16.81,0,0,50,"Local no-spin refinement",6,0,55
+1,24,3,59.25,0,300,46,"Gentle back-spin assist",6,0,56
+1,24,3,62.41,0,300,48,"Gentle back-spin assist",6,0,57
+1,25,3,27.93,0,300,45,"Gentle back-spin assist",6,0,58
+1,25,3,29.85,0,300,47,"Gentle back-spin assist",6,0,59
+1.5,24,3,54.99,0,300,46,"Gentle back-spin assist",6,0,60
+1,24,3,72.66,0,0,49.3,"Sub-degree pitch tuning",7,0,61
+1,24,3,73.21,0,0,49.6,"Sub-degree pitch tuning",7,0,62
+1,24,3,75.94,0,0,49.9,"Sub-degree pitch tuning",7,0,63
+1,24,3,76.63,0,0,50.2,"Sub-degree pitch tuning",7,0,64
+1,24,3,79.61,0,0,50.5,"Sub-degree pitch tuning",7,0,65
+1,23.5,3.5,96.63,0,0,49.8,"Heavier drag-damped throws",7,0,66
+1,23.5,3.5,93.93,0,0,50.2,"Heavier drag-damped throws",7,0,67
+1,23,4,70.81,0,0,49.8,"Heavier drag-damped throws",7,0,68
+1,23,4,68.92,0,0,50.2,"Heavier drag-damped throws",7,0,69
+1,23.2,3.8,78.43,0,0,50,"Heavier drag-damped throws",7,0,70
+1,23.5,3.5,97.14,0,0,49.7,"Ultra-fine vacuum sweet spot",8,0,71
+1,23.6,3.5,93.8,0,0,49.8,"Ultra-fine vacuum sweet spot",8,0,72
+1,23.45,3.4,92.08,0,0,49.9,"Ultra-fine vacuum sweet spot",8,0,73
+1,23.55,3.6,96.36,0,0,49.6,"Ultra-fine vacuum sweet spot",8,0,74
+1.2,23.3,3.5,87.87,0,0,49.5,"Elevated release advantage",8,0,75
+1.4,23.4,3.5,98.74,0,0,49.2,"Elevated release advantage",8,0,76
+1.2,23.5,3.5,99.17,0,0,49.8,"Elevated release advantage",8,0,77
+1,23.5,3.5,91.27,0,100,49.7,"Micro backspin lift",8,0,78
+1,23.5,3.5,91.78,0,100,49.4,"Micro backspin lift",8,0,79
+1,23.6,3.5,87.46,0,100,49.2,"Micro backspin lift",8,0,80
+1.2,23.48,3.5,98.01,0,0,49.8,"Sub-millimeter tuning",9,0,81
+1.2,23.52,3.5,96.27,0,0,49.8,"Sub-millimeter tuning",9,0,82
+1.3,23.5,3.5,98.81,0,0,49.7,"Sub-millimeter tuning",9,0,83
+1.1,23.5,3.5,97.22,0,0,49.9,"Sub-millimeter tuning",9,0,84
+1.2,23.5,3.5,95.69,0,50,49.8,"Feather back-spin assist",9,0,85
+1.2,23.5,3.5,93.33,0,75,49.7,"Feather back-spin assist",9,0,86
+1.2,23.45,3.5,94.38,0,50,49.8,"Feather back-spin assist",9,0,87
+1.2,23.5,3.5,94.84,0.3,0,49.8,"Yaw zeroing",9,0,88
+1.2,23.5,3.5,94.84,-0.3,0,49.8,"Yaw zeroing",9,0,89
+1.2,23.5,3.5,91.61,0.5,0,49.8,"Yaw zeroing",9,0,90
+1.2,23.5,3.5,98.82,0,0,49.75,"Ultra-fine sweet-spot zoom",10,0,91
+1.2,23.5,3.5,97.03,0,0,49.85,"Ultra-fine sweet-spot zoom",10,0,92
+1.2,23.47,3.5,97.42,0,0,49.8,"Ultra-fine sweet-spot zoom",10,0,93
+1.2,23.49,3.5,98.6,0,0,49.8,"Ultra-fine sweet-spot zoom",10,0,94
+1.2,23.51,3.5,96.14,0,0,49.8,"Ultra-fine sweet-spot zoom",10,0,95
+1.18,23.5,3.5,98.96,0,0,49.8,"Ultra-fine sweet-spot zoom",10,0,96
+1.22,23.5,3.5,96.26,0,0,49.8,"Ultra-fine sweet-spot zoom",10,0,97
+1.2,23.5,3.45,98.73,0,0,49.8,"Ultra-fine sweet-spot zoom",10,0,98
+1.2,23.5,3.55,99.6,0,0,49.8,"Ultra-fine sweet-spot zoom",10,0,99
+1.2,23.5,3.5,98.8,0.05,0,49.8,"Ultra-fine sweet-spot zoom",10,0,100
+1.2,23.5,3.54,99.58,0,0,49.79,"Ultra-fine local grid",11,0,101
+1.2,23.5,3.56,99.72,0,0,49.79,"Ultra-fine local grid",11,0,102
+1.2,23.5,3.58,99.81,0,0,49.79,"Ultra-fine local grid",11,0,103
+1.2,23.5,3.56,99.56,0,0,49.78,"Ultra-fine local grid",11,0,104
+1.2,23.5,3.56,99.68,0,0,49.8,"Ultra-fine local grid",11,0,105
+1.2,23.5,3.56,99.6,0,0,49.79,"Ultra-fine local grid",11,0,106
+1.2,23.5,3.56,99.84,0,0,49.79,"Ultra-fine local grid",11,0,107
+1.2,23.5,3.56,99.56,0.02,0,49.79,"Ultra-fine local grid",11,0,108
+1.19,23.5,3.56,99.53,0,0,49.79,"Ultra-fine local grid",11,0,109
+1.21,23.5,3.56,99.88,0,0,49.79,"Ultra-fine local grid",11,0,110
+1.21,23.5,3.57,95.8,0,0,49.79,"Mass fine-tune",12,0,111
+1.21,23.5,3.58,95.78,0,0,49.79,"Mass fine-tune",12,0,112
+1.21,23.49,3.59,99.5,0,0,49.79,"Mass fine-tune",12,0,113
+1.21,23.5,3.55,99.81,0,0,49.79,"Mass fine-tune",12,0,114
+1.21,23.5,3.56,99.64,0,0,49.78,"Pitch/velocity trim",12,0,115
+1.21,23.51,3.56,96.18,0,0,49.8,"Pitch/velocity trim",12,0,116
+1.21,23.5,3.56,99.6,0.01,0,49.78,"Micro yaw correction",12,0,117
+1.21,23.5,3.56,99.6,-0.01,0,49.78,"Micro yaw correction",12,0,118
+1.21,23.5,3.56,97.87,0,25,49.79,"Feather back-spin",12,0,119
+1.21,23.5,3.56,95.79,0,50,49.79,"Feather back-spin",12,0,120
+1.21,23.5,3.56,99.87,0,0,49.79,"Micro-centroid grid",13,0,121
+1.21,23.5,3.56,99.87,0,0,49.79,"Micro-centroid grid",13,0,122
+1.21,23.5,3.56,95.84,0,0,49.79,"Micro-centroid grid",13,0,123
+1.21,23.5,3.56,99.7,0,0,49.78,"Micro-centroid grid",13,0,124
+1.21,23.5,3.56,99.69,0,0,49.79,"Micro-centroid grid",13,0,125
+1.21,23.5,3.56,99.77,0.01,0,49.79,"Micro-yaw trim",13,0,126
+1.21,23.5,3.56,99.77,-0.01,0,49.79,"Micro-yaw trim",13,0,127
+1.21,23.5,3.56,99.12,0,10,49.79,"Feather back-spin",13,0,128
+1.21,23.5,3.56,98.28,0,20,49.79,"Feather back-spin",13,0,129
+1.21,23.5,3.6,99.85,0,0,49.79,"Mass shoulder check",13,0,130
+1.21,23.5,3.56,99.85,0,0,49.79,"Micro-optimal refinement",14,0,131
+1.21,23.5,3.56,99.85,0,0,49.79,"Micro-optimal refinement",14,0,132
+1.21,23.5,3.56,99.9,0,0,49.79,"Micro-optimal refinement",14,0,133
+1.21,23.5,3.56,99.88,0,0,49.79,"Micro-optimal refinement",14,0,134
+1.21,23.5,3.56,99.83,0,0,49.79,"Micro-optimal refinement",14,0,135
+1.21,23.5,3.56,99.83,0,0,49.79,"Micro-optimal refinement",14,0,136
+1.21,23.5,3.56,99.93,0,0,49.79,"Micro-optimal refinement",14,0,137
+1.21,23.5,3.56,99.79,0,0,49.79,"Micro-optimal refinement",14,0,138
+1.21,23.5,3.56,99.57,0,5,49.79,"Micro-optimal refinement",14,0,139
+1.21,23.5,3.56,99.29,0,8,49.79,"Micro-optimal refinement",14,0,140
+1.21,23.5,3.56,99.94,0,0,49.79,"Hyper-local centroid search",15,0,141
+1.21,23.5,3.56,99.94,0,0,49.79,"Hyper-local centroid search",15,0,142
+1.21,23.5,3.56,99.94,0,0,49.79,"Hyper-local centroid search",15,0,143
+1.21,23.5,3.56,99.95,0,0,49.79,"Hyper-local centroid search",15,0,144
+1.21,23.5,3.56,99.93,0,0,49.79,"Hyper-local centroid search",15,0,145
+1.21,23.5,3.56,99.93,0,0,49.79,"Hyper-local centroid search",15,0,146
+1.21,23.5,3.56,99.82,0,2,49.79,"Hyper-local centroid search",15,0,147
+1.21,23.5,3.56,99.82,0,0,49.79,"Hyper-local centroid search",15,0,148
+1.21,23.5,3.56,99.91,0,0,49.79,"Hyper-local centroid search",15,0,149
+1.21,23.5,3.56,95.79,0,0,49.79,"Hyper-local centroid search",15,0,150

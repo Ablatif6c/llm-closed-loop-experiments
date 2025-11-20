@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0.25,0,0.25,0.75,1.5,0.5,"Eosin Y + L-cysteine synergy at alkaline pH",0,1,0,0,0.79,1
+3.4,0.25,0,0,0.75,1.5,0.75,"Eosin Y + L-cysteine synergy at alkaline pH",0,1,0,0,0.13,2
+2.8,0.25,0,0,1,1.75,0.25,"Eosin Y + L-cysteine synergy at alkaline pH",0,1,0,0,3.65,3
+3.6,0,0,0.25,1,1.25,0.5,"Eosin Y + L-cysteine synergy at alkaline pH",0,1,0,0,0.95,4
+2.6,0.25,0,0,0.5,2,0.5,"Eosin Y + L-cysteine synergy at alkaline pH",0,1,0,0,0.51,5
+3,0.25,0,0,1,2,0,"Baseline P10 + L-cysteine (no dye)",0,1,0,0,10.26,6
+3.4,0,0,0.25,1,1.5,0,"Baseline P10 + L-cysteine (no dye)",0,1,0,0,12.29,7
+2.8,0,0,0,0.75,2,0,"Baseline P10 + L-cysteine (no dye)",0,1,0,0,8.6,8
+3.6,0.25,0,0.25,1,1,0,"Baseline P10 + L-cysteine (no dye)",0,1,0,0,10.43,9
+2.4,0.25,0,0,0.5,1.5,0,"Baseline P10 + L-cysteine (no dye)",0,1,0,0,6.84,10
+3,0.25,0,0,0.75,1.5,0,"Rhodamine B sensitization under alkaline conditions",0.5,2,0,0,0.13,11
+3.4,0,0,0.25,1,1.75,0,"Rhodamine B sensitization under alkaline conditions",0.25,2,0,0,2.96,12
+2.8,0.25,0,0,0.5,1.5,0,"Rhodamine B sensitization under alkaline conditions",0.75,2,0,0,0.06,13
+3.6,0,0,0.25,1,1.25,0,"Rhodamine B sensitization under alkaline conditions",0.5,2,0,0,0.14,14
+2.6,0,0,0,0.75,2,0,"Rhodamine B sensitization under alkaline conditions",0.25,2,0,0,2.14,15
+3,0.25,0,0,0.5,1.5,0.5,"Eosin Y with partial sodium disilicate for pH control",0,2,0,0.25,0.65,16
+3.4,0,0,0.25,0.5,1.25,0.5,"Eosin Y with partial sodium disilicate for pH control",0,2,0,0.5,0.76,17
+2.8,0,0,0,0.75,1.5,0.25,"Eosin Y with partial sodium disilicate for pH control",0,2,0,0.25,4.03,18
+3.6,0,0,0,0.25,1.75,0.5,"Eosin Y with partial sodium disilicate for pH control",0,2,0,0.25,0.53,19
+2.6,0,0,0,0.5,1.25,0.75,"Eosin Y with partial sodium disilicate for pH control",0,2,0,0.25,0.1,20
+3,0.25,0,0,0.75,1.5,0,"Methylene Blue sensitization with ionic-strength sweep",0,3,0.25,0,1.84,21
+3.4,0,0,0.25,1,1.25,0,"Methylene Blue sensitization with ionic-strength sweep",0,3,0.5,0,0.2,22
+2.8,0.25,0,0.25,0.5,1.75,0,"Methylene Blue sensitization with ionic-strength sweep",0,3,0.25,0,1.79,23
+3.6,0,0,0.5,0.75,1.5,0,"Methylene Blue sensitization with ionic-strength sweep",0,3,0.5,0,0.25,24
+2.6,0,0,0,0.5,2,0,"Methylene Blue sensitization with ionic-strength sweep",0,3,0.25,0,1.56,25
+3,0.25,0,0,0.75,1.5,0.5,"Eosin Y with NaCl tuning (bell-shaped expectation)",0,3,0,0,0.7,26
+3.4,0,0,0.25,0.75,1.5,0.5,"Eosin Y with NaCl tuning (bell-shaped expectation)",0,3,0,0,0.79,27
+2.8,0,0,0.5,0.75,1.5,0.5,"Eosin Y with NaCl tuning (bell-shaped expectation)",0,3,0,0,0.7,28
+3.2,0,0,0,0.75,1.75,0.25,"Eosin Y with NaCl tuning (bell-shaped expectation)",0,3,0,0,3.75,29
+2.4,0.25,0,0.25,0.5,1.25,0.75,"Eosin Y with NaCl tuning (bell-shaped expectation)",0,3,0,0,0.13,30
+3,0,0,0,0.75,1.5,0.5,"PVP dispersion optimization with Eosin Y",0,4,0,0,0.58,31
+3,0.25,0,0,0.75,1.5,0.5,"PVP dispersion optimization with Eosin Y",0,4,0,0,0.7,32
+3,0.5,0,0,0.75,1.5,0.5,"PVP dispersion optimization with Eosin Y",0,4,0,0,0.83,33
+3.4,0,0,0.25,0.5,1.75,0.25,"PVP dispersion optimization with Eosin Y",0,4,0,0,4.58,34
+2.6,0.25,0,0,1,1.25,0.75,"PVP dispersion optimization with Eosin Y",0,4,0,0,0.14,35
+2,0,0,0,0.75,1.5,0.5,"P10 mass sweep without PVP (Eosin Y)",0,4,0,0,0.38,36
+2.8,0,0,0,0.75,1.5,0.5,"P10 mass sweep without PVP (Eosin Y)",0,4,0,0,0.53,37
+3.6,0,0,0,0.75,1.5,0.5,"P10 mass sweep without PVP (Eosin Y)",0,4,0,0,0.74,38
+4,0,0,0,0.75,1.5,0.5,"P10 mass sweep without PVP (Eosin Y)",0,4,0,0,0.84,39
+2.4,0,0,0,0.75,1.5,0.5,"P10 mass sweep without PVP (Eosin Y)",0,4,0,0,0.44,40
+3,0.25,0,0,0.25,1.5,0.5,"NaOH gradient (Eosin Y + L-cysteine)",0,5,0,0,0.51,41
+3,0.25,0,0,0.5,1.5,0.5,"NaOH gradient (Eosin Y + L-cysteine)",0,5,0,0,0.63,42
+3,0.25,0,0,0.75,1.5,0.5,"NaOH gradient (Eosin Y + L-cysteine)",0,5,0,0,0.7,43
+3,0.25,0,0,1,1.5,0.5,"NaOH gradient (Eosin Y + L-cysteine)",0,5,0,0,0.75,44
+3,0.25,0,0,1.25,1.5,0.5,"NaOH gradient (Eosin Y + L-cysteine)",0,5,0,0,0.81,45
+3,0,0.25,0,0.75,1.5,0,"SDS perturbation with Methylene Blue (negative control)",0,5,0.5,0,0.13,46
+3,0,0.5,0,0.75,1.5,0,"SDS perturbation with Methylene Blue (negative control)",0,5,0.5,0,0.08,47
+3,0,0.25,0,0.75,1.5,0,"SDS perturbation with Methylene Blue (negative control)",0,5,0.25,0,1.42,48
+3.4,0,0.5,0,1,1.25,0,"SDS perturbation with Methylene Blue (negative control)",0,5,0.5,0,0.07,49
+2.6,0,0.25,0,0.5,2,0,"SDS perturbation with Methylene Blue (negative control)",0,5,0.25,0,1.19,50
+3.4,0,0,0.25,1.25,1.5,0,"No-dye optimization around current best",0,6,0,0,11.78,51
+3.6,0,0,0.25,1.25,1.5,0,"No-dye optimization around current best",0,6,0,0,12.41,52
+3.2,0,0,0.25,1.25,1.5,0,"No-dye optimization around current best",0,6,0,0,11.13,53
+3.4,0,0,0.25,1,1.75,0,"No-dye optimization around current best",0,6,0,0,12.35,54
+3.4,0,0,0.25,1,1.25,0,"No-dye optimization around current best",0,6,0,0,12.47,55
+3.4,0,0,0.5,1,1.5,0,"Ionic strength and P10 mass edge tests",0,6,0,0,14.11,56
+3.8,0,0,0.25,1.25,1.5,0,"Ionic strength and P10 mass edge tests",0,6,0,0,13,57
+3.2,0.25,0,0.25,1.25,1.5,0,"Ionic strength and P10 mass edge tests",0,6,0,0,9.84,58
+4.2,0,0,0.25,1,1.5,0,"Ionic strength and P10 mass edge tests",0,6,0,0,15.02,59
+3.4,0,0,0,1,1.5,0,"Ionic strength and P10 mass edge tests",0,6,0,0,10.58,60
+4.4,0,0,0.25,1,1.5,0,"High-P10 exploitation and alkalinity/ionic tuning (no dye)",0,7,0,0,15.46,61
+4.6,0,0,0.25,1,1.5,0,"High-P10 exploitation and alkalinity/ionic tuning (no dye)",0,7,0,0,15.73,62
+4.8,0,0,0.25,1,1.5,0,"High-P10 exploitation and alkalinity/ionic tuning (no dye)",0,7,0,0,15.79,63
+5,0,0,0.25,1,1.5,0,"High-P10 exploitation and alkalinity/ionic tuning (no dye)",0,7,0,0,15.64,64
+4.6,0,0,0.25,1.25,1.5,0,"High-P10 exploitation and alkalinity/ionic tuning (no dye)",0,7,0,0,14.67,65
+4.6,0,0,0,1,1.5,0,"NaCl sweep at high P10 (no dye)",0,7,0,0,13.06,66
+4.6,0,0,0.5,1,1.5,0,"NaCl sweep at high P10 (no dye)",0,7,0,0,18.4,67
+4.6,0,0,0.75,1,1.5,0,"NaCl sweep at high P10 (no dye)",0,7,0,0,20.71,68
+4.6,0,0,1,1,1.5,0,"NaCl sweep at high P10 (no dye)",0,7,0,0,22.27,69
+4.6,0,0,0.25,1.5,1.5,0,"NaCl sweep at high P10 (no dye)",0,7,0,0,14.81,70
+4.6,0,0,1.25,1,1.5,0,"High-ionic-strength extension at optimal backbone",0,8,0,0,22.76,71
+4.6,0,0,1.5,1,1.5,0,"High-ionic-strength extension at optimal backbone",0,8,0,0,22.03,72
+4.6,0,0,1.75,1,1.5,0,"High-ionic-strength extension at optimal backbone",0,8,0,0,20.13,73
+4.6,0,0,2,1,1.5,0,"High-ionic-strength extension at optimal backbone",0,8,0,0,17.46,74
+4.6,0,0,2.5,1,1.5,0,"High-ionic-strength extension at optimal backbone",0,8,0,0,11.51,75
+4.4,0,0,1,1,1.5,0,"P10 and pH fine-tuning at NaCl = 1.0 mL",0,8,0,0,22.1,76
+4.8,0,0,1,1,1.5,0,"P10 and pH fine-tuning at NaCl = 1.0 mL",0,8,0,0,22.06,77
+4.6,0,0,1,0.75,1.5,0,"P10 and pH fine-tuning at NaCl = 1.0 mL",0,8,0,0,21.38,78
+4.6,0,0,1,1.25,1.5,0,"P10 and pH fine-tuning at NaCl = 1.0 mL",0,8,0,0,19.84,79
+4.6,0,0,1,1,1.75,0,"P10 and pH fine-tuning at NaCl = 1.0 mL",0,8,0,0,22.62,80
+4.6,0,0,0.75,1.25,2,0,"High-alkalinity and donor synergy at moderate ionic strength (no dye)",0,9,0,0,18.87,81
+4.6,0,0,1,1.25,2,0,"High-alkalinity and donor synergy at moderate ionic strength (no dye)",0,9,0,0,18.82,82
+4.8,0,0,0.75,1.25,1.75,0,"High-alkalinity and donor synergy at moderate ionic strength (no dye)",0,9,0,0,19.7,83
+4.8,0,0,1,1.25,1.75,0,"High-alkalinity and donor synergy at moderate ionic strength (no dye)",0,9,0,0,20.39,84
+4.4,0,0,0.5,1.25,2,0,"High-alkalinity and donor synergy at moderate ionic strength (no dye)",0,9,0,0,17.78,85
+4.6,0,0,1,1.25,1.75,0,"High-alkalinity and donor synergy at moderate ionic strength (no dye)",0,9,0,0,20.47,86
+4.6,0,0,1.25,1,1.75,0,"Fine-tuning around the observed optimum (no dye)",0,9,0,0,22.53,87
+4.6,0,0,1,1,2,0,"Fine-tuning around the observed optimum (no dye)",0,9,0,0,20.49,88
+4.8,0,0,1.25,1,1.5,0,"Fine-tuning around the observed optimum (no dye)",0,9,0,0,22.39,89
+4.4,0,0,1.25,1,1.5,0,"Fine-tuning around the observed optimum (no dye)",0,9,0,0,22.74,90
+4.6,0,0,1.25,0.75,1.5,0,"Tight pH–ionic synergy at NaCl = 1.25 mL",0,10,0,0,21.34,91
+4.6,0,0,1.25,1.25,1.5,0,"Tight pH–ionic synergy at NaCl = 1.25 mL",0,10,0,0,20.65,92
+4.6,0,0,1.25,1,1.25,0,"Tight pH–ionic synergy at NaCl = 1.25 mL",0,10,0,0,21.41,93
+4.6,0,0,1.25,1,2,0,"Tight pH–ionic synergy at NaCl = 1.25 mL",0,10,0,0,20,94
+4.4,0,0,1.25,1,1.75,0,"Tight pH–ionic synergy at NaCl = 1.25 mL",0,10,0,0,22.37,95
+4.8,0,0,1.25,1,1.75,0,"Tight pH–ionic synergy at NaCl = 1.25 mL",0,10,0,0,22.3,96
+5,0,0,1.25,1,1.5,0,"P10 mass and NaCl flank confirmation",0,10,0,0,21.62,97
+4.2,0,0,1.25,1,1.5,0,"P10 mass and NaCl flank confirmation",0,10,0,0,22.34,98
+4.6,0,0,1,1,1.25,0,"P10 mass and NaCl flank confirmation",0,10,0,0,20.54,99
+4.6,0,0,1.5,1,1.75,0,"P10 mass and NaCl flank confirmation",0,10,0,0,21.35,100
+4.8,0,0,1.25,0.75,1.75,0,"Sub-alkaline ridge at high P10 (no dye)",0,11,0,0,21.15,101
+4.6,0,0,1.25,0.75,1.75,0,"Sub-alkaline ridge at high P10 (no dye)",0,11,0,0,21.4,102
+5,0,0,1.25,0.75,1.75,0,"Sub-alkaline ridge at high P10 (no dye)",0,11,0,0,20.55,103
+4.4,0,0,1.25,0.75,1.75,0,"Sub-alkaline ridge at high P10 (no dye)",0,11,0,0,21.31,104
+4.8,0,0,1.25,0.75,1.5,0,"Sub-alkaline ridge at high P10 (no dye)",0,11,0,0,21.03,105
+4.6,0,0,1.25,0.75,2,0,"Sub-alkaline ridge at high P10 (no dye)",0,11,0,0,19.5,106
+4.8,0,0,1,0.75,1.75,0,"NaCl sensitivity at NaOH = 0.75 mL",0,11,0,0,21.71,107
+4.6,0,0,1,0.75,1.75,0,"NaCl sensitivity at NaOH = 0.75 mL",0,11,0,0,21.76,108
+4.8,0,0,1.5,0.75,1.75,0,"NaCl sensitivity at NaOH = 0.75 mL",0,11,0,0,19.64,109
+4.6,0,0,1.5,0.75,1.5,0,"NaCl sensitivity at NaOH = 0.75 mL",0,11,0,0,20.36,110
+5,0,0,1.25,1,1.75,0,"High-P10 edge with tuned ionic/pH",0,12,0,0,21.67,111
+5,0,0,1.5,1.25,1.5,0,"High-P10 edge with tuned ionic/pH",0,12,0,0,18.93,112
+5,0,0,1.5,1,1.75,0,"High-P10 edge with tuned ionic/pH",0,12,0,0,20.15,113
+4.8,0,0,1.5,1,1.75,0,"High-P10 edge with tuned ionic/pH",0,12,0,0,20.93,114
+4.8,0,0,1,0.75,1.5,0,"Sub-alkaline and reduced-ionic flanks",0,12,0,0,21.2,115
+4.8,0,0,0.75,1,1.5,0,"Sub-alkaline and reduced-ionic flanks",0,12,0,0,20.64,116
+4.6,0,0,1.25,0.5,1.5,0,"Under-alkaline test (NaOH = 0.5 mL) at ionic optimum",0,12,0,0,16.93,117
+4.8,0,0,1.25,0.5,1.5,0,"Under-alkaline test (NaOH = 0.5 mL) at ionic optimum",0,12,0,0,16.63,118
+4.8,0,0,1.25,1,1.25,0,"Donor downshift near the ionic/pH optimum",0,12,0,0,20.72,119
+5,0,0,1.25,1,1.25,0,"Donor downshift near the ionic/pH optimum",0,12,0,0,19.75,120
+4.6,0,0,1.25,0.75,1.5,0,"Silicate micro-buffer near ionic/pH optimum",0,13,0,0.25,22.37,121
+4.6,0,0,1.25,0.75,1.75,0,"Silicate micro-buffer near ionic/pH optimum",0,13,0,0.25,21.97,122
+4.6,0,0,1.25,1,1.5,0,"Silicate micro-buffer near ionic/pH optimum",0,13,0,0.25,23.54,123
+4.6,0,0,1,1,1.5,0,"Silicate micro-buffer near ionic/pH optimum",0,13,0,0.25,23.27,124
+5,0,0,1,1,1.5,0,"P10 upper-edge at reduced ionic strength",0,13,0,0,21.46,125
+5,0,0,1,1,1.75,0,"P10 upper-edge at reduced ionic strength",0,13,0,0,22.13,126
+4,0,0,1.25,1,1.5,0,"Curvature below mass optimum",0,13,0,0,21.62,127
+4,0,0,1,1,1.75,0,"Curvature below mass optimum",0,13,0,0,20.6,128
+4.8,0,0,1.5,1,1.5,0,"Higher-ionic probe at high P10",0,13,0,0,21.49,129
+4.6,0.25,0,1.25,1,1.5,0,"Micro-PVP dispersion at the exact optimum",0,13,0,0,18.34,130
+4.6,0,0,1.25,1,1.5,0,"Silicate micro-buffer optimum around the current backbone",0,14,0,0.5,22.92,131
+4.6,0,0,1,1,1.5,0,"Silicate micro-buffer optimum around the current backbone",0,14,0,0.5,22.95,132
+4.6,0,0,1.5,1,1.5,0,"Silicate micro-buffer optimum around the current backbone",0,14,0,0.25,22.57,133
+4.6,0,0,1.25,0.75,1.5,0,"Silicate micro-buffer optimum around the current backbone",0,14,0,0.5,22.3,134
+4.6,0,0,1.25,1,1.75,0,"Silicate micro-buffer optimum around the current backbone",0,14,0,0.5,22.31,135
+4.6,0,0,1.25,1,1.5,0,"Silicate micro-buffer optimum around the current backbone",0,14,0,0.75,21.19,136
+4.8,0,0,1.25,1,1.5,0,"P10–silicate synergy at fixed ionic/pH",0,14,0,0.25,23.14,137
+4.8,0,0,1.25,1,1.75,0,"P10–silicate synergy at fixed ionic/pH",0,14,0,0.25,22.88,138
+4.4,0,0,1.25,1,1.5,0,"P10–silicate synergy at fixed ionic/pH",0,14,0,0.25,23.54,139
+4.6,0,0,1,0.75,1.75,0,"Sub-alkaline ridge with donor upshift at reduced ionic strength",0,14,0,0.25,22.55,140
+4.4,0,0,1,1,1.5,0,"Silicate micro-buffered ionic plateau (P10 sweep)",0,15,0,0.25,23.13,141
+4.2,0,0,1,1,1.5,0,"Silicate micro-buffered ionic plateau (P10 sweep)",0,15,0,0.25,22.65,142
+4,0,0,1,1,1.5,0,"Silicate micro-buffered ionic plateau (P10 sweep)",0,15,0,0.25,21.86,143
+4.2,0,0,1.25,1,1.5,0,"Silicate micro-buffered ionic plateau (P10 sweep)",0,15,0,0.25,23.18,144
+4,0,0,1.25,1,1.5,0,"Silicate micro-buffered ionic plateau (P10 sweep)",0,15,0,0.25,22.48,145
+4.8,0,0,1,1,1.5,0,"Silicate micro-buffered ionic plateau (P10 sweep)",0,15,0,0.25,23.03,146
+5,0,0,1,1,1.5,0,"Silicate micro-buffered ionic plateau (P10 sweep)",0,15,0,0.25,22.42,147
+5,0,0,1.25,1,1.5,0,"Silicate micro-buffered ionic plateau (P10 sweep)",0,15,0,0.25,22.36,148
+4.6,0,0,1,1,1.25,0,"Donor-downshift on micro-buffered ridge",0,15,0,0.25,22.13,149
+4.4,0,0,1.25,1,1.25,0,"Donor-downshift on micro-buffered ridge",0,15,0,0.25,23.37,150

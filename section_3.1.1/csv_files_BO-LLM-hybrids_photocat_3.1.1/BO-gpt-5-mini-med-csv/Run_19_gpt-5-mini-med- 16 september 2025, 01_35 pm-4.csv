@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0,0,0,0,0.25,0,"Moderate SED improves HER (LCysteine dose response)",0,1,0,0,1.74,1
+2,0,0,0,0,1,0,"Moderate SED improves HER (LCysteine dose response)",0,1,0,0,4.8,2
+2.4,0,0,0,0,2,0,"Moderate SED improves HER (LCysteine dose response)",0,1,0,0,4.91,3
+3,0,0,0,0,3,0,"Moderate SED improves HER (LCysteine dose response)",0,1,0,0,6.06,4
+4,0,0,0,0,4,0,"Moderate SED improves HER (LCysteine dose response)",0,1,0,0,7.17,5
+2,0.25,0,0,0,1,0,"Dyes as photosensitizers vs quenchers",0,1,1,0,0.03,6
+2.4,0.25,0,0,0,1,0,"Dyes as photosensitizers vs quenchers",1.5,1,0,0,0.01,7
+3,0.25,0,0,0,0.5,2,"Dyes as photosensitizers vs quenchers",0,1,0,0,0,8
+2,0,0,0,0,0.25,0,"Dyes as photosensitizers vs quenchers",0,1,2.5,0,0,9
+4,0,0,0,0,0.25,0,"Dyes as photosensitizers vs quenchers",3,1,0,0,0,10
+2,0,0.5,0,0,1,0,"Dispersion agent trade-off (SDS vs PVP)",0,2,0,0,1.47,11
+2.4,0,1.5,0,0,1,0,"Dispersion agent trade-off (SDS vs PVP)",0,2,0,0,0.1,12
+2,0.5,0,0,0,1,0,"Dispersion agent trade-off (SDS vs PVP)",0,2,0,0,2.84,13
+3,2,0,0,0,1,0,"Dispersion agent trade-off (SDS vs PVP)",0,2,0,0,0.5,14
+3.6,1,1,0,0,1,0,"Dispersion agent trade-off (SDS vs PVP)",0,2,0,0,0.46,15
+2,0,0,0,0.5,1,0,"pH control: NaOH vs Sodium disilicate",0,2,0,0,7.54,16
+2.4,0,0,0,1.5,0.5,0,"pH control: NaOH vs Sodium disilicate",0,2,0,0,4.08,17
+2,0,0,0,0,1,0,"pH control: NaOH vs Sodium disilicate",0,2,0,0.5,6.23,18
+3,0,0,0,0,0.5,0,"pH control: NaOH vs Sodium disilicate",0,2,0,1.5,7.45,19
+4,0,0,0,2.5,0.25,0,"pH control: NaOH vs Sodium disilicate",0,2,0,0,0.93,20
+2,0,0,0.25,0,1,0,"Ionic strength modulation (NaCl effect)",0,3,0,0,4.96,21
+2.4,0,0,1,0,1,0,"Ionic strength modulation (NaCl effect)",0,3,0,0,5.16,22
+3,0,0,2,0,0.5,0,"Ionic strength modulation (NaCl effect)",0,3,0,0,3.9,23
+3.6,0,0,3,0,0.25,0,"Ionic strength modulation (NaCl effect)",0,3,0,0,1.75,24
+4,0,0,4,0,0.25,0,"Ionic strength modulation (NaCl effect)",0,3,0,0,1.59,25
+1,0.25,0,0,0,1,0,"P10 mass dependence",0,3,0,0,2.4,26
+2,0.25,0,0,0,1,0,"P10 mass dependence",0,3,0,0,3.77,27
+3,0.25,0,0,0,1,0,"P10 mass dependence",0,3,0,0,4.57,28
+4,0.25,0,0,0,1,0,"P10 mass dependence",0,3,0,0,4.61,29
+5,0.25,0,0,0,1,0,"P10 mass dependence",0,3,0,0,4.5,30
+3,0.5,0,0,0,1,0,"Synergy: SED + dye + dispersant mixtures",0,4,1,0,0.02,31
+3.6,0,0.5,0,0,2,0,"Synergy: SED + dye + dispersant mixtures",1,4,0,0,0.02,32
+2.4,0.5,0,0,0,1.5,1,"Synergy: SED + dye + dispersant mixtures",0,4,0,0,0.04,33
+4,0,0.25,0,0,2,0,"Synergy: SED + dye + dispersant mixtures",0,4,2,0,0,34
+4.4,0.5,0,0,0,1,0,"Synergy: SED + dye + dispersant mixtures",2,4,0,0,0.06,35
+1,0,0,0,0,0,0,"Baseline & targeted controls",0,4,0,0,1.18,36
+2,0,0,0,0,4,0,"Baseline & targeted controls",0,4,0,0,7.32,37
+2.4,0,0,0,3,0,0,"Baseline & targeted controls",0,4,0,0,0.24,38
+2,0,0,0,0,0,0,"Baseline & targeted controls",0,4,2,0,0,39
+3,2.5,0,0,0,0,0,"Baseline & targeted controls",0,4,0,0,0.06,40
+1,0,0,0,0,4.5,0,"Single-additive extremes (one high, others zero)",0,5,0,0,3.25,41
+1,0,0,0,0,0,0,"Single-additive extremes (one high, others zero)",0,5,4.5,0,0,42
+1,0,0,4.5,0,0,0,"Single-additive extremes (one high, others zero)",0,5,0,0,0.07,43
+1,4.5,0,0,0,0,0,"Single-additive extremes (one high, others zero)",0,5,0,0,0.3,44
+1,0,4.5,0,0,0,0,"Single-additive extremes (one high, others zero)",0,5,0,0,0,45
+2.2,0,0,0.5,0,1.25,0.75,"Random space-filling diverse samples",0,5,0,0,0.07,46
+3,0,0.5,0,0,0,1.25,"Random space-filling diverse samples",0,5,0.5,0,0.01,47
+2.6,1,0,0,1,0.5,0,"Random space-filling diverse samples",0,5,0,0.5,3.24,48
+4,0,0,0.5,0,0.5,0,"Random space-filling diverse samples",1,5,1,0,0.01,49
+1.8,0.75,1.25,0,0,0.5,0,"Random space-filling diverse samples",0,5,0,0,0.21,50
+3.6,0,0,0,0,0,0,"VANILLA_BO",0,6,0,1.5,3.49,51
+3.6,0,0,0,0,0,0,"VANILLA_BO",0,6,0,1.5,3.49,52
+2.6,0,0,0,0,0,0,"VANILLA_BO",0,6,0,1.5,3.7,53
+3,0.25,0,1.25,1,0,1.75,"VANILLA_BO",0.5,6,0,1.25,0,54
+2.8,0,0,0,0.5,1.5,0,"VANILLA_BO",0,6,0,1,12.54,55
+2.8,0,0,0.75,0.5,3.75,0,"VANILLA_BO",0,6,0,0.75,12.14,56
+2,0,0,0.25,0.5,3,0,"VANILLA_BO",0,6,0,1.25,11.98,57
+3,0,0,0.25,0.5,4.25,0,"VANILLA_BO",0,6,0,0.25,13.48,58
+3,0,0,0,0.25,4.75,0,"VANILLA_BO",0,6,0,1,4.1,59
+3.4,1.25,0.75,0.5,0.25,0.25,0,"VANILLA_BO",1,6,0.5,0.75,0,60
+1.4,0,0,0,0.5,1.75,0,"VANILLA_BO",0,7,0,2,8.37,61
+3.6,0,0,0.25,0.75,2.5,0,"VANILLA_BO",0,7,0,1.25,14.65,62
+2.8,0,0,0,0.5,4,0,"VANILLA_BO",0,7,0,0,10.39,63
+2,0,0,0,0.75,3.75,0,"VANILLA_BO",0,7,0,0,11.25,64
+3,0,0,2.75,0.25,1.75,0,"VANILLA_BO",0,7,0,2,1.64,65
+3.6,0,0,0,0.75,4.25,0,"VANILLA_BO",0,7,0,0,12.56,66
+2.2,0,1,1,0,1.25,0,"VANILLA_BO",0.25,7,1.25,1.75,0,67
+1,0,0.25,0.75,0.25,1,0.25,"VANILLA_BO",0.5,7,1.75,1,0,68
+1,1,0.25,0.25,0.25,0.25,0.5,"VANILLA_BO",1.5,7,1,0.25,0,69
+2.6,1.25,0.5,1.25,0.5,0.25,0.25,"VANILLA_BO",0,7,0.75,0.5,0.02,70
+3.6,0,0,0.25,0.75,2.75,0,"Local exploitation around the current best (fine variations)",0,8,0,1.25,15.6,71
+3.4,0,0,0.25,1,2.5,0,"Local exploitation around the current best (fine variations)",0,8,0,1,15.75,72
+4,0,0,0.25,0.5,2.5,0,"Local exploitation around the current best (fine variations)",0,8,0,1,13.22,73
+3.6,0,0,0,0.5,3,0,"Local exploitation around the current best (fine variations)",0,8,0,1,14.7,74
+3.8,0,0,0.25,0.75,2.5,0,"Local exploitation around the current best (fine variations)",0,8,0,0.75,14.87,75
+3.2,0,0,0.25,0,4.75,0,"High-SED and base-form exploration (LCysteine & base identity)",0,8,0,0,4.17,76
+3.6,0,0,0,0.75,4,0,"High-SED and base-form exploration (LCysteine & base identity)",0,8,0,0,12.28,77
+3.6,0,0,0,0,3.5,0,"High-SED and base-form exploration (LCysteine & base identity)",0,8,0,1.5,7.9,78
+3.4,0,0,0,0.25,3,0,"High-SED and base-form exploration (LCysteine & base identity)",0,8,0,1.75,10.89,79
+4,0,0,0.25,0.5,3.25,0,"High-SED and base-form exploration (LCysteine & base identity)",0,8,0,0,15.84,80
+5,0,0,0,1,3.25,0.5,"VANILLA_BO",0,9,0,0.75,1.15,81
+2.2,0,0.25,0.25,0.5,2,0.25,"VANILLA_BO",0.25,9,0.5,1.5,0.02,82
+1.8,0,0,0,0.25,2.25,0.25,"VANILLA_BO",0,9,0.5,1.5,0.05,83
+2.6,0.25,0.75,1.5,0,0.5,0,"VANILLA_BO",0.25,9,1.5,1.25,0,84
+1.6,0,0.75,0.25,1,1.25,0.75,"VANILLA_BO",0,9,0,1.5,0.13,85
+1.6,0,0.25,0,0.5,2,0.25,"VANILLA_BO",0,9,0.25,1.5,0.57,86
+1.2,0,0,0,0.25,1,3.25,"VANILLA_BO",0,9,0.25,1.25,0,87
+1.2,0.25,0.25,0,0.25,2,0.25,"VANILLA_BO",0,9,0.5,1.5,0.03,88
+1,0,0.5,0,0.5,1.75,0.25,"VANILLA_BO",0,9,0,1.75,0.87,89
+5,0,0,0.5,1,3,0,"VANILLA_BO",0,9,0,0.5,15.86,90
+3.6,0.75,0.5,0.5,1,0,1.25,"VANILLA_BO",0.75,10,0,3.25,0,91
+5,0,0,0.25,0.75,3,0,"VANILLA_BO",0,10,0,0.75,16.47,92
+4.4,0.5,0.5,0.25,0.25,0,0.25,"VANILLA_BO",0.75,10,1,1.5,0.01,93
+3.4,0.75,0.5,0,0,1,0.5,"VANILLA_BO",0.75,10,0,0.75,0.06,94
+3.6,0.5,0.25,0.5,0.25,0,1,"VANILLA_BO",0.75,10,1,1.25,0,95
+4,0.25,0.5,0.25,0.25,1.25,0.5,"VANILLA_BO",0.5,10,1.5,2,0,96
+3.8,0.5,0.25,0.25,0.25,0.5,0.75,"VANILLA_BO",0,10,0.5,3.75,0,97
+5,0,1,0,1.25,1.5,0.25,"VANILLA_BO",0.25,10,0.5,2.5,0,98
+4.6,0,1,0.5,0.25,1.25,1.5,"VANILLA_BO",0,10,0,3.25,0,99
+4.2,0.75,0.25,0.5,0.25,1.25,1,"VANILLA_BO",0.25,10,0.25,1.5,0.01,100
+5,0,0,0.25,0.75,3.25,0,"High-P10 local exploitation",0,11,0,0.75,17.46,101
+4.8,0,0,0.25,0.5,3.5,0,"High-P10 local exploitation",0,11,0,0.75,16.43,102
+4.6,0,0,0.25,1,3,0,"High-P10 local exploitation",0,11,0,0.75,19.35,103
+4.4,0,0,0.25,0.75,2.75,0,"High-P10 local exploitation",0,11,0,1.25,15.4,104
+4.2,0,0,0,0.5,3,0,"High-P10 local exploitation",0,11,0,1.5,12.5,105
+3.8,0,0,0.25,0.5,4.25,0,"SED intensity & base-identity sweep",0,11,0,0,16.27,106
+3.6,0,0,0,0.25,4.75,0,"SED intensity & base-identity sweep",0,11,0,0,7.06,107
+3.4,0,0,0.25,0,4,0,"SED intensity & base-identity sweep",0,11,0,0.75,8.79,108
+3.2,0,0,0,0,3.5,0,"SED intensity & base-identity sweep",0,11,0,1.5,7.44,109
+3,0,0,0.25,0,3.25,0,"SED intensity & base-identity sweep",0,11,0,1.5,8.25,110
+3,0.5,0.5,0,0.5,0.5,1.25,"VANILLA_BO",1,12,0.75,1,0,111
+2.4,0.25,0.5,0.25,0,0.25,2.25,"VANILLA_BO",0.5,12,0.75,1.5,0,112
+4.4,0,0,0.25,0.75,2,0,"VANILLA_BO",0,12,0,1,18.11,113
+4.4,0,0,0.25,0.75,2,0,"VANILLA_BO",0,12,0,1,18.11,114
+4.2,0,0.25,0.25,1,3,0,"VANILLA_BO",0,12,0.25,0.5,1.77,115
+5,0,0,0.25,1,3.75,0,"VANILLA_BO",0,12,0,0.25,15.72,116
+2.8,0,0.5,0.25,0,0.5,0.75,"VANILLA_BO",1.5,12,0,1.5,0,117
+2.4,0,1,0,0,0,2.75,"VANILLA_BO",0.5,12,0.5,1,0,118
+2.6,1,0.75,0.25,0,0.75,1,"VANILLA_BO",0,12,0.25,1.5,0.02,119
+2.8,0.25,1,0.25,0,0,1.75,"VANILLA_BO",1,12,0.25,0.25,0,120
+5,0,0,0.25,1,3.25,0,"High-P10 focused exploitation",0,13,0,0.5,18.47,121
+4.8,0,0,0.25,0.5,3.75,0,"High-P10 focused exploitation",0,13,0,0.5,19.46,122
+4.6,0,0,0,1,3.25,0,"High-P10 focused exploitation",0,13,0,0.5,20.26,123
+4.4,0,0,0.25,1,2.5,0,"High-P10 focused exploitation",0,13,0,0.75,17.42,124
+4.2,0,0,0.25,0.5,3.5,0,"High-P10 focused exploitation",0,13,0,0.5,18.36,125
+3.6,0,0,0,0.25,4.5,0,"Base-identity & high-SED sweep",0,13,0,0,10.78,126
+3.8,0,0,0,0,4,0,"Base-identity & high-SED sweep",0,13,0,1,8.4,127
+3.4,0,0,0.25,0,4.25,0,"Base-identity & high-SED sweep",0,13,0,0.5,8.27,128
+3.2,0,0,0,0,4.75,0,"Base-identity & high-SED sweep",0,13,0,0.25,4.03,129
+3,0,0,0.25,0,4.5,0,"Base-identity & high-SED sweep",0,13,0,0.25,6.06,130
+4.6,0.25,0,0,2,0.5,0,"VANILLA_BO",0,14,1.75,5,0,131
+4.6,0,0,0,2.25,0.5,0,"VANILLA_BO",0,14,0,0.25,2.37,132
+4.6,0,0,0,2.25,0.25,0,"VANILLA_BO",0,14,0,0,1.12,133
+4.6,0,0,0,2.25,0.25,0,"VANILLA_BO",0,14,0,0,1.12,134
+5,0,0,0,1.5,2,0,"VANILLA_BO",0,14,0,1.25,15.35,135
+4.2,0.75,0.25,0.25,1,0.5,0.5,"VANILLA_BO",0.5,14,0.75,3.5,0,136
+3.8,0,0.5,0,1,0.25,0,"VANILLA_BO",0.25,14,0,3.75,0.18,137
+2.8,0,0.25,0,0.75,1,2.5,"VANILLA_BO",0,14,0.25,4,0,138
+3.6,0.5,0,0,0,0,1.5,"VANILLA_BO",0,14,1.75,3.25,0,139
+3.4,0.5,0,0.25,0.25,0.5,2.25,"VANILLA_BO",0.75,14,0,4,0,140
+4.8,0,0,0,0.5,4,0,"High P10 + high LCysteine with NaOH (exploit current best)",0,15,0,0,13.92,141
+4.6,0,0,0.25,1,3.75,0,"High P10 + high LCysteine with NaOH (exploit current best)",0,15,0,0,15.2,142
+5,0,0,0.25,0.5,4.25,0,"High P10 + high LCysteine with NaOH (exploit current best)",0,15,0,0,15.56,143
+4.4,0,0,0,1,3.5,0,"High P10 + high LCysteine with NaOH (exploit current best)",0,15,0,0,15.69,144
+4.6,0,0,0,0.25,4.5,0,"High P10 + high LCysteine with NaOH (exploit current best)",0,15,0,0,11.53,145
+4.6,0,0,0,0,4,0,"High P10 + high LCysteine with sodium disilicate (test base identity)",0,15,0,0.5,9.05,146
+4.8,0,0,0.25,0,3.75,0,"High P10 + high LCysteine with sodium disilicate (test base identity)",0,15,0,1,9.76,147
+5,0,0,0,0,3.5,0,"High P10 + high LCysteine with sodium disilicate (test base identity)",0,15,0,1.25,9.3,148
+4.4,0,0,0.5,0,4.25,0,"High P10 + high LCysteine with sodium disilicate (test base identity)",0,15,0,0.25,10.01,149
+4.6,0,0,0,0,3.5,0,"High P10 + high LCysteine with sodium disilicate (test base identity)",0,15,0,0.75,7.97,150

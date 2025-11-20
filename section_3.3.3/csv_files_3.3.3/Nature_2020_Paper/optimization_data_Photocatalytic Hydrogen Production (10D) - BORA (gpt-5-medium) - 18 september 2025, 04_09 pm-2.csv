@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0,0,0.5,4.5,0,"NaOH-only pH boost",0,1,0,0,11.88,1
+5,0,0,0,0.75,4.25,0,"NaOH-only pH boost",0,1,0,0,11.88,2
+5,0,0,0,1,4,0,"NaOH-only pH boost",0,1,0,0,10.78,3
+5,0,0,0,1.25,3.75,0,"NaOH-only pH boost",0,1,0,0,11.11,4
+5,0,0,0,1.5,3.5,0,"NaOH-only pH boost",0,1,0,0,12.2,5
+5,0,0,0,0,4.5,0,"Sodium disilicate-only pH/anchoring",0,1,0,0.5,6.5,6
+5,0,0,0,0,4.25,0,"Sodium disilicate-only pH/anchoring",0,1,0,0.75,8.2,7
+5,0,0,0,0,4,0,"Sodium disilicate-only pH/anchoring",0,1,0,1,8.38,8
+5,0,0,0,0,3.75,0,"Sodium disilicate-only pH/anchoring",0,1,0,1.25,8.45,9
+5,0,0,0,0,3.5,0,"Sodium disilicate-only pH/anchoring",0,1,0,1.5,9.27,10
+5,0,0,0,0,5,0,"50:50 mixed base synergy",0,2,0,0,3.02,11
+5,0,0,0,0.25,4.5,0,"50:50 mixed base synergy",0,2,0,0.25,11.11,12
+5,0,0,0,0.5,4,0,"50:50 mixed base synergy",0,2,0,0.5,17.01,13
+5,0,0,0,0.75,3.5,0,"50:50 mixed base synergy",0,2,0,0.75,16.91,14
+5,0,0,0,1,3,0,"50:50 mixed base synergy",0,2,0,1,16.32,15
+5,0,0,0,0.5,4.5,0,"NaOH-dominant mixed base",0,2,0,0,11.88,16
+5,0,0,0,0.5,4.25,0,"NaOH-dominant mixed base",0,2,0,0.25,15.59,17
+5,0,0,0,0.75,4,0,"NaOH-dominant mixed base",0,2,0,0.25,14.88,18
+5,0,0,0,1,3.75,0,"NaOH-dominant mixed base",0,2,0,0.25,14.65,19
+5,0,0,0,1.25,3.5,0,"NaOH-dominant mixed base",0,2,0,0.25,14.73,20
+5,0,0,0,1,4,0,"NaCl with NaOH base",0,3,0,0,10.78,21
+5,0,0,0.25,1,3.75,0,"NaCl with NaOH base",0,3,0,0,14.47,22
+5,0,0,0.5,1,3.5,0,"NaCl with NaOH base",0,3,0,0,15.19,23
+5,0,0,0.25,0.75,4,0,"NaCl with NaOH base",0,3,0,0,14.95,24
+5,0,0,0.25,1.25,3.5,0,"NaCl with NaOH base",0,3,0,0,13.94,25
+5,0,0,0,0,4,0,"NaCl with sodium disilicate base",0,3,0,1,8.38,26
+5,0,0,0.25,0,3.75,0,"NaCl with sodium disilicate base",0,3,0,1,9.42,27
+5,0,0,0.5,0,3.5,0,"NaCl with sodium disilicate base",0,3,0,1,9.76,28
+5,0,0,0.25,0,4,0,"NaCl with sodium disilicate base",0,3,0,0.75,9.75,29
+5,0,0,0.25,0,3.5,0,"NaCl with sodium disilicate base",0,3,0,1.25,9.79,30
+5,0,0,0,0.5,4,0,"P10 sensitivity (mixed base)",0,4,0,0.5,17.01,31
+4.8,0,0,0,0.5,4,0,"P10 sensitivity (mixed base)",0,4,0,0.5,17.64,32
+4.6,0,0,0,0.5,4,0,"P10 sensitivity (mixed base)",0,4,0,0.5,17.9,33
+4.4,0,0,0,0.5,4,0,"P10 sensitivity (mixed base)",0,4,0,0.5,17.73,34
+4.2,0,0,0,0.5,4,0,"P10 sensitivity (mixed base)",0,4,0,0.5,17.11,35
+5,0,0,0,1,4,0,"P10 sensitivity (NaOH-only)",0,4,0,0,10.78,36
+4.8,0,0,0,1,4,0,"P10 sensitivity (NaOH-only)",0,4,0,0,11.08,37
+4.6,0,0,0,1,4,0,"P10 sensitivity (NaOH-only)",0,4,0,0,11.26,38
+4.4,0,0,0,1,4,0,"P10 sensitivity (NaOH-only)",0,4,0,0,11.37,39
+4.2,0,0,0,1,4,0,"P10 sensitivity (NaOH-only)",0,4,0,0,11.43,40
+5,0,0,0,0.75,4,0,"High-base window (NaOH-dominant)",0,5,0,0.25,14.88,41
+5,0,0,0,1,3.75,0,"High-base window (NaOH-dominant)",0,5,0,0.25,14.65,42
+5,0,0,0,1.25,3.5,0,"High-base window (NaOH-dominant)",0,5,0,0.25,14.73,43
+5,0,0,0,1.5,3.25,0,"High-base window (NaOH-dominant)",0,5,0,0.25,14.91,44
+5,0,0,0,1.5,3,0,"High-base window (NaOH-dominant)",0,5,0,0.5,15.13,45
+5,0,0,0,0,5,0,"Baseline and minimal additive controls",0,5,0,0,3.02,46
+5,0,0,0,0,4.75,0.25,"Baseline and minimal additive controls",0,5,0,0,2.22,47
+5,0,0,0,0,4.75,0,"Baseline and minimal additive controls",0.25,5,0,0,0.84,48
+5,0,0.25,0,0,4.75,0,"Baseline and minimal additive controls",0,5,0,0,2.93,49
+5,0.25,0,0,0,4.75,0,"Baseline and minimal additive controls",0,5,0,0,3.35,50
+4.6,0,0,0,0.5,4,0,"VANILLA_BO",0,6,0,0,13.6,51
+4.6,0,0,0,0.75,3.5,0,"VANILLA_BO",0.25,6,0,0.25,2.68,52
+4.6,0,0,0,0.75,3.5,0,"VANILLA_BO",0.25,6,0,0.5,2.76,53
+4.6,0,0.5,0,1,3.5,0,"VANILLA_BO",0,6,0,0.75,3.33,54
+4.6,0,0,0,1,3.5,0.25,"VANILLA_BO",0,6,0,1.5,4.74,55
+4.6,0,0,0.5,0.5,4,0,"VANILLA_BO",0,6,0,1,15.44,56
+3.8,0.5,0.5,0.25,2.75,0.75,0.25,"VANILLA_BO",0,6,0,2,0.14,57
+2.4,0.25,0.25,0.25,2.75,1,0.5,"VANILLA_BO",0,6,0,2.25,0.09,58
+3,0,0.25,0.25,2,0.5,0,"VANILLA_BO",1.5,6,0.25,2.25,0,59
+4.6,0,0,0.25,0.5,4,0,"VANILLA_BO",0,6,0.25,0.25,1.62,60
+4.6,0,0,0.25,0.5,3.75,0,"Mixed-base ridge with NaCl micro-doping",0,7,0,0.5,19.98,61
+4.6,0,0,0.5,0.5,3.5,0,"Mixed-base ridge with NaCl micro-doping",0,7,0,0.5,19.82,62
+4.4,0,0,0.25,0.5,3.75,0,"Mixed-base ridge with NaCl micro-doping",0,7,0,0.5,19.93,63
+4.8,0,0,0.25,0.5,3.75,0,"Mixed-base ridge with NaCl micro-doping",0,7,0,0.5,19.46,64
+5,0,0,0.25,0.5,3.75,0,"Mixed-base ridge with NaCl micro-doping",0,7,0,0.5,18.52,65
+4.6,0,0,0.25,0.75,3.75,0,"Ratio skew under NaCl=0.25 mL",0,7,0,0.25,20.06,66
+4.6,0,0,0.25,0.25,3.75,0,"Ratio skew under NaCl=0.25 mL",0,7,0,0.75,15.13,67
+4.4,0,0,0.25,0.75,3.75,0,"Ratio skew under NaCl=0.25 mL",0,7,0,0.25,19.9,68
+4.8,0,0,0.25,0.25,3.75,0,"Ratio skew under NaCl=0.25 mL",0,7,0,0.75,14.66,69
+5,0,0,0.25,0.75,3.75,0,"Ratio skew under NaCl=0.25 mL",0,7,0,0.25,18.99,70
+4.2,0.25,0.25,0.75,0.25,0.25,0,"VANILLA_BO",1.75,8,1.25,2.75,0,71
+4.8,0,1.5,0,0.25,0,0,"VANILLA_BO",2.5,8,0.75,2.25,0,72
+4.2,0,1.25,0.25,0.25,0.25,0.5,"VANILLA_BO",1.75,8,0.25,2.5,0,73
+4.8,0.5,1,0,0.75,0.5,0.25,"VANILLA_BO",1,8,0.25,2.75,0,74
+5,0.5,1,0,1.75,0,0.5,"VANILLA_BO",0,8,0.5,2.75,0,75
+4.6,0,0,0.25,0.75,3.25,0,"VANILLA_BO",0,8,0,0.5,19.69,76
+4.8,0.5,0,0.25,0.75,1.5,0.5,"VANILLA_BO",0,8,0.25,0.25,0.35,77
+3.8,0,1,0.5,0.25,0.5,1.75,"VANILLA_BO",0.5,8,0.25,1.5,0,78
+2.8,1.25,0.25,0.25,0.25,0.75,0.75,"VANILLA_BO",0.5,8,0,2.75,0.01,79
+3.4,1.25,0,0.5,0.5,0.5,1.25,"VANILLA_BO",1,8,0,2.25,0,80
+4.6,0,0,0.5,0.75,3.25,0,"High ionic strength + slightly higher total base (1.25 mL)",0,9,0,0.5,18.49,81
+4.4,0,0,0.5,0.75,3.25,0,"High ionic strength + slightly higher total base (1.25 mL)",0,9,0,0.5,18.65,82
+5,0,0,0.5,0.75,3.25,0,"High ionic strength + slightly higher total base (1.25 mL)",0,9,0,0.5,16.99,83
+4.6,0,0,0.5,0.5,3.25,0,"High ionic strength + slightly higher total base (1.25 mL)",0,9,0,0.75,16.69,84
+4.6,0,0,0.5,1,3.25,0,"High ionic strength + slightly higher total base (1.25 mL)",0,9,0,0.25,16.85,85
+4.6,0,0,0.5,0.75,3.5,0,"NaCl=0.50 mL with total base=1.00 mL (NaOH-skewed)",0,9,0,0.25,21.12,86
+4.4,0,0,0.5,0.75,3.5,0,"NaCl=0.50 mL with total base=1.00 mL (NaOH-skewed)",0,9,0,0.25,21.44,87
+4.8,0,0,0.5,0.75,3.5,0,"NaCl=0.50 mL with total base=1.00 mL (NaOH-skewed)",0,9,0,0.25,20.3,88
+5,0,0,0.5,0.75,3.5,0,"NaCl=0.50 mL with total base=1.00 mL (NaOH-skewed)",0,9,0,0.25,19.09,89
+4.4,0,0,0.5,1,3.5,0,"NaCl=0.50 mL with total base=1.00 mL (NaOH-skewed)",0,9,0,0,16.34,90
+4.6,0.25,1.25,0,0.75,0.25,0.75,"VANILLA_BO",1.25,10,0.25,4.5,0,91
+3.6,0,0.5,0.25,0.25,0.75,0.25,"VANILLA_BO",0.5,10,1.25,4.5,0,92
+3.6,0,0,0.5,1,0.5,0,"VANILLA_BO",1.25,10,1.25,3.75,0,93
+4.4,0.75,0,0.75,1,0,0.5,"VANILLA_BO",0,10,0.25,3.25,0.04,94
+4.4,0.25,0.5,0.5,0.5,0.75,0.5,"VANILLA_BO",0.5,10,1.25,4.5,0,95
+4.6,0.25,0.5,0.5,1,0,0,"VANILLA_BO",0.5,10,2.25,3.75,0,96
+4.4,0.25,0.5,0.5,0.5,0.75,0.5,"VANILLA_BO",0.5,10,1.25,4.5,0,97
+4,0.25,0.75,0.75,0.25,0.25,0.5,"VANILLA_BO",0.25,10,1.25,3.75,0,98
+4,1,0.25,0.5,0.5,0.25,0.5,"VANILLA_BO",0.5,10,1.25,4,0,99
+4.6,0.25,0.25,1.25,0.5,0.25,0.5,"VANILLA_BO",0.75,10,0.5,3,0,100
+4.2,0,0,0.5,0.75,3.5,0,"P10 down-scan at best liquids",0,11,0,0.25,21.21,101
+4,0,0,0.5,0.75,3.5,0,"P10 down-scan at best liquids",0,11,0,0.25,20.53,102
+4.4,0,0,0.5,0.5,3.75,0,"Higher LCys with lower total base (0.75 mL) at NaCl=0.50 mL",0,11,0,0.25,21.86,103
+4.6,0,0,0.5,0.5,3.75,0,"Higher LCys with lower total base (0.75 mL) at NaCl=0.50 mL",0,11,0,0.25,21.49,104
+4.4,0,0,0.5,0.25,3.75,0,"Higher LCys with lower total base (0.75 mL) at NaCl=0.50 mL",0,11,0,0.5,18.07,105
+4.4,0,0,0.75,0.75,3.25,0,"Ionic strength sweep to NaCl=0.75 mL (base 1.00 mL)",0,11,0,0.25,16.08,106
+4.6,0,0,0.75,0.75,3.25,0,"Ionic strength sweep to NaCl=0.75 mL (base 1.00 mL)",0,11,0,0.25,15.81,107
+4.4,0,0,0.5,0.25,3.5,0,"Silicate-rich ratio at NaCl=0.50 mL, base 1.00 mL",0,11,0,0.75,15.78,108
+4.4,0,0,0.5,0.5,3.5,0,"Ratio 50:50 at NaCl=0.50 mL with lower P10",0,11,0,0.5,20.5,109
+4.2,0,0,0.5,0.5,3.5,0,"Ratio 50:50 at NaCl=0.50 mL with lower P10",0,11,0,0.5,20.67,110
+1.6,0.5,0.5,1.25,1,0.25,0,"VANILLA_BO",0.5,12,1,0.75,0,111
+1.2,0,0.25,2,0.5,0.5,0,"VANILLA_BO",0.5,12,1,1.25,0,112
+1,0,0.25,2.25,0.25,0.5,0,"VANILLA_BO",0.5,12,1,1.5,0,113
+2.2,0.25,0,1.75,0,0,1,"VANILLA_BO",1,12,0,2.5,0,114
+1.4,0.25,0.5,1.25,0.75,0.5,0,"VANILLA_BO",0.5,12,1,1,0.01,115
+1.8,0.25,0,1,2,0,0,"VANILLA_BO",0.5,12,1,1,0,116
+1.8,0.5,0.5,0.75,0.25,0.75,0,"VANILLA_BO",1.5,12,0.25,1.5,0,117
+1.2,0.5,0.75,1.5,0.25,0.25,0,"VANILLA_BO",0.5,12,1,0.75,0,118
+1.4,0,0.5,1.5,0.25,1.25,0,"VANILLA_BO",0.5,12,1,1,0,119
+2,0.25,1,0.25,0.5,0.25,0.75,"VANILLA_BO",0.25,12,0.75,1.25,0,120
+4.2,0,0,0.5,0.5,3.75,0,"Best-ridge P10 micro-scan (Base 0.75 mL; NaCl 0.50 mL)",0,13,0,0.25,21.74,121
+4.8,0,0,0.5,0.5,3.75,0,"Best-ridge P10 micro-scan (Base 0.75 mL; NaCl 0.50 mL)",0,13,0,0.25,20.65,122
+4.4,0,0,0.5,0.25,4,0,"Higher LCys with lower base (0.50 mL) at NaCl 0.50 mL",0,13,0,0.25,18.35,123
+4.6,0,0,0.5,0.25,4,0,"Higher LCys with lower base (0.50 mL) at NaCl 0.50 mL",0,13,0,0.25,18.1,124
+4.2,0,0,0.25,0.75,3.75,0,"Reduced NaCl (0.25 mL) with total base 1.00 mL at LCys 3.75 mL",0,13,0,0.25,19.32,125
+4.8,0,0,0.25,0.75,3.75,0,"Reduced NaCl (0.25 mL) with total base 1.00 mL at LCys 3.75 mL",0,13,0,0.25,19.74,126
+4.6,0,0,0.5,0.25,3.75,0,"Silicate-richer mix at base 0.75 mL (0.25 NaOH/0.50 Si) with NaCl 0.50 mL",0,13,0,0.5,17.64,127
+4.8,0,0,0.5,0.25,3.75,0,"Silicate-richer mix at base 0.75 mL (0.25 NaOH/0.50 Si) with NaCl 0.50 mL",0,13,0,0.5,16.86,128
+4.4,0,0,0.5,0.75,3.75,0,"Pure-NaOH base at 0.75 mL with NaCl 0.50 mL",0,13,0,0,19.21,129
+4.6,0,0,0.5,0.75,3.75,0,"Pure-NaOH base at 0.75 mL with NaCl 0.50 mL",0,13,0,0,18.94,130
+4.6,0.25,1,1.25,0.75,0.75,0.25,"VANILLA_BO",0.25,14,0.25,4.25,0.01,131
+3.4,0.75,1.25,0.5,0.25,0.5,0.75,"VANILLA_BO",0.25,14,0.75,4.75,0,132
+3.6,0.75,1,0.75,0.25,0.5,0.75,"VANILLA_BO",0.25,14,0.75,4.75,0,133
+2.8,0.75,1.5,0,0,0.25,0.75,"VANILLA_BO",0.25,14,0.75,5,0,134
+3.2,0,1.5,0,0.25,0.5,0.75,"VANILLA_BO",0.5,14,0.75,4.25,0,135
+3.4,0,3,0.25,0,0.75,0.5,"VANILLA_BO",0,14,0,4.25,0,136
+3.2,0.75,1.75,0.25,0,0.25,0.75,"VANILLA_BO",0.25,14,0.5,4.75,0,137
+3.8,0.5,1.25,0.75,0.5,0.5,0.5,"VANILLA_BO",0.25,14,0.5,4.5,0,138
+3.4,0.25,1.25,0.25,0.75,1,0.25,"VANILLA_BO",0.25,14,0.75,4.75,0,139
+4.6,0,1.25,0.25,0.5,0.75,0.25,"VANILLA_BO",1,14,0.75,3.25,0,140
+4.4,0,0,0.75,0.5,3.5,0,"H1: Higher ionic strength at best base split (NaOH:Si=0.50:0.25)",0,15,0,0.25,20.61,141
+4.2,0,0,0.75,0.5,3.5,0,"H1: Higher ionic strength at best base split (NaOH:Si=0.50:0.25)",0,15,0,0.25,20.9,142
+4.6,0,0,0.75,0.5,3.5,0,"H1: Higher ionic strength at best base split (NaOH:Si=0.50:0.25)",0,15,0,0.25,19.85,143
+4.4,0,0,0.75,0.5,3.75,0,"H2: Remove silicate at elevated ionic strength (pure NaOH base)",0,15,0,0,21.13,144
+4.2,0,0,0.75,0.5,3.75,0,"H2: Remove silicate at elevated ionic strength (pure NaOH base)",0,15,0,0,21.42,145
+4.6,0,0,0.75,0.5,3.75,0,"H2: Remove silicate at elevated ionic strength (pure NaOH base)",0,15,0,0,20.4,146
+4.4,0,0,0.5,0.5,4,0,"H3: Remove silicate at NaCl=0.50 (best-NaCl window)",0,15,0,0,19.04,147
+4.2,0,0,0.5,0.5,4,0,"H3: Remove silicate at NaCl=0.50 (best-NaCl window)",0,15,0,0,19.02,148
+4.6,0,0,0.5,0.5,4,0,"H3: Remove silicate at NaCl=0.50 (best-NaCl window)",0,15,0,0,18.77,149
+4.4,0,0,1,0.5,3.25,0,"H4: Exploratory high ionic strength (NaCl=1.00 mL)",0,15,0,0.25,14.78,150

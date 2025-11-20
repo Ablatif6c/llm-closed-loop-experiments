@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,1,0,1,"EY + NaOH photosensitization (no SED)",0,1,0,0,0.05,1
+3,0,0,0,1.5,0,1.5,"EY + NaOH photosensitization (no SED)",0,1,0,0,0.01,2
+3,0,0,0,1.5,0,2,"EY + NaOH photosensitization (no SED)",0,1,0,0,0,3
+3,0,0,0,2,0,1.5,"EY + NaOH photosensitization (no SED)",0,1,0,0,0.01,4
+3,0,0,0,2,0,2,"EY + NaOH photosensitization (no SED)",0,1,0,0,0,5
+3,0,0,0,1.5,0.5,1,"EY + NaOH + low–moderate L-cysteine",0,1,0,0,0.04,6
+3,0,0,0,1.5,0.5,1.5,"EY + NaOH + low–moderate L-cysteine",0,1,0,0,0.01,7
+3,0,0,0,1,1,1.5,"EY + NaOH + low–moderate L-cysteine",0,1,0,0,0.01,8
+3,0,0,0,2,1,1,"EY + NaOH + low–moderate L-cysteine",0,1,0,0,0.02,9
+3,0,0,0,2,1.5,1,"EY + NaOH + low–moderate L-cysteine",0,1,0,0,0.01,10
+2,0,0,0,1.5,0,1.5,"P10 loading sweep with EY+NaOH",0,2,0,0,0.01,11
+2.6,0,0,0,1.5,0,1.5,"P10 loading sweep with EY+NaOH",0,2,0,0,0.01,12
+3.2,0,0,0,1.5,0,1.5,"P10 loading sweep with EY+NaOH",0,2,0,0,0.01,13
+3.8,0,0,0,1.5,0,1.5,"P10 loading sweep with EY+NaOH",0,2,0,0,0.01,14
+4.4,0,0,0,1.5,0,1.5,"P10 loading sweep with EY+NaOH",0,2,0,0,0.01,15
+3.2,0,0,0,1.5,0.25,1.5,"Cysteine non-monotonic scan (with EY+NaOH)",0,2,0,0,0.01,16
+3.2,0,0,0,1.5,0.5,1.5,"Cysteine non-monotonic scan (with EY+NaOH)",0,2,0,0,0.01,17
+3.2,0,0,0,1.5,1,1.5,"Cysteine non-monotonic scan (with EY+NaOH)",0,2,0,0,0.01,18
+3.2,0,0,0,1.5,1.5,1.5,"Cysteine non-monotonic scan (with EY+NaOH)",0,2,0,0,0,19
+3.2,0,0,0,1.5,2,1.5,"Cysteine non-monotonic scan (with EY+NaOH)",0,2,0,0,0,20
+3,0,0,0,1.5,0,0,"MB + NaOH (no NaCl) ± tiny cysteine",0,3,0.5,0,0.04,21
+3,0,0,0,1.5,0,0,"MB + NaOH (no NaCl) ± tiny cysteine",0,3,1,0,0,22
+3,0,0,0,1.5,0,0,"MB + NaOH (no NaCl) ± tiny cysteine",0,3,1.5,0,0,23
+3,0,0,0,2,0.25,0,"MB + NaOH (no NaCl) ± tiny cysteine",0,3,1,0,0,24
+3,0,0,0,2,0.5,0,"MB + NaOH (no NaCl) ± tiny cysteine",0,3,0.5,0,0.03,25
+3,0,0,0,1.5,0,0,"RhB + NaOH (no NaCl)",0.5,3,0,0,0.05,26
+3,0,0,0,1.5,0,0,"RhB + NaOH (no NaCl)",1,3,0,0,0.02,27
+3,0,0,0,1.5,0,0,"RhB + NaOH (no NaCl)",1.5,3,0,0,0,28
+3,0,0,0,2,0,0,"RhB + NaOH (no NaCl)",1,3,0,0,0.01,29
+3,0,0,0,2,0,0,"RhB + NaOH (no NaCl)",0.5,3,0,0,0.03,30
+3,0,0,0,1,0,1.5,"EY + NaOH pH sweep",0,4,0,0,0.01,31
+3,0,0,0,1.5,0,1.5,"EY + NaOH pH sweep",0,4,0,0,0.01,32
+3,0,0,0,2,0,1.5,"EY + NaOH pH sweep",0,4,0,0,0.01,33
+3,0,0,0,2.5,0,1.5,"EY + NaOH pH sweep",0,4,0,0,0,34
+3,0,0,0,1.75,0,1.5,"EY + NaOH pH sweep",0,4,0,0,0.01,35
+3,0,0,0,0,0,1.5,"EY + Sodium disilicate pH sweep",0,4,0,1,0.01,36
+3,0,0,0,0,0,1.5,"EY + Sodium disilicate pH sweep",0,4,0,1.5,0.01,37
+3,0,0,0,0,0,1.5,"EY + Sodium disilicate pH sweep",0,4,0,2,0.01,38
+3,0,0,0,0,0,1.5,"EY + Sodium disilicate pH sweep",0,4,0,2.5,0,39
+3,0,0,0,0,0,1.5,"EY + Sodium disilicate pH sweep",0,4,0,1.75,0.01,40
+3,0,0,0,0,0,0,"Controls: P10 alone and with NaOH",0,5,0,0,1.93,41
+3,0,0,0,1,0,0,"Controls: P10 alone and with NaOH",0,5,0,0,2.5,42
+3,0,0,0,2,0,0,"Controls: P10 alone and with NaOH",0,5,0,0,0.62,43
+4,0,0,0,1.5,0,0,"Controls: P10 alone and with NaOH",0,5,0,0,1.27,44
+2,0,0,0,1.5,0,0,"Controls: P10 alone and with NaOH",0,5,0,0,1.41,45
+3,0,0.25,0,1.5,0,0,"Surfactant impact (expected detrimental)",0,5,0,0,1.12,46
+3,0,0.5,0,1.5,0,0,"Surfactant impact (expected detrimental)",0,5,0,0,0.56,47
+3,0.25,0,0,1.5,0,0,"Surfactant impact (expected detrimental)",0,5,0,0,1.5,48
+3,0.5,0,0,1.5,0,0,"Surfactant impact (expected detrimental)",0,5,0,0,1.29,49
+3,0.25,0.25,0,1.5,0,0,"Surfactant impact (expected detrimental)",0,5,0,0,1.12,50
+3,0,0,0,0.25,0,0,"Base-only NaOH bracketing at P10=3.0 mg",0,6,0,0,2.56,51
+3,0,0,0,0.5,0,0,"Base-only NaOH bracketing at P10=3.0 mg",0,6,0,0,2.81,52
+3,0,0,0,0.75,0,0,"Base-only NaOH bracketing at P10=3.0 mg",0,6,0,0,2.71,53
+3,0,0,0,1.25,0,0,"Base-only NaOH bracketing at P10=3.0 mg",0,6,0,0,2.13,54
+3,0,0,0,1.5,0,0,"Base-only NaOH bracketing at P10=3.0 mg",0,6,0,0,1.55,55
+2.4,0,0,0,1,0,0,"P10 loading sweep at NaOH=1.0 mL (no additives)",0,6,0,0,2.47,56
+2.8,0,0,0,1,0,0,"P10 loading sweep at NaOH=1.0 mL (no additives)",0,6,0,0,2.53,57
+3.2,0,0,0,1,0,0,"P10 loading sweep at NaOH=1.0 mL (no additives)",0,6,0,0,2.45,58
+3.6,0,0,0,1,0,0,"P10 loading sweep at NaOH=1.0 mL (no additives)",0,6,0,0,2.27,59
+4,0,0,0,1,0,0,"P10 loading sweep at NaOH=1.0 mL (no additives)",0,6,0,0,2.06,60
+2.4,0,0,0,0.5,0,0,"Base-only: P10 sweep at NaOH=0.50 mL",0,7,0,0,2.68,61
+2.6,0,0,0,0.5,0,0,"Base-only: P10 sweep at NaOH=0.50 mL",0,7,0,0,2.75,62
+3.2,0,0,0,0.5,0,0,"Base-only: P10 sweep at NaOH=0.50 mL",0,7,0,0,2.8,63
+3.4,0,0,0,0.5,0,0,"Base-only: P10 sweep at NaOH=0.50 mL",0,7,0,0,2.77,64
+3.6,0,0,0,0.5,0,0,"Base-only: P10 sweep at NaOH=0.50 mL",0,7,0,0,2.73,65
+2.8,0,0,0,0.25,0,0,"Base-only: NaOH sweep at P10=2.8 mg",0,7,0,0,2.54,66
+2.8,0,0,0,0.5,0,0,"Base-only: NaOH sweep at P10=2.8 mg",0,7,0,0,2.79,67
+2.8,0,0,0,0.75,0,0,"Base-only: NaOH sweep at P10=2.8 mg",0,7,0,0,2.72,68
+2.8,0,0,0,1.25,0,0,"Base-only: NaOH sweep at P10=2.8 mg",0,7,0,0,2.16,69
+2.8,0,0,0,1.5,0,0,"Base-only: NaOH sweep at P10=2.8 mg",0,7,0,0,1.56,70
+2,0,0,0,0.5,0,0,"Exploit: refine P10 at NaOH=0.50 mL (base-only)",0,8,0,0,2.45,71
+2.2,0,0,0,0.5,0,0,"Exploit: refine P10 at NaOH=0.50 mL (base-only)",0,8,0,0,2.58,72
+3.8,0,0,0,0.5,0,0,"Exploit: refine P10 at NaOH=0.50 mL (base-only)",0,8,0,0,2.68,73
+4,0,0,0,0.5,0,0,"Exploit: refine P10 at NaOH=0.50 mL (base-only)",0,8,0,0,2.63,74
+4.2,0,0,0,0.5,0,0,"Exploit: refine P10 at NaOH=0.50 mL (base-only)",0,8,0,0,2.57,75
+2.4,0,0,0,0.75,0,0,"Expand ridge: P10 sweep at NaOH=0.75 mL (base-only)",0,8,0,0,2.64,76
+2.6,0,0,0,0.75,0,0,"Expand ridge: P10 sweep at NaOH=0.75 mL (base-only)",0,8,0,0,2.7,77
+3.2,0,0,0,0.75,0,0,"Expand ridge: P10 sweep at NaOH=0.75 mL (base-only)",0,8,0,0,2.68,78
+3.4,0,0,0,0.75,0,0,"Expand ridge: P10 sweep at NaOH=0.75 mL (base-only)",0,8,0,0,2.61,79
+3.6,0,0,0,0.75,0,0,"Expand ridge: P10 sweep at NaOH=0.75 mL (base-only)",0,8,0,0,2.54,80
+3,0,0,0.25,0.5,0,0,"Tiny ionic strength at optimum (NaCl micro-doping)",0,9,0,0,3.04,81
+3,0,0,0.5,0.5,0,0,"Tiny ionic strength at optimum (NaCl micro-doping)",0,9,0,0,3.26,82
+3,0,0,0,0.5,0.25,0,"Ultra-low L-cysteine as gentle hole scavenger",0,9,0,0,4.67,83
+3,0,0,0,0.5,0.5,0,"Ultra-low L-cysteine as gentle hole scavenger",0,9,0,0,6.97,84
+3,0,0,0,0.5,0,0,"Mixed-base trace (silicate + NaOH)",0,9,0,0.25,3.42,85
+3,0,0,0,0.5,0,0,"Mixed-base trace (silicate + NaOH)",0,9,0,0.5,4,86
+2.8,0,0,0.25,0.5,0,0,"Ionic strength × P10 dependence",0,9,0,0,3.02,87
+3.2,0,0,0.25,0.5,0,0,"Ionic strength × P10 dependence",0,9,0,0,3.04,88
+2.8,0,0,0,0.5,0.25,0,"Ultra-low cysteine × P10 dependence",0,9,0,0,4.62,89
+3.2,0,0,0,0.5,0.25,0,"Ultra-low cysteine × P10 dependence",0,9,0,0,4.68,90
+3,0,0,0,0.25,0.5,0,"pH tuning around LCys=0.50",0,10,0,0,5.87,91
+3,0,0,0,0.75,0.5,0,"pH tuning around LCys=0.50",0,10,0,0,7.32,92
+2.8,0,0,0,0.5,0.5,0,"P10 loading with LCys present",0,10,0,0,6.82,93
+3.2,0,0,0,0.5,0.5,0,"P10 loading with LCys present",0,10,0,0,7.04,94
+3,0,0,0,0.5,0.75,0,"LCysteine level scan at baseline pH",0,10,0,0,8.99,95
+3,0,0,0,0.5,1,0,"LCysteine level scan at baseline pH",0,10,0,0,9.97,96
+3,0,0,0.25,0.5,0.5,0,"Ionic strength synergy (NaCl) with LCys",0,10,0,0,7.93,97
+3,0,0,0.5,0.5,0.5,0,"Ionic strength synergy (NaCl) with LCys",0,10,0,0,8.81,98
+3,0,0,0,0.5,0.5,0,"Mixed-base trace silicate with LCys",0,10,0,0.25,8.41,99
+3,0,0,0,0.5,0.5,0,"Mixed-base trace silicate with LCys",0,10,0,0.5,9.65,100
+3,0,0,0,0.5,1,0,"Silicate synergy at LCys=1.0",0,11,0,0.25,11.76,101
+3,0,0,0,0.5,1,0,"Silicate synergy at LCys=1.0",0,11,0,0.5,13.15,102
+3,0,0,0.25,0.5,1,0,"Silicate synergy at LCys=1.0",0,11,0,0.25,13.42,103
+3,0,0,0.25,0.5,1,0,"Silicate synergy at LCys=1.0",0,11,0,0.5,15.04,104
+3,0,0,0,0.25,1,0,"Gentle pH bracketing at high LCys",0,11,0,0.25,9.57,105
+3,0,0,0,0.25,1,0,"Gentle pH bracketing at high LCys",0,11,0,0,8.09,106
+2.8,0,0,0,0.5,1,0,"P10 fine-tuning under LCys+silicate",0,11,0,0.25,11.34,107
+3.2,0,0,0,0.5,1,0,"P10 fine-tuning under LCys+silicate",0,11,0,0.25,12.08,108
+3,0,0,0,0.5,1.25,0,"LCysteine level around 1.0 with silicate",0,11,0,0.25,11.55,109
+3,0,0,0,0.5,0.75,0,"LCysteine level around 1.0 with silicate",0,11,0,0.25,10.72,110
+3,0,0,0.5,0.5,1,0,"Optimize NaCl at LCys+silicate synergy",0,12,0,0.5,16.69,111
+3,0,0,0.75,0.5,1,0,"Optimize NaCl at LCys+silicate synergy",0,12,0,0.5,17.92,112
+3,0,0,0.25,0.5,1,0,"Silicate loading beyond 0.50 mL",0,12,0,0.75,15.92,113
+3,0,0,0.25,0.5,1,0,"Silicate loading beyond 0.50 mL",0,12,0,1,15.97,114
+3,0,0,0.25,0.25,1,0,"Gentle pH bracketing at synergistic composition",0,12,0,0.5,11.74,115
+3,0,0,0.25,0.75,1,0,"Gentle pH bracketing at synergistic composition",0,12,0,0.5,16.14,116
+2.8,0,0,0.25,0.5,1,0,"P10 fine-tuning under enhanced ionic conditions",0,12,0,0.5,14.34,117
+3.2,0,0,0.25,0.5,1,0,"P10 fine-tuning under enhanced ionic conditions",0,12,0,0.5,15.61,118
+3,0,0,0.25,0.5,0.75,0,"LCysteine level around 1.0 mL",0,12,0,0.5,14.18,119
+3,0,0,0.25,0.5,1.25,0,"LCysteine level around 1.0 mL",0,12,0,0.5,14.21,120
+3,0,0,1,0.5,1,0,"NaCl sweep beyond 0.75 mL at synergistic mix",0,13,0,0.5,18.35,121
+3,0,0,1.25,0.5,1,0,"NaCl sweep beyond 0.75 mL at synergistic mix",0,13,0,0.5,17.79,122
+3,0,0,0.75,0.25,1,0,"NaOH bracketing under high ionic strength",0,13,0,0.5,12.6,123
+3,0,0,0.75,0.75,1,0,"NaOH bracketing under high ionic strength",0,13,0,0.5,20.68,124
+3,0,0,1,0.75,1,0,"NaOH bracketing under high ionic strength",0,13,0,0.5,21.76,125
+3,0,0,0.75,0.5,1,0,"Silicate loading at NaCl=0.75 mL",0,13,0,0.25,15.94,126
+3,0,0,0.75,0.5,1,0,"Silicate loading at NaCl=0.75 mL",0,13,0,0.75,18.78,127
+3,0,0,0.75,0.5,1,0,"Silicate loading at NaCl=0.75 mL",0,13,0,1,18.19,128
+3,0,0,0.75,0.5,0.75,0,"LCysteine fine-tuning around 1.0 mL",0,13,0,0.5,17.7,129
+3,0,0,0.75,0.5,1.25,0,"LCysteine fine-tuning around 1.0 mL",0,13,0,0.5,15.43,130
+3,0,0,1,0.75,1,0,"Silicate optimum near 0.5–0.75 at NaCl=1.0, NaOH=0.75, LCys=1.0",0,14,0,0.25,19.55,131
+3,0,0,1,0.75,1,0,"Silicate optimum near 0.5–0.75 at NaCl=1.0, NaOH=0.75, LCys=1.0",0,14,0,0.75,22.38,132
+3,0,0,1,0.75,1,0,"Silicate optimum near 0.5–0.75 at NaCl=1.0, NaOH=0.75, LCys=1.0",0,14,0,1,21.04,133
+3,0,0,1.25,0.75,1,0,"Ionic strength escalation beyond 1.0 mL NaCl under mild base",0,14,0,0.5,21.43,134
+3,0,0,1.5,0.75,1,0,"Ionic strength escalation beyond 1.0 mL NaCl under mild base",0,14,0,0.5,19.97,135
+3,0,0,1,0.5,1,0,"Base level cross-check at enhanced silicate",0,14,0,0.75,19.04,136
+3,0,0,1,0.75,0.75,0,"LCysteine bracketing around 1.0 mL at the best mix",0,14,0,0.5,20.54,137
+3,0,0,1,0.75,1.25,0,"LCysteine bracketing around 1.0 mL at the best mix",0,14,0,0.5,18.87,138
+2.8,0,0,1,0.75,1,0,"P10 plateau confirmation at new optimum",0,14,0,0.5,19.74,139
+3.2,0,0,1,0.75,1,0,"P10 plateau confirmation at new optimum",0,14,0,0.5,23.66,140
+3.2,0,0,1,0.75,1,0,"3.2 mg + silicate 0.75 at NaCl=1.0, NaOH=0.75, LCys=1.0",0,15,0,0.75,24.4,141
+3.4,0,0,1,0.75,1,0,"Increase P10 to 3.4 mg at same optimum mix",0,15,0,0.75,26.17,142
+3.2,0,0,1.25,0.75,1,0,"Raise NaCl to 1.25 mL at silicate 0.75",0,15,0,0.75,23.72,143
+3.2,0,0,1,1,1,0,"NaOH=1.0 mL stress test at best core mix",0,15,0,0.75,20.94,144
+3.4,0,0,1,1,1,0,"NaOH=1.0 with P10=3.4 mg",0,15,0,0.75,22.27,145
+3.2,0,0,1,0.75,1,0,"Increase silicate to 1.0 mL (P10=3.2)",0,15,0,1,22.86,146
+3.2,0,0,1.25,0.75,1,0,"NaCl=1.25 with silicate=1.0 (P10=3.2)",0,15,0,1,22.05,147
+3.2,0,0,1,0.75,0.75,0,"Lower LCys to 0.75 at silicate 0.75",0,15,0,0.75,23.08,148
+3.2,0,0,1,0.75,1.25,0,"Raise LCys to 1.25 at silicate 0.75",0,15,0,0.75,20.64,149
+3.4,0,0,1.25,0.75,1,0,"3.4 mg with NaCl=1.25 and silicate=0.75",0,15,0,0.75,25.48,150

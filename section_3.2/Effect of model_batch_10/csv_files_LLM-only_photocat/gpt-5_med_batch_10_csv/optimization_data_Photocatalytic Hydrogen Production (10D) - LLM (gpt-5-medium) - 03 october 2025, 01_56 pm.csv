@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3.4,0,0,0,0,0,0,"Clean, near-neutral baseline (P10 sweep)",0,1,0,0,1.93,1
+4.2,0,0,0,0,0,0,"Clean, near-neutral baseline (P10 sweep)",0,1,0,0,1.92,2
+1,0,0,0,0,0,0,"Clean extremes of P10 loading",0,1,0,0,1.18,3
+5,0,0,0,0,0,0,"Clean extremes of P10 loading",0,1,0,0,1.93,4
+3.8,0,0,0,0,0.25,0,"Low-dose L‑cysteine donor",0,1,0,0,2.87,5
+3.8,0,0,0,0,0.5,0,"Low-dose L‑cysteine donor",0,1,0,0,3.84,6
+3.8,0.25,0,0,0,0,0,"Minimal PVP stabilization",0,1,0,0,2.15,7
+3.8,0.5,0,0,0,0,0,"Minimal PVP stabilization",0,1,0,0,2.17,8
+3.8,0,0,0.25,0,0,0,"Low ionic strength perturbation (NaCl)",0,1,0,0,1.99,9
+3.8,0,0,0.5,0,0,0,"Low ionic strength perturbation (NaCl)",0,1,0,0,2.04,10
+3.8,0,0,0,0.25,0,0,"Effect of NaOH (basicity)",0,2,0,0,2.52,11
+3.8,0,0,0,0.5,0,0,"Effect of NaOH (basicity)",0,2,0,0,2.68,12
+3.8,0,0,0,0,0,0,"Effect of sodium disilicate (strong base)",0,2,0,0.25,2.3,13
+3.8,0,0,0,0,0,0,"Effect of sodium disilicate (strong base)",0,2,0,0.5,2.66,14
+3.8,0,0,0,0,0.25,0,"L‑cysteine × base interaction",0,2,0,0,2.87,15
+3.8,0,0,0,0.25,0.25,0,"L‑cysteine × base interaction",0,2,0,0,3.98,16
+3.8,0,0.25,0,0,0,0,"SDS surfactant penalty",0,2,0,0,1.43,17
+3.8,0,0.5,0,0,0,0,"SDS surfactant penalty",0,2,0,0,0.87,18
+3.8,0.25,0,0.25,0,0,0,"PVP with small NaCl",0,2,0,0,2.29,19
+3.8,0.25,0,0.5,0,0,0,"PVP with small NaCl",0,2,0,0,2.42,20
+4,0,0,0,0,0,0,"Methylene Blue microdose (sensitization test)",0,3,0.25,0,0.48,21
+4,0,0,0,0,0,0,"Methylene Blue microdose (sensitization test)",0,3,0.5,0,0.38,22
+4,0,0,0,0,0,0,"Rhodamine B microdose (sensitization test)",0.25,3,0,0,0.52,23
+4,0,0,0,0,0,0,"Rhodamine B microdose (sensitization test)",0.5,3,0,0,0.05,24
+4,0,0,0,0,0,0.25,"Acid Red 87 microdose (control)",0,3,0,0,0.94,25
+4,0,0,0,0,0,0.5,"Acid Red 87 microdose (control)",0,3,0,0,0.2,26
+4,0,0,0,0,0.25,0,"Dye + low L‑cysteine",0,3,0.25,0,0.67,27
+4,0,0,0,0,0.25,0,"Dye + low L‑cysteine",0.25,3,0,0,0.73,28
+3.6,0,0,0,0,0,0,"Clean baseline extension (P10 sweep)",0,3,0,0,1.92,29
+4.4,0,0,0,0,0,0,"Clean baseline extension (P10 sweep)",0,3,0,0,1.93,30
+2,0,0,0,0,0,0,"P10 mass sweep (mid-low)",0,4,0,0,1.73,31
+3,0,0,0,0,0,0,"P10 mass sweep (mid-low)",0,4,0,0,1.93,32
+4.6,0,0,0,0,0,0,"P10 mass sweep (high)",0,4,0,0,1.94,33
+5,0,0,0,0,0,0,"P10 mass sweep (high)",0,4,0,0,1.93,34
+4.2,0,0,0,0,0,0,"L‑cysteine microdose check",0,4,0,0,1.92,35
+4.2,0,0,0,0,0.25,0,"L‑cysteine microdose check",0,4,0,0,2.83,36
+4.2,0,0,0,0,0,0,"Minimal PVP vs none",0,4,0,0,1.92,37
+4.2,0.25,0,0,0,0,0,"Minimal PVP vs none",0,4,0,0,2.21,38
+4.2,0,0,0,0,0,0,"Low NaCl vs none",0,4,0,0,1.92,39
+4.2,0,0,0.25,0,0,0,"Low NaCl vs none",0,4,0,0,2,40
+3.8,0.25,0,0,0,0.25,0,"PVP × L‑cysteine synergy window",0,5,0,0,3.15,41
+3.8,0.25,0,0,0,0.5,0,"PVP × L‑cysteine synergy window",0,5,0,0,4.09,42
+3.6,0,0,0,0,0,0,"Sodium disilicate small doses",0,5,0,0.25,2.32,43
+3.6,0,0,0,0,0,0,"Sodium disilicate small doses",0,5,0,0.5,2.71,44
+3.8,0,0.25,0,0,0,0,"SDS with/without low salt",0,5,0,0,1.43,45
+3.8,0,0.25,0.25,0,0,0,"SDS with/without low salt",0,5,0,0,1.54,46
+4,0.25,0,0,0,0,0,"MB with light stabilization or ionic tweak",0,5,0.25,0,0.54,47
+4,0,0,0.25,0,0,0,"MB with light stabilization or ionic tweak",0,5,0.25,0,0.52,48
+3.2,0,0,0,0,0,0,"Clean baseline (additional P10)",0,5,0,0,1.93,49
+3.8,0,0,0,0,0,0,"Clean baseline (additional P10)",0,5,0,0,1.92,50
+3.8,0.25,0,0,0.25,0.5,0,"Triad synergy: LCys + PVP with NaOH scan",0,6,0,0,6.19,51
+3.8,0.25,0,0,0.5,0.5,0,"Triad synergy: LCys + PVP with NaOH scan",0,6,0,0,7.63,52
+3.8,0.25,0,0,0,0.75,0,"Donor loading beyond 0.5 mL",0,6,0,0,4.63,53
+3.8,0.25,0,0,0,1,0,"Donor loading beyond 0.5 mL",0,6,0,0,4.64,54
+3.8,0,0,0,0.25,0.5,0,"PVP level within synergistic window",0,6,0,0,5.65,55
+3.8,0.5,0,0,0.25,0.5,0,"PVP level within synergistic window",0,6,0,0,6.76,56
+3.4,0.25,0,0,0.25,0.5,0,"P10 mass under synergistic conditions",0,6,0,0,5.95,57
+4.2,0.25,0,0,0.25,0.5,0,"P10 mass under synergistic conditions",0,6,0,0,6.25,58
+3.8,0.25,0,0,0,0.5,0,"Base identity and ionic strength effects",0,6,0,0.25,4.67,59
+3.8,0.25,0,0.25,0.25,0.5,0,"Base identity and ionic strength effects",0,6,0,0,6.95,60
+3.8,0.25,0,0.25,0.5,0.5,0,"NaOH level × NaCl tweak at best triad",0,7,0,0,8.7,61
+3.8,0.25,0,0.25,0.75,0.5,0,"NaOH level × NaCl tweak at best triad",0,7,0,0,8.85,62
+3.8,0.5,0,0,0.5,0.5,0,"PVP refinement under NaOH 0.5",0,7,0,0,8.62,63
+3.8,0.5,0,0.25,0.5,0.5,0,"PVP refinement under NaOH 0.5",0,7,0,0,9.68,64
+3.8,0.25,0,0,0.5,0.75,0,"LCysteine > 0.5 mL with NaOH 0.5",0,7,0,0,9.28,65
+3.8,0.25,0,0.25,0.5,0.75,0,"LCysteine > 0.5 mL with NaOH 0.5",0,7,0,0,10.72,66
+4,0.25,0,0,0.5,0.5,0,"P10 mass sensitivity under best chemistry",0,7,0,0,7.71,67
+4.2,0.25,0,0,0.5,0.5,0,"P10 mass sensitivity under best chemistry",0,7,0,0,7.72,68
+3.8,0,0,0,0.5,0.5,0,"Is PVP necessary at high base?",0,7,0,0,6.87,69
+3.8,0,0,0.25,0.5,0.5,0,"Is PVP necessary at high base?",0,7,0,0,7.97,70
+3.8,0,0,0.25,0.5,0.75,0,"PVP optimum shift at LCys 0.75",0,8,0,0,10.73,71
+3.8,0.75,0,0.25,0.5,0.75,0,"PVP optimum shift at LCys 0.75",0,8,0,0,11.07,72
+3.8,0.5,0,0,0.5,0.75,0,"NaCl sweep at PVP 0.5, LCys 0.75",0,8,0,0,9.91,73
+3.8,0.5,0,0.5,0.5,0.75,0,"NaCl sweep at PVP 0.5, LCys 0.75",0,8,0,0,12.4,74
+3.8,0.5,0,0.5,0.5,0.75,0,"Base increase at higher ionic strength",0,8,0,0,12.4,75
+3.8,0.5,0,0.5,0.75,0.75,0,"Base increase at higher ionic strength",0,8,0,0,12.46,76
+3.6,0.5,0,0.25,0.5,0.75,0,"P10 mass refinement under triad",0,8,0,0,10.62,77
+4,0.5,0,0.25,0.5,0.75,0,"P10 mass refinement under triad",0,8,0,0,11.82,78
+4.2,0.5,0,0.25,0.5,0.75,0,"P10 mass refinement under triad",0,8,0,0,12.21,79
+3.8,0.5,0,0.25,0.5,1,0,"LCysteine escalation at triad",0,8,0,0,11.76,80
+3.8,0.5,0,0.5,1,0.75,0,"Base escalation at high salt",0,9,0,0,10.01,81
+3.8,0.5,0,0.5,1,1,0,"Base escalation at high salt",0,9,0,0,10.65,82
+3.8,0.5,0,0.5,0.75,1,0,"Base escalation at high salt",0,9,0,0,13.05,83
+3.8,0.5,0,0.25,1,0.75,0,"Base escalation at high salt",0,9,0,0,8.96,84
+3.8,0.75,0,0.5,0.75,0.75,0,"PVP optimization at high base and salt",0,9,0,0,12.27,85
+3.8,1,0,0.5,0.75,0.75,0,"PVP optimization at high base and salt",0,9,0,0,9.06,86
+3.8,0.5,0,0.75,0.75,0.75,0,"Ionic strength beyond 0.5 mL NaCl",0,9,0,0,13.45,87
+3.8,0.5,0,1,0.75,0.75,0,"Ionic strength beyond 0.5 mL NaCl",0,9,0,0,14.06,88
+4,0.5,0,0.5,0.75,0.75,0,"P10 mass refinement under enhanced chemistry",0,9,0,0,13.06,89
+4.2,0.5,0,0.5,0.75,0.75,0,"P10 mass refinement under enhanced chemistry",0,9,0,0,13.49,90
+3.8,0.5,0,1.25,0.75,0.75,0,"Escalate ionic strength at synergistic chemistry",0,10,0,0,14.14,91
+4,0.5,0,1.25,0.75,0.75,0,"Escalate ionic strength at synergistic chemistry",0,10,0,0,14.89,92
+4.2,0.5,0,1.5,0.75,0.75,0,"Escalate ionic strength at synergistic chemistry",0,10,0,0,14.79,93
+4.4,0.5,0,1.5,0.75,0.75,0,"Escalate ionic strength at synergistic chemistry",0,10,0,0,15.04,94
+4.2,0.5,0,1.25,0.75,0.5,0,"Fine‑tune L‑cysteine at high salt",0,10,0,0,13.38,95
+4.2,0.5,0,1.25,0.75,1,0,"Fine‑tune L‑cysteine at high salt",0,10,0,0,15.32,96
+4.2,0.5,0,1.25,0.75,1.25,0,"Fine‑tune L‑cysteine at high salt",0,10,0,0,14.07,97
+4.2,0.5,0,1.25,0.5,0.75,0,"Base level refinement at high salt",0,10,0,0,15.54,98
+4.2,0.5,0,1.25,1,0.75,0,"Base level refinement at high salt",0,10,0,0,12.4,99
+4.2,0.75,0,1.25,0.75,0.75,0,"PVP sensitivity at high salt",0,10,0,0,13.96,100
+4.6,0.75,0,1.5,0.75,1,0,"High PVP and LCys at elevated ionic strength",0,11,0,0,12.08,101
+4.6,0.75,0,1.25,0.75,1,0,"High PVP and LCys at elevated ionic strength",0,11,0,0,13.92,102
+4.6,0.75,0,1.75,0.75,1,0,"High PVP and LCys at elevated ionic strength",0,11,0,0,9.91,103
+4.4,0.75,0,1.5,0.75,1,0,"High PVP and LCys at elevated ionic strength",0,11,0,0,12.04,104
+4.6,0.5,0,1.5,0.75,1,0,"PVP level sensitivity at high salt",0,11,0,0,14.57,105
+4.6,0.5,0,1.25,0.75,1,0,"PVP level sensitivity at high salt",0,11,0,0,15.67,106
+4.6,0.75,0,1.5,0.5,1,0,"Base optimum at high salt",0,11,0,0,12.83,107
+4.6,0.75,0,1.25,0.5,1,0,"Base optimum at high salt",0,11,0,0,15,108
+4.6,0.75,0,2,0.75,1,0,"Salt ceiling and LCys sensitivity",0,11,0,0,7.79,109
+4.6,0.75,0,1.5,0.75,0.75,0,"Salt ceiling and LCys sensitivity",0,11,0,0,12.57,110
+4.4,0.5,0,1.25,0.75,1,0,"P10 refinement at high-synergy chemistry",0,12,0,0,15.62,111
+4.4,0.5,0,1.25,0.5,1,0,"P10 refinement at high-synergy chemistry",0,12,0,0,15.48,112
+4.8,0.5,0,1.25,0.75,1,0,"P10 refinement at high-synergy chemistry",0,12,0,0,15.46,113
+4.8,0.5,0,1.25,0.5,1,0,"P10 refinement at high-synergy chemistry",0,12,0,0,15.55,114
+4.6,0.5,0,1.25,0.5,1,0,"Base–donor (NaOH–L‑cysteine) fine-tuning at 4.6 mg P10",0,12,0,0,15.66,115
+4.6,0.5,0,1.25,0.75,0.75,0,"Base–donor (NaOH–L‑cysteine) fine-tuning at 4.6 mg P10",0,12,0,0,15.77,116
+4.6,0.5,0,1.25,0.75,1.25,0,"Base–donor (NaOH–L‑cysteine) fine-tuning at 4.6 mg P10",0,12,0,0,14.39,117
+4.6,0.5,0,1,0.75,1,0,"Ionic strength and PVP sensitivity check",0,12,0,0,16.05,118
+4.6,0.25,0,1.25,0.75,1,0,"Ionic strength and PVP sensitivity check",0,12,0,0,18.33,119
+4.6,0.5,0,1.5,0.5,1,0,"Ionic strength and PVP sensitivity check",0,12,0,0,14.41,120
+4.6,0,0,1.25,0.75,1,0,"Minimal PVP at high-synergy chemistry",0,13,0,0,20.02,121
+4.6,0,0,1,0.75,1,0,"Minimal PVP at high-synergy chemistry",0,13,0,0,19.21,122
+4.6,0.25,0,1.25,0.5,1,0,"Base–donor fine-scan at PVP 0.25",0,13,0,0,16.26,123
+4.6,0.25,0,1.25,1,1,0,"Base–donor fine-scan at PVP 0.25",0,13,0,0,16.88,124
+4.6,0.25,0,1.25,0.75,0.75,0,"Base–donor fine-scan at PVP 0.25",0,13,0,0,17.54,125
+4.6,0.25,0,1.25,0.75,1.25,0,"Base–donor fine-scan at PVP 0.25",0,13,0,0,17.86,126
+4.6,0.25,0,1,0.75,1,0,"Ionic strength and P10 mass refinement at PVP 0.25",0,13,0,0,17.77,127
+4.6,0.25,0,1.5,0.75,1,0,"Ionic strength and P10 mass refinement at PVP 0.25",0,13,0,0,18.05,128
+4.4,0.25,0,1.25,0.75,1,0,"Ionic strength and P10 mass refinement at PVP 0.25",0,13,0,0,18.61,129
+4.8,0.25,0,1.25,0.75,1,0,"Ionic strength and P10 mass refinement at PVP 0.25",0,13,0,0,17.8,130
+4.6,0,0,1.5,0.75,1,0,"High-salt, no-PVP ridge (NaCl 1.5–1.75; NaOH 0.75–1.0; LCys 1.0–1.25)",0,14,0,0,19.8,131
+4.6,0,0,1.75,0.75,1,0,"High-salt, no-PVP ridge (NaCl 1.5–1.75; NaOH 0.75–1.0; LCys 1.0–1.25)",0,14,0,0,18.7,132
+4.6,0,0,1.5,1,1,0,"High-salt, no-PVP ridge (NaCl 1.5–1.75; NaOH 0.75–1.0; LCys 1.0–1.25)",0,14,0,0,19.51,133
+4.6,0,0,1.75,1,1,0,"High-salt, no-PVP ridge (NaCl 1.5–1.75; NaOH 0.75–1.0; LCys 1.0–1.25)",0,14,0,0,18.78,134
+4.6,0,0,1.75,1,1.25,0,"High-salt, no-PVP ridge (NaCl 1.5–1.75; NaOH 0.75–1.0; LCys 1.0–1.25)",0,14,0,0,19.82,135
+4.8,0,0,1.75,1,1.25,0,"P10 mass sensitivity under best chemistry",0,14,0,0,18.94,136
+5,0,0,1.75,1,1.25,0,"P10 mass sensitivity under best chemistry",0,14,0,0,17.84,137
+4.4,0,0,1.75,1,1.25,0,"P10 mass sensitivity under best chemistry",0,14,0,0,20.44,138
+4.6,0.25,0,1.75,1,1.25,0,"PVP minimal-addition control at high salt",0,14,0,0,16.14,139
+4.6,0,0,1.75,1,0.75,0,"LCysteine lower-bound check at high-salt/best base",0,14,0,0,16.25,140
+4.4,0,0,1.75,1,1.5,0,"No‑PVP high‑salt ridge fine‑scan (P10=4.4 mg)",0,15,0,0,20.49,141
+4.4,0,0,2,1,1.25,0,"No‑PVP high‑salt ridge fine‑scan (P10=4.4 mg)",0,15,0,0,18.49,142
+4.4,0,0,1.75,1.25,1.25,0,"No‑PVP high‑salt ridge fine‑scan (P10=4.4 mg)",0,15,0,0,17.82,143
+4.4,0,0,1.5,1,1.25,0,"No‑PVP high‑salt ridge fine‑scan (P10=4.4 mg)",0,15,0,0,21.61,144
+4.4,0,0,1.75,0.75,1.25,0,"No‑PVP high‑salt ridge fine‑scan (P10=4.4 mg)",0,15,0,0,19.43,145
+4.4,0,0,1.75,1,1,0,"No‑PVP high‑salt ridge fine‑scan (P10=4.4 mg)",0,15,0,0,19.65,146
+4.4,0,0,2,0.75,1.25,0,"No‑PVP high‑salt ridge fine‑scan (P10=4.4 mg)",0,15,0,0,17.5,147
+4.2,0,0,1.75,1,1.25,0,"P10 sensitivity along the ridge",0,15,0,0,20.75,148
+4.8,0,0,1.5,1,1.25,0,"P10 sensitivity along the ridge",0,15,0,0,20.35,149
+4.2,0,0,1.5,1.25,1.25,0,"P10 sensitivity along the ridge",0,15,0,0,18.74,150

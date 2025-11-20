@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,24.5,10,49.39,0,0,31.6,"Heavy, low-arc (vacuum-guided)",1,90,1
+2,26.5,10,32.05,0,0,25.9,"Heavy, low-arc (vacuum-guided)",1,90,2
+2,29,10,19.64,0,0,21.4,"Heavy, low-arc (vacuum-guided)",1,90,3
+2,31,10,13.4,0,0,18.8,"Heavy, low-arc (vacuum-guided)",1,90,4
+2,33,10,8.8,0,0,16.8,"Heavy, low-arc (vacuum-guided)",1,90,5
+2,24.5,10,36.59,0,0,63.68,"Heavy, high-arc (vacuum-guided)",1,90,6
+2,26.5,10,24.17,0,0,69.37,"Heavy, high-arc (vacuum-guided)",1,90,7
+2,29,10,15.5,0,0,73.89,"Heavy, high-arc (vacuum-guided)",1,90,8
+2,31,10,11.15,0,0,76.46,"Heavy, high-arc (vacuum-guided)",1,90,9
+2,33,10,8.07,0,0,78.47,"Heavy, high-arc (vacuum-guided)",1,90,10
+2,22.8,4,16.82,0,800,33,"Moderate mass + backspin (lift-assisted)",2,90,11
+2,24.5,4,19.69,0,1000,29,"Moderate mass + backspin (lift-assisted)",2,90,12
+2,26.5,4,19.43,0,1200,25,"Moderate mass + backspin (lift-assisted)",2,90,13
+2,28,4,12.41,0,1500,22,"Moderate mass + backspin (lift-assisted)",2,90,14
+2,30,4,41.29,0,1000,20,"Moderate mass + backspin (lift-assisted)",2,90,15
+2,25.5,4,13.33,-2,1000,24,"Backspin with slight axis offsets + yaw trims",2,80,16
+2,26,4,21.07,-1,1000,25,"Backspin with slight axis offsets + yaw trims",2,100,17
+2,26.5,4,35.58,0,1000,26,"Backspin with slight axis offsets + yaw trims",2,70,18
+2,27,4,36.57,1,1000,25,"Backspin with slight axis offsets + yaw trims",2,110,19
+2,27.5,4,33.95,2,1000,24,"Backspin with slight axis offsets + yaw trims",2,90,20
+2,24,8,37.25,0,600,29,"Heavy + mild backspin",3,90,21
+2,25.5,8,48.67,0,800,27,"Heavy + mild backspin",3,90,22
+2,27,8,44.12,0,1000,24,"Heavy + mild backspin",3,90,23
+2,28.5,8,43.95,0,1200,22,"Heavy + mild backspin",3,90,24
+2,30,8,84.34,0,900,20,"Heavy + mild backspin",3,90,25
+2,30,1,9.72,0,0,25,"Light mass, no spin (strong drag baseline)",3,90,26
+2,35,1,0.16,0,0,28,"Light mass, no spin (strong drag baseline)",3,90,27
+2,40,1,0,0,0,30,"Light mass, no spin (strong drag baseline)",3,90,28
+2,45,1,0,0,0,32,"Light mass, no spin (strong drag baseline)",3,90,29
+2,50,1,0,0,0,34,"Light mass, no spin (strong drag baseline)",3,90,30
+2,22,2,2.09,0,2000,34,"Light mass, strong backspin (lift to compensate drag)",4,90,31
+2,24,2,2.41,0,2200,30,"Light mass, strong backspin (lift to compensate drag)",4,90,32
+2,26,2,2.3,0,2400,26,"Light mass, strong backspin (lift to compensate drag)",4,90,33
+2,28,2,4.19,0,2000,23,"Light mass, strong backspin (lift to compensate drag)",4,90,34
+2,30,2,6.76,0,1800,21,"Light mass, strong backspin (lift to compensate drag)",4,90,35
+2,30,2,0,0,1500,28,"Topspin (downforce) control set",4,-90,36
+2,28,2,0.03,0,1500,30,"Topspin (downforce) control set",4,-90,37
+2,26,2,0.29,0,1500,32,"Topspin (downforce) control set",4,-90,38
+2,24,2,2.78,0,1500,34,"Topspin (downforce) control set",4,-90,39
+2,22,2,22.79,0,1500,36,"Topspin (downforce) control set",4,-90,40
+2,25.5,10,97.94,0,0,24,"Heavy, local tune near 26.5 m/s corridor",5,90,41
+2,26,10,57.33,0,0,25,"Heavy, local tune near 26.5 m/s corridor",5,90,42
+2,26.5,10,35.11,0,0,25.5,"Heavy, local tune near 26.5 m/s corridor",5,90,43
+2,27,10,31.44,0,0,24.5,"Heavy, local tune near 26.5 m/s corridor",5,90,44
+2,27.5,10,28.41,0,0,23.5,"Heavy, local tune near 26.5 m/s corridor",5,90,45
+2,28,10,82.88,0,0,19,"Heavy, local tune near 29 m/s corridor",5,90,46
+2,28.5,10,43.79,0,0,20,"Heavy, local tune near 29 m/s corridor",5,90,47
+2,29,10,22.01,0,0,21,"Heavy, local tune near 29 m/s corridor",5,90,48
+2,29.5,10,22.77,0,0,20,"Heavy, local tune near 29 m/s corridor",5,90,49
+2,30,10,19.24,0,0,19.5,"Heavy, local tune near 29 m/s corridor",5,90,50
+1.16,16.01,4.45,0,75,1915.55,-30.82,"VANILLA_BO",6,-23.84,51
+1.92,17.8,7.47,0.01,39.14,1803.73,-28.74,"VANILLA_BO",6,14.61,52
+0.65,19.63,2.76,0.01,-25.91,2461.5,-20.67,"VANILLA_BO",6,-14.03,53
+0.21,38.08,3.5,0.03,-50.76,1892.94,83.12,"VANILLA_BO",6,171.45,54
+0.98,5.77,2.75,0.01,58.43,601.39,22.22,"VANILLA_BO",6,-4.74,55
+2,30.67,10,0.02,1.2,823.17,-14.07,"VANILLA_BO",6,130.62,56
+0,14.85,5.62,0,-2.98,1351,-43.62,"VANILLA_BO",6,-144.69,57
+0.15,33.35,8.18,0,33.76,984.51,48.05,"VANILLA_BO",6,-33.9,58
+0.44,38.27,4.07,0,-49.26,1863.2,77.03,"VANILLA_BO",6,-18.35,59
+1.97,9.44,9.75,0.05,14.24,2927.43,29.56,"VANILLA_BO",6,-47.11,60
+2,25.45,10,95.98,0,0,24,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,61
+2,25.55,10,99.47,0,0,24,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,62
+2,25.5,10,95.02,0,0,23.9,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,63
+2,25.5,10,97.38,0,0,24.1,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,64
+2,25.4,10,90.91,0,0,24,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,65
+2,25.6,10,93.61,0,0,24,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,66
+2,25.4,10,93.97,0,0,24.1,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,67
+2,25.6,10,96.89,0,0,23.9,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,68
+2,25.5,10,59.18,0,300,23.9,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,69
+2,25.45,10,57.75,0,300,24,"Ultra-local refine around incumbent (heavy, spin-off)",7,90,70
+1.36,34.06,3.03,0,89.92,1588.77,23.53,"VANILLA_BO",8,-95.6,71
+0.42,47.72,4.25,0.01,20.42,2653.55,-14.46,"VANILLA_BO",8,-109.68,72
+2,25.31,9.33,0.01,-0.01,0,-41.34,"VANILLA_BO",8,94.23,73
+0.45,16.8,7.51,0.15,-37.72,1509.14,26.65,"VANILLA_BO",8,-147.1,74
+1.39,8.07,1.98,0,71.72,2592.67,88.83,"VANILLA_BO",8,-154.59,75
+0.56,20.94,1.29,0.01,-57.65,855.95,-11.15,"VANILLA_BO",8,147.26,76
+0.26,46.48,1.59,0,-74.25,1169.78,80.66,"VANILLA_BO",8,-170.55,77
+1.29,27.01,4.78,0.01,-46.54,2018.19,-7.69,"VANILLA_BO",8,95.29,78
+0.08,22.35,1.88,0.19,-29.25,227.28,72.79,"VANILLA_BO",8,11.81,79
+1.43,28.24,5.82,0,76.77,2424.65,58.49,"VANILLA_BO",8,126.31,80
+2,25.54,10,99.21,0,0,24,"Ultra-fine v0 sweep at fixed pitch",9,90,81
+2,25.55,10,99.44,0,0,24,"Ultra-fine v0 sweep at fixed pitch",9,90,82
+2,25.55,10,99.42,0,0,24,"Ultra-fine v0 sweep at fixed pitch",9,90,83
+2,25.57,10,99.17,0,0,24,"Ultra-fine v0 sweep at fixed pitch",9,90,84
+2,25.57,10,98.83,0,0,24,"Ultra-fine v0 sweep at fixed pitch",9,90,85
+2,25.59,10,94.02,0,0,24,"Ultra-fine v0 sweep at fixed pitch",9,90,86
+2,25.55,10,99.59,0,0,24.01,"Sub-degree pitch micro-tuning around incumbent",9,90,87
+2,25.55,10,99.62,0,0,24.01,"Sub-degree pitch micro-tuning around incumbent",9,90,88
+2,25.55,10,99.25,0,0,23.99,"Sub-degree pitch micro-tuning around incumbent",9,90,89
+2,25.55,10,99.26,0,0,23.99,"Sub-degree pitch micro-tuning around incumbent",9,90,90
+0.12,39.93,6.73,0,31.77,746.73,34.84,"VANILLA_BO",10,-14.03,91
+1,37.97,6.66,0.03,47.87,2875.51,53.61,"VANILLA_BO",10,-19.03,92
+2,47.52,5.95,0,82.57,2545.1,15.72,"VANILLA_BO",10,116.19,93
+0.01,35.69,1.3,0,24.51,360.47,-30.84,"VANILLA_BO",10,-93.37,94
+2,7.03,2.21,0.01,33.21,1564.57,74.7,"VANILLA_BO",10,-163.89,95
+2,22.92,8.82,0.42,-30.57,752.45,13.37,"VANILLA_BO",10,-157.26,96
+1.13,44.82,4.32,0,15.71,2986.47,6.85,"VANILLA_BO",10,-31.29,97
+2,24.45,1.3,13.92,18.66,1906,57.19,"VANILLA_BO",10,-32.24,98
+1.31,43.25,1.01,0.01,19.66,1303.61,-44.02,"VANILLA_BO",10,-95.99,99
+2,24.6,9.92,14.18,0.26,0,18.54,"VANILLA_BO",10,98.14,100
+2,25.54,10,99.52,0,0,24.01,"Micro-grid along ridge (spin-off, heavy)",11,90,101
+2,25.54,10,99.59,0,0,24.02,"Micro-grid along ridge (spin-off, heavy)",11,90,102
+2,25.54,10,99.64,0,0,24.02,"Micro-grid along ridge (spin-off, heavy)",11,90,103
+2,25.54,10,99.58,0,0,24.01,"Micro-grid along ridge (spin-off, heavy)",11,90,104
+2,25.54,10,99.65,0,0,24.02,"Micro-grid along ridge (spin-off, heavy)",11,90,105
+2,25.54,10,99.71,0,0,24.02,"Micro-grid along ridge (spin-off, heavy)",11,90,106
+2,25.55,10,99.65,0,0,24.01,"Micro-grid along ridge (spin-off, heavy)",11,90,107
+2,25.55,10,99.74,0,0,24.02,"Micro-grid along ridge (spin-off, heavy)",11,90,108
+2,25.55,10,99.83,0,0,24.02,"Micro-grid along ridge (spin-off, heavy)",11,90,109
+2,25.55,10,99.66,0,0,24.01,"Micro-grid along ridge (spin-off, heavy)",11,90,110
+0.9,35.21,3.81,0,-53.02,40.14,52.69,"VANILLA_BO",12,-61.06,111
+0.48,6.38,9.98,0.01,-29.28,1236.48,20.12,"VANILLA_BO",12,-72.48,112
+0.76,38.95,0.34,0.01,50.74,2711.98,-5.57,"VANILLA_BO",12,-126.4,113
+2,25.85,9.95,69.2,0.08,0,21.66,"VANILLA_BO",12,85.39,114
+1.65,31.3,7.13,0.01,63.34,315.09,-4.14,"VANILLA_BO",12,-91.26,115
+0.32,18.16,7.03,0.01,-77.45,1510.86,3.24,"VANILLA_BO",12,-113.89,116
+0,6.94,0.58,0,32.71,675.04,89.12,"VANILLA_BO",12,-129.67,117
+0.62,19.04,6.42,0.03,-63.06,2431.49,84.43,"VANILLA_BO",12,134.09,118
+1.24,7.1,5.42,0.01,24.64,2608.26,-27.73,"VANILLA_BO",12,167.25,119
+0.83,30.52,9.21,0,62.63,1672.36,23.9,"VANILLA_BO",12,-97.32,120
+2,25.56,10,95.02,0,0,24.02,"Ridge climb at heavy, spin-off",13,90,121
+2,25.56,10,95.16,0,0,24.04,"Ridge climb at heavy, spin-off",13,90,122
+2,25.56,10,95.29,0,0,24.05,"Ridge climb at heavy, spin-off",13,90,123
+2,25.56,10,95.42,0,0,24.05,"Ridge climb at heavy, spin-off",13,90,124
+2,25.56,10,95.55,0,0,24.07,"Ridge climb at heavy, spin-off",13,90,125
+2,25.55,10,95.38,0,0,24.04,"Ridge climb at heavy, spin-off",13,90,126
+2,25.56,10,95.28,0,0,24.04,"Ridge climb at heavy, spin-off",13,90,127
+2,25.56,10,95.17,0,0,24.04,"Ridge climb at heavy, spin-off",13,90,128
+2,25.56,10,95.12,0,0,24.04,"Ridge climb at heavy, spin-off",13,90,129
+2,25.57,10,95.01,0,0,24.04,"Ridge climb at heavy, spin-off",13,90,130
+1.21,10.84,8.04,0.01,-9.38,1870.7,-17.18,"VANILLA_BO",14,-70.88,131
+1.22,35.5,10,0.01,-48.19,63.76,71.77,"VANILLA_BO",14,73.45,132
+0.04,10.37,8.06,0,-27,2769.22,-37.47,"VANILLA_BO",14,3.56,133
+1.52,35.25,10,0,65.27,1686.26,37.26,"VANILLA_BO",14,-17.94,134
+1.42,49.38,5.12,0,27.93,1985.68,74.8,"VANILLA_BO",14,-68.7,135
+1.44,25.23,0.81,0.01,-48.05,1750.37,-38.47,"VANILLA_BO",14,-137.9,136
+2,30.12,8.03,0,5.81,2046.83,34.34,"VANILLA_BO",14,-54.58,137
+2,29.72,7.86,0.12,-33.4,650.26,24.94,"VANILLA_BO",14,118.37,138
+2,2.84,0.01,0,-78.98,554.52,59.59,"VANILLA_BO",14,89.63,139
+1.42,49.38,5.12,0,27.93,1389.65,67.42,"VANILLA_BO",14,88.96,140
+2,25.54,10,99.73,0,0,24.03,"Ridge-line micro-walk (heavy, spin-off)",15,90,141
+2,25.54,10,99.79,0,0,24.03,"Ridge-line micro-walk (heavy, spin-off)",15,90,142
+2,25.55,10,99.82,0,0,24.02,"Ridge-line micro-walk (heavy, spin-off)",15,90,143
+2,25.55,10,99.83,0,0,24.02,"Ridge-line micro-walk (heavy, spin-off)",15,90,144
+2,25.55,10,99.83,0,0,24.02,"Ridge-line micro-walk (heavy, spin-off)",15,90,145
+2,25.55,10,99.83,0,0,24.02,"Ridge-line micro-walk (heavy, spin-off)",15,90,146
+2,25.55,10,99.82,0,0,24.02,"Ridge-line micro-walk (heavy, spin-off)",15,90,147
+2,25.55,10,99.8,0,0,24.02,"Ridge-line micro-walk (heavy, spin-off)",15,90,148
+2,25.55,10,99.75,0,0,24.01,"Ridge-line micro-walk (heavy, spin-off)",15,90,149
+2,25.55,10,99.69,0,0,24.01,"Ridge-line micro-walk (heavy, spin-off)",15,90,150

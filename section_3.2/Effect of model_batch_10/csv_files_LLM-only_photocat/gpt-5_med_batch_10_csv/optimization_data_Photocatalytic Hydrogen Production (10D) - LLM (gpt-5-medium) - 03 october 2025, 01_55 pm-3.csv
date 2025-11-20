@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+2.4,0,0,0,1,2,0,"Cysteine + Disilicate + NaOH synergy (alkaline ridge)",0,1,0,1.5,11.35,1
+2.8,0,0,0,0.5,2.5,0,"Cysteine + Disilicate + NaOH synergy (alkaline ridge)",0,1,0,1,11.82,2
+2,0,0,0,1,1.5,0,"Cysteine + Disilicate + NaOH synergy (alkaline ridge)",0,1,0,2,9.19,3
+2.6,0,0,0,1,3,0,"Cysteine + Disilicate + NaOH synergy (alkaline ridge)",0,1,0,1,14.95,4
+3,0,0,0,0.5,2,0,"Cysteine + Disilicate + NaOH synergy (alkaline ridge)",0,1,0,2,9.66,5
+2.6,0,0,0,0,2.5,0,"Cysteine + Disilicate, no added NaOH",0,1,0,2,9.1,6
+2.2,0,0,0,0,1.5,0,"Cysteine + Disilicate, no added NaOH",0,1,0,2.5,9.68,7
+2.8,0,0,0,0,3,0,"Cysteine + Disilicate, no added NaOH",0,1,0,1.5,9.07,8
+2.4,0,0,0,0,2,0,"Cysteine + Disilicate, no added NaOH",0,1,0,3,8.45,9
+3,0,0,0,0,1,0,"Cysteine + Disilicate, no added NaOH",0,1,0,2.5,10.26,10
+1.2,0,0,0,0.5,2,0,"P10 loading scan under balanced alkaline donor mix",0,2,0,1.5,7.09,11
+1.8,0,0,0,0.5,2,0,"P10 loading scan under balanced alkaline donor mix",0,2,0,1.5,8.67,12
+2.4,0,0,0,0.5,2,0,"P10 loading scan under balanced alkaline donor mix",0,2,0,1.5,9.05,13
+3,0,0,0,0.5,2,0,"P10 loading scan under balanced alkaline donor mix",0,2,0,1.5,8.34,14
+3.6,0,0,0,0.5,2,0,"P10 loading scan under balanced alkaline donor mix",0,2,0,1.5,8.22,15
+1.2,0,0,0,0.25,2,0,"P10 loading scan with disilicate-dominant alkalinity",0,2,0,2,6.88,16
+1.8,0,0,0,0.25,2,0,"P10 loading scan with disilicate-dominant alkalinity",0,2,0,2,8.59,17
+2.4,0,0,0,0.25,2,0,"P10 loading scan with disilicate-dominant alkalinity",0,2,0,2,9.67,18
+3,0,0,0,0.25,2,0,"P10 loading scan with disilicate-dominant alkalinity",0,2,0,2,9.85,19
+3.6,0,0,0,0.25,2,0,"P10 loading scan with disilicate-dominant alkalinity",0,2,0,2,9.49,20
+2.6,0,0,0,0.5,2,0,"SDS-assisted dispersion (minimal doses)",0,3,0,1.5,8.88,21
+2.6,0,0.25,0,0.5,2,0,"SDS-assisted dispersion (minimal doses)",0,3,0,1.5,6.42,22
+2.6,0,0.5,0,0.5,2,0,"SDS-assisted dispersion (minimal doses)",0,3,0,1.5,2.77,23
+2.2,0,0.25,0,0.5,2,0,"SDS-assisted dispersion (minimal doses)",0,3,0,1.5,6.23,24
+3,0,0.25,0,0.5,2,0,"SDS-assisted dispersion (minimal doses)",0,3,0,1.5,6.48,25
+2.6,0,0,0,0.5,2,0,"PVP-assisted stabilization (minimal doses)",0,3,0,1.5,8.88,26
+2.6,0.25,0,0,0.5,2,0,"PVP-assisted stabilization (minimal doses)",0,3,0,1.5,7.49,27
+2.6,0.5,0,0,0.5,2,0,"PVP-assisted stabilization (minimal doses)",0,3,0,1.5,5.72,28
+2.2,0.25,0,0,0.5,2,0,"PVP-assisted stabilization (minimal doses)",0,3,0,1.5,7.5,29
+3,0.25,0,0,0.5,2,0,"PVP-assisted stabilization (minimal doses)",0,3,0,1.5,7.29,30
+2,0,0,0,0,0,0,"Minimal-additive baselines and P10 shading check",0,4,0,0,1.73,31
+2,0,0,0,0,0.5,0,"Minimal-additive baselines and P10 shading check",0,4,0,0,3.65,32
+2,0,0,0,0,1,0,"Minimal-additive baselines and P10 shading check",0,4,0,0,4.8,33
+3,0,0,0,0,0.5,0,"Minimal-additive baselines and P10 shading check",0,4,0,0,4.12,34
+1.6,0,0,0,0,1,0,"Minimal-additive baselines and P10 shading check",0,4,0,0,4.11,35
+2.6,0,0,0.25,0.5,2,0,"NaCl perturbation under strong-performing mix",0,4,0,1.5,10.13,36
+2.6,0,0,0.5,0.5,2,0,"NaCl perturbation under strong-performing mix",0,4,0,1.5,10.86,37
+2.2,0,0,0.25,0.5,2,0,"NaCl perturbation under strong-performing mix",0,4,0,1.5,10,38
+3,0,0,0.25,0.5,2,0,"NaCl perturbation under strong-performing mix",0,4,0,1.5,9.89,39
+2.2,0,0,0.5,0.5,2,0,"NaCl perturbation under strong-performing mix",0,4,0,1.5,10.31,40
+2.6,0,0,0,0.5,2,0,"Trace Methylene Blue test (photosensitizer perturbation)",0,5,0.25,1.5,1.99,41
+2.6,0,0,0,0.5,2,0,"Trace Methylene Blue test (photosensitizer perturbation)",0,5,0.5,1.5,0.11,42
+2.2,0,0,0,0.5,2,0,"Trace Methylene Blue test (photosensitizer perturbation)",0,5,0.25,1.5,1.77,43
+3,0,0,0,0.5,2,0,"Trace Methylene Blue test (photosensitizer perturbation)",0,5,0.25,1.5,2.21,44
+2.2,0,0,0,0.5,2,0,"Trace Methylene Blue test (photosensitizer perturbation)",0,5,0.5,1.5,0.1,45
+2.6,0,0,0,0.5,2,0.25,"Trace Acid Red 87 test (photosensitizer perturbation)",0,5,0,1.5,3.95,46
+2.6,0,0,0,0.5,2,0.5,"Trace Acid Red 87 test (photosensitizer perturbation)",0,5,0,1.5,0.47,47
+2.2,0,0,0,0.5,2,0.25,"Trace Acid Red 87 test (photosensitizer perturbation)",0,5,0,1.5,3.64,48
+3,0,0,0,0.5,2,0.25,"Trace Acid Red 87 test (photosensitizer perturbation)",0,5,0,1.5,4.22,49
+2.2,0,0,0,0.5,2,0.5,"Trace Acid Red 87 test (photosensitizer perturbation)",0,5,0,1.5,0.38,50
+2.4,0,0,0,1.5,3,0,"Boost NaOH, trim disilicate at high cysteine",0,6,0,0.5,12.88,51
+2.2,0,0,0,1.25,3,0,"Boost NaOH, trim disilicate at high cysteine",0,6,0,0.5,16.02,52
+2.6,0,0,0,1.5,2.75,0,"Boost NaOH, trim disilicate at high cysteine",0,6,0,0.5,13.79,53
+2.4,0,0,0,1.25,2.75,0,"Boost NaOH, trim disilicate at high cysteine",0,6,0,0.75,14.83,54
+2.4,0,0,0,1.75,3,0,"Boost NaOH, trim disilicate at high cysteine",0,6,0,0.25,11.53,55
+2.4,0,0,0,1.25,3,0,"Fine-tune P10 at optimized chemistry neighborhood",0,6,0,0.75,14.42,56
+2.6,0,0,0,1.25,3,0,"Fine-tune P10 at optimized chemistry neighborhood",0,6,0,0.5,15.12,57
+2.2,0,0,0,1.5,3,0,"Fine-tune P10 at optimized chemistry neighborhood",0,6,0,0.25,14.2,58
+2.8,0,0,0,1.5,2.75,0,"Fine-tune P10 at optimized chemistry neighborhood",0,6,0,0.25,14.66,59
+2,0,0,0,1.25,2.75,0,"Fine-tune P10 at optimized chemistry neighborhood",0,6,0,1,13.41,60
+2.2,0,0,0,1.25,3.25,0,"Push donor limit at optimal base/disilicate",0,7,0,0.5,14.05,61
+2.4,0,0,0,1.25,3.25,0,"Push donor limit at optimal base/disilicate",0,7,0,0.5,13.86,62
+2.2,0,0,0,1,3.25,0,"Push donor limit at optimal base/disilicate",0,7,0,0.75,13.75,63
+2.6,0,0,0,1.25,3,0,"Fine-tune disilicate at NaOH 1.25; scan P10",0,7,0,0.75,14.23,64
+2,0,0,0,1.25,3,0,"Fine-tune disilicate at NaOH 1.25; scan P10",0,7,0,0.5,16.58,65
+2.4,0,0,0,1.25,3,0,"Fine-tune disilicate at NaOH 1.25; scan P10",0,7,0,0.5,15.49,66
+2.8,0,0,0,1.25,3,0,"Fine-tune disilicate at NaOH 1.25; scan P10",0,7,0,0.5,15,67
+2.2,0,0,0,1.25,2.75,0,"Fine-tune disilicate at NaOH 1.25; scan P10",0,7,0,0.75,14.94,68
+2.2,0,0,0,1.5,3,0,"NaOH sensitivity at local optimum",0,7,0,0.5,13.13,69
+2.2,0,0,0,1,3,0,"NaOH sensitivity at local optimum",0,7,0,0.5,16.59,70
+1.6,0,0,0,1,3,0,"Mitigate light shading by lowering P10 at NaOH 1.0, Sd 0.5",0,8,0,0.5,18.9,71
+1.8,0,0,0,1,3,0,"Mitigate light shading by lowering P10 at NaOH 1.0, Sd 0.5",0,8,0,0.5,18.33,72
+2,0,0,0,1,3,0,"Mitigate light shading by lowering P10 at NaOH 1.0, Sd 0.5",0,8,0,0.5,17.48,73
+2.4,0,0,0,1,3,0,"Mitigate light shading by lowering P10 at NaOH 1.0, Sd 0.5",0,8,0,0.5,15.86,74
+2,0,0,0,0.75,3,0,"Base partition tuning around the ridge",0,8,0,0.5,14.82,75
+2.2,0,0,0,0.75,3,0,"Base partition tuning around the ridge",0,8,0,0.5,14.27,76
+2,0,0,0,1,3,0,"Base partition tuning around the ridge",0,8,0,0.75,16.41,77
+2.2,0,0,0,1,3,0,"Base partition tuning around the ridge",0,8,0,0.75,15.95,78
+1.8,0,0,0,1.25,3,0,"Base partition tuning around the ridge",0,8,0,0.5,17.04,79
+2,0,0,0,1,2.75,0,"Check slight donor reduction",0,8,0,0.5,16.81,80
+1.2,0,0,0,0.75,3.5,0,"Low-P10, high-donor, reduced-disilicate niche",0,9,0,0.25,10.46,81
+1.4,0,0,0,1,3.5,0,"Low-P10, high-donor, reduced-disilicate niche",0,9,0,0.25,11.93,82
+1.6,0,0,0,1,3.25,0,"Low-P10, high-donor, reduced-disilicate niche",0,9,0,0.25,16.23,83
+1.2,0,0,0,1.25,3.25,0,"Low-P10, high-donor, reduced-disilicate niche",0,9,0,0.25,14.48,84
+1.4,0,0,0,0.75,3.25,0,"Low-P10, high-donor, reduced-disilicate niche",0,9,0,0.5,13.62,85
+1.2,0,0,0,1,3,0,"Confirm P10 optimum and ridge sensitivities",0,9,0,0.5,18.55,86
+1.4,0,0,0,1,3,0,"Confirm P10 optimum and ridge sensitivities",0,9,0,0.5,19,87
+1.6,0,0,0,1,2.75,0,"Confirm P10 optimum and ridge sensitivities",0,9,0,0.5,17.46,88
+1.6,0,0,0,0.75,3,0,"Confirm P10 optimum and ridge sensitivities",0,9,0,0.5,15.65,89
+1.6,0,0,0,1,3,0,"Confirm P10 optimum and ridge sensitivities",0,9,0,0.75,17.02,90
+1,0,0,0,1,3,0,"Tight optimum at NaOH 1.0, LCys 3.0, Sd 0.5; low P10 mitigates shading",0,10,0,0.5,17.58,91
+1.4,0,0,0,1,2.75,0,"Tight optimum at NaOH 1.0, LCys 3.0, Sd 0.5; low P10 mitigates shading",0,10,0,0.5,17.3,92
+1.4,0,0,0,1,3.25,0,"Tight optimum at NaOH 1.0, LCys 3.0, Sd 0.5; low P10 mitigates shading",0,10,0,0.5,15.57,93
+1.2,0,0,0,1,3.25,0,"Tight optimum at NaOH 1.0, LCys 3.0, Sd 0.5; low P10 mitigates shading",0,10,0,0.5,15.17,94
+1,0,0,0,1,2.75,0,"Tight optimum at NaOH 1.0, LCys 3.0, Sd 0.5; low P10 mitigates shading",0,10,0,0.5,15.77,95
+1.4,0,0,0,1,3,0,"Disilicate fine-tuning around 0.5 mL at low P10",0,10,0,0.25,19.62,96
+1.4,0,0,0,1,3,0,"Disilicate fine-tuning around 0.5 mL at low P10",0,10,0,0.75,16.9,97
+1.2,0,0,0,1,3,0,"Disilicate fine-tuning around 0.5 mL at low P10",0,10,0,0.75,16.4,98
+1.4,0,0,0,1.25,3,0,"Slightly higher NaOH at low P10 to probe base-limited kinetics",0,10,0,0.5,17.12,99
+1.4,0,0,0,1.25,3,0,"Slightly higher NaOH at low P10 to probe base-limited kinetics",0,10,0,0.75,15.11,100
+1,0,0,0,1,3,0,"Fine-scan P10 at Sd 0.25 (mitigate shading)",0,11,0,0.25,18.21,101
+1.2,0,0,0,1,3,0,"Fine-scan P10 at Sd 0.25 (mitigate shading)",0,11,0,0.25,19.2,102
+1.6,0,0,0,1,3,0,"Fine-scan P10 at Sd 0.25 (mitigate shading)",0,11,0,0.25,19.4,103
+1.4,0,0,0,1,3,0,"Disilicate boundary check (Sd → 0)",0,11,0,0,18.19,104
+1.4,0,0,0,0.75,3,0,"NaOH sensitivity at Sd 0.25",0,11,0,0.25,15.75,105
+1.4,0,0,0,1.25,3,0,"NaOH sensitivity at Sd 0.25",0,11,0,0.25,17.92,106
+1.2,0,0,0,0.75,3,0,"NaOH sensitivity at Sd 0.25",0,11,0,0.25,15.49,107
+1.4,0,0,0,1,2.75,0,"LCysteine sensitivity at Sd 0.25",0,11,0,0.25,17.58,108
+1.4,0,0,0,1,3.25,0,"LCysteine sensitivity at Sd 0.25",0,11,0,0.25,16.2,109
+1.4,0,0,0.25,1,3,0,"Ionic strength probe (NaCl)",0,11,0,0.25,18.94,110
+1.8,0,0,0,1,3,0,"P10 curvature at Sd 0.25, NaOH 1.0, LCys 3.0",0,12,0,0.25,18.66,111
+2,0,0,0,1,3,0,"P10 curvature at Sd 0.25, NaOH 1.0, LCys 3.0",0,12,0,0.25,17.62,112
+2.2,0,0,0,1,3,0,"P10 curvature at Sd 0.25, NaOH 1.0, LCys 3.0",0,12,0,0.25,16.56,113
+1.4,0,0,0,1,2.5,0,"LCysteine fine-tuning at low P10",0,12,0,0.25,11.74,114
+1.6,0,0,0,1,2.5,0,"LCysteine fine-tuning at low P10",0,12,0,0.25,12.21,115
+1.6,0,0,0,1,3.5,0,"LCysteine fine-tuning at low P10",0,12,0,0.25,12.59,116
+1.2,0,0,0,1,3.5,0,"LCysteine fine-tuning at low P10",0,12,0,0.25,11.23,117
+1.6,0,0,0.25,1,3,0,"Ionic strength micro-perturbation (NaCl) near optimum",0,12,0,0.25,18.93,118
+1.2,0,0,0.25,1,3,0,"Ionic strength micro-perturbation (NaCl) near optimum",0,12,0,0.25,18.43,119
+1.4,0,0,0,1.25,3,0,"Disilicate necessity boundary check",0,12,0,0,17.1,120
+1.4,0,0,0.5,1,3,0,"Ionic-strength sweep at the optimum ridge",0,13,0,0.25,16.32,121
+1.4,0,0,0.75,1,3,0,"Ionic-strength sweep at the optimum ridge",0,13,0,0.25,13.06,122
+1.6,0,0,0.5,1,3,0,"Ionic-strength sweep at the optimum ridge",0,13,0,0.25,16.55,123
+1.2,0,0,0.5,1,3,0,"Ionic-strength sweep at the optimum ridge",0,13,0,0.25,15.76,124
+1,0,0,0.25,1,3,0,"Ionic-strength sweep at the optimum ridge",0,13,0,0.25,17.43,125
+1.4,0,0,0.25,1,3,0,"Disilicate-to-NaCl substitution at Sd = 0",0,13,0,0,17.77,126
+1,0,0,0,1,3,0,"Disilicate-to-NaCl substitution at Sd = 0",0,13,0,0,16.95,127
+1.4,0,0,0,1,3.75,0,"LCysteine boundary tests (donor limits)",0,13,0,0.25,8.06,128
+1.4,0,0,0,1,2.25,0,"LCysteine boundary tests (donor limits)",0,13,0,0.25,6.76,129
+2.4,0,0,0,1,3,0,"P10 shading tail at optimal chemistry",0,13,0,0.25,15.71,130
+1.6,0,0,0,1,3,0,"Disilicate-free boundary at NaOH 1.0 may enhance transport/adsorption at low P10",0,14,0,0,18.03,131
+1.8,0,0,0,1,3,0,"Disilicate-free boundary at NaOH 1.0 may enhance transport/adsorption at low P10",0,14,0,0,17.44,132
+1.2,0,0,0,1,3,0,"Disilicate-free boundary at NaOH 1.0 may enhance transport/adsorption at low P10",0,14,0,0,17.82,133
+2,0,0,0,1,3,0,"Disilicate-free boundary at NaOH 1.0 may enhance transport/adsorption at low P10",0,14,0,0,16.61,134
+1.6,0,0,0,1.25,3,0,"Slightly higher NaOH at Sd 0.25 to probe base-limited kinetics across P10",0,14,0,0.25,18.05,135
+1.8,0,0,0,1.25,3,0,"Slightly higher NaOH at Sd 0.25 to probe base-limited kinetics across P10",0,14,0,0.25,17.79,136
+1.2,0,0,0,1.25,3,0,"Slightly higher NaOH at Sd 0.25 to probe base-limited kinetics across P10",0,14,0,0.25,17.36,137
+1.6,0,0,0,0.75,3,0,"Slightly lower NaOH at Sd 0.25 to confirm curvature and potential donor-limited niche",0,14,0,0.25,15.6,138
+1.8,0,0,0,0.75,3,0,"Slightly lower NaOH at Sd 0.25 to confirm curvature and potential donor-limited niche",0,14,0,0.25,15.13,139
+1,0,0,0,0.75,3,0,"Slightly lower NaOH at Sd 0.25 to confirm curvature and potential donor-limited niche",0,14,0,0.25,14.85,140
+1,0,0,0,1.25,3,0,"Base-partition tuning at low P10",0,15,0,0.25,16.4,141
+2,0,0,0,1.25,3,0,"Base-partition tuning at low P10",0,15,0,0.25,17.26,142
+1.4,0,0.25,0,1,3,0,"Dispersion aids at trace levels (risk-controlled)",0,15,0,0.25,10.62,143
+1.4,0.25,0,0,1,3,0,"Dispersion aids at trace levels (risk-controlled)",0,15,0,0.25,13.44,144
+1.8,0,0,0.25,1,3,0,"Ionic-strength micro-perturbations",0,15,0,0.25,18.47,145
+1,0,0,0.25,1,3,0,"Ionic-strength micro-perturbations",0,15,0,0,16.37,146
+1.6,0,0,0,1,2.75,0,"Donor fine-tuning at low P10",0,15,0,0.25,17.66,147
+1.2,0,0,0,1,3.25,0,"Donor fine-tuning at low P10",0,15,0,0.25,15.81,148
+1.2,0,0,0,1.25,3,0,"Base-partition at Sd=0 boundary",0,15,0,0,16.53,149
+1.6,0,0,0,1,2.75,0,"Base-partition at Sd=0 boundary",0,15,0,0.25,17.66,150

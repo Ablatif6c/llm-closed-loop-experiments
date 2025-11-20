@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0,0,1,3,0,"Balanced high pH with mixed bases, high P10",0,1,0,1,16.32,1
+4.6,0,0,0,1.25,3.25,0,"Balanced high pH with mixed bases, high P10",0,1,0,0.5,17.72,2
+4.8,0,0,0,1.25,2.75,0,"Balanced high pH with mixed bases, high P10",0,1,0,1,15.09,3
+5,0,0,0,1,3.5,0,"Balanced high pH with mixed bases, high P10",0,1,0,0.5,17.41,4
+4.4,0,0,0,1.5,2.5,0,"Balanced high pH with mixed bases, high P10",0,1,0,1,14.73,5
+5,0,0,0,2,2.75,0,"NaOH-dominant base regime",0,1,0,0.25,16.79,6
+3.8,0,0,0,1.75,3.25,0,"NaOH-dominant base regime",0,1,0,0,12.14,7
+4.2,0,0,0,2.5,2.25,0,"NaOH-dominant base regime",0,1,0,0.25,17.5,8
+4.6,0,0,0,1.5,3.5,0,"NaOH-dominant base regime",0,1,0,0,13.08,9
+4,0,0,0,2.25,2.5,0,"NaOH-dominant base regime",0,1,0,0.25,18.12,10
+5,0,0,0,0.75,2,0,"Disilicate-heavy buffering with moderate NaOH",0,2,0,2.25,12.11,11
+4.6,0,0,0,0.5,2.5,0,"Disilicate-heavy buffering with moderate NaOH",0,2,0,2,9.95,12
+4.8,0,0,0,1,2.25,0,"Disilicate-heavy buffering with moderate NaOH",0,2,0,1.75,14.02,13
+4.2,0,0,0,0.5,3,0,"Disilicate-heavy buffering with moderate NaOH",0,2,0,1.5,12.5,14
+5,0,0,0,0.75,2.75,0,"Disilicate-heavy buffering with moderate NaOH",0,2,0,1.5,12.27,15
+1,0,0,0,1.5,3,0,"P10 saturation sweep at fixed near-optimal liquids",0,2,0,0.5,11.69,16
+1.8,0,0,0,1.5,3,0,"P10 saturation sweep at fixed near-optimal liquids",0,2,0,0.5,13.37,17
+2.6,0,0,0,1.5,3,0,"P10 saturation sweep at fixed near-optimal liquids",0,2,0,0.5,12.63,18
+3.4,0,0,0,1.5,3,0,"P10 saturation sweep at fixed near-optimal liquids",0,2,0,0.5,13.01,19
+4.2,0,0,0,1.5,3,0,"P10 saturation sweep at fixed near-optimal liquids",0,2,0,0.5,15.06,20
+4.8,0,0,0.25,1.25,3,0,"Micro‑dose NaCl for ionic strength",0,3,0,0.5,17.13,21
+5,0,0,0.5,1,3,0,"Micro‑dose NaCl for ionic strength",0,3,0,0.5,15.86,22
+4.6,0,0,0.75,0.75,3,0,"Micro‑dose NaCl for ionic strength",0,3,0,0.5,14.39,23
+4.4,0,0,0.5,1,3.25,0,"Micro‑dose NaCl for ionic strength",0,3,0,0.25,16.89,24
+4.2,0,0,0.5,1.5,2.75,0,"Micro‑dose NaCl for ionic strength",0,3,0,0.25,14.56,25
+5,0,0,0,0.5,4.25,0,"Scavenger‑dominant with modest base",0,3,0,0.25,15.59,26
+4.6,0,0,0,0.75,4,0,"Scavenger‑dominant with modest base",0,3,0,0.25,15.32,27
+4.8,0,0,0,1,3.75,0,"Scavenger‑dominant with modest base",0,3,0,0.25,14.99,28
+4,0,0,0,0.5,4,0,"Scavenger‑dominant with modest base",0,3,0,0.5,16.12,29
+3.8,0,0,0,0.75,3.75,0,"Scavenger‑dominant with modest base",0,3,0,0.5,14.43,30
+5,0,0,0,2,1.5,0,"Extreme base fraction exploration",0,4,0,1.5,11.12,31
+4.8,0,0,0,2.25,2,0,"Extreme base fraction exploration",0,4,0,0.75,15.36,32
+4.6,0,0,0,2.5,2.25,0,"Extreme base fraction exploration",0,4,0,0.25,17.18,33
+4.2,0,0,0,2.5,2.5,0,"Extreme base fraction exploration",0,4,0,0,16.53,34
+4,0,0,0,2,1.75,0,"Extreme base fraction exploration",0,4,0,1.25,14.75,35
+5,0,0,0,2,3,0,"NaOH:disilicate ratio scan at fixed L‑cysteine",0,4,0,0,14.26,36
+4.8,0,0,0,1.75,3,0,"NaOH:disilicate ratio scan at fixed L‑cysteine",0,4,0,0.25,15.1,37
+4.6,0,0,0,1.5,3,0,"NaOH:disilicate ratio scan at fixed L‑cysteine",0,4,0,0.5,15.5,38
+4.4,0,0,0,1.25,3,0,"NaOH:disilicate ratio scan at fixed L‑cysteine",0,4,0,0.75,17.5,39
+4.2,0,0,0,1,3,0,"NaOH:disilicate ratio scan at fixed L‑cysteine",0,4,0,1,18.71,40
+5,0,0,0,1.25,3.25,0,"Local exploitation around presumed optimum",0,5,0,0.5,16.53,41
+4.8,0,0,0,1,3.5,0,"Local exploitation around presumed optimum",0,5,0,0.5,17.96,42
+4.6,0,0,0,1.5,3,0,"Local exploitation around presumed optimum",0,5,0,0.5,15.5,43
+5,0,0,0,1.75,2.75,0,"Local exploitation around presumed optimum",0,5,0,0.5,15.38,44
+4.8,0,0,0,0.75,3.75,0,"Local exploitation around presumed optimum",0,5,0,0.5,17.87,45
+1.4,0,0,0,1.25,3.25,0,"P10 loading sweep at best liquids",0,5,0,0.5,14.25,46
+2.2,0,0,0,1.25,3.25,0,"P10 loading sweep at best liquids",0,5,0,0.5,14.05,47
+3,0,0,0,1.25,3.25,0,"P10 loading sweep at best liquids",0,5,0,0.5,14.05,48
+3.8,0,0,0,1.25,3.25,0,"P10 loading sweep at best liquids",0,5,0,0.5,16.49,49
+4.6,0,0,0,1.25,3.25,0,"P10 loading sweep at best liquids",0,5,0,0.5,17.72,50
+3.6,0,0.25,0,0.75,0.25,2,"VANILLA_BO",0.25,6,1,2.5,0,51
+3.4,0,0.25,0,0,4.25,0,"VANILLA_BO",0,6,0,0.25,4.88,52
+3.2,0.25,0.75,0.25,0.75,2.25,0.25,"VANILLA_BO",0,6,0.25,0.75,0.2,53
+3.6,0.25,0.25,0.25,0.75,1.75,0.25,"VANILLA_BO",0.25,6,0.25,0.5,0.4,54
+3,0.25,0.75,0,0.75,2.25,0.25,"VANILLA_BO",0,6,0.25,0.5,0.18,55
+3,0.25,0.5,1,0.5,0.25,2,"VANILLA_BO",0,6,0,1,0,56
+4.4,0,0,0,1,3.25,0,"VANILLA_BO",0,6,0,0.75,19.42,57
+3.2,0.5,0.25,1.75,1.25,0.25,0.25,"VANILLA_BO",0,6,0.5,1,0.04,58
+2.2,0.25,0.25,1.25,1.25,0.25,0.25,"VANILLA_BO",0.25,6,0.5,0.5,0.05,59
+3.4,0,0.75,0.25,0.25,0.5,0.25,"VANILLA_BO",0.5,6,1.75,0.25,0,60
+1.8,1.75,0,1.5,0.25,0,0,"VANILLA_BO",1.25,7,0.25,4.75,0,61
+4,0,0,0.75,1.5,2,0,"VANILLA_BO",0,7,0,2.25,6.33,62
+2.6,0,0,0.5,1,1.25,1,"VANILLA_BO",0,7,0.25,2.75,0.01,63
+3,0.75,1,1,0,0,0,"VANILLA_BO",1.25,7,0,3,0,64
+2.8,0.25,1,1.75,0,0,1,"VANILLA_BO",0.5,7,0,3.5,0,65
+1,0.5,0.75,0.5,0.25,1,1,"VANILLA_BO",0.75,7,0.25,4.25,0,66
+3.6,0,0,0,1.25,1.75,0,"VANILLA_BO",0,7,0,1.75,12.48,67
+3.2,0.75,1.25,0.25,0,0.25,0.25,"VANILLA_BO",0.5,7,0.5,3.25,0,68
+4,0,1.75,0,1,0.75,0.5,"VANILLA_BO",0,7,0.5,3.25,0,69
+4.6,0.25,0.5,0.5,0.75,1,0.25,"VANILLA_BO",0.5,7,0.5,3.75,0,70
+4.6,0,0,0,1,3.25,0,"Local exploitation around the current optimum (LCys 3.25 mL)",0,8,0,0.75,19.3,71
+4.4,0,0,0,0.75,3.25,0,"Local exploitation around the current optimum (LCys 3.25 mL)",0,8,0,1,17.15,72
+4.8,0,0,0,1.25,3.25,0,"Local exploitation around the current optimum (LCys 3.25 mL)",0,8,0,0.5,17.26,73
+4.2,0,0,0,1,3.25,0,"Local exploitation around the current optimum (LCys 3.25 mL)",0,8,0,0.75,19.11,74
+4.4,0,0,0,0.5,3.25,0,"Local exploitation around the current optimum (LCys 3.25 mL)",0,8,0,1.25,14.18,75
+4.6,0,0,0,1,3,0,"Buffered-base ridge (LCys 3.00 mL; NaOH 1.00 mL + disilicate 1.00 mL)",0,8,0,1,18.07,76
+4.8,0,0,0,1,3,0,"Buffered-base ridge (LCys 3.00 mL; NaOH 1.00 mL + disilicate 1.00 mL)",0,8,0,1,17.3,77
+4.6,0,0,0,1.25,3,0,"Buffered-base ridge (LCys 3.00 mL; NaOH 1.00 mL + disilicate 1.00 mL)",0,8,0,0.75,17.19,78
+4.4,0,0,0,0.75,3,0,"Buffered-base ridge (LCys 3.00 mL; NaOH 1.00 mL + disilicate 1.00 mL)",0,8,0,1.25,15.61,79
+4.2,0,0,0,1.25,3,0,"Buffered-base ridge (LCys 3.00 mL; NaOH 1.00 mL + disilicate 1.00 mL)",0,8,0,0.75,17.53,80
+1,0,0,0,0,0,0,"VANILLA_BO",0,9,5,1.75,0,81
+4.4,0,0,0,2,2.25,0,"VANILLA_BO",0.5,9,0,0.25,0.11,82
+2,0.5,0,0.5,1,0.75,0,"VANILLA_BO",0,9,0.5,1.5,0.07,83
+2.4,1,0.75,1,0.75,0,0.75,"VANILLA_BO",0.75,9,0,2.5,0,84
+3,0,1,0.5,0,0.5,0.5,"VANILLA_BO",1,9,0.5,2.25,0,85
+3.8,0,0.25,0.25,0,0.75,0.25,"VANILLA_BO",1,9,0.75,1.75,0,86
+4.4,0,0,0,2,2.25,0.75,"VANILLA_BO",0,9,0,0,0.13,87
+4.8,0.5,0.75,0,0.75,0.5,0.25,"VANILLA_BO",1,9,0.25,1.5,0.01,88
+4.4,0.25,0,0.25,0,0.75,0,"VANILLA_BO",1.5,9,0.25,2.5,0,89
+4.4,0.5,1,0.25,0.25,0.5,0.5,"VANILLA_BO",1,9,0.25,3.5,0,90
+4.8,0,0,0,1,3.25,0,"P10 saturation at best liquids",0,10,0,0.75,18.75,91
+5,0,0,0,1,3.25,0,"P10 saturation at best liquids",0,10,0,0.75,17.83,92
+4,0,0,0,1,3.25,0,"P10 saturation at best liquids",0,10,0,0.75,18.44,93
+4.4,0,0,0,1.25,3.25,0,"Base-ratio tweaks at LCys 3.25 mL",0,10,0,0.5,17.86,94
+4.2,0,0,0,1.25,3.25,0,"Base-ratio tweaks at LCys 3.25 mL",0,10,0,0.5,17.66,95
+4.6,0,0,0,0.75,3.25,0,"Base-ratio tweaks at LCys 3.25 mL",0,10,0,1,16.91,96
+5,0,0,0,0.75,3.5,0,"Ridge shift to LCys 3.0 or 3.5 mL",0,10,0,0.75,16.91,97
+4.6,0,0,0,0.75,3.5,0,"Ridge shift to LCys 3.0 or 3.5 mL",0,10,0,0.75,17.9,98
+4.2,0,0,0,0.75,3,0,"Ridge shift to LCys 3.0 or 3.5 mL",0,10,0,1.25,15.84,99
+5,0,0,0,0.75,3,0,"Ridge shift to LCys 3.0 or 3.5 mL",0,10,0,1.25,13.9,100
+1,0,0,5,0,0,0,"VANILLA_BO",0,11,0,5,0,101
+2.6,0,0,1.5,0,0.25,0.75,"VANILLA_BO",0.75,11,0.5,4.5,0,102
+2.6,0,0,0.5,1,1.25,1,"VANILLA_BO",0,11,0.25,2.75,0.01,103
+3,0.75,1,1,0,0.25,0.25,"VANILLA_BO",1.25,11,0,3,0,104
+2.8,0.25,1,1.75,0,0,1,"VANILLA_BO",0.5,11,0,3.5,0,105
+1,0.5,0.5,0.5,0.25,1.25,1,"VANILLA_BO",0.75,11,0.25,4.25,0,106
+4.6,0,0,0,0.5,4.25,0,"VANILLA_BO",0,11,0,1.25,9.75,107
+3.2,0.75,1.25,0.25,0,0.25,0.25,"VANILLA_BO",0.5,11,0.5,3.25,0,108
+4,0,1.75,0,1,0.75,0.5,"VANILLA_BO",0,11,0.5,3.25,0,109
+4.6,0.25,0.5,0.5,0.75,1,0.25,"VANILLA_BO",0.5,11,0.5,3.75,0,110
+5,0,0,0,2.75,0,1.5,"VANILLA_BO",0.75,12,0,3.5,0,111
+4,0,0,0.25,4.75,0,0,"VANILLA_BO",0,12,0,5,0,112
+3,0,0,0,2.75,0,1.25,"VANILLA_BO",0.75,12,0,5,0,113
+3.2,0,0,0,2.5,0,1.25,"VANILLA_BO",1.25,12,0,4,0,114
+4,0,0,0,2.75,0,1.25,"VANILLA_BO",0.75,12,0,4.25,0,115
+3.4,0.25,0,0,2.75,0.25,1,"VANILLA_BO",0.75,12,0,5,0,116
+5,0,0,0,0.5,2.5,0,"VANILLA_BO",0,12,0,3.75,3.47,117
+4,0.25,0.25,0.75,0.75,1,0.25,"VANILLA_BO",0.5,12,1,3.25,0,118
+2.2,0,0,0,2.5,0,1.5,"VANILLA_BO",1,12,0,4.75,0,119
+3,0,0,0,2.25,0,1.25,"VANILLA_BO",1.5,12,0,3.75,0,120
+3.6,0,0,0,1,3.25,0,"Lower P10 at best liquids (reduce turbidity)",0,13,0,0.75,16.57,121
+3.8,0,0,0,1,3.25,0,"Lower P10 at best liquids (reduce turbidity)",0,13,0,0.75,17.55,122
+3.8,0,0,0,1,3,0,"Buffered‑base ridge (LCys 3.00; NaOH 1.00; Dis 1.00)",0,13,0,1,18.08,123
+4,0,0,0,1,3,0,"Buffered‑base ridge (LCys 3.00; NaOH 1.00; Dis 1.00)",0,13,0,1,18.52,124
+4.4,0,0,0,1,3,0,"Buffered‑base ridge (LCys 3.00; NaOH 1.00; Dis 1.00)",0,13,0,1,18.56,125
+4.2,0,0,0,1.5,3.25,0,"NaOH‑dominant split at LCys 3.25 (1.50/0.25)",0,13,0,0.25,15.54,126
+4.4,0,0,0,1.5,3.25,0,"NaOH‑dominant split at LCys 3.25 (1.50/0.25)",0,13,0,0.25,15.82,127
+4.6,0,0,0,1.5,3.25,0,"NaOH‑dominant split at LCys 3.25 (1.50/0.25)",0,13,0,0.25,15.8,128
+4.2,0,0,0,1,3.5,0,"Cysteine‑rich, lightly buffered split (3.50/1.00/0.50)",0,13,0,0.5,17.09,129
+4.6,0,0,0,1,3.5,0,"Cysteine‑rich, lightly buffered split (3.50/1.00/0.50)",0,13,0,0.5,18.07,130
+4.4,0,0,0,2.5,2.5,0,"VANILLA_BO",0,14,0,0.75,11.9,131
+5,0,0,0,1.5,1.75,0,"VANILLA_BO",0,14,0,1,16.8,132
+3.8,1,0,0,1.25,2.25,0,"VANILLA_BO",0,14,0.25,1.25,0.47,133
+4.4,0.75,0,0,1,3.25,0,"VANILLA_BO",0,14,0,0.75,3.58,134
+4.2,0.5,0,0,2.25,2.25,0,"VANILLA_BO",0,14,0,0.75,4.78,135
+4,0.25,0,0.25,1.75,2,0,"VANILLA_BO",0.25,14,0.25,1.75,0.45,136
+4.6,0.75,0,0,1.75,2,0,"VANILLA_BO",0,14,0.5,1,0.03,137
+4.6,0,0,0,1.5,2,0,"VANILLA_BO",0,14,1.5,1,0,138
+5,1,0,0,1.5,1.75,0,"VANILLA_BO",0,14,0,1.25,1.75,139
+2.2,0.25,0.5,0,1.25,0.25,1.25,"VANILLA_BO",1.25,14,0,4,0,140
+3.4,0,0.75,0,0.25,0,2,"VANILLA_BO",1.75,15,0,0,0,141
+1,0,3.75,0.25,0,0,0.75,"VANILLA_BO",0,15,0,0.25,0,142
+3,0,0.25,0,2.25,2,0,"VANILLA_BO",0,15,0,0.25,11.07,143
+1.8,0.25,0,0,0.25,1.25,0.75,"VANILLA_BO",1,15,1.5,1.75,0,144
+4.6,0,0,0,2.25,2.25,0,"VANILLA_BO",0,15,0,0,18.51,145
+4.4,0,0.5,0,2.25,2.25,0,"VANILLA_BO",0,15,0,0,3.79,146
+1,0,4.5,0.25,0,0,0,"VANILLA_BO",0,15,0,1.75,0,147
+2.2,0.5,0.75,0.5,0.5,0.25,0,"VANILLA_BO",0,15,0.25,2.25,0.11,148
+3.6,0,0,0,2.25,2,0,"VANILLA_BO",0,15,0,0,16.67,149
+1.8,2.25,0,0,2.5,0,0,"VANILLA_BO",0.25,15,0,3,0,150

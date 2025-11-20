@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,23,10,52.3,0,0,30,"Heavy ballistic, low angle",1,0,1
+2,23.5,10,91.14,0,0,31.5,"Heavy ballistic, low angle",1,0,2
+2,24,10,61.47,0,0,33,"Heavy ballistic, low angle",1,0,3
+2,22.8,10,58.97,0,0,32,"Heavy ballistic, low angle",1,0,4
+2,24.5,10,59.19,0,0,30.5,"Heavy ballistic, low angle",1,0,5
+2,23,10,83.84,0,0,34,"Heavy ballistic, higher angle",1,0,6
+2,22.6,10,71.07,0,0,35.5,"Heavy ballistic, higher angle",1,0,7
+2,22.2,10,59.46,0,0,37,"Heavy ballistic, higher angle",1,0,8
+2,23.6,10,61.93,0,0,36,"Heavy ballistic, higher angle",1,0,9
+2,21.8,10,46.24,0,0,38,"Heavy ballistic, higher angle",1,0,10
+2,23,10,59.59,0,200,29,"Heavy + upward Magnus",2,-90,11
+2,22.5,10,61.28,0,400,30,"Heavy + upward Magnus",2,-90,12
+2,22,10,61.25,0,600,31,"Heavy + upward Magnus",2,-90,13
+2,23.5,10,52.25,0,800,28,"Heavy + upward Magnus",2,-90,14
+2,23,10,81.98,0,600,30,"Heavy + upward Magnus",2,-90,15
+2,24,10,81.26,0,200,33,"Heavy + downward Magnus",2,90,16
+2,24.5,10,66.01,0,400,34,"Heavy + downward Magnus",2,90,17
+2,25,10,53.65,0,600,35,"Heavy + downward Magnus",2,90,18
+2,24.8,10,84.98,0,800,32,"Heavy + downward Magnus",2,90,19
+2,25.5,10,42.08,0,600,34,"Heavy + downward Magnus",2,90,20
+2,24,2,12.64,0,1000,28,"Medium mass + lift",3,-90,21
+2,23,2,15.49,0,1200,30,"Medium mass + lift",3,-90,22
+2,22.5,2,14.5,0,1400,32,"Medium mass + lift",3,-90,23
+2,25,2,8.64,0,800,29,"Medium mass + lift",3,-90,24
+2,23.5,2,11.01,0,1100,33,"Medium mass + lift",3,-90,25
+2,25,2,63.9,0,0,31,"Medium mass, no spin",3,0,26
+2,24,2,98.38,0,0,33,"Medium mass, no spin",3,0,27
+2,26,2,42.81,0,0,29,"Medium mass, no spin",3,0,28
+2,24.5,2,57.45,0,0,35,"Medium mass, no spin",3,0,29
+2,25.5,2,51.22,0,0,30,"Medium mass, no spin",3,0,30
+2,23.5,10,83.86,-1,0,32,"Yaw sweep (fine lateral control)",4,0,31
+2,23.5,10,83.86,1,0,32,"Yaw sweep (fine lateral control)",4,0,32
+2,23.3,10,79.68,-0.5,0,31.5,"Yaw sweep (fine lateral control)",4,0,33
+2,23.7,10,76.25,0.5,0,33,"Yaw sweep (fine lateral control)",4,0,34
+2,23.5,10,94.68,0,0,32.5,"Yaw sweep (fine lateral control)",4,0,35
+1.4,23.8,10,74.94,0,0,34,"Release height sweep",4,0,36
+1.6,23.6,10,92.87,0,0,33,"Release height sweep",4,0,37
+1.8,23.4,10,86.18,0,0,32,"Release height sweep",4,0,38
+2,23.2,10,68.58,0,0,31,"Release height sweep",4,0,39
+1.5,23.7,10,81.82,0,0,33.5,"Release height sweep",4,0,40
+2,21.5,10,30.74,0,0,35,"Ultra-heavy, low-velocity edge",5,0,41
+2,22,10,36.44,0,0,33,"Ultra-heavy, low-velocity edge",5,0,42
+2,22,10,25.99,0,0,30,"Ultra-heavy, low-velocity edge",5,0,43
+2,21.8,10,28.39,0,0,32,"Ultra-heavy, low-velocity edge",5,0,44
+2,21.2,10,22.71,0,0,34,"Ultra-heavy, low-velocity edge",5,0,45
+2,26,0.8,0.17,0,1500,28,"Realistic boule mass + lift",5,-90,46
+2,25,0.8,1.5,0,1200,30,"Realistic boule mass + lift",5,-90,47
+2,24.5,0.8,1.09,0,1800,32,"Realistic boule mass + lift",5,-90,48
+2,27,0.8,0.06,0,1600,29,"Realistic boule mass + lift",5,-90,49
+2,26,0.8,0.31,0,2000,31,"Realistic boule mass + lift",5,-90,50
+0.76,16.07,4.98,0,89.98,2166.8,-16.58,"VANILLA_BO",6,-104.62,51
+1.56,48.86,3.29,0,54.97,784.54,33.38,"VANILLA_BO",6,17.52,52
+0.6,10,9.5,0.01,-0.55,1830.45,-24.56,"VANILLA_BO",6,-111.14,53
+1.9,12.95,5.41,0.01,57.97,1235.28,-33.09,"VANILLA_BO",6,0.22,54
+0.88,8.59,7.78,0,-68.51,590.62,-39.24,"VANILLA_BO",6,131.59,55
+1.92,12.95,5.89,0.01,57.86,2705.28,-33.24,"VANILLA_BO",6,20.15,56
+0.94,30.08,2.52,0.03,0.63,2518.47,26.64,"VANILLA_BO",6,-146.82,57
+0.13,9.66,3.92,0,32.96,961.7,-17.6,"VANILLA_BO",6,-124.41,58
+1.73,41.86,1.38,0,68.59,655.2,9.56,"VANILLA_BO",6,17.52,59
+0.46,37.09,2.22,0,66.93,2787.28,-39.48,"VANILLA_BO",6,85.7,60
+2,23.9,2,94.21,0,0,33.1,"Local micro-refinement (m=2, h0=2, no spin)",7,0,61
+2,24.1,2,95.76,0,0,32.9,"Local micro-refinement (m=2, h0=2, no spin)",7,0,62
+2,24.05,2,98.68,0,0,33,"Local micro-refinement (m=2, h0=2, no spin)",7,0,63
+2,24,2,99.04,0,0,33.2,"Local micro-refinement (m=2, h0=2, no spin)",7,0,64
+2,23.95,2,93.16,0,0,32.8,"Local micro-refinement (m=2, h0=2, no spin)",7,0,65
+2,23.95,2,75.43,0,150,33,"Tiny Magnus nudges for range tuning (m=2, h0=2)",7,-90,66
+2,24.05,2,73.67,0,150,33,"Tiny Magnus nudges for range tuning (m=2, h0=2)",7,90,67
+2,24,2,65.46,0,200,32.9,"Tiny Magnus nudges for range tuning (m=2, h0=2)",7,-90,68
+2,24,2,65.7,0,200,33.1,"Tiny Magnus nudges for range tuning (m=2, h0=2)",7,90,69
+2,24,2,79.97,0,100,33,"Tiny Magnus nudges for range tuning (m=2, h0=2)",7,-90,70
+2,50,10,0,-66.09,2036.25,15.89,"VANILLA_BO",8,-59.61,71
+1.67,34.43,6.22,0.01,-47.86,2190.2,-15.44,"VANILLA_BO",8,-24.42,72
+1.95,5.25,2.21,0.01,59.18,1371.58,-41.5,"VANILLA_BO",8,149.81,73
+2,48.7,9.98,0.01,-58.75,1371.09,-35.07,"VANILLA_BO",8,19.66,74
+0.9,48.46,9.37,0.01,-31.3,1468.71,-45,"VANILLA_BO",8,14.72,75
+2,34.92,10,0.03,54.57,505.56,1.27,"VANILLA_BO",8,24.87,76
+1.82,48.17,7.21,0,75.15,1085.18,78.65,"VANILLA_BO",8,-34.23,77
+1.5,6.58,8.36,0.01,18.67,1521.06,71.78,"VANILLA_BO",8,-91.9,78
+1.24,23.48,9.93,67.03,-1.12,430.76,32.72,"VANILLA_BO",8,12.58,79
+0.99,39.77,1.52,0.01,12.6,1280.16,-32.78,"VANILLA_BO",8,50.15,80
+2,23.96,2,98,0,0,33.3,"Zero-spin microgrid at best ridge",9,0,81
+2,23.98,2,96.96,0,0,33.3,"Zero-spin microgrid at best ridge",9,0,82
+2,24,2,96.72,0,0,33.3,"Zero-spin microgrid at best ridge",9,0,83
+2,23.96,2,98.26,0,0,33.25,"Zero-spin microgrid at best ridge",9,0,84
+2,23.98,2,99.17,0,0,33.25,"Zero-spin microgrid at best ridge",9,0,85
+2,24,2,95.48,0.1,0,33.25,"Orthogonal micro-tweaks (yaw/height)",9,0,86
+2,24,2,95.48,-0.1,0,33.25,"Orthogonal micro-tweaks (yaw/height)",9,0,87
+1.95,24.02,2,98.18,0,0,33.2,"Orthogonal micro-tweaks (yaw/height)",9,0,88
+2,23.98,2,97.94,0,0,33.35,"Orthogonal micro-tweaks (yaw/height)",9,0,89
+2,24,2,98.03,0,0,33.15,"Orthogonal micro-tweaks (yaw/height)",9,0,90
+1.26,34.85,7.47,0,-70.49,2038.65,38.89,"VANILLA_BO",10,-59.64,91
+1.48,19.27,3.64,0.02,-20.96,1688.15,-4.35,"VANILLA_BO",10,40,92
+1.95,5.25,2.21,0.01,59.18,1371.58,-41.5,"VANILLA_BO",10,149.81,93
+1.09,48.27,8.14,0.01,-58.86,1371.08,-42.22,"VANILLA_BO",10,19.66,94
+0,31.29,3.34,0,18.54,1803.88,-24.02,"VANILLA_BO",10,-46.54,95
+2,14.96,7.86,0.07,20.45,495.13,13.24,"VANILLA_BO",10,24.93,96
+1.82,48.17,7.21,0,75.15,1085.18,78.65,"VANILLA_BO",10,-34.23,97
+1.5,6.58,8.36,0.01,18.67,1521.06,71.78,"VANILLA_BO",10,-91.9,98
+1.73,23.67,5.23,64.26,-2.53,0,32.76,"VANILLA_BO",10,18.41,99
+0.96,39.85,1.55,0.01,12.6,1280.16,-32.8,"VANILLA_BO",10,50.15,100
+2,23.99,2,96.06,0,0,33.26,"Zero-spin micro-mesh around stationary point",11,0,101
+2,24,2,95.94,0,0,33.26,"Zero-spin micro-mesh around stationary point",11,0,102
+2,23.98,2,99.22,0,0,33.26,"Zero-spin micro-mesh around stationary point",11,0,103
+2,23.99,2,96.25,0,0,33.27,"Zero-spin micro-mesh around stationary point",11,0,104
+2,23.99,2,99.7,0,0,33.25,"Zero-spin micro-mesh around stationary point",11,0,105
+2,24,2,96.12,0,0,33.27,"Zero-spin micro-mesh around stationary point",11,0,106
+2,23.98,2,99.15,0,0,33.27,"Zero-spin micro-mesh around stationary point",11,0,107
+2,24,2,95.76,0,0,33.25,"Zero-spin micro-mesh around stationary point",11,0,108
+2,23.98,2,99.24,0,0,33.25,"Zero-spin micro-mesh around stationary point",11,0,109
+2,24,2,95.97,0,0,33.26,"Zero-spin micro-mesh around stationary point",11,0,110
+0,50,0.01,0,68.82,1575.93,25.28,"VANILLA_BO",12,-2.56,111
+0.32,12.81,9.67,0,78.88,153.24,51.47,"VANILLA_BO",12,-70.85,112
+0.49,10.95,4.6,0,80.89,1039.15,-38.56,"VANILLA_BO",12,-158.58,113
+2,23.65,10,65.39,-2.85,494.22,32.27,"VANILLA_BO",12,-180,114
+0.58,1.24,5.3,0,-58.52,2936.32,62.6,"VANILLA_BO",12,56.69,115
+0,50,0.01,0.57,59.75,2914.23,66.85,"VANILLA_BO",12,50.38,116
+0.83,23.88,8.52,0.01,52.22,2280.18,1.36,"VANILLA_BO",12,-169.58,117
+1.08,1.34,9.44,0,-25,2603.42,87.54,"VANILLA_BO",12,80.86,118
+2,29.88,9.66,0.01,15.37,1956.25,43.29,"VANILLA_BO",12,-88.65,119
+2,3.25,2.26,0.01,26.14,2484.08,11.64,"VANILLA_BO",12,-78.38,120
+2,23.99,2,99.53,0,0,33.25,"Zero-spin ultra-fine ridge walk",13,0,121
+2,23.99,2,99.58,0,0,33.25,"Zero-spin ultra-fine ridge walk",13,0,122
+2,23.99,2,99.68,0,0,33.25,"Zero-spin ultra-fine ridge walk",13,0,123
+2,23.99,2,99.79,0,0,33.25,"Zero-spin ultra-fine ridge walk",13,0,124
+2,23.99,2,99.83,0,0,33.24,"Zero-spin ultra-fine ridge walk",13,0,125
+2,24,2,99.88,0,0,33.24,"Zero-spin ultra-fine ridge walk",13,0,126
+2,24,2,99.9,0,0,33.24,"Zero-spin ultra-fine ridge walk",13,0,127
+2,24,2,99.88,0,0,33.24,"Zero-spin ultra-fine ridge walk",13,0,128
+2,23.99,2,99.44,0,0,33.25,"Zero-spin ultra-fine ridge walk",13,0,129
+2,24,2,99.9,0,0,33.24,"Zero-spin ultra-fine ridge walk",13,0,130
+2,0,9.05,0,-64.62,2035.64,42.09,"VANILLA_BO",14,-59.38,131
+1.42,17.33,9.94,0.01,-46.95,2188.73,-44.94,"VANILLA_BO",14,-23.94,132
+1.95,5.25,2.21,0.01,59.18,1371.58,-41.5,"VANILLA_BO",14,149.81,133
+1.09,48.27,8.14,0.01,-58.86,1371.08,-42.22,"VANILLA_BO",14,19.66,134
+2,0,10,0,-31.98,1470.21,-19.46,"VANILLA_BO",14,14.32,135
+2,23.71,10,46.38,-3.28,554.68,32.04,"VANILLA_BO",14,52.67,136
+1.82,48.17,7.21,0,75.15,1085.18,78.65,"VANILLA_BO",14,-34.23,137
+1.5,6.58,8.36,0.01,18.67,1521.06,71.78,"VANILLA_BO",14,-91.9,138
+1.85,23.84,0.19,4.08,18.09,0,33.5,"VANILLA_BO",14,-8.34,139
+0.96,39.85,1.55,0.01,12.6,1280.16,-32.8,"VANILLA_BO",14,50.15,140
+2,24,2,99.87,0,0,33.24,"Ultra-fine zero-spin ridge walk",15,0,141
+2,24,2,99.9,0,0,33.24,"Ultra-fine zero-spin ridge walk",15,0,142
+2,24,2,99.81,0,0,33.24,"Ultra-fine zero-spin ridge walk",15,0,143
+2,24,2,99.89,0,0,33.24,"Ultra-fine zero-spin ridge walk",15,0,144
+2,24,2,99.87,0,0,33.24,"Ultra-fine zero-spin ridge walk",15,0,145
+2,23.99,2,99.8,0,0,33.25,"Ultra-fine zero-spin ridge walk",15,0,146
+2,24,2,95.73,0,0,33.25,"Orthogonal curvature probe",15,0,147
+2,24,2,99.94,0,0,33.24,"Orthogonal curvature probe",15,0,148
+2,24,2,99.84,0,0,33.24,"Orthogonal curvature probe",15,0,149
+2,23.99,2,99.76,0,0,33.24,"Orthogonal curvature probe",15,0,150

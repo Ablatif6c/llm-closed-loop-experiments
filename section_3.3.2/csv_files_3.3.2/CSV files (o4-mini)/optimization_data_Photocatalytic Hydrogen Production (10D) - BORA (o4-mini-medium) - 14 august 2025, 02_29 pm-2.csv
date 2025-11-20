@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0.5,0.5,0.5,1,1.5,0,"High L-Cysteine Moderate pH",0,1,0,0,3.98,1
+4,0.5,0.5,0.5,0.75,1.25,0,"High L-Cysteine Moderate pH",0,1,0,0.5,5.02,2
+4.2,0.5,0.5,0,1,1,0,"High L-Cysteine Moderate pH",0,1,0,1,3.21,3
+4,0.5,0.5,0,0.75,1.5,0,"High L-Cysteine Moderate pH",0,1,0,0.75,3.8,4
+4.2,0.5,0.5,0.75,1,1.25,0,"High L-Cysteine Moderate pH",0,1,0,0,4.28,5
+3.8,1,0.5,0.5,0.5,0.5,0,"High Dye with Surfactant Stabilization",0.5,1,1,0,0.01,6
+3.8,1.5,0.5,0.5,0.5,0.5,0,"High Dye with Surfactant Stabilization",1,1,0.5,0,0,7
+4,1,1,0.5,0.5,0.5,0,"High Dye with Surfactant Stabilization",0,1,1,0,0,8
+4.2,1,1,0,0.5,1,0,"High Dye with Surfactant Stabilization",0.5,1,0.5,0,0,9
+4,1,0.5,0.5,0.5,0.5,0,"High Dye with Surfactant Stabilization",0.75,1,0.75,0,0,10
+4,0.5,0.5,0.5,0.5,0.5,2,"Acid Red Dye Sensitization",0,2,0,0,0,11
+4.2,0.5,1,0.5,0.5,0.5,1.5,"Acid Red Dye Sensitization",0,2,0,0,0.01,12
+4,1,1,0,1,0.5,1,"Acid Red Dye Sensitization",0,2,0,0,0.06,13
+4.2,1.5,0.5,0.5,0.5,0.5,1,"Acid Red Dye Sensitization",0,2,0,0,0.03,14
+4,0.5,0.5,0.5,0.5,0.5,1.5,"Acid Red Dye Sensitization",0,2,0,0.5,0.02,15
+3.8,0.5,0.5,0.5,0.5,1,0.5,"Balanced Multi-Additive Synergy",0.5,2,0.5,0,0.02,16
+4,0.5,0.5,0.5,0.5,0.75,0.25,"Balanced Multi-Additive Synergy",0.75,2,0.75,0,0.01,17
+4.2,1,1,0,0.5,0.5,0,"Balanced Multi-Additive Synergy",1,2,1,0,0,18
+3.8,0.5,1,0.5,0.5,1,0.5,"Balanced Multi-Additive Synergy",0.5,2,0.5,0,0.01,19
+4,1,0.5,0,1,0.75,0.5,"Balanced Multi-Additive Synergy",0.25,2,0.25,0,0.08,20
+4,1,0.5,0.5,0.5,0.5,0,"High pH via Sodium Disilicate",0,3,0,2,1.03,21
+4.2,1,1,0.5,0.5,0.5,0,"High pH via Sodium Disilicate",0,3,0,1.5,0.48,22
+4,0.5,1,1,0,0.5,0,"High pH via Sodium Disilicate",0,3,0,2,0.39,23
+3.8,1.5,0.5,0.5,0.5,0.5,0,"High pH via Sodium Disilicate",0,3,0,1.5,0.43,24
+4,1,1,0.5,0.5,1,0,"High pH via Sodium Disilicate",0,3,0,1,0.62,25
+4.2,0.5,0.5,0.5,1,1.5,0,"Low pH with NaOH & Scavenger",0,3,0,0,4.01,26
+4,0.5,0.5,0.5,1.5,1,0,"Low pH with NaOH & Scavenger",0,3,0,0,2.11,27
+4,1,0.5,0.25,1,1.25,0,"Low pH with NaOH & Scavenger",0,3,0,0,2.25,28
+4.2,0.5,1,0.25,1.25,1,0,"Low pH with NaOH & Scavenger",0,3,0,0,0.61,29
+3.8,0.5,0.5,0.5,1,1.5,0,"Low pH with NaOH & Scavenger",0,3,0,0,3.92,30
+4,0.5,0.5,2,0.5,0.5,0,"High Ionic Strength",0,4,0,0.5,3.16,31
+4.2,0.5,0.5,2.5,0.5,0.5,0,"High Ionic Strength",0,4,0,0,1.95,32
+3.8,0.25,0.5,3,0.5,0.5,0,"High Ionic Strength",0,4,0,0.25,1.32,33
+4,0.5,1,2,0.5,1,0,"High Ionic Strength",0,4,0,0,0.7,34
+4.2,0.5,1,2.5,0.5,0.5,0,"High Ionic Strength",0,4,0,0,0.4,35
+5,0,0.5,0,0,0.5,0,"High P10 Mass Minimal Additives",0,4,0,0,1.33,36
+5,1,0,0,0,0,0,"High P10 Mass Minimal Additives",0,4,0,0,1.41,37
+5,0,0,1,0,0,0,"High P10 Mass Minimal Additives",0,4,0,0,2.39,38
+5,0,0,0,1,0,0,"High P10 Mass Minimal Additives",0,4,0,0,1.6,39
+5,0,0,0,0,0,0,"High P10 Mass Minimal Additives",0,4,0,1,2.57,40
+4,1.5,1.5,0.5,0.5,0.5,0,"Combined High Surfactant Stabilization",0,5,0,0,0.05,41
+4.2,1,1.5,0.5,0.5,0.5,0,"Combined High Surfactant Stabilization",0,5,0,0,0.2,42
+4,1.5,1,0.5,0.5,0.5,0,"Combined High Surfactant Stabilization",0,5,0,0,0.25,43
+4.2,1,1,0.5,0.5,1,0,"Combined High Surfactant Stabilization",0,5,0,0,0.77,44
+4,1,1,1,0.5,0.5,0,"Combined High Surfactant Stabilization",0,5,0,0,0.95,45
+4,0.5,0.5,0.25,0.5,1,0.25,"Multi-Additive Balanced Mix",0.5,5,0.5,0,0.02,46
+4.2,0.5,0.5,0,0.5,0.75,0.5,"Multi-Additive Balanced Mix",0.75,5,0.75,0,0,47
+4,1,1,0,0,1,0,"Multi-Additive Balanced Mix",1,5,1,0,0,48
+3.8,1,1,0,0,0.5,0.5,"Multi-Additive Balanced Mix",0.5,5,0.5,0,0,49
+4,1,0.5,0,1,0.75,0.25,"Multi-Additive Balanced Mix",0.25,5,0.25,0,0.16,50
+2.8,0.5,0.25,0.25,0.75,1.5,0.5,"VANILLA_BO",0.25,6,1,3.75,0,51
+2.8,0.5,0.5,0.25,0,2.25,0,"VANILLA_BO",0.25,6,0.75,3.5,0,52
+3.6,0.75,0.5,0,0.25,2.25,0,"VANILLA_BO",0.25,6,0,4,0.1,53
+2.6,0.5,1,0.5,0.5,0.5,0,"VANILLA_BO",0.25,6,1.75,3.5,0,54
+3.6,0.5,0.5,1,0,0.75,0.5,"VANILLA_BO",0.5,6,1.25,2.25,0,55
+4,0.25,0.5,0.75,0.75,0.75,0,"VANILLA_BO",0,6,0,0.5,5.4,56
+4.4,0.25,0.25,1,0.75,2.25,0,"VANILLA_BO",0,6,0,0.5,11.02,57
+4.4,0.75,0.5,0,0.5,0.75,0,"VANILLA_BO",1.75,6,0.75,3.5,0,58
+3.4,0.5,0,0.25,0,0.25,1.5,"VANILLA_BO",1.25,6,1,1.75,0,59
+2.6,1.25,0.5,0,0.5,0.5,0.25,"VANILLA_BO",0.5,6,1.25,2.75,0,60
+5,0.25,0.25,1,0.75,2,0,"VANILLA_BO",0,7,0,0.5,11.96,61
+5,0,0.25,1,1,2.5,0,"VANILLA_BO",0,7,0,0.5,10.05,62
+3,0.5,0,1.5,1,1.5,0.25,"VANILLA_BO",0,7,0,0.25,4.74,63
+2.4,0.75,0.5,0,0.5,0.75,0,"VANILLA_BO",0.25,7,0.5,2.75,0.01,64
+3.4,0,0.25,1,1,2.5,0,"VANILLA_BO",0,7,0,0.75,9.25,65
+5,0,0,1,1,2.25,0,"VANILLA_BO",0,7,0,0.5,18.19,66
+3,0.5,0.25,0.75,0.25,0.5,0.75,"VANILLA_BO",0.25,7,0,0.75,0.21,67
+4.4,0.5,0,1,1,2.5,0,"VANILLA_BO",0,7,0,0.5,9.17,68
+1.6,0.5,0.5,1.75,0.25,0.25,0,"VANILLA_BO",1,7,0.5,2,0,69
+2,1.25,1.25,0,0.5,0.25,0,"VANILLA_BO",0.75,7,0.5,3,0,70
+4.6,0,0.25,1,0.75,2.5,0,"VANILLA_BO",0,8,0,1,9.8,71
+2.8,0.5,0,1.5,0.75,1.5,0.25,"VANILLA_BO",0,8,0,0.5,4.7,72
+4.2,0.25,0.5,0.5,0.75,0.75,0,"VANILLA_BO",0,8,0,0.5,4.97,73
+3.8,0.5,0.5,1,0,0.75,0.5,"VANILLA_BO",0.5,8,1.25,2.25,0,74
+3,0.5,0.25,1,0.25,0.75,0.75,"VANILLA_BO",0.25,8,0,0.75,0.2,75
+3,0.5,0.25,0.5,0.25,0.5,0.75,"VANILLA_BO",0.25,8,0,0.75,0.22,76
+3,0.5,0.25,1.25,0.25,1,0.5,"VANILLA_BO",0.25,8,0,0,0.34,77
+5,0,0,1.25,1.25,2.25,0,"VANILLA_BO",0,8,0,0,14.16,78
+1.6,0.5,0.5,1.5,0.25,0.25,0,"VANILLA_BO",1,8,0.5,2,0,79
+2,1.25,1.25,0,0.5,0.25,0,"VANILLA_BO",0.75,8,0.5,3,0,80
+5,0,0,1,1,3,0,"Ultra-High LCysteine with Moderate Ionic Strength",0,9,0,0,9.77,81
+5,0,0,1,0.75,3.25,0,"Ultra-High LCysteine with Moderate Ionic Strength",0,9,0,0,11.38,82
+5,0,0,0.75,0.75,3.5,0,"Ultra-High LCysteine with Moderate Ionic Strength",0,9,0,0,15.76,83
+5,0,0,0.75,0.5,3.75,0,"Ultra-High LCysteine with Moderate Ionic Strength",0,9,0,0,17.94,84
+5,0,0,0.5,0.5,4,0,"Ultra-High LCysteine with Moderate Ionic Strength",0,9,0,0,17.36,85
+5,0,0,0,0,2.5,0,"Ultra-High LCysteine in Alkaline Matrix via Disilicate",0,9,0,2.5,10.11,86
+5,0,0,0,0,3,0,"Ultra-High LCysteine in Alkaline Matrix via Disilicate",0,9,0,2,9.6,87
+5,0,0,0,0,3.5,0,"Ultra-High LCysteine in Alkaline Matrix via Disilicate",0,9,0,1.5,9.27,88
+5,0,0,0,0,4,0,"Ultra-High LCysteine in Alkaline Matrix via Disilicate",0,9,0,1,8.38,89
+5,0,0,0,0,4.5,0,"Ultra-High LCysteine in Alkaline Matrix via Disilicate",0,9,0,0.5,6.5,90
+5,0,0,1,1,2,0,"VANILLA_BO",0,10,0,0,20.02,91
+3.8,0.5,0.75,0,1.75,0.5,1,"VANILLA_BO",0,10,0.5,3.25,0,92
+3.2,1.5,0,0,1,1.25,0,"VANILLA_BO",0.5,10,0,3.25,0.01,93
+3.6,0,2,0,2.5,0.25,0,"VANILLA_BO",0,10,0,4.25,0,94
+4.4,0,0.25,1.75,0,1.25,1.25,"VANILLA_BO",0.5,10,0,4.75,0,95
+3.8,0.25,0.25,1.25,0.25,0,0.75,"VANILLA_BO",0.25,10,0.25,4.75,0,96
+4.2,0.75,1.25,0.25,1.25,1,0,"VANILLA_BO",0,10,0,0.75,0.17,97
+4,0,0,0.25,3,1.5,0,"VANILLA_BO",0,10,0,4,0.08,98
+4.2,0.5,0.25,1,0.5,0,0.25,"VANILLA_BO",1,10,0,4.5,0,99
+3.8,0.75,2,0,2,0,0,"VANILLA_BO",0,10,0,3.5,0,100
+2.2,1.25,0.5,0,1,0.25,0.25,"VANILLA_BO",0.25,11,0.5,0,0.01,101
+2,0,0.25,0,3.5,0.75,0,"VANILLA_BO",0,11,0.25,0.25,0.09,102
+2.4,0.75,0,0.25,1,1.25,1,"VANILLA_BO",0.5,11,0.25,1,0.01,103
+2.4,1,0.5,1.5,0,1,0,"VANILLA_BO",0.25,11,0.5,1,0.01,104
+1.6,0.25,0.5,2.75,0,0.5,0.25,"VANILLA_BO",0,11,0.25,0.5,0.08,105
+1.8,0,0,0.25,4.5,0.25,0,"VANILLA_BO",0,11,0,0.25,0.07,106
+2.2,0,0,4,0.25,0.25,0,"VANILLA_BO",0,11,0,0.25,0.42,107
+5,0,0,1,1,2,0,"VANILLA_BO",0,11,0,0,20.02,108
+1.6,0.5,0.5,1.5,0.25,0.25,0,"VANILLA_BO",1,11,0.5,2,0,109
+2,1.25,1.25,0,0.5,0.25,0,"VANILLA_BO",0.75,11,0.5,3,0,110
+5,0,0,1,1,2,0,"Buffer with Sodium Disilicate",0,12,0,0.5,21.49,111
+5,0,0,1,1,2,0,"Buffer with Sodium Disilicate",0,12,0,0.75,21.19,112
+5,0,0,1,1,2,0,"Buffer with Sodium Disilicate",0,12,0,0.25,21.14,113
+2.4,1,0.25,1,1,1.25,0,"Surfactant-Enhanced Dispersion",0,12,0,0,3.17,114
+4,0.75,0.5,0.75,1,1.25,0.25,"Surfactant-Enhanced Dispersion",0,12,0,0,2.95,115
+4.8,0.25,0.25,1,0.75,2,0,"Surfactant-Enhanced Dispersion",0,12,0,0,11.74,116
+4,0.25,0.5,0,0.75,1.5,0,"Surfactant-Enhanced Dispersion",0,12,0,0.75,4.57,117
+3.6,0.5,0.5,0.5,1,1.5,0,"Scavenger-to-Catalyst Ratio Tuning",0,12,0,0.75,3.9,118
+4,0.25,0.5,0,0.75,1.5,0,"Scavenger-to-Catalyst Ratio Tuning",0,12,0,0.75,4.57,119
+5,0,0,1.5,1,1.75,0.25,"Scavenger-to-Catalyst Ratio Tuning",0,12,0,0,8.39,120
+2.4,0,0.25,1,0.5,2,0,"VANILLA_BO",0.5,13,0.25,4,0.01,121
+3.4,0.5,0.25,0.75,0.75,1.75,0.5,"VANILLA_BO",0.25,13,0,2,0.22,122
+3.8,0.5,0.25,0.25,0.5,1.25,0.25,"VANILLA_BO",0.25,13,0.5,4.5,0,123
+1.6,0.75,0.75,0,0.25,0.25,0,"VANILLA_BO",0,13,0.25,4.25,0.01,124
+2,0,0,1,0.75,1.75,0.25,"VANILLA_BO",0.5,13,0.25,2,0.03,125
+2,0,0,0.75,0.25,1.25,0.75,"VANILLA_BO",0.25,13,1.5,2,0,126
+4.6,0,0.5,0.25,0.5,2.25,0.5,"VANILLA_BO",0,13,0.75,2.5,0,127
+2.6,0.25,0.25,0.75,0.25,1.75,0,"VANILLA_BO",0.75,13,0.5,0.5,0,128
+5,0,0,0.75,0.75,2,0,"VANILLA_BO",0,13,0,5,0.87,129
+4.6,0.5,0.75,0.75,0.25,1.25,0,"VANILLA_BO",0,13,1,3,0,130
+4,0,0.25,1,0.75,1,0,"Dye Sensitization and Minimal Scavenger",1,14,1,0,0,131
+4,0,0.25,1.5,0.75,1.5,0,"Dye Sensitization and Minimal Scavenger",0.5,14,0.5,0,0.01,132
+4,0.25,0.25,0.75,0.75,1,0,"Dye Sensitization and Minimal Scavenger",0.75,14,1.25,0,0,133
+5,0,0,0,2.5,2,0,"High pH Alkaline Matrix",0,14,0,0.5,16.02,134
+5,0,0,0,3,1,0,"High pH Alkaline Matrix",0,14,0,1,3,135
+5,0,0,0,3.5,1,0,"High pH Alkaline Matrix",0,14,0,0.5,2.16,136
+5,0,0,3,0.5,1.5,0,"High Ionic Strength Screening",0,14,0,0,4.58,137
+5,0,0,2.5,0.5,2,0,"High Ionic Strength Screening",0,14,0,0,7.11,138
+4.4,1,1,1.5,0,1.5,0,"Dual Surfactant Dispersion",0,14,0,0,0.26,139
+4.4,1.5,0.5,1.5,0,1.5,0,"Dual Surfactant Dispersion",0,14,0,0,0.61,140
+5,0,0,0.75,1.75,2,0,"VANILLA_BO",0,15,0,0.5,15.06,141
+2.6,0.25,0.5,0.5,1.5,1,0,"VANILLA_BO",0.75,15,0.5,1,0,142
+3.2,0.5,1,0.25,2,0.75,0,"VANILLA_BO",0.25,15,0,0.25,0.06,143
+5,0,0,0.75,0,1.75,0,"VANILLA_BO",0,15,0,0.5,7.95,144
+2.8,0,0.75,0.75,1,1,0,"VANILLA_BO",0.5,15,0.25,1.75,0.02,145
+2.6,0.25,0,0.25,1.5,1.25,0,"VANILLA_BO",0.5,15,0.75,1,0,146
+1.6,0.25,0.25,0,1,0.75,1,"VANILLA_BO",0,15,0.25,0.25,0.04,147
+3.4,0.75,0,1,1.25,0.75,0.25,"VANILLA_BO",0.5,15,0.25,0.75,0.04,148
+2.6,0,1,0.5,1.5,0.5,0.25,"VANILLA_BO",0.75,15,0.5,0.5,0,149
+3.6,0.25,0.5,1.25,0.25,1.25,0.25,"VANILLA_BO",0.5,15,0,1.75,0.07,150

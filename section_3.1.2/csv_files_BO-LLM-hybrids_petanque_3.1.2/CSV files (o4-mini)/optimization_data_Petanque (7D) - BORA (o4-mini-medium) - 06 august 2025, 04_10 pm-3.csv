@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1,25,0.7,64.52,0,0,30,"Ballistic optimum, minimal spin",1,0,1
+1,30,0.7,17.64,0,50,25,"Ballistic optimum, minimal spin",1,0,2
+0.5,20,0.7,4.34,0,0,35,"Ballistic optimum, minimal spin",1,0,3
+1,25,0.7,61.74,1,100,30,"Ballistic optimum, minimal spin",1,10,4
+1,28,0.7,16.2,-1,0,32,"Ballistic optimum, minimal spin",1,0,5
+1,25,0.7,0.55,0,1500,20,"Moderate backspin for range extension",1,90,6
+1,20,0.7,0.07,0,2000,15,"Moderate backspin for range extension",1,90,7
+1,22,0.7,0.37,1,1800,25,"Moderate backspin for range extension",1,100,8
+1,30,0.7,3.59,-1,1200,20,"Moderate backspin for range extension",1,80,9
+0.5,25,0.7,1.3,0,1000,22,"Moderate backspin for range extension",1,90,10
+1,25,0.7,5.32,5,1000,30,"Side-spin lateral correction",2,90,11
+1,28,0.7,16.55,5,1200,32,"Side-spin lateral correction",2,80,12
+1,25,0.7,3.55,-5,1000,28,"Side-spin lateral correction",2,-90,13
+0.8,27,0.7,0.13,-5,1500,30,"Side-spin lateral correction",2,-100,14
+1.2,24,0.7,3.28,3,1100,30,"Side-spin lateral correction",2,95,15
+1,45,0.7,0,0,0,35,"High v0, low spin",2,0,16
+1,50,0.7,0,1,50,30,"High v0, low spin",2,0,17
+0.5,40,0.7,0.03,-1,100,25,"High v0, low spin",2,0,18
+1.5,48,0.7,0,0,0,27,"High v0, low spin",2,0,19
+1,42,0.7,0,0,200,33,"High v0, low spin",2,10,20
+1.8,25,0.7,1.58,0,1500,25,"High release height advantage",3,90,21
+2,30,0.7,5.48,0,1200,20,"High release height advantage",3,100,22
+1.5,28,0.7,23.37,0,1000,30,"High release height advantage",3,90,23
+1.6,26,0.7,0.9,1,1800,22,"High release height advantage",3,80,24
+1.7,24,0.7,1.92,-1,1300,27,"High release height advantage",3,95,25
+1,30,0.05,0.15,0,2500,30,"Light mass, high spin",3,90,26
+1,28,0.1,0.32,0,2000,28,"Light mass, high spin",3,100,27
+1,32,0.01,0.04,1,3000,32,"Light mass, high spin",3,80,28
+1,35,0.08,0.72,-1,2200,30,"Light mass, high spin",3,90,29
+0.8,29,0.07,0.21,0,2400,31,"Light mass, high spin",3,95,30
+1,25,8,62.76,0,0,30,"Heavy mass minimal drag",4,0,31
+1,30,10,0.38,0,50,35,"Heavy mass minimal drag",4,0,32
+1.5,25,5,80.12,1,0,28,"Heavy mass minimal drag",4,0,33
+1,28,7,4.47,-1,100,32,"Heavy mass minimal drag",4,10,34
+0.5,26,9,32.51,0,0,30,"Heavy mass minimal drag",4,0,35
+1,45,1.5,0,0,0,35,"Moderate mass, high v0",4,0,36
+1,50,2,0,1,100,33,"Moderate mass, high v0",4,0,37
+1.2,48,1,0,-1,200,30,"Moderate mass, high v0",4,10,38
+1.5,40,1.8,0,0,0,30,"Moderate mass, high v0",4,0,39
+1,42,1.2,0,0,50,32,"Moderate mass, high v0",4,5,40
+1,45,0.7,13.77,0,1500,25,"High v0, moderate backspin",5,90,41
+1,50,0.7,0.3,0,1200,27,"High v0, moderate backspin",5,95,42
+0.8,48,0.7,16.42,1,1600,23,"High v0, moderate backspin",5,85,43
+1.2,46,0.7,4.35,-1,1400,26,"High v0, moderate backspin",5,90,44
+1,44,0.7,8.13,0,1300,25,"High v0, moderate backspin",5,100,45
+1,20,0.7,0.2,0,2500,30,"Low v0, high backspin",5,90,46
+1,15,0.7,0.05,1,3000,32,"Low v0, high backspin",5,95,47
+0.8,22,0.7,0.22,-1,2800,28,"Low v0, high backspin",5,85,48
+1.2,18,0.7,0.12,0,2600,30,"Low v0, high backspin",5,90,49
+1,24,0.7,0.57,0,2400,29,"Low v0, high backspin",5,100,50
+0,39.06,0.45,0,-48.71,2031.64,-7.63,"VANILLA_BO",6,-146.56,51
+0,49.58,4.83,0,-78.95,124.24,61.36,"VANILLA_BO",6,138.09,52
+1.99,11.51,3.46,0.05,19.59,769.3,25.9,"VANILLA_BO",6,-179.96,53
+0.31,40.56,9.93,0,-86.05,2409.1,-44.47,"VANILLA_BO",6,-174.43,54
+0,38.98,6.5,0.01,52.96,195.71,2.31,"VANILLA_BO",6,165.03,55
+1.66,24.3,1.91,33.15,2.22,0,25.45,"VANILLA_BO",6,-2.16,56
+2,50,9.8,0,-90,1759.46,30.37,"VANILLA_BO",6,-57.51,57
+0.62,48.91,6.38,0,90,1965.94,-44.68,"VANILLA_BO",6,122.89,58
+2,49.13,0.57,0,-55.71,2624.9,63.17,"VANILLA_BO",6,-15.19,59
+0.04,2.88,2.26,0,-63.12,1703.55,6.48,"VANILLA_BO",6,104.09,60
+2,28,0.7,4.32,0,1500,25,"Realistic mass with moderate backspin",7,90,61
+2,30,0.7,8.02,1,1800,28,"Realistic mass with moderate backspin",7,100,62
+2,26,0.8,2.56,-1,1200,22,"Realistic mass with moderate backspin",7,85,63
+2,29,0.65,6.5,0,1600,27,"Realistic mass with moderate backspin",7,95,64
+2,28,0.75,4.52,0,1400,24,"Realistic mass with moderate backspin",7,90,65
+2,32,5,7.16,0,1200,30,"Heavy mass with high v0 & backspin",7,90,66
+2,35,6,0.86,1,1500,33,"Heavy mass with high v0 & backspin",7,90,67
+2,30,5.5,20.92,-1,1000,28,"Heavy mass with high v0 & backspin",7,95,68
+2,34,7,1.55,0,1400,31,"Heavy mass with high v0 & backspin",7,100,69
+2,33,5,6.26,0,1300,29,"Heavy mass with high v0 & backspin",7,85,70
+2,1.09,0.01,0,17.66,48.3,90,"VANILLA_BO",8,-141.72,71
+1.06,21.34,8.2,0,90,1715.48,90,"VANILLA_BO",8,-47.51,72
+0.83,30.34,6.66,0,-89.46,1552.31,88.25,"VANILLA_BO",8,-80.09,73
+0.19,22.03,5.78,0,-90,997.51,90,"VANILLA_BO",8,-56.85,74
+0,0,8.07,0,22.93,663.84,-45,"VANILLA_BO",8,48.56,75
+0,31.62,8.79,0.01,-51.14,1716.7,89.88,"VANILLA_BO",8,23.44,76
+0,6.25,0.01,0.01,5.8,2679.65,27.42,"VANILLA_BO",8,-64.15,77
+1.46,25.36,3.77,33.89,0.69,0,32.88,"VANILLA_BO",8,1.23,78
+1.44,32.38,0.01,0,77.47,2546.79,44.81,"VANILLA_BO",8,-50.23,79
+0.49,30.37,10,0,-41.43,2661.39,-45,"VANILLA_BO",8,173.22,80
+1.4,24,5,38.64,0,0,26,"Local refinement around best heavy mass",9,0,81
+1.6,26,5,28.57,0,0,30,"Local refinement around best heavy mass",9,0,82
+1.5,25,5.2,79.69,1,0,28,"Local refinement around best heavy mass",9,0,83
+1.5,24.5,4.8,83.53,-1,0,29,"Local refinement around best heavy mass",9,0,84
+1.5,25.5,5,74.38,0,0,27,"Local refinement around best heavy mass",9,0,85
+1.5,25,3,97.51,0,0,28,"Mass sensitivity under zero spin",9,0,86
+1.5,25,4,91.77,0,0,28,"Mass sensitivity under zero spin",9,0,87
+1.5,25,5,87.36,0,0,28,"Mass sensitivity under zero spin",9,0,88
+1.5,25,6,84.02,0,0,28,"Mass sensitivity under zero spin",9,0,89
+1.5,25,7,78.21,0,0,28,"Mass sensitivity under zero spin",9,0,90
+1.58,39.28,6.33,0.01,-33.98,2692.58,-40.75,"VANILLA_BO",10,-166.2,91
+2,10.16,0.01,0.01,53.04,2016.2,61.75,"VANILLA_BO",10,93.14,92
+1.91,47.32,8.34,0,-20.02,114.14,55.59,"VANILLA_BO",10,-96.37,93
+0.32,42.48,6.64,0,74.49,2070.77,27.69,"VANILLA_BO",10,138.51,94
+0.76,24.93,0.01,0,81.23,1015.41,90,"VANILLA_BO",10,-34.08,95
+0.01,3.38,0.08,0,87.51,815.95,50.8,"VANILLA_BO",10,4.77,96
+2,24.9,10,0,-90,0,-45,"VANILLA_BO",10,180,97
+0.86,25.73,1.83,0,-68.95,1575.03,25.82,"VANILLA_BO",10,-166.26,98
+0.29,34.06,6.05,0,80.75,662.85,77.35,"VANILLA_BO",10,-68.85,99
+0.25,10.09,3.42,0.01,-21.56,2179.91,-4.77,"VANILLA_BO",10,-167.38,100
+1.45,24.8,3,78.39,0,0,27.5,"Local fine tuning around best",11,0,101
+1.55,25.2,3,79.37,0,0,28.5,"Local fine tuning around best",11,0,102
+1.5,25,2.8,83.58,1,0,28,"Local fine tuning around best",11,0,103
+1.5,25,3.2,83.97,-1,0,28,"Local fine tuning around best",11,0,104
+1.5,24.8,3,95.89,0,0,29,"Local fine tuning around best",11,0,105
+1.5,25,3,64.73,0,200,28,"Small backspin lift effect",11,90,106
+1.5,25,3,42.48,0,400,28,"Small backspin lift effect",11,90,107
+1.5,25,3,29.79,0,600,28,"Small backspin lift effect",11,90,108
+1.5,25,3,20.74,0,800,28,"Small backspin lift effect",11,90,109
+1.5,25,3,15.48,0,1000,28,"Small backspin lift effect",11,90,110
+0.45,4.15,6.07,0.01,66.79,476.09,59.58,"VANILLA_BO",12,8.89,111
+1.81,12.64,4.89,0.01,57.05,2452.98,-37.54,"VANILLA_BO",12,-73.57,112
+0.83,45.79,5.26,0.01,9.78,1253.31,-25.92,"VANILLA_BO",12,-26.54,113
+2,0,1.2,0,13.55,475.44,86.48,"VANILLA_BO",12,64.04,114
+1.75,1.85,1.46,0.01,-32.51,2469.21,59.93,"VANILLA_BO",12,-94.9,115
+0.1,22.42,3.5,0,25.92,2112.16,-22.77,"VANILLA_BO",12,-76.31,116
+0.14,46.09,6.95,0,-5.06,543.44,-25.44,"VANILLA_BO",12,62.18,117
+1.31,8.81,0.19,0.01,-15.59,999.63,74.59,"VANILLA_BO",12,-14.83,118
+0.58,9.27,9.11,0,87.44,600.16,14.98,"VANILLA_BO",12,-1.45,119
+1.29,26.26,5.03,0.01,52.9,866.6,54.01,"VANILLA_BO",12,-25.08,120
+1.5,25,3,97.59,0,0,28.05,"Micro‐tuning v₀ & pitch",13,0,121
+1.5,25,3,97.52,0,0,27.95,"Micro‐tuning v₀ & pitch",13,0,122
+1.5,24.98,3,96.71,0,0,28,"Micro‐tuning v₀ & pitch",13,0,123
+1.5,25.02,3,98.31,0,0,28,"Micro‐tuning v₀ & pitch",13,0,124
+1.5,25.01,3,97.79,0,0,28.02,"Micro‐tuning v₀ & pitch",13,0,125
+1.48,25,3,97.38,0,0,28,"Micro‐tuning h₀ & mass",13,0,126
+1.52,25,3,97.59,0,0,28,"Micro‐tuning h₀ & mass",13,0,127
+1.5,25,2.98,97.35,0,0,28,"Micro‐tuning h₀ & mass",13,0,128
+1.5,25,3.02,97.68,0,0,28,"Micro‐tuning h₀ & mass",13,0,129
+1.49,25,2.99,97.37,0,0,28,"Micro‐tuning h₀ & mass",13,0,130
+2,50,1.42,0,-83.76,2098.22,-13.36,"VANILLA_BO",14,77.97,131
+0.08,20.17,2.12,0.01,-10.86,1200.07,-8.78,"VANILLA_BO",14,126.82,132
+1.72,41.88,0.17,0.01,22.02,2169.54,-44.99,"VANILLA_BO",14,154.09,133
+0,1.28,0.93,0,60.33,2502.69,3.57,"VANILLA_BO",14,178.45,134
+0.04,48.17,1.28,0,-26.11,2962.46,87.64,"VANILLA_BO",14,-36.09,135
+1.92,50,4.35,0,47.93,88.54,33.59,"VANILLA_BO",14,-63.34,136
+0.69,9.7,0.45,0.02,-21.65,1327.88,48.59,"VANILLA_BO",14,82.26,137
+1.8,48.76,9.94,0,6.16,2108.53,36.86,"VANILLA_BO",14,17.67,138
+0,50,0.05,0.05,-37.36,961.81,48.02,"VANILLA_BO",14,55.57,139
+1.39,17.56,0.01,0,-88.57,0,-45,"VANILLA_BO",14,-180,140
+1.5,25.03,3,96.73,0,0,28.01,"Micro-tuning v₀ & pitch",15,0,141
+1.5,25.01,3,97.95,0,0,27.99,"Micro-tuning v₀ & pitch",15,0,142
+1.5,25.02,3,97.65,0,10,28,"Very low backspin",15,90,143
+1.5,25.02,3,95.04,0,20,28,"Very low backspin",15,90,144
+1.5,25.02,3,97.88,0,10,28,"Very low topspin",15,-90,145
+1.5,25.02,3,94.47,0,20,28,"Very low topspin",15,-90,146
+1.5,25.02,3,35.82,0,500,28,"Moderate backspin with axis tilt",15,80,147
+1.5,25.02,3,35.82,0,500,28,"Moderate backspin with axis tilt",15,100,148
+1.5,25.02,3,29.93,0,500,28,"Moderate topspin with axis tilt",15,-80,149
+1.5,25.02,3,29.93,0,500,28,"Moderate topspin with axis tilt",15,-100,150

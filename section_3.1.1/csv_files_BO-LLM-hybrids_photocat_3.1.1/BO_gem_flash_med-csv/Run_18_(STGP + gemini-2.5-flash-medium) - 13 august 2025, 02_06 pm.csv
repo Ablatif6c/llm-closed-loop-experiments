@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0.25,0,0.25,1,1,0.25,"High P10, optimized LCysteine, alkaline pH",0.25,1,0.25,0,0.49,1
+4.2,0.25,0,0.5,1.25,1.25,0,"High P10, optimized LCysteine, alkaline pH",0,1,0,0,11.67,2
+4.4,0.25,0,0,1.5,1.5,0,"High P10, optimized LCysteine, alkaline pH",0,1,0,0,11.43,3
+4.6,0,0,0,0,1.75,0,"High P10, optimized LCysteine, alkaline pH",0,1,0,1.75,9.59,4
+4.8,0,0,0.25,0,2,0.25,"High P10, optimized LCysteine, alkaline pH",0.25,1,0.25,2,0.32,5
+3,0.25,0,0.5,0.5,0.5,0.5,"Moderate P10, varying dyes, and neutral/slightly alkaline pH",0.5,1,0.5,0,0.05,6
+3.2,0,0,0.25,0.75,0.75,0,"Moderate P10, varying dyes, and neutral/slightly alkaline pH",0,1,1,0,0.02,7
+3.4,0,0,0,0,1,0,"Moderate P10, varying dyes, and neutral/slightly alkaline pH",1,1,0,1,0.02,8
+3.6,0.5,0,0.5,0.5,0.5,0.75,"Moderate P10, varying dyes, and neutral/slightly alkaline pH",0,1,0,0,0.18,9
+3.8,0.5,0,0.5,0.25,0.25,0,"Moderate P10, varying dyes, and neutral/slightly alkaline pH",0,1,0,0.25,6.48,10
+3,0,0,0.5,0,0.75,0.5,"Dye combinations with varying NaCl",0.5,2,0.5,0,0.03,11
+3.2,0,0,1,0,1,0,"Dye combinations with varying NaCl",0.5,2,1,0,0.01,12
+3.4,0,0,1.5,0,1.25,0.5,"Dye combinations with varying NaCl",1,2,0,0,0.03,13
+3.6,0,0,0.25,0.5,0.75,0.25,"Dye combinations with varying NaCl",0.25,2,0.25,0,0.48,14
+3.8,0,0,0.75,0.25,0.5,0,"Dye combinations with varying NaCl",0.75,2,0.75,0,0.01,15
+4,0,0,0,0,1.5,1,"Single dye focus with high P10 and LCysteine",0,2,0,0,0.02,16
+4.2,0,0,0,0,1.75,0,"Single dye focus with high P10 and LCysteine",0,2,1.5,0,0.01,17
+4.4,0,0,0,0,2,0,"Single dye focus with high P10 and LCysteine",1.5,2,0,0,0.04,18
+4.6,0,0,0,0,2.25,0.75,"Single dye focus with high P10 and LCysteine",0,2,0,0,0.04,19
+4.8,0,0,0,0,2.5,0,"Single dye focus with high P10 and LCysteine",0,2,1.25,0,0.03,20
+3,0,0,0.25,0.25,1,0.25,"Low/Zero SDS with varying PVP",0.25,3,0.25,0,0.38,21
+3.2,0.25,0,0.5,0.5,1.25,0,"Low/Zero SDS with varying PVP",0,3,0,0,10.59,22
+3.4,0.5,0,0,0.75,1.5,0,"Low/Zero SDS with varying PVP",0,3,0,0,9.75,23
+3.6,0.75,0.25,0,0.5,1,0,"Low/Zero SDS with varying PVP",0,3,0,0,6.69,24
+3.8,1,0.25,0,0,1.25,0,"Low/Zero SDS with varying PVP",0,3,0,0.75,3.76,25
+4,0,0.25,0,1,1.5,0,"Low but non-zero SDS with optimized parameters",0,3,0,0,8.76,26
+4.2,0,0.25,0,0,1.75,0,"Low but non-zero SDS with optimized parameters",0,3,0,1,5.86,27
+4.4,0,0.5,0,1.25,1.5,0,"Low but non-zero SDS with optimized parameters",0,3,0,0,3.73,28
+4.6,0,0.5,0,0,1.75,0,"Low but non-zero SDS with optimized parameters",0,3,0,1.25,2.53,29
+4.8,0,0.25,0,0.75,2,0.25,"Low but non-zero SDS with optimized parameters",0.25,3,0.25,0,0.34,30
+5,0,0,0,2,2,0,"Exploring upper bounds for key parameters",0,4,0,0,17.55,31
+4.8,0,0,0,0,2.5,0,"Exploring upper bounds for key parameters",0,4,0,2.5,10.52,32
+4.6,0,0,1.5,0,1.5,0,"Exploring upper bounds for key parameters",0,4,1.5,0,0,33
+4.4,0,0,0,1,1,0,"Exploring upper bounds for key parameters",1,4,0,1,0.02,34
+4.2,0,0,1,1,1,1,"Exploring upper bounds for key parameters",0,4,0,0,0.03,35
+1,0,0,0,0.25,0.25,0,"Exploring lower bounds and sparse concentrations",0,4,0,0,2.21,36
+1.2,0,0,0,0,0.5,0,"Exploring lower bounds and sparse concentrations",0,4,0.25,0,0.45,37
+1.4,0,0,0.25,0,0,0,"Exploring lower bounds and sparse concentrations",0.25,4,0,0,0.33,38
+1.6,0,0,0,0,0,0,"Exploring lower bounds and sparse concentrations",0,4,0,0,1.54,39
+1.8,0.25,0,0,0,0.75,0,"Exploring lower bounds and sparse concentrations",0,4,0,0,3.29,40
+4,0,0,0.5,0.75,1.5,0,"Synergistic combination of promising parameters",0,5,1,0,0.03,41
+4.2,0,0,0.25,0,1.75,0,"Synergistic combination of promising parameters",1,5,0,0.75,0.03,42
+4.4,0.5,0,0,1,1.25,0.75,"Synergistic combination of promising parameters",0,5,0,0,0.17,43
+4.6,0,0,1,0,2,0,"Synergistic combination of promising parameters",0,5,0.5,0.5,0.15,44
+4.8,0.5,0,0,1.5,1.5,0,"Synergistic combination of promising parameters",0.5,5,0,0,0.09,45
+2,0.25,0,0.75,0.5,0.5,0,"Diverse exploration for broader coverage",0,5,0.25,0,0.99,46
+2.4,0,0,0,0,1,0.5,"Diverse exploration for broader coverage",0,5,0,0,0.27,47
+2.8,0,0.25,0,0.25,0.75,0,"Diverse exploration for broader coverage",0.5,5,0,0,0.11,48
+3.2,0.75,0,0.5,0,0.25,0,"Diverse exploration for broader coverage",0,5,0.75,0,0.03,49
+3.6,0.25,0,0.25,0.25,0,0.25,"Diverse exploration for broader coverage",0.25,5,0.25,0.25,0.21,50
+2.4,0.5,0.75,0,0,0.25,0.5,"VANILLA_BO",2,6,0.25,3.5,0,51
+4.4,0,0,0.25,0,2.5,0,"VANILLA_BO",1.75,6,0,2.75,0,52
+3.6,0,0,0.5,0.5,0.75,0.25,"VANILLA_BO",0.5,6,0.25,0,0.08,53
+3.6,0,0,0.5,0.25,0.75,0.25,"VANILLA_BO",0.5,6,0.5,0,0.03,54
+2.8,0.5,0.25,0.5,0.25,0.75,0.5,"VANILLA_BO",0.25,6,1,3.5,0,55
+2.4,0,1,0.5,0.75,0.75,0.5,"VANILLA_BO",0,6,0,4.75,0.01,56
+2.8,0.75,0.25,0,0.5,0.5,0.25,"VANILLA_BO",0.25,6,1,4.25,0,57
+3,0.25,0.25,0.25,0.25,0.75,0.5,"VANILLA_BO",0.25,6,0.75,4.25,0,58
+1,1,0,0,0,0,1.25,"VANILLA_BO",0.25,6,0.75,0,0,59
+2.8,0,0.75,0.25,0.25,0.25,1.75,"VANILLA_BO",0.25,6,1.5,2.75,0,60
+5,0,0,0,1.75,2.25,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,17.17,61
+4.8,0,0,0,2,2,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,17.81,62
+4.6,0,0,0,1.5,2.5,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,16.61,63
+4.4,0,0,0,2.25,2,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,17.55,64
+4.2,0,0,0,2,2.25,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,16.89,65
+5,0,0,0,1.5,2.5,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,17.04,66
+4.8,0,0,0,1.75,2.25,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,17.24,67
+4.6,0,0,0,2.5,2,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,18.54,68
+4.4,0,0,0,2,2.5,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,17.9,69
+4.2,0,0,0,2.75,2,0,"Refined optimization of high P10, LCysteine, and NaOH",0,7,0,0,17.74,70
+5,0,0,0,0,0,1.75,"VANILLA_BO",2.5,8,0.75,4.5,0,71
+4.6,0.25,0,0,0,0,2.25,"VANILLA_BO",2,8,0.5,4.5,0,72
+4,0.25,0.5,0.25,0,0.5,1,"VANILLA_BO",1,8,1,4,0,73
+4,0.25,0.25,0,0,0.25,1,"VANILLA_BO",1,8,1,4.5,0,74
+2.8,0.25,0.25,0.25,0.25,0.75,0.5,"VANILLA_BO",0.25,8,0.75,4,0,75
+3.6,0.25,0.25,0,0.25,0.25,0.75,"VANILLA_BO",0.75,8,1,4.5,0,76
+2.8,0.25,0,0,0.5,0.25,0.75,"VANILLA_BO",1.75,8,1.25,4.25,0,77
+4,0.25,0,0,0,0,1.25,"VANILLA_BO",2,8,1.25,4.75,0,78
+1,0,4,0,0,0,0,"VANILLA_BO",1,8,0,3.5,0,79
+4.8,0,0,0,0,0,1.25,"VANILLA_BO",1.75,8,1,1.5,0,80
+5,0,0,0,2.75,2.25,0,"VANILLA_BO",0,9,0,0,12.99,81
+3.8,0.25,0.5,0.5,1.25,1.5,0,"VANILLA_BO",0.25,9,0,2,0.76,82
+3,1.25,0,0,0.5,1.5,0.25,"VANILLA_BO",0.5,9,0.25,0,0.03,83
+1,0.75,0.5,0.75,1.5,0.25,0.25,"VANILLA_BO",0,9,0.5,5,0,84
+4.4,0.25,0,0.25,1,2.75,0.25,"VANILLA_BO",0,9,0,3,1.6,85
+5,0.25,0,0.5,0.5,0.5,0,"VANILLA_BO",0.5,9,0,0,0.11,86
+5,0.5,0,0.5,2.5,0.75,0,"VANILLA_BO",0.25,9,0.25,2.5,0.05,87
+4.4,0.5,0.5,0.75,0.75,0.75,0.25,"VANILLA_BO",0.75,9,0.5,1.5,0.01,88
+2.8,0.75,0.25,0.5,0.5,1.25,0,"VANILLA_BO",0.25,9,0.5,3.5,0.01,89
+3.8,1.5,0.25,0.5,0.5,0.5,0.25,"VANILLA_BO",1,9,0.25,4.5,0,90
+4.6,0,0,0,2.75,2,0,"Fine-tuning LCysteine and NaOH at high P10",0,10,0,0,16.9,91
+4.8,0,0,0,2.5,2.25,0,"Fine-tuning LCysteine and NaOH at high P10",0,10,0,0,16.97,92
+5,0,0,0,2.5,2,0,"Fine-tuning LCysteine and NaOH at high P10",0,10,0,0,17.49,93
+4.6,0,0,0,2.25,2.25,0,"Fine-tuning LCysteine and NaOH at high P10",0,10,0,0,18.51,94
+4.8,0,0,0,2.75,2,0,"Fine-tuning LCysteine and NaOH at high P10",0,10,0,0,16.12,95
+5,0,0,0,2.25,2,0,"Exploring upper bounds for P10 with optimal LCysteine and NaOH",0,10,0,0,17.69,96
+4.8,0,0,0,2.5,2,0,"Exploring upper bounds for P10 with optimal LCysteine and NaOH",0,10,0,0,18.16,97
+5,0,0,0,2.75,2,0,"Exploring upper bounds for P10 with optimal LCysteine and NaOH",0,10,0,0,15.16,98
+4.6,0,0,0.25,2,2,0,"Investigating minimal impact of other components at optimal conditions",0,10,0,0,17.22,99
+4.4,0,0,0,2,2,0,"Investigating minimal impact of other components at optimal conditions",0,10,0,0.25,18.02,100
+4,1.5,0.25,0.5,0.5,0.5,0.25,"VANILLA_BO",1,11,0.25,4.75,0,101
+4.8,0.25,2.25,0,0.5,0,0.25,"VANILLA_BO",0,11,1.25,2.5,0,102
+5,0,2.5,0,0.25,0,0.25,"VANILLA_BO",0,11,1.75,3.25,0,103
+2.4,2,0.25,0.25,0.75,0.5,0,"VANILLA_BO",1,11,0,4.5,0,104
+1.8,2,1,0,1,0,0,"VANILLA_BO",0.75,11,0.25,2.25,0,105
+3.4,1.25,1.5,0,1,0,0,"VANILLA_BO",0.25,11,0.5,1.5,0,106
+2.6,1.5,1.5,0,0.75,0,0.25,"VANILLA_BO",0.5,11,0.5,2,0,107
+4,0.75,2,0,0.75,0,0.25,"VANILLA_BO",0.25,11,1,2.25,0,108
+4.8,0.75,0.25,0.5,0.5,0.25,0.75,"VANILLA_BO",0.75,11,0.25,1.25,0.01,109
+5,0.75,0.75,1,0.75,0.5,0.25,"VANILLA_BO",0.25,11,0.25,3,0.02,110
+4.6,0,0,0,2.75,2.25,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,14.42,111
+4.6,0,0,0,2.5,2.5,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,15.94,112
+4.8,0,0,0,2.75,2.25,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,13.78,113
+4.8,0,0,0,2.5,2.5,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,15.32,114
+5,0,0,0,2.5,2.25,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,16.21,115
+5,0,0,0,2.25,2.5,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,17.41,116
+4.6,0,0,0,2,1.75,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,16.6,117
+4.4,0,0,0,2.5,2.25,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,17.83,118
+4.4,0,0,0,2.25,2.5,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,18.91,119
+4.2,0,0,0,2.5,2,0,"Targeted exploration of the P10, LCysteine, and NaOH subspace for new optima",0,12,0,0,18.64,120
+2.6,0.25,0.25,0.25,2.5,0.75,0.25,"VANILLA_BO",0,13,0.5,0.25,0.01,121
+3.6,0,0,0,2.75,1.5,0,"VANILLA_BO",0,13,0,0.25,12.43,122
+2.6,0.25,0.25,0.25,2.5,0.75,0.25,"VANILLA_BO",0,13,0.5,0.25,0.01,123
+3,0.25,0.25,0.25,2.75,1,0.25,"VANILLA_BO",0,13,0.25,0.25,0.28,124
+3,0.25,0.25,0.25,2.75,1,0.25,"VANILLA_BO",0,13,0.25,0.25,0.28,125
+3.4,0,0,0,3,1.25,0.5,"VANILLA_BO",0,13,0,0,0.46,126
+3,0,0,0,2.75,1.5,0,"VANILLA_BO",0,13,0.5,0,0.03,127
+3.6,0,0,0,3,0.75,0,"VANILLA_BO",0,13,0,0,2.01,128
+2.6,0,0.75,0,2.5,0,0,"VANILLA_BO",0,13,1.75,0,0,129
+2.2,0,0,0,3.25,0.25,0.25,"VANILLA_BO",0,13,0,0,0.17,130
+4.4,0,0,0,2,2.75,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,17.44,131
+4.4,0,0,0,2.25,2.25,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,18.49,132
+4.4,0,0,0,2.5,2.5,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,16.35,133
+4.6,0,0,0,2,2.5,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,18.16,134
+4.6,0,0,0,2.5,2.25,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,17.51,135
+4.2,0,0,0,2,2.5,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,17.51,136
+4.2,0,0,0,2.25,2.25,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,18.33,137
+4.8,0,0,0,2,2.25,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,17.84,138
+4.8,0,0,0,2.25,2,0,"Fine-grained exploration around the new optimum of P10, LCysteine, and NaOH",0,14,0,0,17.98,139
+4.4,0,0,0,2.25,2.5,0,"Re-evaluation of minimal Sodium disilicate at the new optimum",0,14,0,0.25,18.52,140
+2.6,0.5,0.75,0,0,0.25,0.5,"VANILLA_BO",2,15,0.25,3.5,0,141
+2,0,0,0,0.75,0.75,0.25,"VANILLA_BO",2.25,15,0.25,0.5,0.01,142
+2.4,0.25,0.25,0,0.75,0.75,0.25,"VANILLA_BO",2.25,15,0.25,1,0.01,143
+2.4,0.25,0.25,0,0.75,0.75,0.25,"VANILLA_BO",2.25,15,0.25,1,0.01,144
+1,0,0.25,0,0.75,0.75,1.25,"VANILLA_BO",1.75,15,0.25,0.75,0,145
+3.2,0,0,0,1,0.75,0,"VANILLA_BO",2.5,15,0.25,0,0,146
+1.8,0,0.25,0,0.25,1.5,0.5,"VANILLA_BO",1.5,15,1,0.25,0,147
+1,0,0,0,1,1.5,0,"VANILLA_BO",2,15,0.5,0,0,148
+5,0,2,0,0,0,0.75,"VANILLA_BO",2,15,0,0.75,0,149
+1.8,0.5,0,0.5,0,0.5,1.5,"VANILLA_BO",0.75,15,0.5,0.25,0,150

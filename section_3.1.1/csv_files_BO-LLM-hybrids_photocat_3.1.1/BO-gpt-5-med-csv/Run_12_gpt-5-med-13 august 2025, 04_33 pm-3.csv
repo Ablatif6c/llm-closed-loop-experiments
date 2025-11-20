@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1.2,0,0,0,0,0,0,"P10-only loading curve (no additives)",0,1,0,0,1.3,1
+1.8,0,0,0,0,0,0,"P10-only loading curve (no additives)",0,1,0,0,1.64,2
+2.4,0,0,0,0,0,0,"P10-only loading curve (no additives)",0,1,0,0,1.86,3
+3,0,0,0,0,0,0,"P10-only loading curve (no additives)",0,1,0,0,1.93,4
+3.6,0,0,0,0,0,0,"P10-only loading curve (no additives)",0,1,0,0,1.92,5
+2.6,0,0,0,0,0.25,0,"L-cysteine donor effect (no dye)",0,1,0,0,2.93,6
+2.6,0,0,0,0,0.5,0,"L-cysteine donor effect (no dye)",0,1,0,0,4.07,7
+2.6,0,0,0,0,0.75,0,"L-cysteine donor effect (no dye)",0,1,0,0,5.01,8
+2.6,0,0,0,0,1,0,"L-cysteine donor effect (no dye)",0,1,0,0,5.38,9
+2.6,0,0,0,0,1.25,0,"L-cysteine donor effect (no dye)",0,1,0,0,5.16,10
+2.6,0,0,0,0,0,0.25,"Eosin Y (AcidRed871) sensitization (no donor)",0,2,0,0,0.89,11
+2.6,0,0,0,0,0,0.5,"Eosin Y (AcidRed871) sensitization (no donor)",0,2,0,0,0.17,12
+2.6,0,0,0,0,0,0.75,"Eosin Y (AcidRed871) sensitization (no donor)",0,2,0,0,0.06,13
+2.6,0,0,0,0,0,1,"Eosin Y (AcidRed871) sensitization (no donor)",0,2,0,0,0.07,14
+2.6,0,0,0,0,0,1.25,"Eosin Y (AcidRed871) sensitization (no donor)",0,2,0,0,0.04,15
+2.4,0,0,0,0,0.25,0.25,"Eosin Y + L-cysteine synergy",0,2,0,0,1.26,16
+2.6,0,0,0,0,0.5,0.25,"Eosin Y + L-cysteine synergy",0,2,0,0,1.69,17
+2.8,0,0,0,0,0.25,0.5,"Eosin Y + L-cysteine synergy",0,2,0,0,0.22,18
+2.6,0,0,0,0,0.5,0.5,"Eosin Y + L-cysteine synergy",0,2,0,0,0.25,19
+2.4,0,0,0,0,0.5,0.75,"Eosin Y + L-cysteine synergy",0,2,0,0,0.08,20
+2.6,0,0,0,0,0,0,"Methylene Blue (MB) screen (no donor)",0,3,0,0,1.9,21
+2.6,0,0,0,0,0,0,"Methylene Blue (MB) screen (no donor)",0,3,0.25,0,0.4,22
+2.6,0,0,0,0,0,0,"Methylene Blue (MB) screen (no donor)",0,3,0.5,0,0.15,23
+2.6,0,0,0,0,0,0,"Methylene Blue (MB) screen (no donor)",0,3,0.75,0,0.03,24
+2.6,0,0,0,0,0,0,"Methylene Blue (MB) screen (no donor)",0,3,1,0,0.01,25
+2.6,0,0,0,0,0,0,"Rhodamine B (RhB) screen (no donor)",0,3,0,0,1.9,26
+2.6,0,0,0,0,0,0,"Rhodamine B (RhB) screen (no donor)",0.25,3,0,0,0.46,27
+2.6,0,0,0,0,0,0,"Rhodamine B (RhB) screen (no donor)",0.5,3,0,0,0.04,28
+2.6,0,0,0,0,0,0,"Rhodamine B (RhB) screen (no donor)",0.75,3,0,0,0.04,29
+2.6,0,0,0,0,0,0,"Rhodamine B (RhB) screen (no donor)",1,3,0,0,0.02,30
+2.6,0,0,0,0,0.5,0.25,"Minimal SDS for dispersion (with/without Eosin Y and LCys)",0,4,0,0,1.69,31
+2.6,0,0.25,0,0,0.5,0.25,"Minimal SDS for dispersion (with/without Eosin Y and LCys)",0,4,0,0,1.28,32
+2.6,0,0.5,0,0,0.5,0.25,"Minimal SDS for dispersion (with/without Eosin Y and LCys)",0,4,0,0,0.78,33
+2.6,0,0.25,0,0,0.5,0,"Minimal SDS for dispersion (with/without Eosin Y and LCys)",0,4,0,0,2.74,34
+2.6,0,0.25,0,0,0,0.25,"Minimal SDS for dispersion (with/without Eosin Y and LCys)",0,4,0,0,0.7,35
+2.6,0,0,0,0,0.5,0.25,"Minimal PVP for dispersion (with/without Eosin Y and LCys)",0,4,0,0,1.69,36
+2.6,0.25,0,0,0,0.5,0.25,"Minimal PVP for dispersion (with/without Eosin Y and LCys)",0,4,0,0,1.52,37
+2.6,0.5,0,0,0,0.5,0.25,"Minimal PVP for dispersion (with/without Eosin Y and LCys)",0,4,0,0,1.36,38
+2.6,0.25,0,0,0,0.5,0,"Minimal PVP for dispersion (with/without Eosin Y and LCys)",0,4,0,0,3.54,39
+2.6,0.25,0,0,0,0,0.25,"Minimal PVP for dispersion (with/without Eosin Y and LCys)",0,4,0,0,0.86,40
+2.6,0,0,0,0,0.5,0.25,"Ionic strength perturbation (NaCl) on a promising base formulation",0,5,0,0,1.69,41
+2.6,0,0,0.25,0,0.5,0.25,"Ionic strength perturbation (NaCl) on a promising base formulation",0,5,0,0,1.79,42
+2.6,0,0,0.5,0,0.5,0.25,"Ionic strength perturbation (NaCl) on a promising base formulation",0,5,0,0,1.84,43
+2.6,0,0,0.75,0,0.5,0.25,"Ionic strength perturbation (NaCl) on a promising base formulation",0,5,0,0,1.88,44
+2.6,0,0,1,0,0.5,0.25,"Ionic strength perturbation (NaCl) on a promising base formulation",0,5,0,0,1.91,45
+2.6,0,0,0,0,0.5,0.25,"pH perturbation with strong bases on the same base formulation",0,5,0,0,1.69,46
+2.6,0,0,0,0.25,0.5,0.25,"pH perturbation with strong bases on the same base formulation",0,5,0,0,2.36,47
+2.6,0,0,0,0.5,0.5,0.25,"pH perturbation with strong bases on the same base formulation",0,5,0,0,2.86,48
+2.6,0,0,0,0,0.5,0.25,"pH perturbation with strong bases on the same base formulation",0,5,0,0.25,1.98,49
+2.6,0,0,0,0.25,0.5,0.25,"pH perturbation with strong bases on the same base formulation",0,5,0,0.25,2.74,50
+2,0.25,0,0.5,0.75,0.75,0.5,"VANILLA_BO",0.75,6,0.25,4.5,0,51
+2,0.75,1,0.25,0.5,0.75,0.75,"VANILLA_BO",0.5,6,0,4.25,0,52
+2.2,0,0.25,0.25,0.75,0.75,0.75,"VANILLA_BO",1.75,6,0.25,5,0,53
+2,0.5,0.25,0.5,0,0.75,0.25,"VANILLA_BO",2,6,0.75,4.5,0,54
+1.2,1,0.5,0,0.25,0,0,"VANILLA_BO",1.75,6,0.25,5,0,55
+1.8,2,0.25,0,0.25,0,0.25,"VANILLA_BO",1,6,0,4,0,56
+2,1.25,0,0,0,0.5,1.25,"VANILLA_BO",0.25,6,1.5,4,0,57
+2.4,1.75,0.25,0,0,0.5,1,"VANILLA_BO",0.25,6,1,3.25,0,58
+2.4,1.75,0.5,0,0.25,0.25,1,"VANILLA_BO",0,6,1,3,0,59
+2.6,0,0,0.25,0.25,1,0,"VANILLA_BO",0,6,0,0,8.39,60
+2.6,0,0,0.5,0.25,1,0,"VANILLA_BO",0,7,0,0.25,10.16,61
+2.8,0.75,0.5,0.25,0.25,2,0.75,"VANILLA_BO",0,7,0,2.25,0.05,62
+2.8,0,0.75,0,0.25,2,1.25,"VANILLA_BO",0,7,0,2.75,0,63
+2.4,0,1,0.25,0.25,2,1.25,"VANILLA_BO",0,7,0,3.5,0,64
+3.2,0,1,0,0,1.5,1.25,"VANILLA_BO",0.25,7,0.5,2.75,0,65
+3.2,0,0.75,0,0,1.75,1.5,"VANILLA_BO",0,7,0,2.5,0,66
+3,0.25,1.5,0.25,0,0.75,1,"VANILLA_BO",0.25,7,0.75,2.5,0,67
+4.8,0.5,0.5,0.75,0.75,0.25,0,"VANILLA_BO",0,7,0.75,4.5,0,68
+4.8,0.25,0.5,0.25,0,0,0.75,"VANILLA_BO",0.25,7,1,4,0,69
+3.6,0.75,0.5,0.75,1.25,0,1,"VANILLA_BO",0,7,0.25,3.25,0,70
+2.4,0,0,0.5,0.25,1,0,"Optimize P10 and NaCl around current base split",0,8,0,0.25,9.58,71
+2.6,0,0,0.25,0.25,1,0,"Optimize P10 and NaCl around current base split",0,8,0,0.25,9.87,72
+2.6,0,0,0.75,0.25,1,0,"Optimize P10 and NaCl around current base split",0,8,0,0.25,10.22,73
+2.8,0,0,0.5,0.25,1,0,"Optimize P10 and NaCl around current base split",0,8,0,0.25,10.64,74
+3,0,0,0.5,0.25,1,0,"Optimize P10 and NaCl around current base split",0,8,0,0.25,11.02,75
+2.6,0,0,0.5,0.25,0.75,0,"Optimize base split and LCys at fixed P10/NaCl",0,8,0,0.25,9.8,76
+2.6,0,0,0.5,0.25,1.25,0,"Optimize base split and LCys at fixed P10/NaCl",0,8,0,0.25,9.48,77
+2.6,0,0,0.5,0.5,1,0,"Optimize base split and LCys at fixed P10/NaCl",0,8,0,0,11.12,78
+2.6,0,0,0.5,0,1,0,"Optimize base split and LCys at fixed P10/NaCl",0,8,0,0.5,7.26,79
+2.6,0,0,0.5,0.25,1,0,"Optimize base split and LCys at fixed P10/NaCl",0,8,0,0,8.68,80
+4.6,1,0,0,0.5,1.25,1.75,"VANILLA_BO",0,9,0.25,1.25,0,81
+5,0.5,0.25,0.5,0.25,1,1.5,"VANILLA_BO",0.25,9,0.75,1.5,0,82
+5,0.25,0.75,0.5,0.5,1.5,0.75,"VANILLA_BO",0,9,0,1.5,0.19,83
+4,0.5,0.25,1.5,0,0.75,0.25,"VANILLA_BO",1.5,9,0,0.25,0.01,84
+4.4,0,1.75,0.25,0.25,0.5,1.25,"VANILLA_BO",0,9,0.25,1,0,85
+4.6,0.25,1.5,0,0,0,0.75,"VANILLA_BO",0,9,0.25,1.5,0.03,86
+5,1,0,0.25,0.75,0.5,1,"VANILLA_BO",0,9,0.25,0.75,0.02,87
+4.6,0.25,0.5,1,0.25,0,1,"VANILLA_BO",0.75,9,0.75,2.25,0,88
+3.2,0.25,1.25,0,1,0.25,0.5,"VANILLA_BO",0.5,9,0.5,0,0,89
+3.6,0,0,0.75,0.75,1,0,"VANILLA_BO",0,9,0,0.5,24.61,90
+4.2,0,0,0.5,0.75,1,0,"VANILLA_BO",0,10,0,0.75,21.82,91
+4,0.5,0.25,0,0.75,1,0,"VANILLA_BO",0,10,0,0.5,8.69,92
+4,0,0,0.75,0.75,1,0,"VANILLA_BO",0,10,0,0.75,25.98,93
+4.6,0,0,0.5,0.75,1,0,"VANILLA_BO",0,10,0,0.75,19.88,94
+4,0,0,1,0.75,1,0,"VANILLA_BO",0,10,0,0.75,28.37,95
+3.4,0,0,1,0.75,1,0,"VANILLA_BO",0,10,0,0.75,26.17,96
+4.2,0,0,0.75,1,1.25,0,"VANILLA_BO",0,10,0,0.5,21.23,97
+4.2,0,0,1.25,0.75,1,0,"VANILLA_BO",0,10,0,0.5,26.99,98
+3.8,0.5,0.75,1,0.25,0.25,0.75,"VANILLA_BO",0.75,10,0.5,1,0,99
+3.4,0,0.25,1,0,0.25,0,"VANILLA_BO",1.75,10,0.5,1,0,100
+3.8,0,0,0,0,0.75,0.5,"VANILLA_BO",0,11,3.5,0.75,0,101
+4.8,1,0,0.25,0.75,0.5,1,"VANILLA_BO",0,11,0.25,0.75,0.02,102
+4.4,0.25,0.5,0.25,0.75,0,0.5,"VANILLA_BO",0.75,11,0.75,1,0,103
+4,0,0,1.25,0.75,0.75,0,"VANILLA_BO",0,11,0,1,23.99,104
+4,0.25,0.25,1.25,1,0,0.25,"VANILLA_BO",0.25,11,0.5,1,0.05,105
+3.2,0,0,0,0.75,1.25,0,"VANILLA_BO",0,11,0,0,10.78,106
+3.4,0,0,0.5,0.75,1,0,"VANILLA_BO",0,11,0,0.25,18.43,107
+4,0,0,1.25,0.75,1,0,"VANILLA_BO",0,11,0,1,25.9,108
+3.8,0.5,0.75,1,0.25,0.25,0.75,"VANILLA_BO",0.75,11,0.5,1,0,109
+3.4,0,0.25,1,0.25,0.25,0.25,"VANILLA_BO",1.5,11,0.25,1,0,110
+4,0,0,1.25,0.75,1,0,"Fine-tune ionic speciation near current optimum",0,12,0,0.75,27.94,111
+4,0,0,1,0.75,1,0,"Fine-tune ionic speciation near current optimum",0,12,0,1,26.32,112
+4,0,0,1.5,0.75,1,0,"Fine-tune ionic speciation near current optimum",0,12,0,0.75,25.27,113
+4,0,0,1,0.75,1,0,"Fine-tune ionic speciation near current optimum",0,12,0,0.5,27.41,114
+4,0,0,1.25,0.75,1,0,"Fine-tune ionic speciation near current optimum",0,12,0,0.5,27.34,115
+4.2,0,0,1.25,0.75,1,0,"Push P10 and ionic strength within the high-HER corridor",0,12,0,1,25.6,116
+4.2,0,0,1.25,0.75,1,0,"Push P10 and ionic strength within the high-HER corridor",0,12,0,0.75,27.53,117
+4.4,0,0,1.25,0.75,1,0,"Push P10 and ionic strength within the high-HER corridor",0,12,0,0.75,26.58,118
+3.8,0,0,1.25,0.75,1,0,"Push P10 and ionic strength within the high-HER corridor",0,12,0,0.75,27.72,119
+4,0,0,1.25,0.75,1.25,0,"Push P10 and ionic strength within the high-HER corridor",0,12,0,0.75,24.15,120
+3.6,0,1,0.75,2,0.5,0,"VANILLA_BO",0,13,0.75,0.5,0,121
+5,0.5,0.25,0.5,0.25,1,1.5,"VANILLA_BO",0.25,13,0.75,1.5,0,122
+4,0,0.25,1.25,1,1,0,"VANILLA_BO",0,13,0.5,0.75,0.21,123
+4,0,0,1,1,1,0,"VANILLA_BO",0,13,0.25,0.75,2.68,124
+4.4,0.25,1.25,1,0.25,0.5,0.25,"VANILLA_BO",0,13,0.25,1,0.07,125
+4,0.25,1.25,1.5,0.75,0.75,0,"VANILLA_BO",0,13,0.5,1,0.01,126
+4.4,0.25,1,1,0.5,0.25,0,"VANILLA_BO",0.25,13,1,1.75,0,127
+4,0,1.5,1.25,1,1,0,"VANILLA_BO",0,13,0,0.75,0.05,128
+4,0,0.75,0.75,0.75,0,0.25,"VANILLA_BO",0.25,13,1,0.25,0.02,129
+4,0,0,1,1,1,0,"VANILLA_BO",0,13,0,0.75,23.67,130
+3.6,0,0,1,0.75,1,0,"P10 loading optimization on the ridge",0,14,0,0.75,27.52,131
+3.8,0,0,1,0.75,1,0,"P10 loading optimization on the ridge",0,14,0,0.75,28.3,132
+4.2,0,0,1,0.75,1,0,"P10 loading optimization on the ridge",0,14,0,0.75,27.73,133
+4.4,0,0,1,0.75,1,0,"P10 loading optimization on the ridge",0,14,0,0.75,26.53,134
+4.6,0,0,1,0.75,1,0,"P10 loading optimization on the ridge",0,14,0,0.75,24.99,135
+4,0,0,1,0.5,1,0,"Base amount/speciation refinement at fixed P10",0,14,0,1,21.03,136
+4,0,0,1.25,0.5,1,0,"Base amount/speciation refinement at fixed P10",0,14,0,1,20.74,137
+4,0,0,1,1,1,0,"Base amount/speciation refinement at fixed P10",0,14,0,0.5,24.15,138
+4,0,0,1.25,0.5,1,0,"Base amount/speciation refinement at fixed P10",0,14,0,0.75,21.4,139
+4,0,0,1,0.25,1,0,"Base amount/speciation refinement at fixed P10",0,14,0,1,14.07,140
+4,0.75,0,0.25,0.75,0.5,1,"VANILLA_BO",0,15,0,0.75,0.05,141
+3.2,0.5,0.5,1.25,0.5,0.5,0.25,"VANILLA_BO",0.25,15,0.25,0.5,0.2,142
+4.4,0,0.25,1.25,1,1,0,"VANILLA_BO",0,15,0.5,0.75,0.2,143
+4.6,0.5,1,1,0.25,0,0,"VANILLA_BO",0.25,15,1,0.75,0,144
+3.4,0.25,0.25,1,1,0.5,0,"VANILLA_BO",0,15,1.25,1.75,0,145
+2,0.5,0.25,1,1.25,1,0,"VANILLA_BO",0,15,1,2,0,146
+1.6,0.25,0.5,0.5,1,0.5,0.5,"VANILLA_BO",0.25,15,1,3.75,0,147
+1.8,0.5,0.25,0.75,1.5,0.75,0,"VANILLA_BO",0,15,1,2.5,0,148
+1.4,0.25,0.5,0,2,0,0.25,"VANILLA_BO",0.5,15,1.25,3.75,0,149
+2.4,0,0,1.75,1.25,1,0,"VANILLA_BO",0,15,1,1.25,0.01,150

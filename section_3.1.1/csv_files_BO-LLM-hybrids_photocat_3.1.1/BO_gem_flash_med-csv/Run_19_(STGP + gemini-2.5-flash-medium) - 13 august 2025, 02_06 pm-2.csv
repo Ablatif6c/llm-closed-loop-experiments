@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4.8,0,0,0,2,2.5,0,"High P10, High LCysteine, Alkaline pH",0,1,0,0.25,18.24,1
+5,0,0,0,0.25,2,0,"High P10, High LCysteine, Alkaline pH",0,1,0,2.5,11.73,2
+4.6,0,0,0,0,0.5,2,"High P10, Photosensitizer Synergies",0,1,0,0,0,3
+4.4,0,0,0,0,0.5,0,"High P10, Photosensitizer Synergies",0,1,2,0,0,4
+4.2,0,2,0,0,0.5,0,"High P10, Surfactant Influence",0,1,0,0,0.06,5
+4,2,0,0,0,0.5,0,"High P10, Surfactant Influence",0,1,0,0,0.33,6
+3,0,0,1,1,1,0,"Balanced Composition with Varying pH/Ionic Strength",0,1,0,0,15.77,7
+3.2,0,0,1,0,1,0,"Balanced Composition with Varying pH/Ionic Strength",0,1,0,1,7.67,8
+4,0,0,0,0,1.5,1.5,"Low Volume Exploration",0,1,0,0,0.01,9
+4.2,0,1.5,0,0,1.5,0,"Low Volume Exploration",0,1,0,0,0.09,10
+4.6,0,0,0,1.75,2.75,0,"High P10, High LCysteine, Alkaline pH (more varied)",0,2,0,0,16.56,11
+4.4,0,0,0,0,2.5,0,"High P10, High LCysteine, Alkaline pH (more varied)",0,2,0,2,10.71,12
+4.8,0,0,0,0,0.5,1.5,"High P10, Photosensitizer Combinations",1,2,0,0,0.07,13
+4.6,0,0,0,0,0.5,0,"High P10, Photosensitizer Combinations",1,2,1.5,0,0,14
+4.2,0,1.5,0,1,0.5,0,"High P10, Surfactant with pH adjustment",0,2,0,0,0.07,15
+4,1.5,0,0,0,0.5,0,"High P10, Surfactant with pH adjustment",0,2,0,1,1.13,16
+3.4,0,0,2,0,1,0.5,"Varying Ionic Strength with Active Components",0,2,0,0,0.52,17
+3.6,0,0,1,0,1,0,"Varying Ionic Strength with Active Components",0,2,1,0,0.04,18
+2,0,0,0,1,2,1,"Lower P10, Higher Liquid Volume Exploration",0,2,0,0,0.02,19
+2.2,0,1,0,0,2,0,"Lower P10, Higher Liquid Volume Exploration",0,2,0,1,0.18,20
+4,0,0,0,1,2,0,"High P10, LCysteine, and combined bases",0,3,0,1,15.81,21
+4.2,0,0,0,1.25,1.75,0,"High P10, LCysteine, and combined bases",0,3,0,1,17.39,22
+4.4,0,0,0,0,0.5,1,"P10 with diverse photosensitizers",1,3,1,0,0,23
+4.6,0,0,0,0,0.5,0.5,"P10 with diverse photosensitizers",2,3,0.5,0,0,24
+3.8,0,2.5,0,0,0.5,0,"Surfactants at varying concentrations",0,3,0,0,0.02,25
+3.6,2.5,0,0,0,0.5,0,"Surfactants at varying concentrations",0,3,0,0,0.1,26
+3,0,0.5,0.5,0.5,1,0.5,"Moderate P10 with various additives",0,3,0,0,0.69,27
+3.2,0.5,0,0.5,0,1,0,"Moderate P10 with various additives",0,3,0.5,0.5,0.24,28
+4.8,0,0,0,0.5,1,0,"Focusing on lower total volumes with key components",0,3,0,0,9.04,29
+4.6,0,0,0,0,1,0,"Focusing on lower total volumes with key components",0,3,0,0.5,5.71,30
+4.8,0,0,0,2,1.5,0,"High P10, LCysteine, and strongly alkaline conditions",0,4,0,0,14.34,31
+4.6,0,0,0,0,1.5,0,"High P10, LCysteine, and strongly alkaline conditions",0,4,0,2,10.39,32
+4.4,0,0,0,0,0.5,3,"P10 with single photosensitizer at varying levels",0,4,0,0,0.01,33
+4.2,0,0,0,0,0.5,0,"P10 with single photosensitizer at varying levels",3,4,0,0,0,34
+3,0,2,0,0,0.5,0,"Surfactants with varying P10",0,4,0,0,0.06,35
+3.2,2,0,0,0,0.5,0,"Surfactants with varying P10",0,4,0,0,0.34,36
+3.4,0,0,2,1,0.5,0,"Ionic strength and pH interaction",0,4,0,0,12.31,37
+3.6,0,0,2,0,0.5,0,"Ionic strength and pH interaction",0,4,0,1,4.97,38
+5,0,0,0,0,1,0,"Minimal volume, high concentration",0,4,0,0,3.29,39
+4.8,0,0,0,0,0.5,0.5,"Minimal volume, high concentration",0,4,0,0,0.36,40
+4,0,0,0,0.5,2,0,"High P10, High LCysteine, and varied base ratios",0,5,0,1.5,9.01,41
+4.2,0,0,0,1.5,2,0,"High P10, High LCysteine, and varied base ratios",0,5,0,0.5,17.6,42
+4.4,0,0,0,0,1,1,"P10 with photosensitizer and hole scavenger",0,5,0,0,0.03,43
+4.6,0,0,0,0,1,0,"P10 with photosensitizer and hole scavenger",0,5,1,0,0.03,44
+3.8,0,1,0,1,0.5,0,"Surfactants with varying base conditions",0,5,0,0,0.55,45
+3.6,1,0,0,0,0.5,0,"Surfactants with varying base conditions",0,5,0,1,2.79,46
+3,0,0,0,0,0.5,4,"Exploring the full range of some parameters with moderate P10",0,5,0,0,0.08,47
+3.2,0,0,4,0,0.5,0,"Exploring the full range of some parameters with moderate P10",0,5,0,0,1.12,48
+4,0,0.5,0,0.5,0.5,0,"Diverse low total volume points",0,5,0,0,2.37,49
+4.2,0.5,0,0,0,0.5,0,"Diverse low total volume points",0,5,0.5,0,0.64,50
+4.2,0,0.25,0,0,1,0.25,"VANILLA_BO",0,6,0.25,0,0.49,51
+5,0,0,0.25,1.25,1.5,0,"VANILLA_BO",0,6,0,0.25,15.72,52
+5,0,0,0.25,1.25,1.5,0,"VANILLA_BO",0,6,0,0.25,15.72,53
+5,0,0,0,1.5,3,0,"VANILLA_BO",0,6,0.5,0.5,0.07,54
+4,0,0,0.25,0,2.5,0.5,"VANILLA_BO",0,6,0,5,0.1,55
+5,0,0,0,1.75,1.75,0,"VANILLA_BO",0,6,1.5,0.75,0,56
+5,0.25,0,0,3.25,1.5,0,"VANILLA_BO",0,6,0,1.5,1.67,57
+1,0,0,0,1.75,3.25,0,"VANILLA_BO",0,6,0,1,5.25,58
+5,1,0,0,1.75,2.25,0,"VANILLA_BO",0,6,0,1,1,59
+5,0,0,0,2,3,0,"VANILLA_BO",0,6,0,1.75,3.73,60
+4.8,0,0,0,2,2.75,0,"Refined Alkaline Conditions (NaOH rich) with high P10 & LCysteine",0,7,0,0,17.6,61
+5,0,0,0,2.25,2.5,0,"Refined Alkaline Conditions (NaOH rich) with high P10 & LCysteine",0,7,0,0,17.41,62
+4.8,0,0,0,0.25,2.25,0,"Refined Alkaline Conditions (Sodium disilicate rich) with high P10 & LCysteine",0,7,0,2.25,10.37,63
+4.6,0,0,0,0.5,2,0,"Refined Alkaline Conditions (Sodium disilicate rich) with high P10 & LCysteine",0,7,0,2,9.93,64
+4.8,0,0,0,1,3.5,0,"Higher LCysteine with Optimal Bases",0,7,0,0.25,17.73,65
+4.6,0,0,0,0.75,3.25,0,"Higher LCysteine with Optimal Bases",0,7,0,0.5,18.97,66
+5,0,0,0,2.25,2,0,"Investigate P10 at Max with Refined Bases",0,7,0,0.5,16.82,67
+5,0,0,0,0.25,1.75,0,"Investigate P10 at Max with Refined Bases",0,7,0,2.75,13.02,68
+4.8,0,0,0.25,1.75,2,0,"Effect of Low NaCl in Optimal Conditions",0,7,0,0.75,17.11,69
+4.6,0,0,0.5,1.5,1.75,0,"Effect of Low NaCl in Optimal Conditions",0,7,0,0.75,17.82,70
+5,0,0,0,0.25,0.25,0,"VANILLA_BO",4,8,0.5,3.25,0,71
+2.6,0,0,0.25,0.75,3,0,"VANILLA_BO",0,8,0,0,13.05,72
+5,0,0,0,1.25,0,0,"VANILLA_BO",0,8,0.25,1.5,0.41,73
+5,0,0,0,0.75,0.5,0,"VANILLA_BO",3.75,8,0,3,0,74
+5,0,0,0,1.5,0,0,"VANILLA_BO",0,8,0,2,0.97,75
+5,0,0,0.25,1.25,1,0,"VANILLA_BO",0,8,0,3,6.29,76
+5,0,0,0.25,0.75,0.75,0,"VANILLA_BO",0,8,0.75,3,0.01,77
+1.6,0,0,0.75,1,0.5,0,"VANILLA_BO",0,8,1.5,3.25,0,78
+2.2,0.5,1,2,0.25,0.75,0,"VANILLA_BO",0,8,0.25,2.25,0.04,79
+3,0,1.25,0,0.25,2,0.5,"VANILLA_BO",0,8,0.5,2.25,0,80
+4.6,0,0,0,0.5,3.5,0,"Fine-tuning LCysteine and Base Ratios at High P10",0,9,0,0.75,14.24,81
+4.6,0,0,0,1,3,0,"Fine-tuning LCysteine and Base Ratios at High P10",0,9,0,0.5,20.87,82
+5,0,0,0,0.75,3.25,0,"Exploring Higher P10 with Optimal LCysteine and Bases",0,9,0,0.5,17.38,83
+5,0,0,0,1,3,0,"Exploring Higher P10 with Optimal LCysteine and Bases",0,9,0,0.75,18,84
+4.8,0,0,0.25,0.75,3,0,"Investigating the Effect of Low NaCl in Optimal Conditions",0,9,0,0.75,17.41,85
+4.6,0,0,0.5,0.5,3.25,0,"Investigating the Effect of Low NaCl in Optimal Conditions",0,9,0,0.5,17.04,86
+4.8,0,0,0,1,3.5,0,"Exploring Slightly Higher Total Volume in Optimal Region",0,9,0,0.5,17.96,87
+4.6,0,0,0,1.25,3,0,"Exploring Slightly Higher Total Volume in Optimal Region",0,9,0,0.75,17.19,88
+4.6,0,0,0,0.75,3,0,"Small Perturbations around Best Point",0,9,0,0.25,16.91,89
+4.6,0,0,0,0.75,3.5,0,"Small Perturbations around Best Point",0,9,0,0.5,18.92,90
+2.6,0.25,1.75,0.75,0.25,1,0,"VANILLA_BO",0,10,0.75,2,0,91
+4,0,0,0,0,2.5,0.75,"VANILLA_BO",0,10,0,4.75,0.02,92
+2.4,0,1.75,0,0.25,1.5,0.25,"VANILLA_BO",0,10,0.75,2.25,0,93
+3,0.5,1.25,1.5,0.25,1,0,"VANILLA_BO",0,10,0.5,2,0.01,94
+5,0,0.25,1.25,0,2,1.5,"VANILLA_BO",0,10,0,3,0,95
+5,0,0,0,0.25,2,0,"VANILLA_BO",0,10,0,2,10.16,96
+1.8,0,2.75,0,0.5,0.5,0,"VANILLA_BO",0,10,1.25,2.25,0,97
+1,0,0,0,0,2,0,"VANILLA_BO",0,10,0,3.25,4.71,98
+2.8,1,0.25,0.25,1.5,0.75,0,"VANILLA_BO",0.5,10,0.25,4,0,99
+3,0.5,0,0.25,2,0,0.25,"VANILLA_BO",0.25,10,1.25,3,0,100
+4.6,0,0,0,1,3.25,0,"Fine-tuning LCysteine and Base Ratios around the new optimum",0,11,0,0.5,20.26,101
+4.6,0,0,0,0.75,3,0,"Fine-tuning LCysteine and Base Ratios around the new optimum",0,11,0,0.75,18.24,102
+5,0,0,0,1,3,0,"Exploring slightly higher P10 with optimized LCysteine and Bases",0,11,0,0.5,18.65,103
+5,0,0,0,1.25,2.75,0,"Exploring slightly higher P10 with optimized LCysteine and Bases",0,11,0,0.75,15.92,104
+4.6,0,0,0.25,1,3,0,"Investigating the effect of very low NaCl within the optimal region",0,11,0,0.5,19.71,105
+4.6,0,0,0.5,1,2.75,0,"Investigating the effect of very low NaCl within the optimal region",0,11,0,0.5,16.13,106
+4.6,0,0,0,0.75,3.75,0,"Pushing LCysteine higher while maintaining optimal base conditions",0,11,0,0.5,17.94,107
+4.6,0,0,0,0.75,4,0,"Pushing LCysteine higher while maintaining optimal base conditions",0,11,0,0.25,15.32,108
+4.6,0,0,0,0.25,2.5,0,"Exploring variations in Sodium disilicate at high LCysteine and P10",0,11,0,1.5,10.02,109
+4.6,0,0,0,0.5,2.75,0,"Exploring variations in Sodium disilicate at high LCysteine and P10",0,11,0,1,13.01,110
+3.6,0,0,2,1,0.5,0,"VANILLA_BO",0,12,0,0,12.74,111
+4.2,0,0,1.5,1.25,1.25,0,"VANILLA_BO",0,12,0,0.5,18.22,112
+3.2,0,0,1.25,1.25,1,0,"VANILLA_BO",0,12,0,0.75,14.05,113
+4.6,0,0,1.25,1,1,0,"VANILLA_BO",0,12,0,0.75,21.7,114
+1,0,0,1.5,1.25,0.75,0,"VANILLA_BO",0,12,0,0.75,3.47,115
+3,0.25,0.25,1.75,0.5,1,0.25,"VANILLA_BO",0.5,12,0,1,0.11,116
+3.4,0,0,1.25,1.5,1.25,0,"VANILLA_BO",0,12,0,0,11.67,117
+1.6,0,0.75,0.25,0.25,0,1.75,"VANILLA_BO",0,12,0.75,0,0,118
+1.8,0.25,0,0,0.25,0,1.75,"VANILLA_BO",1,12,0.25,0,0,119
+1.4,0.5,0.25,0.5,0,0.25,2,"VANILLA_BO",1.25,12,0.25,0.25,0,120
+4.4,1.25,0,0,2.5,1.25,0,"VANILLA_BO",0,13,0,0.25,0.17,121
+5,0.5,0,1.25,1,1,0,"VANILLA_BO",0,13,0,0.75,13.03,122
+5,0,0,0,3.25,0,1,"VANILLA_BO",0,13,0.5,0.25,0,123
+5,0.5,0,1.25,1,1,0,"VANILLA_BO",0,13,0,0,12.22,124
+5,0,0,1.25,1,1,0,"VANILLA_BO",0,13,0.25,0.25,2.45,125
+5,0,0,1.25,1,1,0,"VANILLA_BO",0,13,0,0.25,18.91,126
+5,1.5,0,0,2.75,0,0,"VANILLA_BO",0,13,0,0,0.01,127
+3.4,1.5,1,0.5,0,0.25,0.75,"VANILLA_BO",0.25,13,0.5,1,0,128
+5,0.75,1,0.75,0,0.25,0.75,"VANILLA_BO",0.75,13,0,0.25,0.01,129
+3.4,0.75,0.75,0.5,0.5,0.5,0.25,"VANILLA_BO",0,13,0.75,0.5,0.13,130
+4.6,0,0,1,1,1.25,0,"Re-evaluating LCysteine and NaCl synergy",0,14,0,0.75,21.14,131
+4.6,0,0,1.5,0.75,1,0,"Re-evaluating LCysteine and NaCl synergy",0,14,0,0.75,23.51,132
+4.6,0,0,1.25,1.25,1,0,"Optimizing Base Ratio with new LCysteine/NaCl findings",0,14,0,0.5,15.37,133
+4.6,0,0,1.25,0.75,1,0,"Optimizing Base Ratio with new LCysteine/NaCl findings",0,14,0,1,23.72,134
+5,0,0,1.25,1,1,0,"Pushing P10 to max with the new optimal parameters",0,14,0,0.75,18.7,135
+5,0,0,1,1.25,1.25,0,"Pushing P10 to max with the new optimal parameters",0,14,0,0.5,15.67,136
+4.6,0,0,1.5,1,1.25,0,"Exploring slightly higher total volume with the new optimal parameters",0,14,0,0.75,20.85,137
+4.6,0,0,1.25,1.25,1,0,"Exploring slightly higher total volume with the new optimal parameters",0,14,0,1.25,8.46,138
+4.6,0,0,1.25,1,1.25,0,"Small perturbations around the new best point",0,14,0,0.75,21.75,139
+4.6,0,0,1,1,1,0,"Small perturbations around the new best point",0,14,0,0.75,20.78,140
+1.4,0.25,0,0.5,1.25,0.25,0,"VANILLA_BO",0.25,15,2.5,0.5,0,141
+2.2,0.25,0,1.25,1,0,0,"VANILLA_BO",0,15,2.5,0.5,0,142
+1.4,0,0.25,0.25,1.5,0,0,"VANILLA_BO",0,15,2.5,1.5,0,143
+1.6,0,1.25,0.25,0.75,0.25,0,"VANILLA_BO",0,15,2.25,0.75,0,144
+4.4,0,0,1.25,0.75,1,0,"VANILLA_BO",0,15,0,0.5,26.12,145
+2,0.5,1,0.5,0,1,0.5,"VANILLA_BO",1,15,0.5,1.75,0,146
+1.2,0.75,0,0,1.5,0,0,"VANILLA_BO",0,15,2.5,0.5,0,147
+1.6,0,0.75,0.25,0.25,0,1.75,"VANILLA_BO",0,15,0.75,0,0,148
+1.8,0.25,0,0,0.25,0,1.75,"VANILLA_BO",1,15,0.25,0,0,149
+1.4,0.5,0.25,0.5,0,0.25,2,"VANILLA_BO",1.25,15,0.25,0.25,0,150

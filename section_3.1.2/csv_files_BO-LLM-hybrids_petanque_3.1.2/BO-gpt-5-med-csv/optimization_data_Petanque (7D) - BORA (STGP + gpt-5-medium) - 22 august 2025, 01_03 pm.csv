@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,36,10,0.03,0,0,24,"No-spin heavy baseline (v0–pitch bracketing)",1,0,1
+2,34,10,0.06,0,0,27,"No-spin heavy baseline (v0–pitch bracketing)",1,0,2
+2,32,10,0.14,0,0,30,"No-spin heavy baseline (v0–pitch bracketing)",1,0,3
+2,30,10,0.42,0,0,33,"No-spin heavy baseline (v0–pitch bracketing)",1,0,4
+2,38,10,0,0,0,26,"No-spin heavy baseline (v0–pitch bracketing)",1,0,5
+2,30,10,28.71,0,1200,26,"Backspin sign + lift check (heavy, h0 high)",1,90,6
+2,30,10,0.05,0,1200,26,"Backspin sign + lift check (heavy, h0 high)",1,-90,7
+2,32,10,16.44,0,1200,24,"Backspin sign + lift check (heavy, h0 high)",1,90,8
+2,32,10,0.01,0,1200,24,"Backspin sign + lift check (heavy, h0 high)",1,-90,9
+2,34,10,10.43,0,1200,22,"Backspin sign + lift check (heavy, h0 high)",1,90,10
+2,32,10,0.14,0,0,30,"rpm–pitch tradeoff sweep (axis ~+90°)",2,90,11
+2,32,10,2.06,0,800,28,"rpm–pitch tradeoff sweep (axis ~+90°)",2,90,12
+2,32,10,6.43,0,1200,27,"rpm–pitch tradeoff sweep (axis ~+90°)",2,90,13
+2,32,10,19.33,0,1600,26,"rpm–pitch tradeoff sweep (axis ~+90°)",2,90,14
+2,32,10,49.81,0,2000,25,"rpm–pitch tradeoff sweep (axis ~+90°)",2,90,15
+2,32,10,15.3,2,1500,26,"Lateral control via yaw and slight axis tilt",2,90,16
+2,32,10,15.3,-2,1500,26,"Lateral control via yaw and slight axis tilt",2,90,17
+2,32,10,15.76,1,1500,26,"Lateral control via yaw and slight axis tilt",2,85,18
+2,32,10,15.76,-1,1500,26,"Lateral control via yaw and slight axis tilt",2,95,19
+2,32,10,15.11,0,1500,26,"Lateral control via yaw and slight axis tilt",2,80,20
+2,32,10,28.55,0,1500,24,"Heavy mass focus (maximize ballistic coefficient)",3,90,21
+2,33,10,12.13,0,1500,25,"Heavy mass focus (maximize ballistic coefficient)",3,90,22
+2,31,10,27.66,0,1500,26,"Heavy mass focus (maximize ballistic coefficient)",3,90,23
+2,30,10,36.51,0,1500,27,"Heavy mass focus (maximize ballistic coefficient)",3,90,24
+2,34,10,2.71,0,1500,28,"Heavy mass focus (maximize ballistic coefficient)",3,90,25
+2,38,2,36.94,0,1500,22,"Light mass stress test (sensitivity probe)",3,90,26
+2,36,2,42.39,0,1500,24,"Light mass stress test (sensitivity probe)",3,90,27
+2,35,2,35.05,0,1500,26,"Light mass stress test (sensitivity probe)",3,90,28
+2,34,2,33.7,0,1500,28,"Light mass stress test (sensitivity probe)",3,90,29
+2,37,2,20.57,0,1500,25,"Light mass stress test (sensitivity probe)",3,90,30
+2,32,10,16.44,0,1200,24,"High release height advantage (h0=2 m)",4,90,31
+2,31,10,21.6,0,1200,25,"High release height advantage (h0=2 m)",4,90,32
+2,30,10,28.71,0,1200,26,"High release height advantage (h0=2 m)",4,90,33
+2,30,10,22.17,0,1200,27,"High release height advantage (h0=2 m)",4,90,34
+2,29,10,31.65,0,1200,28,"High release height advantage (h0=2 m)",4,90,35
+0.5,34,10,3.14,0,1200,27,"Lower release height contrast (h0=0.5 m)",4,90,36
+0.5,33,10,3.15,0,1200,29,"Lower release height contrast (h0=0.5 m)",4,90,37
+0.5,32,10,3.5,0,1200,31,"Lower release height contrast (h0=0.5 m)",4,90,38
+0.5,36,10,1.28,0,1200,26,"Lower release height contrast (h0=0.5 m)",4,90,39
+0.5,34,10,2.26,0,1200,28,"Lower release height contrast (h0=0.5 m)",4,90,40
+2,32,10,15.3,-2,1500,26,"Yaw-only fine centering (near-optimal x)",5,90,41
+2,32,10,15.73,-1,1500,26,"Yaw-only fine centering (near-optimal x)",5,90,42
+2,32,10,15.88,0,1500,26,"Yaw-only fine centering (near-optimal x)",5,90,43
+2,32,10,15.73,1,1500,26,"Yaw-only fine centering (near-optimal x)",5,90,44
+2,32,10,15.3,2,1500,26,"Yaw-only fine centering (near-optimal x)",5,90,45
+2,32,10,15.11,0,1500,26,"Spin-axis tilt centering (yaw=0)",5,80,46
+2,32,10,15.88,0,1500,26,"Spin-axis tilt centering (yaw=0)",5,85,47
+2,32,10,15.88,0,1500,26,"Spin-axis tilt centering (yaw=0)",5,90,48
+2,32,10,15.88,0,1500,26,"Spin-axis tilt centering (yaw=0)",5,95,49
+2,32,10,15.11,0,1500,26,"Spin-axis tilt centering (yaw=0)",5,100,50
+1.93,46.76,10,0,82.82,1728.01,45.24,"VANILLA_BO",6,-61.91,51
+1.98,28.57,10,82.47,-0.69,1520.61,25.22,"VANILLA_BO",6,104.48,52
+2,44.34,8.02,0,49.08,536.69,14.58,"VANILLA_BO",6,-44.73,53
+1.29,33.67,9.68,0,90,2267.04,84.83,"VANILLA_BO",6,-32.44,54
+2,35.46,2,94.32,-0.1,1502.75,21.64,"VANILLA_BO",6,94.9,55
+0.85,45.91,9.42,0.01,-52.17,2459.18,-9.41,"VANILLA_BO",6,-82.87,56
+1.54,49.01,5.73,0,19.3,2989.17,54.84,"VANILLA_BO",6,-126.93,57
+1.31,35.05,6.21,0.01,-39.45,897.57,-13.14,"VANILLA_BO",6,162.28,58
+1.56,34.73,4.84,0.01,12.06,208.48,-20.16,"VANILLA_BO",6,-112.59,59
+0.49,23.26,8.29,0.02,62.59,897.79,74.87,"VANILLA_BO",6,-13.39,60
+0.17,5.78,7.31,0,62.87,525.85,-28.4,"VANILLA_BO",7,167.85,61
+2,34.83,2,56.77,-0.18,1507.34,20.54,"VANILLA_BO",7,98.48,62
+0.72,19.48,9.01,0.01,37.19,2093.15,-21.24,"VANILLA_BO",7,-31.76,63
+0.6,43.06,7.66,0,-61.71,96.57,72.3,"VANILLA_BO",7,114.43,64
+0.85,2.41,9.86,0.01,-23.55,867.55,43.58,"VANILLA_BO",7,-161.51,65
+0.77,32.7,5.43,0.01,-38.25,2215.75,-3.41,"VANILLA_BO",7,72.35,66
+0.97,14.52,2.04,0.01,-61.24,420.73,22.91,"VANILLA_BO",7,-114.9,67
+0.53,12.14,5.37,0.01,57.97,2617.17,-5.11,"VANILLA_BO",7,-121.35,68
+1.13,25.18,9.05,0.55,30.71,1556.91,40.35,"VANILLA_BO",7,113.27,69
+0.3,17.56,0.04,0.01,-57.07,1098.3,30.87,"VANILLA_BO",7,16.18,70
+2,35.4,1.6,56.13,-0.1,1600,21.7,"Lighter-than-2 kg for stronger Magnus control",8,96,71
+2,35.2,1.4,45.85,-0.05,1600,21.9,"Lighter-than-2 kg for stronger Magnus control",8,95,72
+2,35.6,1.8,54.88,0,1700,21.5,"Lighter-than-2 kg for stronger Magnus control",8,97,73
+2,35,1.5,64.33,-0.15,1500,22.1,"Lighter-than-2 kg for stronger Magnus control",8,98.5,74
+2,35.8,1.7,54.15,0.05,1650,21.3,"Lighter-than-2 kg for stronger Magnus control",8,94.5,75
+2,35.3,2,55.56,-0.1,1700,21.4,"Near-2 kg with rpm/pitch micro-tuning",8,96,76
+2,35.8,2,51.04,-0.05,1750,21,"Near-2 kg with rpm/pitch micro-tuning",8,97.5,77
+2,34.9,2,61.4,0,1650,21.9,"Near-2 kg with rpm/pitch micro-tuning",8,95,78
+2,35.5,2,40.28,0.1,1800,20.8,"Near-2 kg with rpm/pitch micro-tuning",8,98,79
+2,35,2,77.4,-0.1,1600,22.2,"Near-2 kg with rpm/pitch micro-tuning",8,94.9,80
+0.3,36,0.33,0,-28.85,1269.57,-41.25,"VANILLA_BO",9,-44.15,81
+0.3,1.42,7.6,0,18.29,2400.23,75.97,"VANILLA_BO",9,41.75,82
+1.67,42.32,0.63,0,-82.96,158.9,36.66,"VANILLA_BO",9,-104.47,83
+1.82,25.6,3.46,0.09,20.74,1545.23,0.42,"VANILLA_BO",9,-147.21,84
+0.42,32,6.65,0,50.56,1491.82,70.13,"VANILLA_BO",9,-127.08,85
+1.32,4.49,6.28,0.01,-18.84,590.98,76.86,"VANILLA_BO",9,-45.18,86
+0.2,24.85,3.35,0.02,-30.28,1596.44,0.69,"VANILLA_BO",9,-153.15,87
+1.66,3.78,9.97,0.01,14.08,1861.62,17.46,"VANILLA_BO",9,-89.13,88
+1.35,14.94,3.63,0.02,-46.95,779.74,73.23,"VANILLA_BO",9,14.87,89
+0.4,39.76,9.12,0.1,22.13,611.71,80.36,"VANILLA_BO",9,-174.85,90
+2,35.46,2,94.29,-0.12,1500,21.64,"Hyperlocal axis–yaw micro-centering (rpm≈1500)",10,94.7,91
+2,35.44,2,97.08,-0.1,1500,21.66,"Hyperlocal axis–yaw micro-centering (rpm≈1500)",10,94.9,92
+2,35.43,2,93.56,-0.08,1500,21.64,"Hyperlocal axis–yaw micro-centering (rpm≈1500)",10,95.1,93
+2,35.42,2,93.36,-0.1,1500,21.62,"Hyperlocal axis–yaw micro-centering (rpm≈1500)",10,95.2,94
+2,35.5,2,80.74,-0.1,1450,21.95,"rpm–pitch compensatory corridor",10,94.9,95
+2,35.46,2,95.6,-0.1,1480,21.8,"rpm–pitch compensatory corridor",10,94.9,96
+2,35.42,2,88.52,-0.1,1520,21.55,"rpm–pitch compensatory corridor",10,94.9,97
+2,35.38,2,78.9,-0.1,1550,21.4,"rpm–pitch compensatory corridor",10,94.9,98
+2,35.46,1.95,93.4,-0.1,1500,21.66,"Mass micro-perturbation (±0.05 kg)",10,94.85,99
+2,35.46,2.05,98.14,-0.1,1500,21.62,"Mass micro-perturbation (±0.05 kg)",10,94.95,100
+1.76,33.12,0.66,0.08,-44.85,2208.04,30.09,"VANILLA_BO",11,42.42,101
+1.11,3.81,0.01,0.01,-1.01,2152.23,15.7,"VANILLA_BO",11,179.15,102
+1.56,0,10,0,-44.65,591.08,8.13,"VANILLA_BO",11,-136.65,103
+1.94,0,0.18,0,84.92,2390.07,26.28,"VANILLA_BO",11,59.92,104
+1.67,18.21,0.57,0.03,-50.62,1933.12,11.53,"VANILLA_BO",11,136.36,105
+1.91,4,2.41,0.01,38.11,342.68,-45,"VANILLA_BO",11,38.31,106
+2,0,0.01,0,90,2399.64,90,"VANILLA_BO",11,180,107
+1.97,16.29,0.05,0.01,-76.95,1523.01,-20.9,"VANILLA_BO",11,126.14,108
+1.42,50,0.97,0.01,66.82,2301.09,-16.74,"VANILLA_BO",11,-127.61,109
+2,0,0.01,0,48.94,489.48,-45,"VANILLA_BO",11,180,110
+2,35.46,2.05,98.12,-0.11,1500,21.62,"Axis–yaw micro-centering (rpm≈1500, mass≈2.05)",12,94.93,111
+2,35.46,2.05,98.14,-0.1,1500,21.62,"Axis–yaw micro-centering (rpm≈1500, mass≈2.05)",12,94.94,112
+2,35.46,2.05,98.14,-0.1,1500,21.62,"Axis–yaw micro-centering (rpm≈1500, mass≈2.05)",12,94.96,113
+2,35.46,2.05,98.14,-0.09,1500,21.62,"Axis–yaw micro-centering (rpm≈1500, mass≈2.05)",12,94.95,114
+2,35.46,2.05,98.14,-0.1,1500,21.62,"Axis–yaw micro-centering (rpm≈1500, mass≈2.05)",12,94.95,115
+2,35.46,2.03,97.58,-0.1,1500,21.62,"Mass micro-optimization near 2.05 kg",12,94.95,116
+2,35.46,2.07,98.6,-0.1,1500,21.62,"Mass micro-optimization near 2.05 kg",12,94.95,117
+2,35.46,2.1,98.86,-0.1,1500,21.62,"Mass micro-optimization near 2.05 kg",12,94.95,118
+2,35.46,2.05,99.08,-0.1,1495,21.64,"rpm–pitch fine corridor",12,94.95,119
+2,35.46,2.05,97.19,-0.1,1505,21.6,"rpm–pitch fine corridor",12,94.95,120
+1,42.44,3.28,0,-60.37,634.48,57.28,"VANILLA_BO",13,35.46,121
+0.87,26,6.65,0.01,-10.52,1140.77,-20.51,"VANILLA_BO",13,-122.69,122
+1.49,14.14,2.55,0.01,-8.4,1377.36,-32.02,"VANILLA_BO",13,158.84,123
+0.09,6.53,8.29,0.01,43.18,194.55,57.31,"VANILLA_BO",13,38.08,124
+1.97,39.63,2.49,0,-66.34,599.44,54.29,"VANILLA_BO",13,-61.5,125
+1.79,22.11,4.72,0.01,-61.89,1054.68,-36.13,"VANILLA_BO",13,-152.5,126
+1.09,4.82,9.93,0.01,-25.5,2901.78,-21.93,"VANILLA_BO",13,-82.98,127
+1.47,16.9,2.8,0,83.53,54.37,65.71,"VANILLA_BO",13,-90.75,128
+0.43,42.82,9.03,0,88.83,1951.36,48.07,"VANILLA_BO",13,175.68,129
+0.84,8.02,0.77,0.01,-10.89,2866.47,7.53,"VANILLA_BO",13,22.93,130
+2,35.46,2.08,93.49,-0.1,1494,21.64,"Mass-upshift micro-corridor (2.08–2.12 kg) with rpm/pitch micro-tuning",14,94.95,131
+2,35.46,2.1,93.47,-0.1,1493,21.64,"Mass-upshift micro-corridor (2.08–2.12 kg) with rpm/pitch micro-tuning",14,94.95,132
+2,35.46,2.12,93.48,-0.1,1492,21.66,"Mass-upshift micro-corridor (2.08–2.12 kg) with rpm/pitch micro-tuning",14,94.95,133
+2,35.46,2.1,93.18,-0.1,1496,21.62,"Mass-upshift micro-corridor (2.08–2.12 kg) with rpm/pitch micro-tuning",14,94.94,134
+2,35.46,2.08,93.82,-0.1,1490,21.66,"Mass-upshift micro-corridor (2.08–2.12 kg) with rpm/pitch micro-tuning",14,94.96,135
+2,35.46,2.05,93.99,-0.1,1488,21.66,"Lower-rpm compensatory corridor (1485–1490 rpm) with pitch/v0 tweaks",14,94.95,136
+2,35.47,2.05,93.9,-0.1,1485,21.66,"Lower-rpm compensatory corridor (1485–1490 rpm) with pitch/v0 tweaks",14,94.95,137
+2,35.46,2.05,94.14,-0.1,1489,21.68,"Lower-rpm compensatory corridor (1485–1490 rpm) with pitch/v0 tweaks",14,94.95,138
+2,35.48,2.05,93.61,-0.1,1487,21.66,"Lower-rpm compensatory corridor (1485–1490 rpm) with pitch/v0 tweaks",14,94.96,139
+2,35.46,2.05,94.41,-0.1,1486,21.7,"Lower-rpm compensatory corridor (1485–1490 rpm) with pitch/v0 tweaks",14,94.94,140
+0.11,11.09,4.21,0.01,-76.31,2606.13,12.62,"VANILLA_BO",15,-150.32,141
+0.71,47.68,3.25,0.01,-41.4,986.91,-32.29,"VANILLA_BO",15,152.72,142
+1.79,37.5,1.68,0.5,4.36,1922.37,65.38,"VANILLA_BO",15,118.9,143
+0.49,48.64,7.25,2.64,21.37,1765.93,9.68,"VANILLA_BO",15,67.53,144
+1.6,48.4,0.14,0.01,75.33,1055.65,76.15,"VANILLA_BO",15,112.63,145
+0.04,29.45,1.44,0.01,50.4,1248.84,-3.05,"VANILLA_BO",15,97.4,146
+1.73,10.31,4.4,0.02,44.69,2217.98,16.49,"VANILLA_BO",15,50.2,147
+0.66,42.42,6.65,0.01,27.47,1909.1,-27.26,"VANILLA_BO",15,-160.35,148
+1.69,45.64,8.38,0.06,-2.26,1854.91,-4.37,"VANILLA_BO",15,77.76,149
+0.58,17.99,7.96,0.02,57.51,2548.95,67.28,"VANILLA_BO",15,165.81,150

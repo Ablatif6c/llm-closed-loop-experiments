@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1,25,0.7,95.53,0,0,34,"Baseline No Spin",1,0,1
+1,26,0.7,41.08,0,0,36,"Baseline No Spin",1,0,2
+1,27,0.7,17.77,0,0,38,"Baseline No Spin",1,0,3
+1,28,0.7,8.3,0,0,40,"Baseline No Spin",1,0,4
+1,29,0.7,3.96,0,0,42,"Baseline No Spin",1,0,5
+1,24,0.7,28.05,0,1000,30,"Moderate Back-Spin Lift",1,0,6
+1,25,0.7,52.97,0,1000,32,"Moderate Back-Spin Lift",1,0,7
+1,26,0.7,44.64,0,1000,34,"Moderate Back-Spin Lift",1,0,8
+1,27,0.7,22.39,0,1000,36,"Moderate Back-Spin Lift",1,0,9
+1,28,0.7,10.35,0,1000,38,"Moderate Back-Spin Lift",1,0,10
+1,26,0.7,34.61,0,1500,25,"Low Pitch with Strong Lift",2,0,11
+1,27,0.7,55.07,0,1500,27,"Low Pitch with Strong Lift",2,0,12
+1,28,0.7,32.01,0,1500,29,"Low Pitch with Strong Lift",2,0,13
+1,29,0.7,14.04,0,1500,31,"Low Pitch with Strong Lift",2,0,14
+1,30,0.7,6.03,0,1500,33,"Low Pitch with Strong Lift",2,0,15
+1,30,0.7,2.85,0,0,35,"High Speed No Spin",2,0,16
+1,31,0.7,1.19,0,0,37,"High Speed No Spin",2,0,17
+1,32,0.7,0.51,0,0,39,"High Speed No Spin",2,0,18
+1,33,0.7,0.24,0,0,41,"High Speed No Spin",2,0,19
+1,34,0.7,0.12,0,0,43,"High Speed No Spin",2,0,20
+1,27,0.7,14.69,-3,1200,34,"Left-Curve Spin Compensation",3,90,21
+1,27,0.7,15.13,-2,1200,34,"Left-Curve Spin Compensation",3,90,22
+1,27,0.7,15.4,-1,1200,34,"Left-Curve Spin Compensation",3,90,23
+1,27,0.7,15.49,0,1200,34,"Left-Curve Spin Compensation",3,90,24
+1,27,0.7,15.4,1,1200,34,"Left-Curve Spin Compensation",3,90,25
+1,27,0.7,0.41,3,1200,34,"Right-Curve Spin Compensation",3,-90,26
+1,27,0.7,0.42,2,1200,34,"Right-Curve Spin Compensation",3,-90,27
+1,27,0.7,0.43,1,1200,34,"Right-Curve Spin Compensation",3,-90,28
+1,27,0.7,0.43,0,1200,34,"Right-Curve Spin Compensation",3,-90,29
+1,27,0.7,0.43,-1,1200,34,"Right-Curve Spin Compensation",3,-90,30
+1,22,0.3,2.8,0,1800,25,"Low Mass High Spin",4,0,31
+1,23,0.3,5.8,0,1800,28,"Low Mass High Spin",4,0,32
+1,24,0.3,10.86,0,1800,31,"Low Mass High Spin",4,0,33
+1,25,0.3,16.46,0,1800,34,"Low Mass High Spin",4,0,34
+1,26,0.3,18.69,0,1800,37,"Low Mass High Spin",4,0,35
+1,30,2,0.83,0,0,38,"Heavy Mass Baseline",4,0,36
+1,32,2,0.15,0,0,40,"Heavy Mass Baseline",4,0,37
+1,34,2,0.03,0,0,42,"Heavy Mass Baseline",4,0,38
+1,35,2,0.01,0,0,44,"Heavy Mass Baseline",4,0,39
+1,36,2,0.01,0,0,46,"Heavy Mass Baseline",4,0,40
+1,24,0.7,4.07,0,2500,20,"Extreme Back-Spin Low Pitch",5,0,41
+1,25,0.7,9.04,0,2500,22,"Extreme Back-Spin Low Pitch",5,0,42
+1,26,0.7,19.05,0,2500,24,"Extreme Back-Spin Low Pitch",5,0,43
+1,27,0.7,32.77,0,2500,26,"Extreme Back-Spin Low Pitch",5,0,44
+1,28,0.7,35.39,0,2500,28,"Extreme Back-Spin Low Pitch",5,0,45
+1,22,0.7,18.06,0,0,50,"Slow High-Arc Lob",5,0,46
+1,23,0.7,28.76,0,0,52,"Slow High-Arc Lob",5,0,47
+1,24,0.7,44.2,0,0,54,"Slow High-Arc Lob",5,0,48
+1,25,0.7,63.65,0,0,56,"Slow High-Arc Lob",5,0,49
+1,26,0.7,83.82,0,0,58,"Slow High-Arc Lob",5,0,50
+1,24.7,0.7,83.04,0,0,33.7,"Fine Tune No Spin",6,0,51
+1,25,0.7,98.42,0,0,33.7,"Fine Tune No Spin",6,0,52
+1,24.7,0.7,88.26,0,0,34.3,"Fine Tune No Spin",6,0,53
+1,25,0.7,92.72,0,0,34.3,"Fine Tune No Spin",6,0,54
+1.1,24.9,0.7,98.37,0,0,34,"Fine Tune No Spin",6,0,55
+1,24.8,0.7,80.72,0,300,33.9,"Mild Back-Spin Assist",6,0,56
+1,24.8,0.7,80.94,0,300,34.1,"Mild Back-Spin Assist",6,0,57
+1,25,0.7,82.24,0,300,34,"Mild Back-Spin Assist",6,0,58
+1,24.6,0.7,75.05,0,300,34,"Mild Back-Spin Assist",6,0,59
+1.1,24.8,0.7,81.46,0,300,34,"Mild Back-Spin Assist",6,0,60
+1,25,0.7,96.57,0,0,33.6,"Pitch/Speed Micro-Tweak",7,0,61
+1,24.95,0.7,98.06,0,0,33.7,"Pitch/Speed Micro-Tweak",7,0,62
+1,25.05,0.7,93.51,0,0,33.7,"Pitch/Speed Micro-Tweak",7,0,63
+1,25,0.7,96.2,0,0,33.8,"Pitch/Speed Micro-Tweak",7,0,64
+1.05,25,0.7,97.97,0,0,33.65,"Pitch/Speed Micro-Tweak",7,0,65
+1,25,0.7,89.94,-0.6,0,33.7,"Yaw Micro-Tweak",7,0,66
+1,25,0.7,94.67,-0.3,0,33.7,"Yaw Micro-Tweak",7,0,67
+1.02,25,0.7,98.54,0,0,33.7,"Yaw Micro-Tweak",7,0,68
+1,25,0.7,94.67,0.3,0,33.7,"Yaw Micro-Tweak",7,0,69
+1,25,0.7,89.94,0.6,0,33.7,"Yaw Micro-Tweak",7,0,70
+1.02,25,0.7,98.25,0,0,33.68,"Spin-less Ultra-Fine Grid",8,0,71
+1.02,25,0.7,95.02,0,0,33.72,"Spin-less Ultra-Fine Grid",8,0,72
+1.02,24.98,0.7,98.93,0,0,33.7,"Spin-less Ultra-Fine Grid",8,0,73
+1.02,25.02,0.7,94.32,0,0,33.7,"Spin-less Ultra-Fine Grid",8,0,74
+1.01,25,0.7,98.49,0,0,33.7,"Spin-less Ultra-Fine Grid",8,0,75
+1.03,25,0.7,98.57,0,0,33.7,"Spin-less Ultra-Fine Grid",8,0,76
+1.02,25,0.7,96.63,0,50,33.7,"Whisper Back-Spin Probe",8,0,77
+1.02,25,0.7,93.84,0,100,33.7,"Whisper Back-Spin Probe",8,0,78
+1.02,25,0.7,96.5,0,50,33.68,"Whisper Back-Spin Probe",8,0,79
+1.02,25,0.7,94.19,0,50,33.72,"Whisper Back-Spin Probe",8,0,80
+1.02,24.99,0.7,98.62,0,0,33.69,"Ultra-Fine No Spin",9,0,81
+1.02,24.99,0.7,98.96,0,0,33.71,"Ultra-Fine No Spin",9,0,82
+1.02,25.01,0.7,98.11,0,0,33.69,"Ultra-Fine No Spin",9,0,83
+1.02,25.01,0.7,94.68,0,0,33.71,"Ultra-Fine No Spin",9,0,84
+1.02,24.98,0.7,98.04,0,10,33.66,"Micro Back-Spin",9,0,85
+1.02,24.98,0.7,98.38,0,20,33.7,"Micro Back-Spin",9,0,86
+1.02,25.02,0.7,97.14,0,20,33.66,"Micro Back-Spin",9,0,87
+1.02,25,0.7,91.17,0,150,33.4,"Lower Pitch Mild Spin",9,0,88
+1.02,25.1,0.7,88.01,0,200,33.2,"Lower Pitch Mild Spin",9,0,89
+1.02,24.9,0.7,92.64,0,100,33.6,"Lower Pitch Mild Spin",9,0,90
+1.02,24.99,0.7,99.11,0,0,33.72,"Ultra-Fine No-Spin Grid",10,0,91
+1.02,24.99,0.7,98.8,0,0,33.7,"Ultra-Fine No-Spin Grid",10,0,92
+1.02,24.98,0.7,99.13,0,0,33.71,"Ultra-Fine No-Spin Grid",10,0,93
+1.02,25,0.7,98.67,0,0,33.71,"Ultra-Fine No-Spin Grid",10,0,94
+1.01,24.99,0.7,98.93,0,0,33.71,"Ultra-Fine No-Spin Grid",10,0,95
+1.02,24.99,0.7,98.99,0,0,33.71,"Ultra-Fine No-Spin Grid",10,0,96
+1.02,24.99,0.65,97.64,0,0,33.71,"Mass Sensitivity",10,0,97
+1.02,24.99,0.75,92.91,0,0,33.71,"Mass Sensitivity",10,0,98
+1.02,24.99,0.7,98.92,0,5,33.71,"Whisper Back-Spin",10,0,99
+1.02,24.99,0.7,98.65,-0.05,0,33.71,"Micro Yaw Correction",10,0,100
+1.02,24.98,0.7,99.18,0,0,33.71,"Ultra-Fine Grid v0-pitch-h0",11,0,101
+1.02,24.98,0.7,99.09,0,0,33.71,"Ultra-Fine Grid v0-pitch-h0",11,0,102
+1.02,24.98,0.7,99.16,0,0,33.71,"Ultra-Fine Grid v0-pitch-h0",11,0,103
+1.02,24.98,0.7,99.21,0,0,33.71,"Ultra-Fine Grid v0-pitch-h0",11,0,104
+1.02,24.99,0.7,99.05,0,0,33.71,"Ultra-Fine Grid v0-pitch-h0",11,0,105
+1.02,24.98,0.7,99.2,0,0,33.72,"Ultra-Fine Grid v0-pitch-h0",11,0,106
+1.02,24.98,0.7,99.28,0,0,33.72,"Ultra-Fine Grid v0-pitch-h0",11,0,107
+1.02,24.98,0.7,99.27,0,0,33.72,"Ultra-Fine Grid v0-pitch-h0",11,0,108
+1.02,24.99,0.7,98.98,0,0,33.71,"Ultra-Fine Grid v0-pitch-h0",11,0,109
+1.02,24.98,0.7,98.94,0,0,33.71,"Ultra-Fine Grid v0-pitch-h0",11,0,110
+1.02,24.98,0.7,99.27,0,0,33.72,"Ultra-Fine Grid",12,0,111
+1.02,24.98,0.7,99.31,0,0,33.72,"Ultra-Fine Grid",12,0,112
+1.02,24.98,0.7,99.27,0,0,33.72,"Ultra-Fine Grid",12,0,113
+1.02,24.98,0.7,99.23,0,0,33.72,"Ultra-Fine Grid",12,0,114
+1.02,24.98,0.7,99.2,-0.02,0,33.72,"Micro-Yaw Correction",12,0,115
+1.02,24.98,0.7,99.2,0.02,0,33.72,"Micro-Yaw Correction",12,0,116
+1.02,24.98,0.7,99.27,0,2,33.72,"Whisper Back-Spin",12,0,117
+1.02,24.98,0.7,99.26,0,3,33.72,"Whisper Back-Spin",12,0,118
+1.02,24.98,0.69,99.34,0,0,33.72,"Mass Fine-Tune",12,0,119
+1.02,24.98,0.71,98.86,0,0,33.72,"Mass Fine-Tune",12,0,120
+1.02,24.98,0.69,99.17,0,0,33.72,"Mass Sweet-Spot 0.67–0.695 kg",13,0,121
+1.02,24.98,0.69,99.38,0,0,33.72,"Mass Sweet-Spot 0.67–0.695 kg",13,0,122
+1.02,24.98,0.68,98.94,0,0,33.72,"Mass Sweet-Spot 0.67–0.695 kg",13,0,123
+1.02,24.98,0.67,98.39,0,0,33.72,"Mass Sweet-Spot 0.67–0.695 kg",13,0,124
+1.02,24.98,0.69,99.37,0,0,33.72,"Mass Sweet-Spot 0.67–0.695 kg",13,0,125
+1.02,24.98,0.69,99.33,0,1,33.72,"Whisper Back-Spin Assist",13,0,126
+1.02,24.98,0.68,98.93,0,2,33.72,"Whisper Back-Spin Assist",13,0,127
+1.02,24.98,0.69,99.31,-0.01,0,33.72,"Micro-Yaw Correction",13,0,128
+1.02,24.98,0.69,99.31,0.01,0,33.72,"Micro-Yaw Correction",13,0,129
+1.02,24.98,0.69,99.34,0,0,33.72,"Coupled h₀-Pitch Nudge",13,0,130
+1.02,24.98,0.69,99.38,0,0,33.72,"Mass 0.693–0.696",14,0,131
+1.02,24.98,0.69,99.38,0,0,33.72,"Mass 0.693–0.696",14,0,132
+1.02,24.98,0.7,99.37,0,0,33.72,"Mass 0.693–0.696",14,0,133
+1.02,24.98,0.69,99.37,0,0,33.72,"v0 Micro-Grid",14,0,134
+1.02,24.98,0.69,99.4,0,0,33.72,"v0 Micro-Grid",14,0,135
+1.02,24.98,0.69,99.37,0,0,33.72,"h0 Nudge",14,0,136
+1.02,24.98,0.69,99.36,-0.01,0,33.72,"Yaw Micro-Correction",14,0,137
+1.02,24.98,0.69,99.36,0.01,0,33.72,"Yaw Micro-Correction",14,0,138
+1.02,24.98,0.69,99.38,0,0.2,33.72,"Whisper Spin",14,0,139
+1.02,24.98,0.69,99.38,0,0.5,33.72,"Whisper Spin",14,0,140
+1.02,24.98,0.69,99.41,0,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,141
+1.02,24.98,0.69,99.41,0,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,142
+1.02,24.98,0.69,99.41,0,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,143
+1.02,24.98,0.69,99.41,0,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,144
+1.02,24.98,0.69,99.41,0,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,145
+1.02,24.98,0.69,99.4,0,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,146
+1.02,24.98,0.69,99.41,0,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,147
+1.02,24.98,0.69,99.4,0,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,148
+1.02,24.98,0.69,99.4,0.01,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,149
+1.02,24.98,0.69,99.4,-0.01,0,33.72,"Ultra-Fine 4-D Grid around Best",15,0,150

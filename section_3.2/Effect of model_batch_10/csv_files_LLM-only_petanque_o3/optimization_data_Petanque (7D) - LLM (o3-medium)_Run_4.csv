@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,25,2,16.9,0,1200,18,"Heavy moderate speed back-spin",1,-90,1
+2,25,2,9.81,0,1200,20,"Heavy moderate speed back-spin",1,-90,2
+2,25,2,5.99,0,1200,22,"Heavy moderate speed back-spin",1,-90,3
+2,26,2,1.42,0,1200,24,"Heavy moderate speed back-spin",1,-90,4
+2,24,2,8.43,0,1200,26,"Heavy moderate speed back-spin",1,-90,5
+2,24,0.5,0.06,0,2200,16,"Light high-spin compensation",1,-90,6
+2,24,0.5,0.11,0,2200,18,"Light high-spin compensation",1,-90,7
+2,24,0.5,0.19,0,2200,20,"Light high-spin compensation",1,-90,8
+2,25,0.5,0.2,0,2200,22,"Light high-spin compensation",1,-90,9
+2,23,0.5,1.39,0,2200,24,"Light high-spin compensation",1,-90,10
+2,32,3,28.03,0,800,10,"High-speed low-pitch heavy",2,-90,11
+2,33,3,3.9,0,800,12,"High-speed low-pitch heavy",2,-90,12
+2,34,3,0.48,0,800,14,"High-speed low-pitch heavy",2,-90,13
+2,35,3,0.06,0,800,16,"High-speed low-pitch heavy",2,-90,14
+2,30,3,1.9,0,800,18,"High-speed low-pitch heavy",2,-90,15
+2,18,0.3,15.41,0,2600,28,"Slow high-pitch light high-spin",2,-90,16
+2,19,0.3,12.55,0,2600,30,"Slow high-pitch light high-spin",2,-90,17
+2,20,0.3,9.01,0,2600,32,"Slow high-pitch light high-spin",2,-90,18
+2,21,0.3,6.04,0,2600,34,"Slow high-pitch light high-spin",2,-90,19
+2,22,0.3,3.89,0,2600,36,"Slow high-pitch light high-spin",2,-90,20
+2,26,1.5,2.71,-2,1400,20,"Left-curving oblique spin",3,-60,21
+2,26,1.5,1.77,-2,1400,22,"Left-curving oblique spin",3,-60,22
+2,26,1.5,1.27,-2,1400,24,"Left-curving oblique spin",3,-60,23
+2,26,1.5,0.98,-2,1400,26,"Left-curving oblique spin",3,-60,24
+2,26,1.5,0.82,-2,1400,28,"Left-curving oblique spin",3,-60,25
+2,26,1.5,2.82,2,1400,20,"Right-curving oblique spin",3,60,26
+2,26,1.5,4.07,2,1400,22,"Right-curving oblique spin",3,60,27
+2,26,1.5,6,2,1400,24,"Right-curving oblique spin",3,60,28
+2,26,1.5,8.32,2,1400,26,"Right-curving oblique spin",3,60,29
+2,26,1.5,11.75,2,1400,28,"Right-curving oblique spin",3,60,30
+2,28,5,73.26,0,0,18,"Heavy zero-spin baseline",4,0,31
+2,28,5,72.88,0,0,20,"Heavy zero-spin baseline",4,0,32
+2,28,5,38.59,0,0,22,"Heavy zero-spin baseline",4,0,33
+2,28,5,22.23,0,0,24,"Heavy zero-spin baseline",4,0,34
+2,28,5,13.33,0,0,26,"Heavy zero-spin baseline",4,0,35
+2,22,0.05,0,0,3000,14,"Featherweight max-spin",4,-90,36
+2,22,0.05,0,0,3000,16,"Featherweight max-spin",4,-90,37
+2,22,0.05,0,0,3000,18,"Featherweight max-spin",4,-90,38
+2,22,0.05,0,0,3000,20,"Featherweight max-spin",4,-90,39
+2,22,0.05,0,0,3000,22,"Featherweight max-spin",4,-90,40
+0.5,26,2,3.89,0,1200,22,"Low release height",5,-90,41
+0.5,26,2,2.4,0,1200,24,"Low release height",5,-90,42
+0.5,26,2,1.68,0,1200,26,"Low release height",5,-90,43
+0.5,26,2,1.34,0,1200,28,"Low release height",5,-90,44
+0.5,26,2,1.12,0,1200,30,"Low release height",5,-90,45
+1.5,24,1,13.67,0,1200,20,"Mid-height moderate mass",5,-90,46
+1.5,24,1,9.37,0,1200,22,"Mid-height moderate mass",5,-90,47
+1.5,24,1,6.95,0,1200,24,"Mid-height moderate mass",5,-90,48
+1.5,24,1,5.76,0,1200,26,"Mid-height moderate mass",5,-90,49
+1.5,24,1,4.97,0,1200,28,"Mid-height moderate mass",5,-90,50
+2,28,5,52.84,0,0,17,"Heavy ballistic fine sweep",6,0,51
+2,28,5,99.15,0,0,19,"Heavy ballistic fine sweep",6,0,52
+2,27,5,57.46,0,0,19,"Heavy ballistic fine sweep",6,0,53
+2,29,5,53.36,0,0,19,"Heavy ballistic fine sweep",6,0,54
+2,28,5,51.58,0,0,21,"Heavy ballistic fine sweep",6,0,55
+2,26,4,2.22,0,1500,20,"Moderate-mass gentle back-spin",6,-90,56
+2,27,4,1.41,0,1500,18,"Moderate-mass gentle back-spin",6,-90,57
+2,27,4,1.02,0,1500,19,"Moderate-mass gentle back-spin",6,-90,58
+2,26,4,10.71,0,1200,19,"Moderate-mass gentle back-spin",6,-90,59
+2,27,4,2.9,0,1200,20,"Moderate-mass gentle back-spin",6,-90,60
+2,28,5,96.72,0,0,18.8,"Micro-tune heavy 5 kg",7,0,61
+2,28,5,91.48,0,0,19.2,"Micro-tune heavy 5 kg",7,0,62
+2,27.8,5,89.92,0,0,19,"Micro-tune heavy 5 kg",7,0,63
+2,28.2,5,88.62,0,0,19,"Micro-tune heavy 5 kg",7,0,64
+2,27,8,53.37,0,0,18.5,"Heavier ball compensation",7,0,65
+2,27.5,8,78.2,0,0,18.8,"Heavier ball compensation",7,0,66
+2,26.5,8,36.62,0,0,18.2,"Heavier ball compensation",7,0,67
+2,27.5,5,44.37,0,500,18.5,"Gentle back-spin tweak",7,-90,68
+2,27.8,5,34.71,0,500,18.5,"Gentle back-spin tweak",7,-90,69
+2,28,5,83.96,1,0,19,"Lateral bias check",7,0,70
+2,27.95,5,97.96,0,0,18.95,"Micro pitch–velocity sweep",8,0,71
+2,28.05,5,97.26,0,0,18.95,"Micro pitch–velocity sweep",8,0,72
+2,27.95,5,98.74,0,0,19.05,"Micro pitch–velocity sweep",8,0,73
+2,28.05,5,93.39,0,0,19.05,"Micro pitch–velocity sweep",8,0,74
+2,28,5,96.47,-0.2,0,19,"Yaw fine sweep",8,0,75
+2,28,5,98.08,-0.1,0,19,"Yaw fine sweep",8,0,76
+2,28,5,98.08,0.1,0,19,"Yaw fine sweep",8,0,77
+2,28.2,4.8,89.41,0,0,19,"Mass tweak test",8,0,78
+2,27.8,5.2,90.64,0,0,19,"Mass tweak test",8,0,79
+2,27.5,6,80.47,0,0,19,"Mass tweak test",8,0,80
+2,27.98,5,98.94,0,0,18.98,"Ultra-fine pitch–velocity sweep",9,0,81
+2,28,5,98.84,0,0,18.98,"Ultra-fine pitch–velocity sweep",9,0,82
+2,28,5,99.39,0,0,19.02,"Ultra-fine pitch–velocity sweep",9,0,83
+2,28.02,5,93.95,0,0,19.02,"Ultra-fine pitch–velocity sweep",9,0,84
+2,28,5,98.79,-0.05,0,19,"Micro yaw correction",9,0,85
+2,28,5,98.79,0.05,0,19,"Micro yaw correction",9,0,86
+2,28,5,98.38,0.08,0,19,"Micro yaw correction",9,0,87
+2,27.98,4.9,99.16,0,0,19,"Mass fine sweep",9,0,88
+2,28.02,5.1,98.21,0,0,19,"Mass fine sweep",9,0,89
+2,28.01,5.05,98.71,0,0,19,"Mass fine sweep",9,0,90
+2,27.99,5,99.56,0,0,19.02,"Ultra-fine pitch/velocity",10,0,91
+2,28.01,5,99.04,0,0,19.02,"Ultra-fine pitch/velocity",10,0,92
+2,27.99,5,99.13,0,0,18.99,"Ultra-fine pitch/velocity",10,0,93
+2,28.02,5,94.05,0,0,19.03,"Ultra-fine pitch/velocity",10,0,94
+2,28,4.98,99.36,0,0,19.01,"Micro mass tweak",10,0,95
+2,28,5.02,99.21,0,0,19.01,"Micro mass tweak",10,0,96
+2,28,5,90.68,0,30,19,"Minute back-spin lift",10,-90,97
+2,28,5,86.78,0,50,19,"Minute back-spin lift",10,-90,98
+2,28,5,99.08,-0.02,0,19,"Yaw micro-correction",10,0,99
+2,28,5,99.08,0.02,0,19,"Yaw micro-correction",10,0,100
+2,27.99,5,99.55,0,0,19.01,"Ultra-fine pitch/velocity",11,0,101
+2,27.99,5,99.56,0,0,19.02,"Ultra-fine pitch/velocity",11,0,102
+2,27.99,5,99.46,0,0,19.01,"Ultra-fine pitch/velocity",11,0,103
+2,28,5,99.47,0,0,19.02,"Ultra-fine pitch/velocity",11,0,104
+2,28,5,69.4,0,150,18.95,"Tiny back-spin lift",11,-90,105
+2,28,5,75.75,0,100,18.97,"Tiny back-spin lift",11,-90,106
+2,27.98,4.98,99.28,0,0,19,"Mass fine tweak",11,0,107
+2,28,5.02,99.19,0,0,19,"Mass fine tweak",11,0,108
+2,27.98,4.95,99.53,0,0,19.02,"Mass fine tweak",11,0,109
+2,27.99,5,99.47,0.01,0,19.01,"Yaw nano-correction",11,0,110
+2,27.99,5,99.53,0,0,19.01,"Nano pitch/velocity",12,0,111
+2,27.99,5,99.64,0,0,19.02,"Nano pitch/velocity",12,0,112
+2,27.99,5,99.48,0,0,19.01,"Nano pitch/velocity",12,0,113
+2,27.99,5,99.58,0,0,19.02,"Nano pitch/velocity",12,0,114
+2,27.99,5,99.55,0,0,19.02,"Nano pitch/velocity",12,0,115
+2,27.99,4.93,99.64,0,0,19.02,"Mass fine tweak",12,0,116
+2,27.99,5.07,99.35,0,0,19.02,"Mass fine tweak",12,0,117
+2,27.99,5,95.92,0,20,19.01,"Tiny Magnus lift/backspin",12,90,118
+2,27.99,5,95.34,0,20,19.01,"Tiny Magnus lift/backspin",12,-90,119
+2,27.99,5,99.53,0.01,0,19.02,"Micro yaw correction",12,0,120
+2,27.99,4.92,99.58,0,0,19.01,"Ultra-fine PVm scan",13,0,121
+2,27.99,4.92,99.61,0,0,19.02,"Ultra-fine PVm scan",13,0,122
+2,27.99,4.92,99.65,0,0,19.01,"Ultra-fine PVm scan",13,0,123
+2,27.99,4.92,99.68,0,0,19.02,"Ultra-fine PVm scan",13,0,124
+2,27.99,4.92,99.63,0,0,19.02,"Ultra-fine PVm scan",13,0,125
+2,27.99,4.92,99.63,0,0,19.02,"Ultra-fine PVm scan",13,0,126
+2,27.99,4.91,99.57,0,0,19.01,"Ultra-fine PVm scan",13,0,127
+2,27.99,4.91,99.63,0,0,19.02,"Ultra-fine PVm scan",13,0,128
+2,27.99,4.91,99.64,0,0,19.02,"Ultra-fine PVm scan",13,0,129
+2,27.99,4.94,99.64,0,0,19.02,"Ultra-fine PVm scan",13,0,130
+1.79,2.32,1.71,0.01,-15.59,841.8,-28.02,"Random",14,114.28,131
+1.25,30.17,5.58,0.01,-34.09,1941.05,-16.92,"Random",14,-118.71,132
+0.18,27.22,2.17,0,84.67,2164.42,42.3,"Random",14,72.87,133
+1.7,21.82,5.41,1.08,12.02,2462.66,7.5,"Random",14,-31.03,134
+0.76,16.63,8.16,0.02,-61.39,630.49,39.43,"Random",14,122.51,135
+1.12,6.52,7.22,0.01,-81.11,2498.64,16.32,"Random",14,-153.66,136
+1.73,12.25,5.2,0.01,-54.23,768.97,-8.11,"Random",14,-161.14,137
+1.47,43.76,5.18,0,-22.29,2901.64,38.14,"Random",14,-18.32,138
+1.6,17.48,1.16,0.02,-57.05,2159.63,73.68,"Random",14,36.61,139
+1.16,0.26,9.92,0,57.65,1444.6,24.6,"Random",14,-170.04,140
+2,27.99,4.92,99.68,0,0,19.02,"Ultra-nano tuning around current best",15,0,141
+2,27.99,4.92,99.68,0,0,19.02,"Ultra-nano tuning around current best",15,0,142
+2,27.99,4.92,99.68,0,0,19.02,"Ultra-nano tuning around current best",15,0,143
+2,27.99,4.92,99.68,0,0,19.02,"Ultra-nano tuning around current best",15,0,144
+2,27.99,4.93,99.68,0,0,19.02,"Ultra-nano tuning around current best",15,0,145
+2,27.99,4.92,99.68,0,0,19.02,"Ultra-nano tuning around current best",15,0,146
+2,27.99,4.92,99.68,0,0,19.02,"Ultra-nano tuning around current best",15,0,147
+2,27.99,4.92,99.69,0,0,19.02,"Ultra-nano tuning around current best",15,0,148
+2,27.99,4.92,99.67,0,0,19.02,"Ultra-nano tuning around current best",15,0,149
+1.99,27.99,4.92,99.48,0,0,19.02,"Ultra-nano tuning around current best",15,0,150

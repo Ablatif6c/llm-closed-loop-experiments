@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+2.4,0.5,0,0,0.5,1,0.5,"EY + NaOH baseline (mildly basic, no salts/surfactants)",0,1,0,0,0.62,1
+2,0.25,0,0,0.5,1.5,0.75,"EY + NaOH baseline (mildly basic, no salts/surfactants)",0,1,0,0,0.1,2
+2.8,0.5,0,0,0.75,1.75,0.5,"EY + NaOH baseline (mildly basic, no salts/surfactants)",0,1,0,0,0.73,3
+3,0.5,0,0,0.25,1,1,"EY + NaOH baseline (mildly basic, no salts/surfactants)",0,1,0,0,0.07,4
+2.6,0.75,0,0,0.5,2,0.5,"EY + NaOH baseline (mildly basic, no salts/surfactants)",0,1,0,0,0.6,5
+2.8,0.5,0,0,0,1.25,0.5,"EY + sodium disilicate buffer (no NaOH)",0,1,0,0.25,0.4,6
+2.2,0.25,0,0,0,1.5,0.75,"EY + sodium disilicate buffer (no NaOH)",0,1,0,0.5,0.07,7
+3,0.5,0,0,0,1,0.5,"EY + sodium disilicate buffer (no NaOH)",0,1,0,0.5,0.42,8
+2.6,0.75,0,0,0,1.5,1,"EY + sodium disilicate buffer (no NaOH)",0,1,0,0.25,0.05,9
+3.2,0.5,0,0,0,1.75,0.25,"EY + sodium disilicate buffer (no NaOH)",0,1,0,0.25,2.3,10
+2,0.25,0,0,0.5,1.5,0.5,"Low PVP for maximum interfacial contact",0,2,0,0,0.44,11
+2.6,0.25,0,0,0.25,1.25,0.75,"Low PVP for maximum interfacial contact",0,2,0,0,0.12,12
+3,0.25,0,0,0.5,1.75,0.25,"Low PVP for maximum interfacial contact",0,2,0,0,3.71,13
+2.4,0.25,0,0,0.5,1,1,"Low PVP for maximum interfacial contact",0,2,0,0,0.07,14
+2.8,0.25,0,0,0.25,2,0.5,"Low PVP for maximum interfacial contact",0,2,0,0,0.47,15
+2.4,0.75,0,0,0.5,1.5,0.5,"Higher PVP for better dispersion (check for shielding)",0,2,0,0,0.68,16
+2.8,0.75,0,0,0.25,1.25,0.75,"Higher PVP for better dispersion (check for shielding)",0,2,0,0,0.17,17
+2.2,0.75,0,0,0.5,1.75,0.25,"Higher PVP for better dispersion (check for shielding)",0,2,0,0,3.02,18
+2.6,0.75,0,0,0.5,1,1,"Higher PVP for better dispersion (check for shielding)",0,2,0,0,0.07,19
+3,0.75,0,0,0.25,2,0.5,"Higher PVP for better dispersion (check for shielding)",0,2,0,0,0.55,20
+2.6,0.5,0,0,0.5,1.25,0.25,"EY baseline vs no added ionic strength",0,3,0,0,3.39,21
+2.2,0.5,0,0,0.5,1.75,0.75,"EY baseline vs no added ionic strength",0,3,0,0,0.11,22
+3,0.5,0,0,0.25,1.5,0.5,"EY baseline vs no added ionic strength",0,3,0,0,0.61,23
+2.8,0.25,0,0,0.5,1,1,"EY baseline vs no added ionic strength",0,3,0,0,0.07,24
+2.4,0.25,0,0,0.75,1.75,0.5,"EY baseline vs no added ionic strength",0,3,0,0,0.51,25
+2.8,0.5,0,0.25,0.5,1.25,0.5,"Introduce low NaCl to probe beneficial screening",0,3,0,0,0.82,26
+2.4,0.25,0,0.5,0.25,1.5,0.75,"Introduce low NaCl to probe beneficial screening",0,3,0,0,0.11,27
+2,0.5,0,0.25,0.5,2,0.25,"Introduce low NaCl to probe beneficial screening",0,3,0,0,3.51,28
+3.2,0.5,0,0.25,0.25,1,1,"Introduce low NaCl to probe beneficial screening",0,3,0,0,0.07,29
+2.6,0.25,0,0.25,0.5,1.75,0.5,"Introduce low NaCl to probe beneficial screening",0,3,0,0,0.59,30
+2.6,0.5,0,0,0.5,1.5,0,"Methylene blue as alternative sensitizer (no EY/RhB)",0,4,0.25,0,1.36,31
+2.2,0.5,0,0,0.5,1.5,0,"Methylene blue as alternative sensitizer (no EY/RhB)",0,4,0.5,0,0.1,32
+2.8,0.5,0,0,0.25,1.75,0,"Methylene blue as alternative sensitizer (no EY/RhB)",0,4,0.25,0,1.21,33
+3,0.25,0,0,0.5,1.25,0,"Methylene blue as alternative sensitizer (no EY/RhB)",0,4,0.5,0,0.24,34
+2.4,0.25,0,0,0.5,2,0,"Methylene blue as alternative sensitizer (no EY/RhB)",0,4,0.25,0,1.47,35
+2.6,0.5,0,0,0.5,1.5,0,"Rhodamine B as alternative sensitizer (no EY/MB)",0.25,4,0,0,1.68,36
+2,0.5,0,0,0.5,1.5,0,"Rhodamine B as alternative sensitizer (no EY/MB)",0.5,4,0,0,0.12,37
+2.8,0.5,0,0,0.25,1.75,0,"Rhodamine B as alternative sensitizer (no EY/MB)",0.25,4,0,0,1.5,38
+3.2,0.25,0,0,0.5,1.25,0,"Rhodamine B as alternative sensitizer (no EY/MB)",0.5,4,0,0,0.13,39
+2.4,0.25,0,0,0.5,2,0,"Rhodamine B as alternative sensitizer (no EY/MB)",0.25,4,0,0,1.85,40
+3.2,0.5,0,0,0.5,1.5,0.5,"P10 loading sweep without SDS",0,5,0,0,0.81,41
+3.6,0.5,0,0,0.5,1.5,0.5,"P10 loading sweep without SDS",0,5,0,0,0.9,42
+4,0.25,0,0,0.25,1.5,0.75,"P10 loading sweep without SDS",0,5,0,0,0.11,43
+3.8,0.5,0,0,0.5,1.75,0.25,"P10 loading sweep without SDS",0,5,0,0,4.82,44
+3.4,0.5,0,0,0.5,1,1,"P10 loading sweep without SDS",0,5,0,0,0.06,45
+2.8,0.5,0.25,0,0.5,1.5,0.5,"Introduce low SDS (expected detriment)",0,5,0,0,0.85,46
+3,0.25,0.25,0,0.25,1.25,0.75,"Introduce low SDS (expected detriment)",0,5,0,0,0.27,47
+2.6,0.25,0.25,0,0.5,2,0.25,"Introduce low SDS (expected detriment)",0,5,0,0,2.73,48
+2.4,0.5,0.25,0,0.25,1.75,0.5,"Introduce low SDS (expected detriment)",0,5,0,0,0.57,49
+3.2,0.25,0.25,0,0.5,1,1,"Introduce low SDS (expected detriment)",0,5,0,0,0.16,50
+2.4,0.25,0,1.25,1.25,0.25,0,"VANILLA_BO",0.75,6,0,4.75,0,51
+2.6,0.25,0.5,1.75,1.25,0,0.75,"VANILLA_BO",0.5,6,0,4.5,0,52
+2.6,0.75,0.5,0.5,0.25,0.5,0,"VANILLA_BO",0.25,6,0.75,4,0,53
+1.8,1,0,0.25,0.5,0.5,1.25,"VANILLA_BO",0.5,6,0.5,3.75,0,54
+2.6,0,0,0.25,0.75,1.5,0.75,"VANILLA_BO",0.75,6,0.5,3.5,0,55
+4.2,0.25,0.75,0,0.5,0.5,2,"VANILLA_BO",0,6,0.5,1.75,0,56
+4.8,1.25,0,0.25,0.5,1.75,0.25,"VANILLA_BO",0,6,0,0,1.97,57
+4.8,0,0.75,0.5,1.75,0.5,0.75,"VANILLA_BO",0,6,0.5,1.25,0,58
+5,1,0,0.25,1,1.25,0.25,"VANILLA_BO",0,6,0,0,3.69,59
+4.6,1,0.25,0.25,0.75,0.25,0.25,"VANILLA_BO",0,6,0.25,0.25,0.6,60
+3.6,0.5,0,0,0.5,1.75,0.25,"Local fine-tune around best (EY 0.25, NaOH 0.5, PVP 0.5, no salts)",0,7,0,0,4.64,61
+4,0.5,0,0,0.5,1.75,0.25,"Local fine-tune around best (EY 0.25, NaOH 0.5, PVP 0.5, no salts)",0,7,0,0,4.98,62
+4.2,0.5,0,0,0.5,1.75,0.25,"Local fine-tune around best (EY 0.25, NaOH 0.5, PVP 0.5, no salts)",0,7,0,0,5.08,63
+3.8,0.5,0,0,0.5,1.5,0.25,"Local fine-tune around best (EY 0.25, NaOH 0.5, PVP 0.5, no salts)",0,7,0,0,4.98,64
+3.8,0.5,0,0,0.5,2,0.25,"Local fine-tune around best (EY 0.25, NaOH 0.5, PVP 0.5, no salts)",0,7,0,0,4.58,65
+3.8,0.25,0,0,0.5,1.75,0.25,"Lower PVP to boost interfacial charge transfer (± tiny ionic strength)",0,7,0,0,4.68,66
+4,0.25,0,0,0.5,1.75,0.25,"Lower PVP to boost interfacial charge transfer (± tiny ionic strength)",0,7,0,0,4.89,67
+3.6,0.25,0,0,0.5,1.75,0.25,"Lower PVP to boost interfacial charge transfer (± tiny ionic strength)",0,7,0,0,4.44,68
+3.8,0.25,0,0,0.5,1.5,0.25,"Lower PVP to boost interfacial charge transfer (± tiny ionic strength)",0,7,0,0,4.75,69
+3.8,0.25,0,0.25,0.5,1.75,0.25,"Lower PVP to boost interfacial charge transfer (± tiny ionic strength)",0,7,0,0,5.38,70
+3.8,0.25,0,0.5,0.5,1.75,0.25,"VANILLA_BO",0,8,0,0.75,6.38,71
+4,0.25,0,0.75,0.75,1.5,0.25,"VANILLA_BO",0,8,0,1.5,6.23,72
+3.8,0.25,0,0.5,0.5,1.75,0.25,"VANILLA_BO",0,8,0,0.75,6.38,73
+2.4,0.5,0,0.5,0.5,0.75,1.25,"VANILLA_BO",0.25,8,0,3.5,0,74
+4.4,0.25,0,0.5,0.75,1.5,0.25,"VANILLA_BO",0,8,0,0,7.55,75
+4.2,0.25,0.75,0,0.5,0.5,1.75,"VANILLA_BO",0,8,0.25,1.75,0,76
+4.6,0.25,0,0.5,0.75,1.5,0.25,"VANILLA_BO",0,8,0,3.25,3.6,77
+5,0.25,0,0.75,0.75,1.25,0.25,"VANILLA_BO",0.25,8,0,0,1.88,78
+4,0.25,0,0.5,1,1.75,0.25,"VANILLA_BO",0,8,0,0,7.02,79
+4.8,0.25,0,0.5,0.75,1.25,0.25,"VANILLA_BO",0,8,0,0,7.48,80
+3.6,0,0,0,0,0.25,3,"VANILLA_BO",0,9,1.5,1.25,0,81
+5,0.25,0,1,0.75,1.5,0.25,"VANILLA_BO",0,9,0,0,8.18,82
+4,0.75,1,0.75,0,2,0,"VANILLA_BO",0.25,9,0.25,0.25,0.04,83
+3.2,0,0.25,0.5,0.25,0.75,0.25,"VANILLA_BO",1.5,9,1.25,1,0,84
+1.8,0.75,0.5,0.25,1,0.25,0.5,"VANILLA_BO",0.25,9,0,2.75,0.04,85
+1.4,0.5,1,0.25,0,0,1,"VANILLA_BO",0,9,0.25,0.5,0.03,86
+1.6,0,0,0,0,0.25,2.5,"VANILLA_BO",1.25,9,1,1.25,0,87
+2.6,0.75,0.75,0.5,0.25,0.25,0.75,"VANILLA_BO",1,9,0.5,2,0,88
+3,0.25,0.75,0.5,0.5,0,1.25,"VANILLA_BO",0.75,9,0,1.5,0,89
+3.2,0,0.25,0.5,0.75,0.5,1,"VANILLA_BO",1,9,0,3.25,0,90
+5,0.25,0,1.25,0.75,1.5,0.25,"Ionic-strength escalation at high P10 (NaCl 1.0–1.5 mL)",0,10,0,0,7.99,91
+5,0.25,0,1.5,0.75,1.5,0.25,"Ionic-strength escalation at high P10 (NaCl 1.0–1.5 mL)",0,10,0,0,7.5,92
+5,0.25,0,1,1,1.5,0.25,"Ionic-strength escalation at high P10 (NaCl 1.0–1.5 mL)",0,10,0,0,8.11,93
+5,0.25,0,1.25,1,1.5,0.25,"Ionic-strength escalation at high P10 (NaCl 1.0–1.5 mL)",0,10,0,0,7.98,94
+5,0,0,1,0.75,1.5,0.25,"Eliminate PVP to reduce surface shielding",0,10,0,0,8.7,95
+5,0,0,1.25,0.75,1.5,0.25,"Eliminate PVP to reduce surface shielding",0,10,0,0,8.69,96
+5,0.25,0,1,0.75,1.25,0.25,"Fine-tune sacrificial donor near the salt/pH optimum",0,10,0,0,8.1,97
+5,0.25,0,1,0.75,1.75,0.25,"Fine-tune sacrificial donor near the salt/pH optimum",0,10,0,0,8.02,98
+5,0.25,0,1.25,1,1.25,0.25,"Fine-tune sacrificial donor near the salt/pH optimum",0,10,0,0,7.75,99
+4.8,0.25,0,1.25,0.75,1.5,0.25,"Test slightly below max P10 to relieve self-shading",0,10,0,0,8.18,100
+1.8,0.25,0,0.5,1,0.25,0.25,"VANILLA_BO",2,11,0,1.75,0.02,101
+3.4,1.25,0,0.25,0.25,0.25,0,"VANILLA_BO",0.25,11,0.75,4,0,102
+2.2,0,0,1.75,0.75,1.75,0,"VANILLA_BO",0,11,0,0,11.26,103
+3,0.25,0.25,1.75,0.5,1.25,0,"VANILLA_BO",0,11,0.25,1,1.3,104
+3.4,0.25,0.25,1.75,0.5,1.5,0,"VANILLA_BO",0,11,0.25,1.25,1.3,105
+2,0,0.5,2,0.5,1.25,0,"VANILLA_BO",0,11,0.25,1.5,0.39,106
+1.6,0.5,0.5,1,0.25,0.5,2.25,"VANILLA_BO",0,11,0,3.25,0,107
+1.2,1,0.75,0.25,0.25,0.75,1,"VANILLA_BO",0,11,0.25,3.5,0,108
+4.6,0,0,1.25,0.75,1.5,0.25,"VANILLA_BO",0,11,0,0,9.08,109
+3.4,0.25,0.5,1.5,0.25,0,1,"VANILLA_BO",0.5,11,0.75,4,0,110
+2.2,0,0,2,0.75,1.75,0,"Push ionic strength in dye-free, no-PVP regime",0,12,0,0,11.16,111
+2.2,0,0,2.25,0.75,1.75,0,"Push ionic strength in dye-free, no-PVP regime",0,12,0,0,10.4,112
+2.2,0,0,2.5,0.75,1.75,0,"Push ionic strength in dye-free, no-PVP regime",0,12,0,0,8.95,113
+2,0,0,2.75,0.75,1.5,0,"Push ionic strength in dye-free, no-PVP regime",0,12,0,0,6.73,114
+2.2,0,0,2,1,1.75,0,"pH tuning at elevated ionic strength",0,12,0,0,10.09,115
+2.2,0,0,2,1.25,1.5,0,"pH tuning at elevated ionic strength",0,12,0,0,8.63,116
+2.2,0,0,1.75,1,1.75,0,"pH tuning at elevated ionic strength",0,12,0,0,10.36,117
+2,0,0,2,0.75,1.75,0,"Fine-tune P10 and L-cysteine near new optimum",0,12,0,0,9.9,118
+2.4,0,0,1.75,0.75,1.75,0,"Fine-tune P10 and L-cysteine near new optimum",0,12,0,0,12.52,119
+2,0,0,1.75,0.75,2,0,"Fine-tune P10 and L-cysteine near new optimum",0,12,0,0,9.08,120
+1.6,0,1,0.25,0,1.5,1.75,"VANILLA_BO",0,13,0.25,4.75,0,121
+1.6,0.25,1.75,0,0,1,0.75,"VANILLA_BO",0.5,13,0.75,4.25,0,122
+3.6,0,0,1.75,0.75,1.25,0,"VANILLA_BO",0,13,0,0,19.31,123
+2.4,0.75,0.5,0,0.25,1.5,0.25,"VANILLA_BO",0,13,1.5,5,0,124
+2.8,1,0.5,0,0.5,2.25,0.75,"VANILLA_BO",0,13,0,5,0,125
+2.2,0,0.25,0,0,0.75,0,"VANILLA_BO",2,13,2,4,0,126
+2.6,0.5,0.25,0,0.25,1,0.25,"VANILLA_BO",0.5,13,2,3.75,0,127
+2.4,0.75,0,0.75,0.25,0.75,0.25,"VANILLA_BO",0.25,13,1.25,3.25,0,128
+2.8,0.25,0,0.5,1,0.5,0,"VANILLA_BO",1,13,0.5,4.25,0,129
+3,0,0,0.75,0.5,1.25,0.25,"VANILLA_BO",0.5,13,1.5,4.25,0,130
+3.2,0,0,1.75,0.75,1.25,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,17.75,131
+3.4,0,0,1.75,0.75,1.25,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,18.64,132
+3.8,0,0,1.75,0.75,1.25,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,19.74,133
+3.6,0,0,1.75,0.75,1,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,19.53,134
+3.6,0,0,1.75,0.75,1.5,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,18.77,135
+3.6,0,0,1.5,0.75,1.25,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,19.79,136
+3.6,0,0,2,0.75,1.25,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,18.09,137
+3.6,0,0,1.75,1,1.25,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,19.9,138
+3.8,0,0,2,0.75,1,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,18.62,139
+3.6,0,0,2.25,0.75,1,0,"Dye-free, no-PVP high-salt window refinement",0,14,0,0,16.48,140
+2.6,1,0.25,0.25,0.75,0.25,0,"VANILLA_BO",1,15,1.5,1.5,0,141
+1,1,0,0.25,0,0.5,0,"VANILLA_BO",1,15,1.75,1.75,0,142
+3.6,0,1,1.75,0.75,1.25,0,"VANILLA_BO",0,15,0,0,0.53,143
+2.6,0,0,0,1.5,0.5,0.5,"VANILLA_BO",1,15,0.75,2.5,0,144
+3.4,0,1,1.75,0.75,1.25,0,"VANILLA_BO",0,15,0,0,0.52,145
+1.2,0.75,0,0,0.25,0.25,0,"VANILLA_BO",0.25,15,3.25,2.25,0,146
+1.4,1.25,0,0.75,0.25,0,0.25,"VANILLA_BO",0.75,15,1.5,3,0,147
+1.6,0,2.25,0.5,0.5,0,0.25,"VANILLA_BO",0.25,15,1,2.25,0,148
+4.6,0,0.75,1.25,1,1,0,"VANILLA_BO",0,15,0,0,1.69,149
+4.6,0,0,1.25,1,1,0,"VANILLA_BO",0,15,0,0,19.43,150

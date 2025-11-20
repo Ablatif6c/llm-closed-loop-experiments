@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0.25,0.25,0.5,0,"Explore core synergistic components: P10, L-Cysteine, NaOH, and NaCl, varying their concentrations while keeping others low.",0,1,0,0,6.51,1
+3,0,0,0.5,0.5,1,0,"Explore core synergistic components: P10, L-Cysteine, NaOH, and NaCl, varying their concentrations while keeping others low.",0,1,0,0,12.49,2
+3,0,0,0.75,0.75,1.5,0,"Explore core synergistic components: P10, L-Cysteine, NaOH, and NaCl, varying their concentrations while keeping others low.",0,1,0,0,13.45,3
+3,0,0,1,1,2,0,"Explore core synergistic components: P10, L-Cysteine, NaOH, and NaCl, varying their concentrations while keeping others low.",0,1,0,0,13.71,4
+3,0,0,1.25,1.25,2.5,0,"Explore core synergistic components: P10, L-Cysteine, NaOH, and NaCl, varying their concentrations while keeping others low.",0,1,0,0,10.42,5
+3,0,0,0,0.5,1,1,"Investigate the role of different dyes (AcidRed871, MethyleneBlue, RhodamineB1) as photosensitizers in combination with L-Cysteine and NaOH.",0,1,0,0,0.06,6
+3,0,0,0,0.5,1,0,"Investigate the role of different dyes (AcidRed871, MethyleneBlue, RhodamineB1) as photosensitizers in combination with L-Cysteine and NaOH.",0,1,1,0,0.03,7
+3,0,0,0,0.5,1,0,"Investigate the role of different dyes (AcidRed871, MethyleneBlue, RhodamineB1) as photosensitizers in combination with L-Cysteine and NaOH.",1,1,0,0,0.03,8
+3,0,0,0,0.5,1,0.5,"Investigate the role of different dyes (AcidRed871, MethyleneBlue, RhodamineB1) as photosensitizers in combination with L-Cysteine and NaOH.",0,1,0.5,0,0.11,9
+3,0,0,0,0.5,1,0,"Investigate the role of different dyes (AcidRed871, MethyleneBlue, RhodamineB1) as photosensitizers in combination with L-Cysteine and NaOH.",0.5,1,0.5,0,0.02,10
+3,0.5,0,0,0.5,1,0,"Evaluate the impact of surfactants (SDS) and polymers (PVP) on HER, alongside core components.",0,2,0,0,7.73,11
+3,1,0,0,0.5,1,0,"Evaluate the impact of surfactants (SDS) and polymers (PVP) on HER, alongside core components.",0,2,0,0,5.94,12
+3,0,0.5,0,0.5,1,0,"Evaluate the impact of surfactants (SDS) and polymers (PVP) on HER, alongside core components.",0,2,0,0,3.14,13
+3,0,1,0,0.5,1,0,"Evaluate the impact of surfactants (SDS) and polymers (PVP) on HER, alongside core components.",0,2,0,0,0.65,14
+3,0.5,0.5,0,0.5,1,0,"Evaluate the impact of surfactants (SDS) and polymers (PVP) on HER, alongside core components.",0,2,0,0,3.05,15
+3,0,0,0.5,1,1,0,"Explore the effect of different strong bases (NaOH, Sodium disilicate) on HER, particularly at varying pH-influencing concentrations.",0,2,0,0,13.17,16
+3,0,0,0.5,2,1,0,"Explore the effect of different strong bases (NaOH, Sodium disilicate) on HER, particularly at varying pH-influencing concentrations.",0,2,0,0,5.93,17
+3,0,0,0.5,0,1,0,"Explore the effect of different strong bases (NaOH, Sodium disilicate) on HER, particularly at varying pH-influencing concentrations.",0,2,0,1,8.37,18
+3,0,0,0.5,0,1,0,"Explore the effect of different strong bases (NaOH, Sodium disilicate) on HER, particularly at varying pH-influencing concentrations.",0,2,0,2,7.02,19
+3,0,0,0.5,0.75,1,0,"Explore the effect of different strong bases (NaOH, Sodium disilicate) on HER, particularly at varying pH-influencing concentrations.",0,2,0,0.75,19.31,20
+3,0.25,0.25,0.5,0.5,0.75,0.25,"Explore combinatorial interactions of multiple components at moderate levels.",0,3,0,0,3.59,21
+3,0,0.25,0.75,0.75,1,0,"Explore combinatorial interactions of multiple components at moderate levels.",0,3,0.25,0,1.59,22
+3,0.25,0,0,0.5,0.5,0,"Explore combinatorial interactions of multiple components at moderate levels.",0.25,3,0,0.5,1.63,23
+3,0,0,0.5,0.5,1.25,0,"Explore combinatorial interactions of multiple components at moderate levels.",0,3,0.5,0,0.3,24
+3,0,0.5,0,0.75,0.75,0.5,"Explore combinatorial interactions of multiple components at moderate levels.",0,3,0,0,0.51,25
+4,0,0,0.5,1,1.5,0,"Investigate if high concentrations of key components in lower total volumes yield higher HER.",0,3,0,0,16.87,26
+4,0,0,0,1.5,1,0,"Investigate if high concentrations of key components in lower total volumes yield higher HER.",0,3,0,0.5,8.69,27
+4,0,0,0,0.5,2,0,"Investigate if high concentrations of key components in lower total volumes yield higher HER.",0,3,0,0,10.26,28
+4,0,0,1.25,0,1.25,0,"Investigate if high concentrations of key components in lower total volumes yield higher HER.",0,3,0,0,6.81,29
+4,0,0,0,1,1,0.5,"Investigate if high concentrations of key components in lower total volumes yield higher HER.",0,3,0,0,0.87,30
+3,0,0,0,0.5,1,0.5,"Examine synergistic or antagonistic effects of combinations of multiple dyes.",0,4,0.5,0,0.11,31
+3,0,0,0,0.5,1,0.5,"Examine synergistic or antagonistic effects of combinations of multiple dyes.",0.5,4,0,0,0.1,32
+3,0,0,0,0.5,1,0,"Examine synergistic or antagonistic effects of combinations of multiple dyes.",0.5,4,0.5,0,0.02,33
+3,0,0,0,0.5,1,0.75,"Examine synergistic or antagonistic effects of combinations of multiple dyes.",0,4,0.75,0,0.21,34
+3,0,0,0,0.5,1,0.5,"Examine synergistic or antagonistic effects of combinations of multiple dyes.",0.5,4,0.5,0,0.03,35
+3,0,0,0.5,0.5,1,0,"Systematically vary ionic strength through NaCl concentration, keeping other key components constant.",0,4,0,0,12.49,36
+3,0,0,1,0.5,1,0,"Systematically vary ionic strength through NaCl concentration, keeping other key components constant.",0,4,0,0,14.05,37
+3,0,0,1.5,0.5,1,0,"Systematically vary ionic strength through NaCl concentration, keeping other key components constant.",0,4,0,0,14.03,38
+3,0,0,2,0.5,1,0,"Systematically vary ionic strength through NaCl concentration, keeping other key components constant.",0,4,0,0,12.31,39
+3,0,0,2.5,0.5,1,0,"Systematically vary ionic strength through NaCl concentration, keeping other key components constant.",0,4,0,0,9.27,40
+4,0,0,0.5,0.5,1,0,"Investigate the effect of maximizing P10 concentration while keeping other key components constant.",0,5,0,0,13.66,41
+4.2,0,0,0.5,0.5,1,0,"Investigate the effect of maximizing P10 concentration while keeping other key components constant.",0,5,0,0,13.47,42
+4.4,0,0,0.5,0.5,1,0,"Investigate the effect of maximizing P10 concentration while keeping other key components constant.",0,5,0,0,13.17,43
+4.6,0,0,0.5,0.5,1,0,"Investigate the effect of maximizing P10 concentration while keeping other key components constant.",0,5,0,0,12.77,44
+4.8,0,0,0.5,0.5,1,0,"Investigate the effect of maximizing P10 concentration while keeping other key components constant.",0,5,0,0,12.3,45
+3,0,0,0,0,1.5,0,"Identify the most impactful single or double additives when combined with P10, using a minimalist approach.",0,5,0,0,5.05,46
+3,0,0,0,1.5,0,0,"Identify the most impactful single or double additives when combined with P10, using a minimalist approach.",0,5,0,0,1.55,47
+3,0,0,1.5,0,0,0,"Identify the most impactful single or double additives when combined with P10, using a minimalist approach.",0,5,0,0,2.21,48
+3,0,0,0,1,1,0,"Identify the most impactful single or double additives when combined with P10, using a minimalist approach.",0,5,0,0,10.1,49
+3,0,0,1,0,1,0,"Identify the most impactful single or double additives when combined with P10, using a minimalist approach.",0,5,0,0,5.97,50
+2.4,1.25,0.75,0,1.5,0,0.25,"VANILLA_BO",0.25,6,0.5,1,0,51
+2,0.25,0.25,1,0.25,1.5,0.5,"VANILLA_BO",0.75,6,0.25,1.75,0.02,52
+3.8,0.75,0,1.75,1.5,1,0,"VANILLA_BO",0,6,0,1.75,1.8,53
+2.4,1,0.25,0.25,0,2,0.25,"VANILLA_BO",0.5,6,0.75,1.5,0,54
+3.6,0,0,1,0.75,1,0,"VANILLA_BO",0,6,0,1,25.61,55
+1,0.5,0.5,0.25,0.25,2,0.25,"VANILLA_BO",0.75,6,0.25,1.25,0.01,56
+1,0,1,0.5,0.25,1.25,0,"VANILLA_BO",0.75,6,0.5,1.5,0,57
+1.6,0.25,1.5,0,0,0,0.25,"VANILLA_BO",1,6,0.5,2.75,0,58
+2.2,0.25,1,0.5,1,0.25,0.25,"VANILLA_BO",1.5,6,0,2.25,0,59
+2.6,0.75,0.5,0.5,0.5,0.25,0,"VANILLA_BO",0.75,6,0.75,2,0,60
+4,2,0.75,0.5,0.5,0,0,"VANILLA_BO",1,7,0,1.5,0,61
+4.2,0,0,1.25,0.75,1.25,0,"VANILLA_BO",0,7,0,1.25,19.82,62
+4,0,0,1.25,0.75,0.75,0,"VANILLA_BO",0,7,0,1.25,20.43,63
+4.2,1,1,1,0,0.25,0,"VANILLA_BO",0.5,7,0.5,3.5,0,64
+4.6,0.75,0.5,0.5,0.75,0.5,0.75,"VANILLA_BO",0.25,7,0.5,3.25,0,65
+4.8,0,0.75,0.25,0.25,0.25,1.25,"VANILLA_BO",1.5,7,0.5,3.5,0,66
+4.6,0.25,1.25,0.25,0.25,0.25,0.5,"VANILLA_BO",1,7,1.25,3.25,0,67
+4.8,0.25,0.5,0.5,0.25,0.75,0.75,"VANILLA_BO",0,7,1,5,0,68
+4.4,0,0.5,0.5,0.25,0.25,1.25,"VANILLA_BO",1.5,7,0.5,4.75,0,69
+4.2,0.25,0.5,0,0,0.5,1.5,"VANILLA_BO",2,7,0,3.75,0,70
+3.6,0,0,1.5,0.75,1,0,"VANILLA_BO",0,8,0,1,22.27,71
+4,0.75,0.75,0.25,0.25,1.25,0,"VANILLA_BO",0,8,0,1.5,1.03,72
+4,0,0,1.5,0.75,1,0,"VANILLA_BO",0,8,0,1,23.37,73
+3.4,0,0,1.25,1,1,0,"VANILLA_BO",0,8,0,1,20.09,74
+1.8,0,0.75,0.75,1,0.25,1.25,"VANILLA_BO",0.5,8,0.5,1.5,0,75
+4.2,0,0,1.25,0.75,1.25,0,"VANILLA_BO",0,8,0,0.75,24.26,76
+4.2,0,0,0.75,0.75,1,0,"VANILLA_BO",0,8,0,1,23.75,77
+2.6,0.5,0.25,0.5,0,2.75,0.25,"VANILLA_BO",0,8,0.75,2.5,0,78
+4.2,0,0,0.75,0.75,1,0,"VANILLA_BO",0.5,8,0,1,0.16,79
+3.8,0,0,1.5,1,1.25,0,"VANILLA_BO",0.25,8,0,1,3.31,80
+3.8,0,0,1,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,26.27,81
+4,0,0,1,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,26.32,82
+3.6,0,0,1,0.75,1.25,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,21.62,83
+3.6,0,0,1.25,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,24.89,84
+3.6,0,0,1,1,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,20.72,85
+3.6,0,0,1,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1.25,21.8,86
+3.8,0,0,1.25,0.75,1.25,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,22.01,87
+4,0,0,1.25,1,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,21.48,88
+3.6,0,0,1,0.75,0.75,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,24.04,89
+3.6,0,0,0.75,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the optimal region.",0,9,0,1,24.04,90
+4,0,0,1,0.5,1,0.25,"VANILLA_BO",0,10,0,0.75,8.65,91
+3.6,0,0,1.5,1,1.25,0,"VANILLA_BO",0,10,0,1.25,15.27,92
+3.8,0.25,0,1,0.75,1,0,"VANILLA_BO",0,10,0,1,20.1,93
+4,1.75,0,1.25,0.75,1,0,"VANILLA_BO",0,10,0,0.75,0.71,94
+3.8,0.25,0,1,1,1,0,"VANILLA_BO",0,10,0,1.25,13.89,95
+3.8,0.25,0,1,0.75,1,0,"VANILLA_BO",0,10,0,1,20.1,96
+4,0,0,1,0.75,1,0,"VANILLA_BO",0,10,0,0.75,28.37,97
+4.6,1.5,0,0,0.5,1,0,"VANILLA_BO",1,10,0.5,3.25,0,98
+4,1.75,1.25,0.75,0.25,0.25,0,"VANILLA_BO",0,10,0.25,2,0.01,99
+4.6,1.75,1.75,0.75,0,0,0.25,"VANILLA_BO",0,10,0.25,1.25,0,100
+1,1.25,0,1,0.25,0.75,1.5,"VANILLA_BO",0,11,0,1.75,0,101
+1.4,1.25,0,1,0.25,0.75,1.5,"VANILLA_BO",0,11,0.25,2.25,0,102
+1.6,0.5,0.25,1.75,0.25,0.75,0,"VANILLA_BO",0.5,11,1,0.25,0.01,103
+1.2,1.25,0,0.5,0.25,1.5,1.5,"VANILLA_BO",0,11,0,2.75,0,104
+1.4,0,0.75,0.5,0.5,0.25,0.25,"VANILLA_BO",1,11,0.5,0.75,0,105
+1.6,0.5,0.25,1,0,0.75,0.5,"VANILLA_BO",1.25,11,0,1.25,0,106
+1,1.75,0,0.5,0.25,1,1.5,"VANILLA_BO",0,11,0,2.75,0,107
+2.2,0.25,0.75,0.5,1.5,1,0.75,"VANILLA_BO",0.25,11,0,1,0.05,108
+2,0.5,0.75,0,0,1,0.25,"VANILLA_BO",0.5,11,0.25,1.25,0.02,109
+2,0,0.5,0.75,0.25,1.25,1,"VANILLA_BO",0,11,0,1.25,0.13,110
+4.2,0,0,1,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,0.75,27.73,111
+4,0,0,1.25,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,0.75,27.94,112
+4,0,0,1,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,1.25,22.39,113
+4.2,0,0,1.25,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,0.75,27.53,114
+4,0,0,1,1,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,0.5,24.15,115
+4,0,0,1,0.5,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,1,21.03,116
+4,0,0,1.25,0.75,0.75,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,0.75,25.82,117
+4,0,0,1.25,0.75,1.25,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,0.75,24.15,118
+4.4,0,0,1.25,0.75,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,0.75,26.58,119
+4.2,0,0,1,0.5,1,0,"Fine-tune the synergistic combination of P10, LCysteine, NaCl, NaOH, and Sodium disilicate around the new optimal region, exploring slightly higher P10 and NaCl, and variations in base balance.",0,12,0,1,20.76,120
+1.8,0,0.5,0.75,0.25,0.75,0,"VANILLA_BO",0.75,13,1.5,3.5,0,121
+2.8,0.75,0,0,1,2.5,0,"VANILLA_BO",0,13,0,0,4.62,122
+1.6,1,0.25,0.25,2.25,0,0,"VANILLA_BO",1,13,0.25,2.5,0,123
+2.8,0,0.75,1,0.25,0.25,0.25,"VANILLA_BO",0,13,1.25,1.75,0,124
+2.6,0.25,0.75,0.75,0.25,0.5,0.5,"VANILLA_BO",0,13,1.25,1.75,0,125
+2,0.25,0.25,0.5,0.25,0.75,0.25,"VANILLA_BO",2,13,0.25,2,0.01,126
+3.2,0.5,0,0,1.5,2,0,"VANILLA_BO",0,13,0,0,6.86,127
+2.6,2,0,0.5,0,1.25,0.25,"VANILLA_BO",0,13,0.5,2,0,128
+2.4,1.25,0.75,0.75,0.5,1.5,0,"VANILLA_BO",0.25,13,0,1.5,0.13,129
+2,1.5,0.5,0.75,0,1.25,0.25,"VANILLA_BO",0,13,0,1.5,0.37,130
+4.4,0,0,1,0.75,1,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,1,24.77,131
+4,0,0,1.5,0.75,1,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,0.75,25.27,132
+4.2,0,0,1,0.75,1.25,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,0.75,24.24,133
+4,0,0,1.25,1,1,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,0.5,24.74,134
+4.6,0,0,1,0.75,1,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,0.75,24.99,135
+4,0,0,1,1,0.75,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,1.25,15.16,136
+4.8,0,0,1.25,0.75,1,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,0.75,23.65,137
+4,0,0,0.75,0.75,1,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,1.5,17.66,138
+4.2,0,0,1.5,0.75,1,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,0.75,25.1,139
+4,0,0,1,0.5,1.25,0,"Targeted exploration of high-performing regions to break plateau, focusing on P10, L-Cysteine, NaCl, NaOH, and Sodium disilicate.",0,14,0,1,17.92,140
+3,0,0.25,0,2.5,0,1.25,"VANILLA_BO",0,15,0.25,3.5,0,141
+2.4,0,0,0,0.5,2,2,"VANILLA_BO",0.5,15,0,5,0,142
+2.8,0,0.25,0,0.25,2.5,1.25,"VANILLA_BO",0.75,15,0,4.75,0,143
+2,0,0.25,0,0.25,2.25,1.5,"VANILLA_BO",0.75,15,0,5,0,144
+2.4,0,0.5,0.25,0,2,1.25,"VANILLA_BO",0.75,15,0,5,0,145
+2,0,0.5,0,0,2.5,1.25,"VANILLA_BO",0.75,15,0,5,0,146
+1.2,0,0.25,0.25,0,1.75,2,"VANILLA_BO",0.75,15,0,5,0,147
+2.4,0,0.5,1,0.25,0.75,1.5,"VANILLA_BO",0,15,0.75,3.75,0,148
+2.6,0,0.25,1.5,0,0.5,1.5,"VANILLA_BO",0.25,15,0.5,4.75,0,149
+1.8,0.5,0,0.5,1.25,0.5,1,"VANILLA_BO",0.25,15,0.75,4.75,0,150

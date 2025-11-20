@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+2,0,0,0,0,1.5,0,"Near-neutral, donor-lean window",0,1,0,0,4.32,1
+2.4,0,0,0,0.25,1.75,0,"Near-neutral, donor-lean window",0,1,0,0,6.44,2
+2.6,0,0,0,0,2,0,"Near-neutral, donor-lean window",0,1,0,0,5.17,3
+2.2,0,0,0,0.25,1.5,0,"Near-neutral, donor-lean window",0,1,0,0,6.35,4
+2.8,0,0,0,0.25,2,0,"Near-neutral, donor-lean window",0,1,0,0,7.27,5
+2.4,0,0,0,0.25,2.5,0,"Mildly basic, donor-rich window",0,1,0,0,7.03,6
+2.8,0,0,0,0.25,2.75,0,"Mildly basic, donor-rich window",0,1,0,0,7.77,7
+2.6,0,0,0,0.25,3,0,"Mildly basic, donor-rich window",0,1,0,0,8.3,8
+2.6,0,0,0,0.5,2.5,0,"Mildly basic, donor-rich window",0,1,0,0,9,9
+2.4,0,0,0,0.5,3,0,"Mildly basic, donor-rich window",0,1,0,0,10.23,10
+2.6,0,0,0,0.25,2.5,0,"NaOH-only pH tuning",0,2,0,0,7.31,11
+2.8,0,0,0,0.5,2.5,0,"NaOH-only pH tuning",0,2,0,0,9.21,12
+2.6,0,0,0,0,2.5,0,"Sodium disilicate-only pH/buffering",0,2,0,0.25,5.75,13
+2.8,0,0,0,0,2.5,0,"Sodium disilicate-only pH/buffering",0,2,0,0.5,6.45,14
+2.6,0,0,0,0.25,2.5,0,"Dual-base synergy (low doses)",0,2,0,0.25,7.91,15
+2.8,0,0,0,0.25,2.75,0,"Dual-base synergy (low doses)",0,2,0,0.25,8.43,16
+2.6,0,0,0,0.5,2.75,0,"Dual-base higher NaOH",0,2,0,0.25,10.26,17
+2.8,0,0,0,0.5,3,0,"Dual-base higher NaOH",0,2,0,0.25,11.34,18
+2.6,0,0,0,0,2.5,0,"Base-free control",0,2,0,0,5.26,19
+2.8,0,0,0,0,3,0,"Base-free control",0,2,0,0,5.79,20
+1.6,0,0,0,0.25,2.75,0,"Low P10 loading",0,3,0,0.25,7,21
+2,0,0,0,0.25,2.75,0,"Low P10 loading",0,3,0,0.25,7.45,22
+2.4,0,0,0,0.25,2.75,0,"Moderate P10 loading",0,3,0,0.25,7.89,23
+2.8,0,0,0,0.25,2.75,0,"Moderate P10 loading",0,3,0,0.25,8.43,24
+3.2,0,0,0,0.25,2.75,0,"Higher P10 loading",0,3,0,0.25,9.06,25
+3.6,0,0,0,0.25,2.75,0,"Higher P10 loading",0,3,0,0.25,9.62,26
+4,0,0,0,0.25,2.75,0,"Very high P10 loading",0,3,0,0.25,9.82,27
+4.4,0,0,0,0.25,2.75,0,"Very high P10 loading",0,3,0,0.25,9.48,28
+4.8,0,0,0,0.25,2.75,0,"Extreme P10 loading",0,3,0,0.25,8.64,29
+5,0,0,0,0.25,2.75,0,"Extreme P10 loading",0,3,0,0.25,8.09,30
+2.6,0,0,0.25,0.25,2.75,0,"Ionic strength probe (NaCl)",0,4,0,0.25,8.97,31
+2.8,0,0,0.25,0.25,2.75,0,"Ionic strength probe (NaCl)",0,4,0,0.25,9.35,32
+2.6,0,0.25,0,0.25,2.75,0,"Minimal SDS stress test",0,4,0,0.25,5.09,33
+2.8,0,0.25,0,0.25,2.75,0,"Minimal SDS stress test",0,4,0,0.25,5.24,34
+2.6,0.25,0,0,0.25,2.75,0,"Minimal PVP stress test",0,4,0,0.25,7.44,35
+2.8,0.25,0,0,0.25,2.75,0,"Minimal PVP stress test",0,4,0,0.25,7.69,36
+2.6,0,0,0,0.25,2.75,0,"Methylene Blue probe",0,4,0.25,0.25,0.95,37
+2.8,0,0,0,0.25,2.75,0,"Methylene Blue probe",0,4,0.25,0.25,0.98,38
+2.6,0,0,0,0.25,2.75,0,"Rhodamine B probe",0.25,4,0,0.25,1.86,39
+2.8,0,0,0,0.25,2.75,0,"Rhodamine B probe",0.25,4,0,0.25,1.91,40
+2.6,0,0,0,0.25,3.5,0,"Donor-very-rich with slight base",0,5,0,0,10.44,41
+2.8,0,0,0,0.25,4,0,"Donor-very-rich with slight base",0,5,0,0,10.24,42
+2.6,0,0,0,0.25,3,0,"Donor-rich with dual-base (low)",0,5,0,0.25,8.91,43
+2.8,0,0,0,0.25,3.25,0,"Donor-rich with dual-base (low)",0,5,0,0.25,10.58,44
+2.4,0,0,0,0.25,1.25,0,"Donor-lean near-neutral",0,5,0,0,7.24,45
+2.6,0,0,0,0,1.5,0,"Donor-lean near-neutral",0,5,0,0,4.9,46
+2.6,0,0,0,0.25,2.75,0.25,"Acid Red 87 probe",0,5,0,0.25,3.93,47
+2.8,0,0,0,0.25,2.75,0.25,"Acid Red 87 probe",0,5,0,0.25,4.02,48
+2.6,0,0,0.25,0.25,2.75,0,"NaCl synergy at low dose",0,5,0,0.25,8.97,49
+2.8,0,0,0.25,0.5,2.75,0,"NaCl synergy at low dose",0,5,0,0.25,11.24,50
+3,0,0,0,0.5,3,0,"P10 upshift at high-base optimum",0,6,0,0.25,11.76,51
+3.2,0,0,0,0.5,3,0,"P10 upshift at high-base optimum",0,6,0,0.25,12.3,52
+2.8,0,0,0,0.5,3.25,0,"L‑cysteine enrichment at high base",0,6,0,0.25,12.87,53
+2.8,0,0,0,0.5,3.5,0,"L‑cysteine enrichment at high base",0,6,0,0.25,13.26,54
+2.8,0,0,0,0.75,3,0,"Higher base (NaOH 0.75) probe",0,6,0,0.25,12.85,55
+3,0,0,0,0.75,3,0,"Higher base (NaOH 0.75) probe",0,6,0,0.25,13.16,56
+2.8,0,0,0,0.5,3,0,"Disilicate role at high base",0,6,0,0,10.54,57
+2.8,0,0,0,0.5,3,0,"Disilicate role at high base",0,6,0,0.5,12.14,58
+2.8,0,0,0,1,3,0,"Base limit check (NaOH 1.0)",0,6,0,0.25,15.24,59
+3.2,0,0,0,1,3,0,"Base limit check (NaOH 1.0)",0,6,0,0.25,16.36,60
+3.2,0,0,0,1,3,0,"More silicate at high base",0,7,0,0.5,16.67,61
+3.2,0,0,0,1,3,0,"More silicate at high base",0,7,0,0.75,16.72,62
+3.2,0,0,0,1,3.25,0,"Donor enrichment at NaOH 1.0 mL",0,7,0,0.25,15.63,63
+3.2,0,0,0,1,3.5,0,"Donor enrichment at NaOH 1.0 mL",0,7,0,0.25,15.67,64
+3.4,0,0,0,1,3,0,"P10 upshift in high-base regime",0,7,0,0.25,17.22,65
+3.6,0,0,0,1,3,0,"P10 upshift in high-base regime",0,7,0,0.25,18.13,66
+3.2,0,0,0,1.25,3,0,"Push base slightly beyond 1.0 mL",0,7,0,0.25,15.85,67
+3.2,0,0,0,1.25,3,0,"Push base slightly beyond 1.0 mL",0,7,0,0.5,15.57,68
+3.2,0,0,0,1,3.25,0,"Silicate necessity and synergy check",0,7,0,0.5,15.18,69
+3.2,0,0,0,1,3,0,"Silicate necessity and synergy check",0,7,0,0,15.8,70
+3.8,0,0,0,1,3,0,"P10 beyond current peak at high-base optimum",0,8,0,0.25,19,71
+4,0,0,0,1,3,0,"P10 beyond current peak at high-base optimum",0,8,0,0.25,19.71,72
+3.6,0,0,0,1,3,0,"Disilicate dose-response at NaOH 1.0 mL (best P10)",0,8,0,0,16.8,73
+3.6,0,0,0,1,3,0,"Disilicate dose-response at NaOH 1.0 mL (best P10)",0,8,0,0.5,18.85,74
+3.6,0,0,0,1,3,0,"Disilicate dose-response at NaOH 1.0 mL (best P10)",0,8,0,0.75,18.65,75
+3.6,0,0,0,1,3,0,"Disilicate dose-response at NaOH 1.0 mL (best P10)",0,8,0,1,17.46,76
+3.6,0,0,0,1,2.5,0,"L‑cysteine fine-tune around high-base optimum",0,8,0,0.25,14.99,77
+3.6,0,0,0,1,2.75,0,"L‑cysteine fine-tune around high-base optimum",0,8,0,0.25,16.58,78
+3.6,0,0,0,1,3.25,0,"L‑cysteine fine-tune around high-base optimum",0,8,0,0.25,16.78,79
+3.8,0,0,0,1,3,0,"P10–silicate synergy check at high base",0,8,0,0.5,19.99,80
+4,0,0,0,1,3,0,"P10 upshift at high-base optimum",0,9,0,0.5,20.94,81
+4.2,0,0,0,1,3,0,"P10 upshift at high-base optimum",0,9,0,0.5,21.48,82
+4.4,0,0,0,1,3,0,"P10 upshift at high-base optimum",0,9,0,0.5,21.46,83
+3.8,0,0,0,1,3,0,"Silicate bracketing near 0.5 mL",0,9,0,0.75,19.64,84
+3.8,0,0,0,1,3,0,"Silicate bracketing near 0.5 mL",0,9,0,1,18.08,85
+3.8,0,0,0,1,2.75,0,"L-cysteine fine-tuning at best chemistry",0,9,0,0.5,18.04,86
+3.8,0,0,0,1,3.25,0,"L-cysteine fine-tuning at best chemistry",0,9,0,0.5,17.98,87
+4,0,0,0,1,2.75,0,"L-cysteine fine-tuning at best chemistry",0,9,0,0.5,18.4,88
+3.8,0,0,0,1.25,3,0,"Slight over-base test at high P10",0,9,0,0.5,17.62,89
+4,0,0,0,1.25,3,0,"Slight over-base test at high P10",0,9,0,0.5,18.21,90
+4.6,0,0,0,1,3,0,"P10 escalation beyond 4.2 mg at best chemistry",0,10,0,0.5,20.87,91
+4.8,0,0,0,1,3,0,"P10 escalation beyond 4.2 mg at best chemistry",0,10,0,0.5,19.88,92
+5,0,0,0,1,3,0,"P10 escalation beyond 4.2 mg at best chemistry",0,10,0,0.5,18.65,93
+4.2,0,0,0,1,3,0,"Silicate bracketing at high P10 (4.2 mg)",0,10,0,0,17.7,94
+4.2,0,0,0,1,3,0,"Silicate bracketing at high P10 (4.2 mg)",0,10,0,0.25,20.14,95
+4.2,0,0,0,1,3,0,"Silicate bracketing at high P10 (4.2 mg)",0,10,0,0.75,20.82,96
+4.2,0,0,0,0.75,3,0,"Base fine‑tuning below 1.0 mL at high P10",0,10,0,0.5,18.61,97
+4,0,0,0,0.75,3,0,"Base fine‑tuning below 1.0 mL at high P10",0,10,0,0.5,18.18,98
+4.2,0,0,0,1,2.75,0,"L‑cysteine fine‑tune at the new P10 optimum",0,10,0,0.5,18.46,99
+4.2,0,0,0,1,3.25,0,"L‑cysteine fine‑tune at the new P10 optimum",0,10,0,0.5,19.81,100
+4.2,0,0,0.25,1,3,0,"Ionic strength tuning at the optimum",0,11,0,0.5,20.08,101
+4.2,0,0,0.5,1,3,0,"Ionic strength tuning at the optimum",0,11,0,0.5,17.14,102
+4.2,0,0,0.25,1,3,0,"Ionic strength tuning at the optimum",0,11,0,0.75,19.82,103
+4.2,0,0,0.5,1,3,0,"Ionic strength tuning at the optimum",0,11,0,0,14.44,104
+4.4,0,0,0.25,1,3,0,"Ionic strength tuning at the optimum",0,11,0,0.5,20.11,105
+4.2,0,0,0.25,1,3,0,"Ionic strength tuning at the optimum",0,11,0,0.25,18.75,106
+4.2,0,0,0,1.25,3,0,"Base fine‑tuning around 1.0 mL",0,11,0,0.5,18.55,107
+4.2,0,0,0,0.75,3,0,"Base fine‑tuning around 1.0 mL",0,11,0,0.75,18.78,108
+4.2,0,0,0,1,2.5,0,"Donor loading sensitivity near optimum",0,11,0,0.5,16.11,109
+4.2,0,0,0,1,3.5,0,"Donor loading sensitivity near optimum",0,11,0,0.5,17.09,110
+4.4,0,0,0,1,3,0,"High-P10 × silicate synergy (0.75 mL) near base optimum",0,12,0,0.75,20.73,111
+4.6,0,0,0,1,3,0,"High-P10 × silicate synergy (0.75 mL) near base optimum",0,12,0,0.75,20.15,112
+4,0,0,0,1,3,0,"High-P10 × silicate synergy (0.75 mL) near base optimum",0,12,0,0.75,20.41,113
+4.4,0,0,0,1,3.25,0,"Donor:catalyst ratio tuning at P10=4.4 mg",0,12,0,0.5,20.27,114
+4.4,0,0,0,1,2.75,0,"Donor:catalyst ratio tuning at P10=4.4 mg",0,12,0,0.5,18.22,115
+4.4,0,0,0,0.75,3,0,"Base intensity bracketing around 1.0 mL at P10=4.4 mg",0,12,0,0.5,18.63,116
+4.4,0,0,0,1.25,3,0,"Base intensity bracketing around 1.0 mL at P10=4.4 mg",0,12,0,0.5,18.59,117
+4.4,0,0,0,1,3,0,"Silicate curvature at high P10 (4.4 mg)",0,12,0,0.25,20.16,118
+4.4,0,0,0,1,3,0,"Silicate curvature at high P10 (4.4 mg)",0,12,0,1,18.56,119
+4.6,0,0,0,1,3.25,0,"High-P10 with enriched donor",0,12,0,0.5,20.26,120
+4.2,0.25,0,0,1,3,0,"Trace PVP improves dispersion at the incumbent optimum",0,13,0,0.5,14.2,121
+4.2,0.5,0,0,1,3,0,"Trace PVP improves dispersion at the incumbent optimum",0,13,0,0.5,7.31,122
+4.4,0.25,0,0,1,3,0,"Trace PVP improves dispersion at the incumbent optimum",0,13,0,0.5,14.34,123
+4.4,0.5,0,0,1,3,0,"Trace PVP improves dispersion at the incumbent optimum",0,13,0,0.5,7.32,124
+4.6,0.25,0,0,1,3,0,"PVP enables effective use of higher/lower P10 near the plateau",0,13,0,0.5,14.23,125
+4,0.5,0,0,1,3,0,"PVP enables effective use of higher/lower P10 near the plateau",0,13,0,0.5,7.23,126
+4.2,0.25,0,0,1,3,0,"PVP × sodium disilicate synergy",0,13,0,0.75,14.19,127
+4.4,0.25,0,0,1,3,0,"PVP × sodium disilicate synergy",0,13,0,0.75,14.22,128
+4.2,0.25,0,0,1,3.25,0,"PVP shifts the L‑cysteine optimum slightly",0,13,0,0.5,14.03,129
+4.2,0.5,0,0,1,2.75,0,"PVP shifts the L‑cysteine optimum slightly",0,13,0,0.5,7.48,130
+4.2,0,0.25,0,1,3,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0.5,12.18,131
+4.2,0,0,0,0,3,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,1,8.66,132
+4.2,0,0,0,1.25,3,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0,17.58,133
+4.2,0,0,0,1,2.75,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0.75,18.48,134
+4.2,0,0,0,1,3.25,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0.75,19.11,135
+4,0,0,0,1,3.25,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0.5,18.99,136
+4,0,0,0,1,2.75,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0.75,18.44,137
+4,0,0,0,1,3.25,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0.75,18.44,138
+4.4,0,0,0,1,2.75,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0.75,18.23,139
+4.4,0,0,0,1,3.25,0,"Exploit ridge at NaOH=1.0 with Si 0.5–0.75",0,14,0,0.75,19.42,140
+4.6,0,0,0,1,3,0,"Lean‑silicate at high P10 to reduce screening",0,15,0,0.25,19.77,141
+4.6,0,0,0,1.25,3,0,"Lean‑silicate at high P10 to reduce screening",0,15,0,0.25,18.54,142
+4.4,0,0,0,1,3.25,0,"Lean‑silicate at high P10 to reduce screening",0,15,0,0.25,19.44,143
+4.2,0,0,0,1,3.25,0,"Lean‑silicate at high P10 to reduce screening",0,15,0,0.25,18.98,144
+4,0,0,0,1,3.25,0,"Lean‑silicate at high P10 to reduce screening",0,15,0,0.25,18.28,145
+4.2,0,0,0,1,3,0,"High-buffer (Si=1.0 mL) stabilization at NaOH=1.0 mL",0,15,0,1,18.71,146
+4,0,0,0,1,3,0,"High-buffer (Si=1.0 mL) stabilization at NaOH=1.0 mL",0,15,0,1,18.52,147
+4.6,0,0,0,0.75,3,0,"Balanced NaOH/Si and donor bracketing at P10=4.6 mg",0,15,0,0.75,18.24,148
+4.6,0,0,0,1,2.75,0,"Balanced NaOH/Si and donor bracketing at P10=4.6 mg",0,15,0,0.5,17.74,149
+4.6,0,0,0,1,3.25,0,"Balanced NaOH/Si and donor bracketing at P10=4.6 mg",0,15,0,0.75,19.3,150

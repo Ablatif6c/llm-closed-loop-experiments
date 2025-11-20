@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,1,0.75,1,0,"Moderate-Base Synergy, Low Cys",0,1,0,0.75,28.37,1
+4.6,0,0,0.5,1,1.25,0,"Moderate-Base Synergy, Low Cys",0,1,0,0.5,18.09,2
+3.8,0,0,0.25,1.25,1,0,"Moderate-Base Synergy, Low Cys",0,1,0,0.5,10.97,3
+5,0,0,0.25,0.75,1.25,0,"Moderate-Base Synergy, Low Cys",0,1,0,1,16.64,4
+4.2,0,0,0,1,1,0,"Moderate-Base Synergy, Low Cys",0,1,0,1,11.94,5
+4.4,0,0,0,2.25,2.5,0,"High-NaOH, No Disilicate, Low Cys",0,1,0,0,18.91,6
+4.8,0,0,0.25,2.5,1.75,0,"High-NaOH, No Disilicate, Low Cys",0,1,0,0,17.42,7
+4,0,0,0.25,2.25,2,0,"High-NaOH, No Disilicate, Low Cys",0,1,0,0,15.92,8
+3.8,0,0,0,2.5,1.5,0,"High-NaOH, No Disilicate, Low Cys",0,1,0,0,15.06,9
+5,0,0,0.25,2,2.25,0,"High-NaOH, No Disilicate, Low Cys",0,1,0,0,17.12,10
+4.2,0,0,0.25,0.75,3.5,0,"High Cys + Balanced Bases",0,2,0,0.25,20.65,11
+4.6,0,0,0.25,1,3,0,"High Cys + Balanced Bases",0,2,0,0.25,18.55,12
+4,0,0,0.25,1.25,2.75,0,"High Cys + Balanced Bases",0,2,0,0.25,16.37,13
+3.8,0,0,0.25,0.5,3.25,0,"High Cys + Balanced Bases",0,2,0,0.5,17.51,14
+5,0,0,0,0.75,3,0,"High Cys + Balanced Bases",0,2,0,0.5,16.39,15
+4.8,0,0,0.5,1.75,2.5,0,"High Cys + NaOH-Dominant (No Disilicate)",0,2,0,0,15.72,16
+4.4,0,0,0.25,1.5,3,0,"High Cys + NaOH-Dominant (No Disilicate)",0,2,0,0,15.88,17
+4.6,0,0,0,2,2.75,0,"High Cys + NaOH-Dominant (No Disilicate)",0,2,0,0,17.65,18
+3.8,0,0,0,1.5,3.5,0,"High Cys + NaOH-Dominant (No Disilicate)",0,2,0,0,12.11,19
+5,0,0,0.25,2,2.25,0,"High Cys + NaOH-Dominant (No Disilicate)",0,2,0,0,17.12,20
+4.6,0,0,0,1.25,2,0,"NaCl Sweep at Fixed Solution",0,3,0,0.25,14.98,21
+4.6,0,0,0.25,1.25,2,0,"NaCl Sweep at Fixed Solution",0,3,0,0.25,17.49,22
+4.6,0,0,0.5,1.25,2,0,"NaCl Sweep at Fixed Solution",0,3,0,0.25,19.32,23
+4.6,0,0,0.75,1.25,2,0,"NaCl Sweep at Fixed Solution",0,3,0,0.25,20,24
+4.6,0,0,1,1.25,2,0,"NaCl Sweep at Fixed Solution",0,3,0,0.25,19.65,25
+4,0,0,0,0.75,2,0,"NaOH–Disilicate Trade-off (No NaCl)",0,3,0,0.75,14.3,26
+4,0,0,0,1.5,2,0,"NaOH–Disilicate Trade-off (No NaCl)",0,3,0,0.5,17.52,27
+4,0,0,0,1.75,2,0,"NaOH–Disilicate Trade-off (No NaCl)",0,3,0,0.25,18.25,28
+4,0,0,0,2.25,2,0,"NaOH–Disilicate Trade-off (No NaCl)",0,3,0,0,16.73,29
+4,0,0,0,1,2,0,"NaOH–Disilicate Trade-off (No NaCl)",0,3,0,0.5,14.87,30
+4.4,0,0,0.25,1,1.5,0,"Disilicate Sweep at Low-Cys",0,4,0,0,15.46,31
+4.4,0,0,0.25,1,1.5,0,"Disilicate Sweep at Low-Cys",0,4,0,0.25,16.93,32
+4.4,0,0,0.25,1,1.5,0,"Disilicate Sweep at Low-Cys",0,4,0,0.5,17.92,33
+4.4,0,0,0.25,1,1.5,0,"Disilicate Sweep at Low-Cys",0,4,0,0.75,18.19,34
+4.4,0,0,0.25,1,1.5,0,"Disilicate Sweep at Low-Cys",0,4,0,1,17.55,35
+3.8,0,0,0.25,1.5,2.25,0,"P10 Load Sweep at Near-Optimal Solution",0,4,0,0.5,18.02,36
+4,0,0,0.25,1.5,2.25,0,"P10 Load Sweep at Near-Optimal Solution",0,4,0,0.5,18.25,37
+4.2,0,0,0.25,1.5,2.25,0,"P10 Load Sweep at Near-Optimal Solution",0,4,0,0.5,18.48,38
+4.6,0,0,0.25,1.5,2.25,0,"P10 Load Sweep at Near-Optimal Solution",0,4,0,0.5,18.86,39
+5,0,0,0.25,1.5,2.25,0,"P10 Load Sweep at Near-Optimal Solution",0,4,0,0.5,18.75,40
+4.4,0,0,0,2,3,0,"Edge Push: High NaOH + Cys Near Volume Limit",0,5,0,0,14.62,41
+4.8,0,0,0,2.25,2.75,0,"Edge Push: High NaOH + Cys Near Volume Limit",0,5,0,0,16.28,42
+4.2,0,0,0.25,1.5,3.25,0,"Edge Push: High NaOH + Cys Near Volume Limit",0,5,0,0,14.96,43
+5,0,0,0.25,2.25,2.5,0,"Edge Push: High NaOH + Cys Near Volume Limit",0,5,0,0,16.53,44
+4,0,0,0,1.25,3.5,0,"Edge Push: High NaOH + Cys Near Volume Limit",0,5,0,0,14.46,45
+4,0,0,0.5,0.5,1,0,"Low-NaOH with Disilicate Adsorption Aid (Low Cys)",0,5,0,1,19.2,46
+4.6,0,0,0.25,0.75,1.25,0,"Low-NaOH with Disilicate Adsorption Aid (Low Cys)",0,5,0,1,17.69,47
+4.2,0,0,0.25,0.5,1.5,0,"Low-NaOH with Disilicate Adsorption Aid (Low Cys)",0,5,0,1.25,15.66,48
+3.8,0,0,0.25,0.75,1.25,0,"Low-NaOH with Disilicate Adsorption Aid (Low Cys)",0,5,0,1.25,17.3,49
+5,0,0,0.25,0.75,1,0,"Low-NaOH with Disilicate Adsorption Aid (Low Cys)",0,5,0,0.75,15.18,50
+2.4,0.25,0.25,0.5,0.5,0,0.25,"VANILLA_BO",0.5,6,0.75,4.25,0,51
+3,0.25,0,1.25,0.5,0.25,0.75,"VANILLA_BO",1.25,6,0.75,3.75,0,52
+3.4,1,0.25,0,0,0.75,0.5,"VANILLA_BO",0.75,6,0.75,3,0,53
+4,0.25,1.25,0.5,1.25,0.25,0,"VANILLA_BO",0.25,6,0.75,0.5,0,54
+4.4,0,0.25,0.5,0.25,0,0.75,"VANILLA_BO",0.75,6,0.5,1,0,55
+4.4,0.75,0.5,1,0.75,0.25,0.75,"VANILLA_BO",0.25,6,0,0.5,0.12,56
+3.8,0.25,0.5,0.5,0.5,0,1,"VANILLA_BO",0.75,6,0.75,1.5,0,57
+3.8,1,0,0.5,0.5,0.75,0.25,"VANILLA_BO",1.25,6,0.75,1.75,0,58
+4.4,0.75,0.25,0.25,0.25,0.5,0.25,"VANILLA_BO",0.75,6,1,2.75,0,59
+3.8,1,0.5,0.25,0,0.25,1,"VANILLA_BO",1.75,6,0.25,2.25,0,60
+4.2,0,0,1,0.75,1.25,0,"Anchor-plus micro-optimization",0,7,0,0.75,24.24,61
+4,0,0,1,0.75,1.25,0,"Anchor-plus micro-optimization",0,7,0,0.75,24.22,62
+4.4,0,0,1.25,0.75,1.25,0,"Anchor-plus micro-optimization",0,7,0,0.75,24.02,63
+4.2,0,0,0.75,0.75,1.25,0,"Anchor-plus micro-optimization",0,7,0,0.75,22.82,64
+4.2,0,0,1,1,1.25,0,"Anchor-plus micro-optimization",0,7,0,0.75,22.17,65
+4.8,0,0,0.75,1,2.25,0,"High-P10 balanced-bases window",0,7,0,1,19.87,66
+4.8,0,0,0.75,1.25,1.75,0,"High-P10 balanced-bases window",0,7,0,1,19.13,67
+4.8,0,0,0.75,1.25,1.75,0,"High-P10 balanced-bases window",0,7,0,1.25,17.09,68
+4.8,0,0,0.75,1,2,0,"High-P10 balanced-bases window",0,7,0,1,22.45,69
+5,0,0,0.75,1.25,2,0,"High-P10 balanced-bases window",0,7,0,1,20.31,70
+3,0,0,1.25,0,0.75,0,"VANILLA_BO",0,8,0.25,0.5,1.08,71
+3.4,0,0,1.5,0.75,0.75,0,"VANILLA_BO",0,8,0.25,0.5,2.17,72
+3.8,0,0,1.25,0.75,0.75,0,"VANILLA_BO",0,8,0.5,0.75,0.4,73
+3.6,0,0,1.25,0.75,0.75,0,"VANILLA_BO",0,8,0,0.5,24.52,74
+3.6,0,0,1.25,0.75,0.75,0,"VANILLA_BO",0.5,8,0,0.75,0.14,75
+3.6,0,0,1.5,0.75,0.75,0,"VANILLA_BO",0,8,0,1,20.91,76
+4.4,0,0.5,1.5,0,1.75,0.75,"VANILLA_BO",0.25,8,0,3.25,0.01,77
+4.4,0.25,0.25,0.5,0.25,1.5,0,"VANILLA_BO",0.25,8,0.25,4,0.22,78
+4.4,0.25,1,0.75,0,1.25,0.25,"VANILLA_BO",0,8,0.5,4.25,0,79
+4,0,0.75,1,0,2.5,0,"VANILLA_BO",0,8,0.25,4.5,0.03,80
+4.6,0,0,1.25,0.5,1.75,0,"NaCl-anchored, low-base window",0,9,0,0,17.27,81
+4.8,0,0,1.25,0.5,2,0,"NaCl-anchored, low-base window",0,9,0,0,15.88,82
+5,0,0,1.25,0.5,2.25,0,"NaCl-anchored, low-base window",0,9,0,0,13.26,83
+5,0,0,1,0.5,2,0,"NaCl-anchored, low-base window",0,9,0,0,15.45,84
+4.4,0,0,1.25,0.5,2,0,"NaCl-anchored, low-base window",0,9,0,0,16.66,85
+4.6,0,0,0,2.5,1.25,0,"High-base + disilicate synergy at volume edge",0,9,0,1.25,6.69,86
+4.8,0,0,0,2.5,1.25,0,"High-base + disilicate synergy at volume edge",0,9,0,1.25,6.6,87
+5,0,0,0,2.25,1.25,0,"High-base + disilicate synergy at volume edge",0,9,0,1.5,7.31,88
+5,0,0,0,2.5,1,0,"High-base + disilicate synergy at volume edge",0,9,0,1.25,4.54,89
+4.4,0,0,0,2.25,1.25,0,"High-base + disilicate synergy at volume edge",0,9,0,1.25,8.87,90
+2,0,0.25,0.5,0.5,1.5,0.5,"VANILLA_BO",0,10,1,0.75,0.01,91
+1.8,0,0,0.25,0.25,1.5,1,"VANILLA_BO",0.25,10,1,0.5,0,92
+1.8,0,0.5,0.75,0.75,0.25,0,"VANILLA_BO",1.25,10,0,1,0.01,93
+1.6,0,0.5,0.5,0.25,1,0,"VANILLA_BO",2,10,0.25,1,0,94
+2.2,0.5,0,0.5,0,0.75,0.25,"VANILLA_BO",2.25,10,0.25,0.5,0,95
+1.8,0.5,0.5,0,0,1,0.25,"VANILLA_BO",1.75,10,0.5,0.25,0,96
+2.2,0,0.5,0.5,0.5,0.75,0.5,"VANILLA_BO",1,10,0.5,0.25,0.01,97
+4.4,0,0,1.25,0.5,1,0,"VANILLA_BO",0,10,0,0.5,20.34,98
+2.4,0.25,0.25,0.5,0.5,0.5,1.25,"VANILLA_BO",0.75,10,0.25,1.5,0,99
+2,0,0.5,0.25,0.25,0.75,2.25,"VANILLA_BO",0.5,10,0.25,1,0,100
+3.4,0.5,0.5,0.25,0.25,1,1.25,"VANILLA_BO",0.25,11,0.25,2.5,0,101
+3.6,0,1,0.5,0.75,1,0.25,"VANILLA_BO",0,11,0.25,1.25,0.11,102
+3.4,0.25,2,0.5,0.25,1,0.5,"VANILLA_BO",0,11,0,1,0.02,103
+3.6,0.25,1.25,1,0.5,0.25,0.75,"VANILLA_BO",0,11,0.25,0.25,0.06,104
+4.2,0.5,1.5,0.75,0,0,1,"VANILLA_BO",0.25,11,0,0.5,0.03,105
+4.4,0,1.5,1,0.75,0.25,1.25,"VANILLA_BO",0,11,0,0.75,0.01,106
+1,0,1.25,1,0.75,1.25,0,"VANILLA_BO",0,11,0,0.5,0.09,107
+4.8,0,1.75,0.25,0.25,0,2,"VANILLA_BO",0.25,11,0.25,0,0,108
+4.8,0,1.5,0.25,0,0,2.25,"VANILLA_BO",0.25,11,0,0.5,0,109
+4.8,0.25,1.75,0.25,0,0.5,2,"VANILLA_BO",0,11,0,0.75,0,110
+4.2,0,0,0.75,1,1,0,"Anchor-ridge micro-optimization (low cysteine)",0,12,0,1,17.7,111
+4,0,0,1.25,1,1,0,"Anchor-ridge micro-optimization (low cysteine)",0,12,0,1,21.48,112
+4.2,0,0,1,1,0.75,0,"Anchor-ridge micro-optimization (low cysteine)",0,12,0,1,17.96,113
+4,0,0,0.75,1.25,1,0,"Anchor-ridge micro-optimization (low cysteine)",0,12,0,0.75,11.53,114
+4.2,0,0,1,0.75,1,0,"Anchor-ridge micro-optimization (low cysteine)",0,12,0,1.25,22.07,115
+4.8,0,0,0.25,1.25,1.75,0,"Moderately higher cysteine with balanced bases",0,12,0,1,19.48,116
+5,0,0,0.25,1.25,2,0,"Moderately higher cysteine with balanced bases",0,12,0,1,20.36,117
+4.6,0,0,0.25,1,2,0,"Moderately higher cysteine with balanced bases",0,12,0,1.25,21.1,118
+4.8,0,0,0,1,2.25,0,"Moderately higher cysteine with balanced bases",0,12,0,1.25,17,119
+4.6,0,0,0.25,1.25,1.75,0,"Moderately higher cysteine with balanced bases",0,12,0,1.25,18.14,120
+4,0,0.25,0.5,0.25,0,0.75,"VANILLA_BO",0.75,13,0.5,1,0.01,121
+2.6,0,0.5,0.25,0.25,0.75,1.5,"VANILLA_BO",0.5,13,0.25,1,0.01,122
+1,0,0,1.25,0.75,1.25,1.75,"VANILLA_BO",0,13,0,0,0,123
+2.2,0.25,0,1.5,0.5,0.25,1.5,"VANILLA_BO",0,13,0,1.5,0.01,124
+2.6,0.25,0,1.5,0,0.25,0.75,"VANILLA_BO",1.5,13,0.25,1.25,0,125
+2.2,0,0.5,1.25,0.25,0,1.25,"VANILLA_BO",1.25,13,0.5,0.75,0,126
+2.2,1,0.5,1,0.25,0.25,0.25,"VANILLA_BO",0,13,0.5,0.5,0.03,127
+2.8,0.25,0.25,0.5,0.75,0.75,0.25,"VANILLA_BO",1,13,1,1,0,128
+2,0.5,0,0.25,0.75,0.5,0.25,"VANILLA_BO",0,13,2.5,0.75,0,129
+2,0.25,0.25,0.25,0.75,0.5,0.5,"VANILLA_BO",0.25,13,1,0.25,0.08,130
+1.6,0.25,0.5,0.5,0,2,0,"VANILLA_BO",0.75,14,0.75,3,0,131
+1.4,1.5,0,0.75,0.75,1,0.5,"VANILLA_BO",0.25,14,0,3,0.03,132
+2,0,0.25,0.75,0.75,0.75,0.5,"VANILLA_BO",0.25,14,0.25,3.75,0.03,133
+1.4,0.25,0.5,0.5,0.75,0.5,0.75,"VANILLA_BO",0,14,0.25,3.75,0.01,134
+1.2,1,0,2,1,0,0,"VANILLA_BO",0,14,0.75,4.25,0,135
+2.4,0.25,0.25,0.75,0.5,0.5,0.5,"VANILLA_BO",0.75,14,0.75,4.25,0,136
+2.8,0.25,0.25,0.25,0.75,0,0.75,"VANILLA_BO",0.75,14,1.25,3.5,0,137
+1.4,1,0.25,0,0,0,0,"VANILLA_BO",1.5,14,0.75,2.25,0,138
+1,1,0.25,0.5,0.25,0.5,0,"VANILLA_BO",0.5,14,1.5,3.25,0,139
+1,0.75,0,1.25,0.75,1.25,0,"VANILLA_BO",0,14,0,0,2.91,140
+4,0,0,1.25,0.75,1,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,0.75,27.94,141
+4,0,0,1,1,1,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,0.75,23.67,142
+4.2,0,0,1,0.75,1,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,0.75,27.73,143
+4,0,0,1,0.75,1,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,1,26.32,144
+4,0,0,1.25,1,1,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,0.5,24.74,145
+4,0,0,1.25,0.75,0.75,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,1,23.99,146
+4.2,0,0,1.25,1,0.75,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,0.75,20.85,147
+4.4,0,0,1,0.75,1,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,0.75,26.53,148
+4.6,0,0,1,0.75,1,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,0.75,24.99,149
+3.8,0,0,1,0.75,1,0,"Anchor-ridge ionic-strength and adsorption micro-sweep",0,15,0,1,26.27,150

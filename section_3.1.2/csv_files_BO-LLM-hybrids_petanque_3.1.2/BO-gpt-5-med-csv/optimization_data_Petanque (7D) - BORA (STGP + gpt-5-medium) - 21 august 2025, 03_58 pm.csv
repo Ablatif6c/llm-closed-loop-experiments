@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,22.2,9,50.01,0,0,35,"Heavy, near-ballistic (no/low spin)",1,-90,1
+2,22.6,9,55.56,0,0,33,"Heavy, near-ballistic (no/low spin)",1,-90,2
+2,23,9.5,58.55,0,0,31,"Heavy, near-ballistic (no/low spin)",1,-90,3
+2,23.4,10,59.87,0,0,29,"Heavy, near-ballistic (no/low spin)",1,-90,4
+2,23.9,10,61.23,0,0,27,"Heavy, near-ballistic (no/low spin)",1,-90,5
+2,22,10,57.67,0,300,34,"Heavy, slight backspin assist",1,-90,6
+2,22.4,9,63.32,0,300,32,"Heavy, slight backspin assist",1,-90,7
+2,22.8,9.5,59.51,0,200,30,"Heavy, slight backspin assist",1,-90,8
+2,23.2,9,57.66,0,200,28,"Heavy, slight backspin assist",1,-90,9
+2,23.6,9.5,63.25,0,300,26,"Heavy, slight backspin assist",1,-90,10
+2,21.8,2.5,91.52,0,800,32,"Moderate mass with backspin (lift-enabled)",2,-90,11
+2,22.2,2,54.35,0,1000,30,"Moderate mass with backspin (lift-enabled)",2,-90,12
+2,22.6,1.8,24.56,0,1200,28,"Moderate mass with backspin (lift-enabled)",2,-90,13
+2,23,1.5,6.09,0,1500,26,"Moderate mass with backspin (lift-enabled)",2,-90,14
+2,23.4,1.2,3.48,0,1500,24,"Moderate mass with backspin (lift-enabled)",2,-90,15
+2,22.4,2,48,0,1000,30,"Moderate mass, axis sweep",2,-80,16
+2,22.4,2,48,0,1000,30,"Moderate mass, axis sweep",2,-100,17
+2,22.8,1.8,23.15,0,1200,28,"Moderate mass, axis sweep",2,-75,18
+2,22.8,1.8,23.15,0,1200,28,"Moderate mass, axis sweep",2,-105,19
+2,23,1.5,8.78,0,1500,26,"Moderate mass, axis sweep",2,-110,20
+2,23,1.8,16.02,-2,1200,28,"Yaw calibration around best moderate-mass config",3,-90,21
+2,23,1.8,16.57,-1,1200,28,"Yaw calibration around best moderate-mass config",3,-90,22
+2,23,1.8,16.76,0,1200,28,"Yaw calibration around best moderate-mass config",3,-90,23
+2,23,1.8,16.57,1,1200,28,"Yaw calibration around best moderate-mass config",3,-90,24
+2,23,1.8,16.02,2,1200,28,"Yaw calibration around best moderate-mass config",3,-90,25
+2,22,10,40.19,0,0,34,"Heavy-mass fine sweep around vacuum ridge",3,-90,26
+2,22.4,10,53.78,0,0,34,"Heavy-mass fine sweep around vacuum ridge",3,-90,27
+2,22.8,9.5,58.49,0,0,32,"Heavy-mass fine sweep around vacuum ridge",3,-90,28
+2,23.2,9.5,78.81,0,0,32,"Heavy-mass fine sweep around vacuum ridge",3,-90,29
+2,23,9,51.45,0,0,30,"Heavy-mass fine sweep around vacuum ridge",3,-90,30
+2,22.6,0.8,24.92,0,0,32,"Low/zero spin across masses",4,-90,31
+2,22.6,1.5,31.5,0,0,32,"Low/zero spin across masses",4,-90,32
+2,22.6,3,38.22,0,0,32,"Low/zero spin across masses",4,-90,33
+2,22.6,6,45.19,0,0,32,"Low/zero spin across masses",4,-90,34
+2,22.6,9,50.02,0,0,32,"Low/zero spin across masses",4,-90,35
+2,22.8,2,1.97,0,2000,26,"High-spin stress test (safety bound)",4,-90,36
+2,23.2,1.8,0.5,0,2200,24,"High-spin stress test (safety bound)",4,-90,37
+2,23.6,1.5,0.09,0,2500,22,"High-spin stress test (safety bound)",4,-90,38
+2,22.4,2.2,2.52,0,2200,28,"High-spin stress test (safety bound)",4,-100,39
+2,22,2.5,3.08,0,2500,30,"High-spin stress test (safety bound)",4,-80,40
+0,22.4,9,24.09,0,0,32,"Release height sensitivity",5,-90,41
+0.5,22.4,9,28.61,0,0,32,"Release height sensitivity",5,-90,42
+1,22.4,9,32.83,0,0,32,"Release height sensitivity",5,-90,43
+1.5,22.4,9,37.67,0,0,32,"Release height sensitivity",5,-90,44
+2,22.4,9,43.2,0,0,32,"Release height sensitivity",5,-90,45
+2,21.8,2,96.83,0,800,34,"Fine v0–pitch ridge with backspin",5,-90,46
+2,22,2,85.29,0,800,33,"Fine v0–pitch ridge with backspin",5,-90,47
+2,22.4,2,42.37,0,1000,31,"Fine v0–pitch ridge with backspin",5,-90,48
+2,22.8,2,20.27,0,1200,29,"Fine v0–pitch ridge with backspin",5,-90,49
+2,23.2,2,16,0,1200,27,"Fine v0–pitch ridge with backspin",5,-90,50
+0.06,6.51,4.45,0,30.95,2500.53,-32.44,"VANILLA_BO",6,46.28,51
+1.23,17.57,2.08,0,82.45,307.36,33.45,"VANILLA_BO",6,171.05,52
+1.1,1.68,4.43,0,88.57,1768.88,51.93,"VANILLA_BO",6,-34.2,53
+0.45,36.65,2.98,0.01,-42.6,372.64,-22.85,"VANILLA_BO",6,92.48,54
+0.59,20.13,7.39,0.04,34.59,582.69,80.31,"VANILLA_BO",6,155.92,55
+0.13,31.29,6.84,0.71,10.2,803.05,61.82,"VANILLA_BO",6,-129.75,56
+0.51,29.26,3.3,0,81.51,2690.54,14.86,"VANILLA_BO",6,171.21,57
+1.56,28.02,5.11,0,86.78,2281.64,-12.81,"VANILLA_BO",6,61.27,58
+2,23.78,10,46.97,0,125.72,35.74,"VANILLA_BO",6,-89.44,59
+0.62,40.06,1.17,0.01,7.55,1511.12,-6.46,"VANILLA_BO",6,-69.42,60
+2,21.8,2,96.88,0,800,33.8,"Incumbent-centered v0–pitch micro-tuning",7,-90,61
+2,21.8,2,93.49,0,800,34.2,"Incumbent-centered v0–pitch micro-tuning",7,-90,62
+2,21.78,2,97.38,0,800,34,"Incumbent-centered v0–pitch micro-tuning",7,-90,63
+2,21.82,2,92.98,0,800,34,"Incumbent-centered v0–pitch micro-tuning",7,-90,64
+2,21.8,2,95.18,0,800,34.1,"Incumbent-centered v0–pitch micro-tuning",7,-90,65
+2,21.8,2,97.32,0,780,34,"Spin/axis/mass fine adjustments",7,-90,66
+2,21.8,2,92.46,0,820,34,"Spin/axis/mass fine adjustments",7,-90,67
+2,21.8,2,96.75,0,800,34,"Spin/axis/mass fine adjustments",7,-91,68
+2,21.8,2,96.75,0,800,34,"Spin/axis/mass fine adjustments",7,-89,69
+2,21.8,2.05,95.49,0,800,34,"Spin/axis/mass fine adjustments",7,-90,70
+0.06,6.51,4.45,0,30.95,2500.53,-32.44,"VANILLA_BO",8,46.28,71
+2,21.34,0.37,54.38,0.94,654.68,34.32,"VANILLA_BO",8,-86.82,72
+0,9.76,0.19,0,83.92,1765.27,32.44,"VANILLA_BO",8,-34.53,73
+0.45,36.68,2.98,0.01,-42.6,372.64,-22.84,"VANILLA_BO",8,92.48,74
+0.54,20.32,7.45,0.03,34.59,582.69,80.85,"VANILLA_BO",8,155.92,75
+2,15.17,0.17,0.55,9.18,812.1,37.04,"VANILLA_BO",8,-128.96,76
+0.47,29.91,3.28,0,81.5,2690.54,15.04,"VANILLA_BO",8,171.21,77
+1.59,27.37,5.13,0,86.78,2281.64,-13,"VANILLA_BO",8,61.27,78
+0,42.47,5.36,0,29.5,469.48,28.92,"VANILLA_BO",8,-160.17,79
+0.62,40.06,1.17,0.01,7.55,1511.12,-6.46,"VANILLA_BO",8,-69.42,80
+2,21.79,2,99.05,0,787.5,33.9,"Local quadratic optimum micro-tuning",9,-90,81
+2,21.77,2,98.15,0,787.5,33.9,"Local quadratic optimum micro-tuning",9,-90,82
+2,21.81,2,96.69,0,787.5,33.9,"Local quadratic optimum micro-tuning",9,-90,83
+2,21.79,2,99.17,0,787.5,33.85,"Local quadratic optimum micro-tuning",9,-90,84
+2,21.79,2,97.76,0,787.5,33.95,"Local quadratic optimum micro-tuning",9,-90,85
+2,21.79,2,97.75,0,777.5,33.9,"Spin/axis subtlety sweep",9,-90,86
+2,21.79,2,98.61,0,797.5,33.9,"Spin/axis subtlety sweep",9,-90,87
+2,21.79,2,98.99,0,787.5,33.9,"Spin/axis subtlety sweep",9,-89.5,88
+2,21.79,2,98.99,0,787.5,33.9,"Spin/axis subtlety sweep",9,-90.5,89
+2,21.78,2,96.42,0,777.5,33.9,"Spin/axis subtlety sweep",9,-90,90
+0.06,6.51,4.45,0,30.95,2500.53,-32.44,"VANILLA_BO",10,46.28,91
+2,21.45,2.16,50.76,-1.09,595.74,33.62,"VANILLA_BO",10,-83.38,92
+1.1,1.68,4.43,0,88.57,1768.88,51.93,"VANILLA_BO",10,-34.2,93
+0.45,36.65,2.98,0.01,-42.6,372.64,-22.85,"VANILLA_BO",10,92.48,94
+0.59,19.93,7.85,0.03,34.59,582.69,80.37,"VANILLA_BO",10,155.92,95
+0.08,11.71,0.01,0.01,10.16,803.08,77,"VANILLA_BO",10,-129.75,96
+0.47,29.91,3.28,0,81.5,2690.54,15.04,"VANILLA_BO",10,171.21,97
+1.59,27.37,5.13,0,86.78,2281.64,-13,"VANILLA_BO",10,61.27,98
+1.31,35.21,8.25,0.05,30.96,467.87,72.69,"VANILLA_BO",10,-160.32,99
+0.62,40.06,1.17,0.01,7.55,1511.12,-6.46,"VANILLA_BO",10,-69.42,100
+2,21.78,2,99.15,0,790,33.87,"Apex v0–pitch micro-grid at best spin",11,-90,101
+2,21.78,2,98.94,0,790,33.87,"Apex v0–pitch micro-grid at best spin",11,-90,102
+2,21.79,2,96.64,0,790,33.87,"Apex v0–pitch micro-grid at best spin",11,-90,103
+2,21.78,2,99.3,0,790,33.85,"Apex v0–pitch micro-grid at best spin",11,-90,104
+2,21.78,2,96.93,0,790,33.88,"Apex v0–pitch micro-grid at best spin",11,-90,105
+2,21.78,2,99.12,0,788,33.87,"Spin/axis/yaw nanonudges around the vertex",11,-90,106
+2,21.78,2,97.05,0,792,33.87,"Spin/axis/yaw nanonudges around the vertex",11,-90,107
+2,21.78,2,99.15,0,790,33.87,"Spin/axis/yaw nanonudges around the vertex",11,-89.9,108
+2,21.78,2,98.02,0.1,790,33.87,"Spin/axis/yaw nanonudges around the vertex",11,-90,109
+2,21.78,2,98.02,-0.1,790,33.87,"Spin/axis/yaw nanonudges around the vertex",11,-90,110
+0.71,16.68,2.89,0,-86.79,590.44,55.57,"VANILLA_BO",12,-176.35,111
+1.14,21.79,6.13,0,77.59,1236.55,-38.78,"VANILLA_BO",12,-67.31,112
+0.55,5.85,4.6,0.01,17.93,86.45,-4.62,"VANILLA_BO",12,14.05,113
+1.34,0.46,5.76,0,-90,1397.01,11.49,"VANILLA_BO",12,99.14,114
+1.94,35.42,8.44,0.01,-51.11,1685.34,-43.99,"VANILLA_BO",12,0.52,115
+0.1,42.51,9.49,0,79.29,2974.24,-15.89,"VANILLA_BO",12,170.81,116
+1.73,38.4,9.09,0.01,-30.1,2644.72,-33.98,"VANILLA_BO",12,56.69,117
+2,24.4,9.62,33.52,0.03,0,35.69,"VANILLA_BO",12,-74.36,118
+0.57,6.11,4.91,0.01,18.7,326.67,0.45,"VANILLA_BO",12,-126.18,119
+1.2,22.52,9.62,78.5,-0.57,137.14,39.17,"VANILLA_BO",12,-135.28,120
+2,21.78,2,99.21,0,790,33.85,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,121
+2,21.78,2,99.16,0,790,33.86,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,122
+2,21.78,2,99.27,0,790,33.84,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,123
+2,21.78,2,99.17,0,790,33.86,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,124
+2,21.78,2,99.38,0,790,33.84,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,125
+2,21.78,2,99.25,0,790,33.86,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,126
+2,21.79,2,99.42,0,790,33.85,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,127
+2,21.79,2,99.35,0,790,33.86,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,128
+2,21.78,2,99.23,0,789,33.85,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,129
+2,21.78,2,99.29,0,791,33.85,"Ultra-fine v0–pitch sweep at optimal spin",13,-90,130
+2,22.44,8.08,0,-90,153.69,36.64,"VANILLA_BO",14,35.62,131
+1.45,43.63,1.67,0,19.35,654.96,87.82,"VANILLA_BO",14,-76.69,132
+0.89,16.42,5.86,0.03,19.95,2871.42,67.97,"VANILLA_BO",14,-98.2,133
+0.34,43.99,9.02,0.01,23.1,1798.27,-44.4,"VANILLA_BO",14,-36.21,134
+0.11,41.7,6.74,0,45.32,1499.91,62.36,"VANILLA_BO",14,-128.13,135
+0.11,47.2,1.08,0,-66.06,2382.96,-37.28,"VANILLA_BO",14,-98.69,136
+1.46,12.87,9.01,0.01,-52.42,381.45,-32.78,"VANILLA_BO",14,-72.16,137
+2,22.33,5.49,0.06,44.67,183.06,36.84,"VANILLA_BO",14,43.15,138
+1.69,2.78,4.03,0.01,41.17,1595.04,-11.01,"VANILLA_BO",14,-139.69,139
+0.38,14.51,1.46,0.01,18.45,2465.51,0.75,"VANILLA_BO",14,28.78,140
+2,21.79,2,99.51,0,790,33.83,"Ridge-aligned dv–dθ compensation",15,-90,141
+2,21.78,2,99.23,0,790,33.86,"Ridge-aligned dv–dθ compensation",15,-90,142
+2,21.79,2,99.48,0,790,33.84,"Ridge-aligned dv–dθ compensation",15,-90,143
+2,21.78,2,99.34,0,790,33.85,"Ridge-aligned dv–dθ compensation",15,-90,144
+2,21.79,2,99.43,0,790.2,33.85,"Spin micro-tuning at vertex",15,-90,145
+2,21.79,2,99.41,0,789.8,33.85,"Spin micro-tuning at vertex",15,-90,146
+2,21.79,2,99.5,0,790.2,33.84,"Spin micro-tuning at vertex",15,-90,147
+2,21.78,2,99.33,0,789.8,33.85,"Spin micro-tuning at vertex",15,-90,148
+2,21.79,2,99.42,0,790,33.85,"Orthogonal pitch micro-nudges",15,-90,149
+2,21.79,2,99.42,0,790,33.85,"Orthogonal pitch micro-nudges",15,-90,150

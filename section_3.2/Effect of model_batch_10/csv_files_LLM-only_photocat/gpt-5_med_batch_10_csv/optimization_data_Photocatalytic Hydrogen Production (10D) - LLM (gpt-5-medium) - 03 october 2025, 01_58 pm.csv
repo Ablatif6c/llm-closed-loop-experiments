@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3.4,0,0,0,0,0,0,"Baseline/mild base enhances P10",0,1,0,0,1.93,1
+3.4,0,0,0,0.25,0,0,"Baseline/mild base enhances P10",0,1,0,0,2.56,2
+3.4,0,0,0,0.5,0,0,"Baseline/mild base enhances P10",0,1,0,0,2.77,3
+2.8,0,0,0,0.25,0,0,"Baseline/mild base enhances P10",0,1,0,0,2.54,4
+4.2,0,0,0,0.25,0,0,"Baseline/mild base enhances P10",0,1,0,0,2.47,5
+3.4,0,0,0,0.25,0,0.25,"Eosin Y co-sensitization",0,1,0,0,1.29,6
+3.4,0,0,0,0.25,0,0.5,"Eosin Y co-sensitization",0,1,0,0,0.27,7
+3.4,0,0,0,0.5,0,0.5,"Eosin Y co-sensitization",0,1,0,0,0.33,8
+3,0,0,0,0.25,0,0.25,"Eosin Y co-sensitization",0,1,0,0,1.26,9
+3.8,0,0,0,0.25,0,0.25,"Eosin Y co-sensitization",0,1,0,0,1.31,10
+3.4,0,0,0,0.25,0,0,"Rhodamine B co-sensitization",0.25,2,0,0,0.65,11
+3.4,0,0,0,0.25,0,0,"Rhodamine B co-sensitization",0.5,2,0,0,0.06,12
+3,0,0,0,0.25,0,0,"Rhodamine B co-sensitization",0.25,2,0,0,0.62,13
+3.8,0,0,0,0.25,0,0,"Rhodamine B co-sensitization",0.25,2,0,0,0.66,14
+3.4,0,0,0,0.5,0,0,"Rhodamine B co-sensitization",0.25,2,0,0,0.73,15
+3.4,0,0,0,0.25,0,0,"Methylene Blue co-sensitization",0,2,0.25,0,0.58,16
+3.4,0,0,0,0.25,0,0,"Methylene Blue co-sensitization",0,2,0.5,0,0.31,17
+3,0,0,0,0.25,0,0,"Methylene Blue co-sensitization",0,2,0.25,0,0.55,18
+3.8,0,0,0,0.25,0,0,"Methylene Blue co-sensitization",0,2,0.25,0,0.6,19
+3.4,0,0,0,0.5,0,0,"Methylene Blue co-sensitization",0,2,0.25,0,0.64,20
+3.4,0,0,0,0.25,0.25,0.25,"Trace cysteine aids dye-sensitized pathway",0,3,0,0,1.92,21
+3.4,0,0,0,0.25,0.25,0.5,"Trace cysteine aids dye-sensitized pathway",0,3,0,0,0.35,22
+3,0,0,0,0.25,0.25,0.25,"Trace cysteine aids dye-sensitized pathway",0,3,0,0,1.87,23
+3.8,0,0,0,0.25,0.25,0.25,"Trace cysteine aids dye-sensitized pathway",0,3,0,0,1.95,24
+3.4,0,0,0,0.5,0.25,0.25,"Trace cysteine aids dye-sensitized pathway",0,3,0,0,2.33,25
+3.4,0,0,0,0.25,0.5,0.25,"Higher cysteine poisons Pd",0,3,0,0,2.58,26
+3.4,0,0,0,0.25,0.5,0.5,"Higher cysteine poisons Pd",0,3,0,0,0.42,27
+3,0,0,0,0.25,0.5,0.25,"Higher cysteine poisons Pd",0,3,0,0,2.5,28
+3.8,0,0,0,0.25,0.5,0.25,"Higher cysteine poisons Pd",0,3,0,0,2.61,29
+3.4,0,0,0,0.5,0.5,0.25,"Higher cysteine poisons Pd",0,3,0,0,3.23,30
+3.4,0,0,0,0.25,0,0.25,"Surfactants suppress HER",0,4,0,0,1.29,31
+3.4,0,0.25,0,0.25,0,0.25,"Surfactants suppress HER",0,4,0,0,0.99,32
+3.4,0.25,0,0,0.25,0,0.25,"Surfactants suppress HER",0,4,0,0,1.45,33
+3.4,0.25,0.25,0,0.25,0,0.25,"Surfactants suppress HER",0,4,0,0,1.17,34
+3.4,0,0.5,0,0.25,0,0.25,"Surfactants suppress HER",0,4,0,0,0.64,35
+3.4,0,0,0,0.25,0,0.25,"NaCl suppresses HER",0,4,0,0,1.29,36
+3.4,0,0,0.25,0.25,0,0.25,"NaCl suppresses HER",0,4,0,0,1.39,37
+3.4,0,0,0.5,0.25,0,0.25,"NaCl suppresses HER",0,4,0,0,1.49,38
+3.4,0,0,0.25,0,0,0,"NaCl suppresses HER",0,4,0,0,2.01,39
+3.4,0,0,0.5,0,0,0,"NaCl suppresses HER",0,4,0,0,2.05,40
+3.4,0,0,0,0.25,0,0,"Mild–moderate base optimum",0,5,0,0,2.56,41
+3.4,0,0,0,0.5,0,0,"Mild–moderate base optimum",0,5,0,0,2.77,42
+3.4,0,0,0,0.75,0,0,"Mild–moderate base optimum",0,5,0,0,2.61,43
+3.4,0,0,0,0.25,0,0,"Mild–moderate base optimum",0,5,0,0.25,3.11,44
+3.4,0,0,0,0.5,0,0,"Mild–moderate base optimum",0,5,0,0.25,3.38,45
+1,0,0,0,0.25,0,0.25,"P10 loading exhibits a concave optimum",0,5,0,0,0.73,46
+2,0,0,0,0.25,0,0.25,"P10 loading exhibits a concave optimum",0,5,0,0,1.07,47
+3,0,0,0,0.25,0,0.25,"P10 loading exhibits a concave optimum",0,5,0,0,1.26,48
+4,0,0,0,0.25,0,0.25,"P10 loading exhibits a concave optimum",0,5,0,0,1.31,49
+5,0,0,0,0.25,0,0.25,"P10 loading exhibits a concave optimum",0,5,0,0,1.27,50
+3.4,0,0,0,0.75,0,0,"Refine base–silicate synergy at fixed P10",0,6,0,0.25,3.2,51
+3.4,0,0,0,0.5,0,0,"Refine base–silicate synergy at fixed P10",0,6,0,0.5,3.95,52
+3.4,0,0,0,0.25,0,0,"Refine base–silicate synergy at fixed P10",0,6,0,0.5,3.62,53
+3.4,0,0,0,1,0,0,"Refine base–silicate synergy at fixed P10",0,6,0,0.25,2.85,54
+3.4,0,0,0,0.75,0,0,"Refine base–silicate synergy at fixed P10",0,6,0,0.5,3.73,55
+3,0,0,0,0.5,0,0,"P10 loading optimum under best liquids",0,6,0,0.25,3.42,56
+3.2,0,0,0,0.5,0,0,"P10 loading optimum under best liquids",0,6,0,0.25,3.42,57
+3.6,0,0,0,0.5,0,0,"P10 loading optimum under best liquids",0,6,0,0.25,3.33,58
+3.8,0,0,0,0.5,0,0,"P10 loading optimum under best liquids",0,6,0,0.25,3.27,59
+4,0,0,0,0.5,0,0,"P10 loading optimum under best liquids",0,6,0,0.25,3.19,60
+2.6,0,0,0,0.5,0,0,"P10 mass optimum at NaOH 0.5, Disilicate 0.5",0,7,0,0.5,3.9,61
+2.8,0,0,0,0.5,0,0,"P10 mass optimum at NaOH 0.5, Disilicate 0.5",0,7,0,0.5,3.97,62
+3,0,0,0,0.5,0,0,"P10 mass optimum at NaOH 0.5, Disilicate 0.5",0,7,0,0.5,4,63
+3.2,0,0,0,0.5,0,0,"P10 mass optimum at NaOH 0.5, Disilicate 0.5",0,7,0,0.5,3.99,64
+3.6,0,0,0,0.5,0,0,"P10 mass optimum at NaOH 0.5, Disilicate 0.5",0,7,0,0.5,3.88,65
+3.4,0,0,0,0.5,0,0,"Refine NaOH–disilicate synergy at P10 3.4 mg",0,7,0,0.75,4.37,66
+3.4,0,0,0,0.5,0,0,"Refine NaOH–disilicate synergy at P10 3.4 mg",0,7,0,1,4.6,67
+3.4,0,0,0,0.75,0,0,"Refine NaOH–disilicate synergy at P10 3.4 mg",0,7,0,0.75,4.08,68
+3.4,0,0,0,0.25,0,0,"Refine NaOH–disilicate synergy at P10 3.4 mg",0,7,0,0.75,4.04,69
+3.4,0,0,0,0,0,0,"Refine NaOH–disilicate synergy at P10 3.4 mg",0,7,0,0.5,2.75,70
+3.4,0,0,0,0.5,0,0,"Extend sodium disilicate ridge at NaOH 0.5",0,8,0,1.25,4.59,71
+3.4,0,0,0,0.5,0,0,"Extend sodium disilicate ridge at NaOH 0.5",0,8,0,1.5,4.39,72
+3.4,0,0,0,0.5,0,0,"Extend sodium disilicate ridge at NaOH 0.5",0,8,0,1.75,4.05,73
+3.4,0,0,0,0.5,0,0,"Extend sodium disilicate ridge at NaOH 0.5",0,8,0,2,3.66,74
+3.4,0,0,0,0.5,0,0,"Extend sodium disilicate ridge at NaOH 0.5",0,8,0,2.25,3.27,75
+3.4,0,0,0,0,0,0,"NaOH optimum at high disilicate",0,8,0,1.5,3.58,76
+3.4,0,0,0,0.25,0,0,"NaOH optimum at high disilicate",0,8,0,1.5,4.35,77
+3.4,0,0,0,0.5,0,0,"NaOH optimum at high disilicate",0,8,0,1.5,4.39,78
+3.4,0,0,0,0.75,0,0,"NaOH optimum at high disilicate",0,8,0,1.5,3.77,79
+3.4,0,0,0,1,0,0,"NaOH optimum at high disilicate",0,8,0,1.5,2.89,80
+2.8,0,0,0,0.5,0,0,"Optimize P10 at the NaOH–disilicate ridge (NaOH 0.5; SD 1.0–1.25)",0,9,0,1,4.65,81
+3,0,0,0,0.5,0,0,"Optimize P10 at the NaOH–disilicate ridge (NaOH 0.5; SD 1.0–1.25)",0,9,0,1,4.67,82
+3.2,0,0,0,0.5,0,0,"Optimize P10 at the NaOH–disilicate ridge (NaOH 0.5; SD 1.0–1.25)",0,9,0,1,4.65,83
+2.8,0,0,0,0.5,0,0,"Optimize P10 at the NaOH–disilicate ridge (NaOH 0.5; SD 1.0–1.25)",0,9,0,1.25,4.66,84
+3,0,0,0,0.5,0,0,"Optimize P10 at the NaOH–disilicate ridge (NaOH 0.5; SD 1.0–1.25)",0,9,0,1.25,4.67,85
+3.2,0,0,0,0.5,0,0,"Optimize P10 at the NaOH–disilicate ridge (NaOH 0.5; SD 1.0–1.25)",0,9,0,1.25,4.65,86
+3,0,0,0,0.25,0,0,"Test NaOH sensitivity around 0.5 at SD 1.0–1.25 for P10 3.0 mg",0,9,0,1,4.45,87
+3,0,0,0,0.25,0,0,"Test NaOH sensitivity around 0.5 at SD 1.0–1.25 for P10 3.0 mg",0,9,0,1.25,4.56,88
+3,0,0,0,0.75,0,0,"Test NaOH sensitivity around 0.5 at SD 1.0–1.25 for P10 3.0 mg",0,9,0,1.25,4.11,89
+3,0,0,0,0.5,0,0,"Check higher-disilicate shoulder at lower P10",0,9,0,1.5,4.46,90
+2.2,0,0,0,0.5,0,0,"P10 fine-sweep at NaOH 0.5 mL and sodium disilicate 1.25 mL",0,10,0,1.25,4.33,91
+2.4,0,0,0,0.5,0,0,"P10 fine-sweep at NaOH 0.5 mL and sodium disilicate 1.25 mL",0,10,0,1.25,4.49,92
+2.6,0,0,0,0.5,0,0,"P10 fine-sweep at NaOH 0.5 mL and sodium disilicate 1.25 mL",0,10,0,1.25,4.6,93
+3.6,0,0,0,0.5,0,0,"P10 fine-sweep at NaOH 0.5 mL and sodium disilicate 1.25 mL",0,10,0,1.25,4.51,94
+3.8,0,0,0,0.5,0,0,"P10 fine-sweep at NaOH 0.5 mL and sodium disilicate 1.25 mL",0,10,0,1.25,4.4,95
+3,0,0,0,0.5,0,0,"Sodium disilicate refinement at NaOH 0.5 mL near P10 2.8–3.0 mg",0,10,0,0.75,4.43,96
+3,0,0,0,0.5,0,0,"Sodium disilicate refinement at NaOH 0.5 mL near P10 2.8–3.0 mg",0,10,0,1.75,4.1,97
+2.8,0,0,0,0.5,0,0,"Sodium disilicate refinement at NaOH 0.5 mL near P10 2.8–3.0 mg",0,10,0,0.75,4.41,98
+2.8,0,0,0,0.5,0,0,"Sodium disilicate refinement at NaOH 0.5 mL near P10 2.8–3.0 mg",0,10,0,1.5,4.44,99
+2.8,0,0,0,0.5,0,0,"Sodium disilicate refinement at NaOH 0.5 mL near P10 2.8–3.0 mg",0,10,0,1.75,4.08,100
+2.6,0,0,0,0.5,0,0,"Refine the NaOH–disilicate–P10 ridge",0,11,0,1,4.59,101
+3,0,0,0,0.25,0,0,"Refine the NaOH–disilicate–P10 ridge",0,11,0,1.5,4.48,102
+3,0,0,0,0.75,0,0,"Refine the NaOH–disilicate–P10 ridge",0,11,0,1,4.24,103
+3,0.25,0,0,0.5,0,0,"Test PVP-assisted dispersion at the optimum",0,11,0,1.25,3.93,104
+3,0.5,0,0,0.5,0,0,"Test PVP-assisted dispersion at the optimum",0,11,0,1.25,3.02,105
+3,0,0,0.25,0.5,0,0,"Probe ionic strength via NaCl at the optimum",0,11,0,1.25,5.1,106
+3,0,0,0.5,0.5,0,0,"Probe ionic strength via NaCl at the optimum",0,11,0,1.25,5.31,107
+3,0,0.25,0,0.5,0,0,"Surfactant control (expected suppression)",0,11,0,1.25,3.08,108
+3,0,0,0,0.5,0.25,0,"Trace L-cysteine as sacrificial agent",0,11,0,1.25,7.67,109
+3,0,0,0,0.5,0.5,0,"Trace L-cysteine as sacrificial agent",0,11,0,1.25,10.76,110
+3,0,0,0,0.5,0.75,0,"Cysteine loading optimum",0,12,0,1.25,12.99,111
+3,0,0,0,0.5,1,0,"Cysteine loading optimum",0,12,0,1.25,14.12,112
+3,0,0,0,0.5,0.25,0,"Cysteine loading optimum",0,12,0,1,7.67,113
+3,0,0,0,0.25,0.5,0,"Base dependence with cysteine",0,12,0,1.25,9.87,114
+3,0,0,0,0.75,0.5,0,"Base dependence with cysteine",0,12,0,1.25,9.98,115
+3,0,0,0,0.5,0.5,0,"Disilicate tuning with cysteine",0,12,0,1,10.86,116
+3,0,0,0,0.5,0.5,0,"Disilicate tuning with cysteine",0,12,0,1.5,10.35,117
+3,0,0,0.25,0.5,0.5,0,"Ionic strength synergy (NaCl) with cysteine",0,12,0,1.25,12.1,118
+3,0,0,0.5,0.5,0.5,0,"Ionic strength synergy (NaCl) with cysteine",0,12,0,1.25,12.98,119
+3.2,0,0,0,0.5,0.5,0,"P10 mass adjustment with cysteine",0,12,0,1.25,10.91,120
+3,0,0,0,0.5,1.25,0,"Push L-cysteine beyond 1.0 mL",0,13,0,1,14.27,121
+3,0,0,0,0.5,1.25,0,"Push L-cysteine beyond 1.0 mL",0,13,0,1.25,14.33,122
+3,0,0,0,0.5,1.5,0,"Push L-cysteine beyond 1.0 mL",0,13,0,1,13.14,123
+3,0,0,0,0.25,1,0,"Base tuning at L-cysteine 1.0 mL",0,13,0,1,11.89,124
+3,0,0,0,0.75,1,0,"Base tuning at L-cysteine 1.0 mL",0,13,0,1,14.42,125
+3,0,0,0.25,0.5,1,0,"Ionic strength synergy (NaCl) at high cysteine",0,13,0,1,15.97,126
+3,0,0,0.5,0.5,1,0,"Ionic strength synergy (NaCl) at high cysteine",0,13,0,1,17.33,127
+3,0,0,0.25,0.5,1.25,0,"Ionic strength synergy (NaCl) at high cysteine",0,13,0,1,15.37,128
+3.2,0,0,0,0.5,1,0,"P10 mass finetuning with cysteine present",0,13,0,1,14.75,129
+3.2,0,0,0.25,0.5,1,0,"P10 mass finetuning with cysteine present",0,13,0,1,16.63,130
+3.2,0,0,0.75,0.5,1,0,"Ionic strength boost (NaCl 0.75–1.0 mL) at high cysteine",0,14,0,1,19.29,131
+3.2,0,0,0.75,0.5,1,0,"Ionic strength boost (NaCl 0.75–1.0 mL) at high cysteine",0,14,0,1.25,17.49,132
+3.2,0,0,0.75,0.5,1.25,0,"Ionic strength boost (NaCl 0.75–1.0 mL) at high cysteine",0,14,0,1,16.57,133
+3,0,0,1,0.5,1,0,"Ionic strength boost (NaCl 0.75–1.0 mL) at high cysteine",0,14,0,1,18.21,134
+3.4,0,0,0.75,0.5,1,0,"Higher P10 mass synergizes under scavenger + ionic strength",0,14,0,1,20.09,135
+3.4,0,0,0.5,0.5,1,0,"Higher P10 mass synergizes under scavenger + ionic strength",0,14,0,1,18.85,136
+3.6,0,0,0.5,0.5,1,0,"Higher P10 mass synergizes under scavenger + ionic strength",0,14,0,1,19.23,137
+3,0,0,0.5,0.75,1,0,"Moderate base increase (NaOH 0.75 mL) under elevated ionic strength",0,14,0,1,18.63,138
+3.2,0,0,0.75,0.75,1,0,"Moderate base increase (NaOH 0.75 mL) under elevated ionic strength",0,14,0,1,21.88,139
+3.2,0,0,0.5,0.5,1.25,0,"Moderate base increase (NaOH 0.75 mL) under elevated ionic strength",0,14,0,1.25,15.96,140
+3.4,0,0,0.75,0.75,1,0,"Higher P10 at NaOH/NaCl 0.75 with LCys 1.0 and SD 1.0",0,15,0,1,23.16,141
+3.6,0,0,0.75,0.75,1,0,"Higher P10 at NaOH/NaCl 0.75 with LCys 1.0 and SD 1.0",0,15,0,1,24.04,142
+3.2,0,0,1,0.75,1,0,"Salt upshift to 1.0 mL at NaOH 0.75",0,15,0,1,22.86,143
+3.4,0,0,1,0.75,1,0,"Salt upshift to 1.0 mL at NaOH 0.75",0,15,0,1,24.43,144
+3.6,0,0,1,0.75,1,0,"Salt upshift to 1.0 mL at NaOH 0.75",0,15,0,1,25.61,145
+3.4,0,0,0.75,1,1,0,"Base fine-tuning around 0.75 mL",0,15,0,1,18.48,146
+3.6,0,0,0.75,0.5,1,0,"Base fine-tuning around 0.75 mL",0,15,0,1,20.54,147
+3.4,0,0,0.75,0.75,1,0,"Disilicate bracketing around 1.0 mL",0,15,0,0.75,24.54,148
+3.4,0,0,0.75,0.75,1,0,"Disilicate bracketing around 1.0 mL",0,15,0,1.25,20.18,149
+3.4,0,0,0.75,0.75,0.75,0,"LCysteine slight downward sweep",0,15,0,1,21.83,150

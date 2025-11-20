@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1.2,28,0.5,3.15,0,1600,28,"Backspin Lift",1,90,1
+1,26,0.6,1.65,0,1400,25,"Backspin Lift",1,90,2
+1.5,30,0.45,5.26,1,1800,30,"Backspin Lift",1,90,3
+1,29,0.55,3.19,-1,1700,27,"Backspin Lift",1,85,4
+1.3,27,0.5,1.32,0,1500,23,"Backspin Lift",1,95,5
+1.2,25,3,41.45,0,0,35,"Heavy Straight",1,0,6
+1,24,4,84.68,0,0,32,"Heavy Straight",1,0,7
+1.5,26,2.5,15.09,1,0,38,"Heavy Straight",1,0,8
+1,28,3.5,8.5,-1,0,30,"Heavy Straight",1,0,9
+1.3,27,3,11.13,0,0,33,"Heavy Straight",1,0,10
+1,32,0.1,0.11,0,2800,20,"Light High Spin",2,90,11
+1.2,34,0.12,0.17,1,3000,22,"Light High Spin",2,90,12
+0.9,30,0.09,0.14,-1,2600,24,"Light High Spin",2,90,13
+1,33,0.11,0.14,0,2900,21,"Light High Spin",2,95,14
+1.1,35,0.1,0.23,0,2700,23,"Light High Spin",2,85,15
+1.2,24,0.6,58.47,0,0,35,"No Spin Medium",2,0,16
+1.3,26,0.55,40.6,1,0,37,"No Spin Medium",2,0,17
+1,23,0.65,25.78,-1,0,33,"No Spin Medium",2,0,18
+1.4,25,0.6,80.86,0,0,36,"No Spin Medium",2,0,19
+1.1,22,0.58,14.64,0,0,34,"No Spin Medium",2,0,20
+1,26,0.5,37.35,-2,1000,28,"Curved Left",3,0,21
+1.1,27,0.55,35.33,-3,1200,27,"Curved Left",3,0,22
+1,25,0.45,21.14,-1,900,29,"Curved Left",3,10,23
+1.2,28,0.5,35.19,-2,1100,26,"Curved Left",3,-5,24
+0.9,24,0.6,16.76,-2,1000,28,"Curved Left",3,0,25
+1,26,0.5,37.35,2,1000,28,"Curved Right",3,180,26
+1.1,27,0.55,35.33,3,1200,27,"Curved Right",3,180,27
+1,25,0.45,21.14,1,900,29,"Curved Right",3,170,28
+1.2,28,0.5,45.65,2,1100,26,"Curved Right",3,175,29
+0.9,24,0.6,16.76,2,1000,28,"Curved Right",3,180,30
+1.2,40,0.4,6.44,0,1200,15,"Low Pitch High Velocity",4,90,31
+1,42,0.45,5.53,1,1300,14,"Low Pitch High Velocity",4,90,32
+1.3,38,0.35,6.61,-1,1100,16,"Low Pitch High Velocity",4,90,33
+1.1,41,0.4,2.44,0,1400,13,"Low Pitch High Velocity",4,95,34
+1,39,0.38,7.47,0,1250,17,"Low Pitch High Velocity",4,85,35
+1.2,20,0.4,0.85,0,1500,45,"High Pitch Low Velocity",4,90,36
+1,22,0.45,1.47,1,1600,42,"High Pitch Low Velocity",4,90,37
+1.3,18,0.35,0.43,-1,1400,47,"High Pitch Low Velocity",4,90,38
+1.1,19,0.4,0.53,0,1550,44,"High Pitch Low Velocity",4,95,39
+1,21,0.38,1.27,0,1450,46,"High Pitch Low Velocity",4,85,40
+1,32,0.05,0.05,0,3000,18,"Extreme Backspin Low Mass",5,90,41
+1.1,34,0.06,0.07,0,3000,19,"Extreme Backspin Low Mass",5,90,42
+0.9,30,0.05,0.04,-1,2900,17,"Extreme Backspin Low Mass",5,90,43
+1.2,33,0.07,0.09,1,2950,20,"Extreme Backspin Low Mass",5,90,44
+1,35,0.05,0.08,0,3000,21,"Extreme Backspin Low Mass",5,95,45
+1.2,26,1,12.82,0,1000,30,"Balanced Mid Mass",5,90,46
+1,27,1.2,10.6,0,1200,28,"Balanced Mid Mass",5,90,47
+1.3,25,0.9,12.24,-1,900,32,"Balanced Mid Mass",5,90,48
+1.1,28,1,20.52,1,1100,29,"Balanced Mid Mass",5,90,49
+1.2,24,1.1,6.45,0,1000,31,"Balanced Mid Mass",5,90,50
+1,23,8,55.56,0,0,33,"Heavy No-Spin Sweep",6,0,51
+1,22,9,24.65,0,0,32,"Heavy No-Spin Sweep",6,0,52
+1,24,5,92,0,0,32,"Heavy No-Spin Sweep",6,0,53
+1,23,6,40.92,0,0,31,"Heavy No-Spin Sweep",6,0,54
+1,24,3,87.66,0,0,33,"Heavy No-Spin Sweep",6,0,55
+1,25,3.5,58.14,0,0,32,"Heavy No-Spin Sweep",6,0,56
+1,23,4.5,43.52,0,0,32,"Heavy No-Spin Sweep",6,0,57
+1,23,7,59.99,0,0,34,"Heavy No-Spin Sweep",6,0,58
+1,24,4,60.49,0,200,32,"Low-Spin Heavy Check",6,90,59
+1,24,4,83.76,0,200,32,"Low-Spin Heavy Check",6,0,60
+1,24,5,84.13,0,0,31.5,"Fine No-Spin Optimum",7,0,61
+1,24,5,97.12,0,0,32.5,"Fine No-Spin Optimum",7,0,62
+1,23.5,5,63.78,0,0,32,"Fine No-Spin Optimum",7,0,63
+1,24.5,5,74.61,0,0,32,"Fine No-Spin Optimum",7,0,64
+1,24,4.5,82.24,0,0,31.5,"Fine No-Spin Optimum",7,0,65
+1,24,4.5,94.82,0,0,32.5,"Fine No-Spin Optimum",7,0,66
+1,24,5,72.07,0,100,31.5,"Micro Back-Spin Tweak",7,90,67
+1,24,5,83.58,0,100,32.5,"Micro Back-Spin Tweak",7,90,68
+1,23.5,5,54.85,0,100,32,"Micro Back-Spin Tweak",7,90,69
+1,24.5,5,90.17,0,100,32,"Micro Back-Spin Tweak",7,90,70
+1,24,4.8,94.04,0,0,32.4,"Sub-degree No-Spin Sweep",8,0,71
+1,24,4.8,97.7,0,0,32.6,"Sub-degree No-Spin Sweep",8,0,72
+1,23.9,5,88.12,0,0,32.4,"Sub-degree No-Spin Sweep",8,0,73
+1,24.1,5,92.94,0,0,32.6,"Sub-degree No-Spin Sweep",8,0,74
+1,24,5.2,96.13,0,0,32.35,"Sub-degree No-Spin Sweep",8,0,75
+1,24,5.2,96.21,0,0,32.7,"Sub-degree No-Spin Sweep",8,0,76
+1.1,24,4.9,94.54,0,0,32,"Higher Release Tweak",8,0,77
+1.1,24,5,96.57,0,0,32.2,"Higher Release Tweak",8,0,78
+1,24,5,88.68,0,50,32.5,"Minimal Back-Spin Check",8,90,79
+1,24,5,89.43,0,50,32.4,"Minimal Back-Spin Check",8,90,80
+1,24,4.85,96.09,0,0,32.55,"Fine Pitch Sweep",9,0,81
+1,24,4.85,97.49,0,0,32.57,"Fine Pitch Sweep",9,0,82
+1,24,4.85,98.09,0,0,32.63,"Fine Pitch Sweep",9,0,83
+1,24,4.85,98.16,0,0,32.65,"Fine Pitch Sweep",9,0,84
+1,23.96,4.75,93.67,0,0,32.6,"Mass & Velocity Nudge",9,0,85
+1,24,4.95,98.11,0,0,32.6,"Mass & Velocity Nudge",9,0,86
+1,24.04,5.05,98.41,0,0,32.6,"Mass & Velocity Nudge",9,0,87
+1,24,4.85,95.97,0.2,0,32.6,"Micro Yaw / Height Check",9,0,88
+1,24,4.85,95.97,-0.2,0,32.6,"Micro Yaw / Height Check",9,0,89
+1.05,24,4.85,98.65,0,0,32.6,"Micro Yaw / Height Check",9,0,90
+1.1,24,4.85,99.17,0,0,32.58,"Height-Pitch Micro-Sweep",10,0,91
+1.1,24,4.85,96.86,0,0,32.62,"Height-Pitch Micro-Sweep",10,0,92
+1.1,24.02,4.85,96.2,0,0,32.6,"Height-Pitch Micro-Sweep",10,0,93
+1.1,23.98,4.85,98.19,0,0,32.6,"Height-Pitch Micro-Sweep",10,0,94
+1.1,24,4.9,96.35,0,0,32.6,"Height-Pitch Micro-Sweep",10,0,95
+1.1,24,4.8,96.59,0,0,32.6,"Height-Pitch Micro-Sweep",10,0,96
+1.08,24.02,4.9,99.75,0,0,32.58,"Height-Pitch Micro-Sweep",10,0,97
+1.08,23.98,4.9,98.2,0,0,32.62,"Height-Pitch Micro-Sweep",10,0,98
+1.05,24,4.9,98.8,0,0,32.64,"Height-Pitch Micro-Sweep",10,0,99
+1.12,24,4.85,96.74,0,0,32.6,"Height-Pitch Micro-Sweep",10,0,100
+1.08,24,4.9,99.29,0,0,32.57,"Pitch–Velocity Ultra Mesh",11,0,101
+1.08,24,4.9,98.88,0,0,32.57,"Pitch–Velocity Ultra Mesh",11,0,102
+1.08,24,4.9,99.43,0,0,32.59,"Pitch–Velocity Ultra Mesh",11,0,103
+1.08,24,4.9,98.97,0,0,32.59,"Pitch–Velocity Ultra Mesh",11,0,104
+1.1,24,4.9,99.4,0,0,32.58,"Height Sensitivity",11,0,105
+1.06,24,4.9,98.84,0,0,32.58,"Height Sensitivity",11,0,106
+1.08,24,4.9,96.01,0,30,32.58,"Residual Force Corrections",11,90,107
+1.08,24,4.9,98.08,0.1,0,32.58,"Residual Force Corrections",11,0,108
+1.08,24,4.9,98.08,-0.1,0,32.58,"Residual Force Corrections",11,0,109
+1.08,24,4.92,99.24,0,0,32.58,"Mass Nudge",11,0,110
+1.08,24.02,4.9,99.76,0,0,32.58,"Ultra Fine Pitch/Velocity Mesh",12,0,111
+1.08,24.02,4.9,99.57,0,0,32.57,"Ultra Fine Pitch/Velocity Mesh",12,0,112
+1.08,24.02,4.9,95.65,0,0,32.59,"Ultra Fine Pitch/Velocity Mesh",12,0,113
+1.08,24.01,4.9,99.6,0,0,32.58,"Ultra Fine Pitch/Velocity Mesh",12,0,114
+1.08,24.03,4.9,95.3,0,0,32.58,"Ultra Fine Pitch/Velocity Mesh",12,0,115
+1.08,24.02,4.88,99.82,0,0,32.58,"Mass Micro Nudge",12,0,116
+1.08,24.02,4.92,99.68,0,0,32.58,"Mass Micro Nudge",12,0,117
+1.08,24.02,4.9,99.1,0.05,0,32.58,"Yaw Micrometer Correction",12,0,118
+1.08,24.02,4.9,99.1,-0.05,0,32.58,"Yaw Micrometer Correction",12,0,119
+1.08,24.02,4.9,97.26,0,20,32.58,"Residual Lift Backspin",12,90,120
+1.08,24.02,4.88,99.78,0,0,32.58,"Pico Velocity Sweep",13,0,121
+1.08,24.02,4.88,99.76,0,0,32.58,"Pico Velocity Sweep",13,0,122
+1.08,24.02,4.88,99.74,0,0,32.58,"Pico Pitch Sweep",13,0,123
+1.08,24.02,4.88,99.82,0,0,32.58,"Pico Pitch Sweep",13,0,124
+1.08,24.02,4.88,99.78,0,0,32.58,"Micro Mass Sweep",13,0,125
+1.08,24.02,4.88,99.78,0,0,32.58,"Micro Mass Sweep",13,0,126
+1.08,24.02,4.88,99.59,0.02,0,32.58,"Pico Yaw Correction",13,0,127
+1.08,24.02,4.88,99.59,-0.02,0,32.58,"Pico Yaw Correction",13,0,128
+1.08,24.02,4.88,98.58,0,8,32.58,"Ultra-Low Spin Test",13,90,129
+1.08,24.02,4.88,99.67,0,8,32.58,"Ultra-Low Spin Test",13,0,130
+1.08,24.02,4.88,99.79,0,0,32.58,"Nano Pitch–Velocity Ridge",14,0,131
+1.08,24.02,4.88,99.78,0,0,32.58,"Nano Pitch–Velocity Ridge",14,0,132
+1.08,24.02,4.88,99.78,0,0,32.58,"Micro Height Sweep",14,0,133
+1.08,24.02,4.88,99.82,0,0,32.58,"Micro Height Sweep",14,0,134
+1.08,24.02,4.87,99.8,0,0,32.58,"Sub-gram Mass Nudge",14,0,135
+1.08,24.02,4.89,99.8,0,0,32.58,"Sub-gram Mass Nudge",14,0,136
+1.08,24.02,4.88,99.8,0,0,32.58,"Pico Pitch Center",14,0,137
+1.08,24.02,4.88,99.78,0,0,32.58,"Pico Pitch Center",14,0,138
+1.08,24.02,4.88,99.79,0.01,0,32.58,"Symmetry Yaw Check",14,0,139
+1.08,24.02,4.88,99.79,-0.01,0,32.58,"Symmetry Yaw Check",14,0,140
+1.08,24.02,4.88,99.81,0,0,32.58,"Negative pitch–velocity ridge",15,0,141
+1.08,24.02,4.88,99.8,0,0,32.58,"Negative pitch–velocity ridge",15,0,142
+1.08,24.02,4.88,99.81,0,0,32.58,"Mass sub-gram tweak",15,0,143
+1.08,24.02,4.88,99.8,0,0,32.58,"Mass sub-gram tweak",15,0,144
+1.08,24.02,4.88,99.8,0,0,32.58,"Height micrometer sweep",15,0,145
+1.08,24.02,4.88,99.82,0,0,32.58,"Height micrometer sweep",15,0,146
+1.08,24.02,4.88,99.81,0,0,32.58,"Symmetry mass sweep",15,0,147
+1.08,24.02,4.88,99.8,0,0,32.58,"Symmetry mass sweep",15,0,148
+1.08,24.02,4.88,99.8,0,0,32.58,"Micro-yaw validation",15,0,149
+1.08,24.02,4.88,99.8,0,0,32.58,"Micro-yaw validation",15,0,150

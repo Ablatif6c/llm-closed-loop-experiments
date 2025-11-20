@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1,28,0.7,12.57,0,0,34,"Mid-mass, no spin baseline",1,0,1
+1,30,0.7,2.85,0,0,35,"Mid-mass, no spin baseline",1,0,2
+1,32,0.7,0.64,0,0,36,"Mid-mass, no spin baseline",1,0,3
+1.2,29,0.7,8.01,0,0,32,"Mid-mass, no spin baseline",1,0,4
+0.8,31,0.7,1.24,0,0,37,"Mid-mass, no spin baseline",1,0,5
+1,27,0.7,6.65,0,1500,32,"Mid-mass with lift-inducing back-spin",1,90,6
+1,29,0.7,16.4,0,1500,33,"Mid-mass with lift-inducing back-spin",1,90,7
+1,31,0.7,21.74,0,1800,34,"Mid-mass with lift-inducing back-spin",1,90,8
+1.2,30,0.7,72.38,0,1000,32,"Mid-mass with lift-inducing back-spin",1,90,9
+0.8,28,0.7,5.85,0,2000,35,"Mid-mass with lift-inducing back-spin",1,90,10
+1,22,5,17.31,0,0,30,"Heavy ball, ballistic flight",2,0,11
+1,24,5,79.38,0,0,31,"Heavy ball, ballistic flight",2,0,12
+1,26,5,41.06,0,0,29,"Heavy ball, ballistic flight",2,0,13
+1.2,25,5,49.27,0,0,32,"Heavy ball, ballistic flight",2,0,14
+0.8,23,5,23.35,0,0,28,"Heavy ball, ballistic flight",2,0,15
+1,24,5,11.52,2,1200,30,"Heavy ball with side-spin tweak",2,90,16
+1,24,5,10.51,-2,1200,31,"Heavy ball with side-spin tweak",2,-90,17
+1,26,5,18.46,2,1500,29,"Heavy ball with side-spin tweak",2,90,18
+1.2,25,5,0.79,-2,1800,32,"Heavy ball with side-spin tweak",2,-90,19
+0.8,23,5,2.12,3,2000,28,"Heavy ball with side-spin tweak",2,90,20
+1,30,0.1,0.12,0,3000,25,"Light ball with strong lift",3,90,21
+1,32,0.1,0.22,0,2800,27,"Light ball with strong lift",3,90,22
+1,28,0.1,0.12,0,2500,23,"Light ball with strong lift",3,90,23
+1.2,34,0.1,0.25,0,2900,26,"Light ball with strong lift",3,90,24
+0.8,31,0.1,0.15,0,2700,24,"Light ball with strong lift",3,90,25
+1,40,0.1,0.34,0,0,30,"Light ball, high velocity no spin",3,0,26
+1,38,0.1,1.19,0,0,28,"Light ball, high velocity no spin",3,0,27
+1,42,0.1,0.11,0,0,32,"Light ball, high velocity no spin",3,0,28
+1.2,35,0.1,5.42,0,0,27,"Light ball, high velocity no spin",3,0,29
+0.8,37,0.1,1.64,0,0,29,"Light ball, high velocity no spin",3,0,30
+1,28,0.7,0,0,2000,20,"Top-spin, shallow pitch",4,-90,31
+1,30,0.7,0,0,2000,22,"Top-spin, shallow pitch",4,-90,32
+1,32,0.7,0.03,0,2500,24,"Top-spin, shallow pitch",4,-90,33
+1.2,29,0.7,0.01,0,1500,23,"Top-spin, shallow pitch",4,-90,34
+0.8,31,0.7,0,0,2200,21,"Top-spin, shallow pitch",4,-90,35
+1,35,0.7,37.65,0,0,15,"Flat, fast, no spin",4,0,36
+1,37,0.7,3.12,0,0,18,"Flat, fast, no spin",4,0,37
+1,32,0.7,71.39,0,0,17,"Flat, fast, no spin",4,0,38
+1.2,34,0.7,34.92,0,0,16,"Flat, fast, no spin",4,0,39
+0.8,36,0.7,3.94,0,0,19,"Flat, fast, no spin",4,0,40
+1,30,0.7,2.79,5,0,34,"Yaw tuning without spin",5,0,41
+1,30,0.7,2.79,-5,0,34,"Yaw tuning without spin",5,0,42
+1,31,0.7,1.37,3,0,35,"Yaw tuning without spin",5,0,43
+1.2,31,0.7,1.32,-3,0,35,"Yaw tuning without spin",5,0,44
+0.8,29,0.7,5.43,7,0,33,"Yaw tuning without spin",5,0,45
+1,29,0.7,16.4,0,1500,33,"Lift-tuned straight shots",5,90,46
+1,30,0.7,14.89,0,1800,34,"Lift-tuned straight shots",5,90,47
+1,28,0.7,17.65,0,1200,32,"Lift-tuned straight shots",5,90,48
+1.2,31,0.7,39.41,0,1600,35,"Lift-tuned straight shots",5,90,49
+0.8,30,0.7,89.95,0,1000,34,"Lift-tuned straight shots",5,90,50
+0.8,30,0.7,83.05,0,1000,33.5,"Fine pitch-velocity tuning",6,90,51
+0.8,30,0.7,96.83,0,1000,34.5,"Fine pitch-velocity tuning",6,90,52
+0.8,29.5,0.7,71.65,0,1000,34,"Fine pitch-velocity tuning",6,90,53
+0.8,30.5,0.7,88.14,0,1000,34,"Fine pitch-velocity tuning",6,90,54
+0.8,30,0.7,62.46,0,800,34,"Spin magnitude sweep",6,90,55
+0.8,30,0.7,53.62,0,1200,34,"Spin magnitude sweep",6,90,56
+0.8,30,0.7,26.94,0,1500,34,"Spin magnitude sweep",6,90,57
+0.8,30,0.6,72.98,0,1000,34,"Mass & height micro-adjustments",6,90,58
+0.8,30,0.8,94.15,0,1000,34,"Mass & height micro-adjustments",6,90,59
+1,30,0.7,93.45,0,1000,34,"Mass & height micro-adjustments",6,90,60
+0.8,30,0.8,86.3,0,1000,34.4,"Pitch–velocity ridge",7,90,61
+0.8,30,0.8,84.38,0,1000,34.6,"Pitch–velocity ridge",7,90,62
+0.8,30,0.8,82.48,0,1000,34.8,"Pitch–velocity ridge",7,90,63
+0.8,30,0.8,75.3,0,950,34.5,"Spin magnitude fine-tune",7,90,64
+0.8,30,0.8,87.04,0,1000,34.5,"Spin magnitude fine-tune",7,90,65
+0.8,30,0.8,96.14,0,1050,34.5,"Spin magnitude fine-tune",7,90,66
+0.8,30,0.8,83.32,0,1000,34.5,"Spin-axis orientation tweak",7,85,67
+0.8,30,0.8,83.32,0,1000,34.5,"Spin-axis orientation tweak",7,95,68
+0.75,30,0.8,86.99,0,1000,34.5,"Release height & mass tweak",7,90,69
+0.8,30,0.85,78.84,0,1000,34.5,"Release height & mass tweak",7,90,70
+0.8,30,0.7,94.6,0,1000,34.3,"Pitch micro-tuning",8,90,71
+0.8,30,0.7,94.51,0,1000,34.4,"Pitch micro-tuning",8,90,72
+0.8,30,0.7,96.81,0,1000,34.6,"Pitch micro-tuning",8,90,73
+0.8,30,0.7,95.4,0,970,34.5,"Spin magnitude micro-tuning",8,90,74
+0.8,30,0.7,90.33,0,1030,34.5,"Spin magnitude micro-tuning",8,90,75
+0.8,30,0.7,84.25,0,1050,34.5,"Spin magnitude micro-tuning",8,90,76
+0.8,29.8,0.7,88.19,0,1000,34.5,"Velocity micro-tuning",8,90,77
+0.8,30.2,0.7,92.54,0,1000,34.5,"Velocity micro-tuning",8,90,78
+0.8,30,0.7,96.74,0,1000,34.5,"Spin-axis micro-tuning",8,89,79
+0.8,30,0.7,96.74,0,1000,34.5,"Spin-axis micro-tuning",8,91,80
+0.8,30,0.68,95.06,0,1000,34.6,"Pitch fine-tune",9,90,81
+0.82,30,0.7,97.08,0,1000,34.55,"Pitch fine-tune",9,90,82
+0.8,30.05,0.7,96.79,0,1000,34.6,"Pitch fine-tune",9,90,83
+0.78,30,0.7,97.33,0,1000,34.65,"Pitch fine-tune",9,90,84
+0.8,30,0.7,99.09,0,990,34.6,"Spin parameter fine-tune",9,90,85
+0.8,30,0.7,96.79,0,1000,34.6,"Spin parameter fine-tune",9,89.5,86
+0.8,30,0.7,96.79,0,1000,34.6,"Spin parameter fine-tune",9,90.5,87
+0.8,30,0.7,94.24,0.3,1000,34.6,"Lateral & mass/height tweak",9,90,88
+0.8,30,0.7,94.24,-0.3,1000,34.6,"Lateral & mass/height tweak",9,90,89
+0.8,29.95,0.69,94.45,0,1000,34.6,"Lateral & mass/height tweak",9,90,90
+0.8,30,0.7,95.22,0,985,34.6,"Ultra-fine ridge search",10,90,91
+0.8,30,0.7,97.94,0,995,34.6,"Ultra-fine ridge search",10,90,92
+0.8,29.98,0.7,98.54,0,990,34.58,"Ultra-fine ridge search",10,90,93
+0.8,30.02,0.7,99.11,0,990,34.62,"Ultra-fine ridge search",10,90,94
+0.8,30,0.7,98.77,0.05,990,34.6,"Ultra-fine ridge search",10,90,95
+0.8,30,0.7,98.77,-0.05,990,34.6,"Ultra-fine ridge search",10,90,96
+0.8,30,0.7,99.07,0,990,34.6,"Ultra-fine ridge search",10,89.8,97
+0.8,30,0.7,99.07,0,990,34.6,"Ultra-fine ridge search",10,90.2,98
+0.79,30,0.7,98.91,0,990,34.6,"Ultra-fine ridge search",10,90,99
+0.81,30,0.7,99.26,0,990,34.6,"Ultra-fine ridge search",10,90,100
+0.81,29.98,0.7,99.07,0,990,34.6,"Bullseye Ridge Fine-tune",11,90,101
+0.81,30.02,0.7,94.61,0,990,34.62,"Bullseye Ridge Fine-tune",11,90,102
+0.8,30,0.7,94.91,0,985,34.58,"Bullseye Ridge Fine-tune",11,90,103
+0.82,29.99,0.71,99.52,0,995,34.63,"Bullseye Ridge Fine-tune",11,90,104
+0.79,30.01,0.69,97.93,0,990,34.6,"Bullseye Ridge Fine-tune",11,90,105
+0.81,30,0.7,98.22,0,990,34.6,"Spin-Axis Robustness",11,88,106
+0.81,30,0.7,98.22,0,990,34.6,"Spin-Axis Robustness",11,92,107
+0.81,30,0.7,95.86,0,980,34.6,"Spin-Axis Robustness",11,90,108
+0.81,30,0.7,98.11,0.05,990,34.55,"Yaw Micro-compensation",11,90,109
+0.81,30,0.7,98.11,-0.05,990,34.55,"Yaw Micro-compensation",11,90,110
+0.81,30,0.7,95.14,0,992,34.63,"Micro pitch/velocity/spin sweet-spot",12,90,111
+0.82,29.98,0.71,95.78,0,992,34.65,"Micro pitch/velocity/spin sweet-spot",12,90,112
+0.81,30.01,0.7,99.14,0,992,34.62,"Micro pitch/velocity/spin sweet-spot",12,90,113
+0.81,30,0.7,95.28,0,991,34.63,"Micro pitch/velocity/spin sweet-spot",12,90,114
+0.81,30,0.7,99.69,0,993,34.63,"Micro pitch/velocity/spin sweet-spot",12,90,115
+0.81,30,0.7,95.13,0,992,34.63,"Spin-axis robustness",12,89.5,116
+0.81,30,0.7,95.13,0,992,34.63,"Spin-axis robustness",12,90.5,117
+0.82,30,0.71,95.31,0,992,34.63,"Height/yaw & mass micro-adjustments",12,90,118
+0.81,30,0.7,95.13,0.02,992,34.63,"Height/yaw & mass micro-adjustments",12,90,119
+0.81,30,0.7,95.13,-0.02,992,34.63,"Height/yaw & mass micro-adjustments",12,90,120
+0.81,30,0.7,99.59,0,992,34.62,"Spin-Pitch Coupling",13,90,121
+0.81,30,0.7,95.22,0,992,34.64,"Spin-Pitch Coupling",13,90,122
+0.81,30,0.7,99.64,0,994,34.64,"Spin-Pitch Coupling",13,90,123
+0.81,30,0.7,99.79,0,994,34.65,"Spin-Pitch Coupling",13,90,124
+0.81,30,0.7,99.63,0,993,34.63,"Velocity Alignment",13,90,125
+0.81,29.99,0.7,99.74,0,993,34.63,"Velocity Alignment",13,90,126
+0.81,30,0.7,99.68,0,993,34.63,"Height Robustness",13,90,127
+0.82,30,0.7,99.69,0,993,34.63,"Height Robustness",13,90,128
+0.81,30,0.7,99.69,0,993,34.63,"Mass Sensitivity",13,90,129
+0.81,30,0.71,95.02,0,993,34.63,"Mass Sensitivity",13,90,130
+0.81,30,0.7,99.64,0,993,34.63,"Hyper-fine ridge walk",14,90,131
+0.81,30,0.7,99.64,0,993.2,34.64,"Hyper-fine ridge walk",14,90,132
+0.81,30,0.7,99.69,0,993.5,34.64,"Hyper-fine ridge walk",14,90,133
+0.81,29.99,0.7,99.72,0,993.8,34.64,"Hyper-fine ridge walk",14,90,134
+0.81,30,0.7,95.08,0,993.4,34.65,"Hyper-fine ridge walk",14,90,135
+0.82,30,0.7,99.65,0,993.6,34.64,"Hyper-fine ridge walk",14,90,136
+0.81,30,0.7,99.54,0.02,993,34.63,"Robustness micro-perturbations",14,90,137
+0.81,30,0.7,99.54,-0.02,993,34.63,"Robustness micro-perturbations",14,90,138
+0.81,30,0.7,99.68,0,993,34.63,"Robustness micro-perturbations",14,89.9,139
+0.81,30,0.7,99.66,0,993,34.63,"Robustness micro-perturbations",14,90,140
+0.81,30,0.7,99.72,0,994,34.65,"Hyper-fine coordinated ridge walk",15,90,141
+0.81,29.99,0.7,99.85,0,994,34.65,"Hyper-fine coordinated ridge walk",15,90,142
+0.81,30,0.7,99.65,0,995,34.65,"Hyper-fine coordinated ridge walk",15,90,143
+0.81,30,0.7,95.24,0,993,34.65,"Hyper-fine coordinated ridge walk",15,90,144
+0.81,30,0.7,99.79,0,994,34.65,"Hyper-fine coordinated ridge walk",15,90.02,145
+0.81,30,0.7,99.79,0,994,34.65,"Hyper-fine coordinated ridge walk",15,89.98,146
+0.82,30,0.7,99.79,0,994,34.65,"Hyper-fine coordinated ridge walk",15,90,147
+0.81,30,0.7,99.78,0,994,34.65,"Hyper-fine coordinated ridge walk",15,90,148
+0.81,30,0.71,95.12,0,994,34.65,"Hyper-fine coordinated ridge walk",15,90,149
+0.81,30,0.7,99.78,0,994,34.65,"Hyper-fine coordinated ridge walk",15,90,150

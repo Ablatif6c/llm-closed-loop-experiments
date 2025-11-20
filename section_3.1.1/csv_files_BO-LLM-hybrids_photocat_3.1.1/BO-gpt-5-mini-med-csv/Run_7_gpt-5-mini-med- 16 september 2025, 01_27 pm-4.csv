@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0.5,0.25,1,0,3,0,"High LCysteine, moderate ionic strength, low surfactant",0,1,0,0,1.42,1
+2,0.5,0.25,1,0,3,0,"High LCysteine, moderate ionic strength, low surfactant",0,1,0,0,2.03,2
+3,0.5,0.25,1,0,3,0,"High LCysteine, moderate ionic strength, low surfactant",0,1,0,0,2.59,3
+4,0.5,0.25,1,0,3,0,"High LCysteine, moderate ionic strength, low surfactant",0,1,0,0,2.79,4
+5,0.5,0.25,1,0,3,0,"High LCysteine, moderate ionic strength, low surfactant",0,1,0,0,2.38,5
+1,0.25,0,0.5,0,0.5,0,"Dye-sensitized (Methylene Blue) with low LCysteine",0,1,1,0,0.03,6
+2,0.25,0,0.5,0,0.5,0,"Dye-sensitized (Methylene Blue) with low LCysteine",0,1,1,0,0.03,7
+3,0.25,0,0.5,0,0.5,0,"Dye-sensitized (Methylene Blue) with low LCysteine",0,1,1,0,0.03,8
+4,0.25,0,0.5,0,0.5,0,"Dye-sensitized (Methylene Blue) with low LCysteine",0,1,1,0,0.03,9
+5,0.25,0,0.5,0,0.5,0,"Dye-sensitized (Methylene Blue) with low LCysteine",0,1,1,0,0.02,10
+1,1,0.25,0.25,0,2,0,"Low SDS, higher PVP for dispersion, moderate SED",0,2,0.5,0,0.02,11
+2,1,0.25,0.25,0,2,0,"Low SDS, higher PVP for dispersion, moderate SED",0,2,0.5,0,0.03,12
+3,1,0.25,0.25,0,2,0,"Low SDS, higher PVP for dispersion, moderate SED",0,2,0.5,0,0.03,13
+4,1,0.25,0.25,0,2,0,"Low SDS, higher PVP for dispersion, moderate SED",0,2,0.5,0,0.04,14
+5,1,0.25,0.25,0,2,0,"Low SDS, higher PVP for dispersion, moderate SED",0,2,0.5,0,0.04,15
+1,0,0,1,0.5,1.5,0,"No surfactant/dyes, pH adjusted slightly basic",0,2,0,0,4.73,16
+2,0,0,1,0.5,1.5,0,"No surfactant/dyes, pH adjusted slightly basic",0,2,0,0,8.43,17
+3,0,0,1,0.5,1.5,0,"No surfactant/dyes, pH adjusted slightly basic",0,2,0,0,12.62,18
+4,0,0,1,0.5,1.5,0,"No surfactant/dyes, pH adjusted slightly basic",0,2,0,0,16.27,19
+5,0,0,1,0.5,1.5,0,"No surfactant/dyes, pH adjusted slightly basic",0,2,0,0,16.41,20
+1,0.5,0,0,0,0.5,1,"Multiple dyes (Rhodamine + AcidRed) to boost visible absorption",1.5,3,0,0,0,21
+2,0.5,0,0,0,0.5,1,"Multiple dyes (Rhodamine + AcidRed) to boost visible absorption",1.5,3,0,0,0,22
+3,0.5,0,0,0,0.5,1,"Multiple dyes (Rhodamine + AcidRed) to boost visible absorption",1.5,3,0,0,0,23
+4,0.5,0,0,0,0.5,1,"Multiple dyes (Rhodamine + AcidRed) to boost visible absorption",1.5,3,0,0,0,24
+5,0.5,0,0,0,0.5,1,"Multiple dyes (Rhodamine + AcidRed) to boost visible absorption",1.5,3,0,0,0,25
+1,0,0,0.5,0.5,1,0,"Sodium disilicate / silicate-containing runs (test passivation)",0,3,0,1,6.42,26
+2,0,0,0.5,0.5,1,0,"Sodium disilicate / silicate-containing runs (test passivation)",0,3,0,1,11.57,27
+3,0,0,0.5,0.5,1,0,"Sodium disilicate / silicate-containing runs (test passivation)",0,3,0,1,17.33,28
+4,0,0,0.5,0.5,1,0,"Sodium disilicate / silicate-containing runs (test passivation)",0,3,0,1,19.2,29
+5,0,0,0.5,0.5,1,0,"Sodium disilicate / silicate-containing runs (test passivation)",0,3,0,1,16.16,30
+1,0.25,0.25,2,0,1.5,0,"High ionic strength (NaCl) with moderate LCysteine",0,4,0,0,1.6,31
+2,0.25,0.25,2,0,1.5,0,"High ionic strength (NaCl) with moderate LCysteine",0,4,0,0,2.71,32
+3,0.25,0.25,2,0,1.5,0,"High ionic strength (NaCl) with moderate LCysteine",0,4,0,0,3.76,33
+4,0.25,0.25,2,0,1.5,0,"High ionic strength (NaCl) with moderate LCysteine",0,4,0,0,4.18,34
+5,0.25,0.25,2,0,1.5,0,"High ionic strength (NaCl) with moderate LCysteine",0,4,0,0,3.74,35
+1,0,0,0,0,0.5,0,"Minimal additives (baseline P10 + small SED)",0,4,0,0,2.32,36
+2,0,0,0,0,0.5,0,"Minimal additives (baseline P10 + small SED)",0,4,0,0,3.65,37
+3,0,0,0,0,0.5,0,"Minimal additives (baseline P10 + small SED)",0,4,0,0,4.12,38
+4,0,0,0,0,0.5,0,"Minimal additives (baseline P10 + small SED)",0,4,0,0,3.74,39
+5,0,0,0,0,0.5,0,"Minimal additives (baseline P10 + small SED)",0,4,0,0,3.34,40
+1,0.5,0.25,1,0,1.5,0,"Balanced moderate additives (moderate SED + moderate salt + low SDS)",0,5,0.5,0,0.05,41
+2,0.5,0.25,1,0,1.5,0,"Balanced moderate additives (moderate SED + moderate salt + low SDS)",0,5,0.5,0,0.08,42
+3,0.5,0.25,1,0,1.5,0,"Balanced moderate additives (moderate SED + moderate salt + low SDS)",0,5,0.5,0,0.11,43
+4,0.5,0.25,1,0,1.5,0,"Balanced moderate additives (moderate SED + moderate salt + low SDS)",0,5,0.5,0,0.14,44
+5,0.5,0.25,1,0,1.5,0,"Balanced moderate additives (moderate SED + moderate salt + low SDS)",0,5,0.5,0,0.13,45
+1,0,0,0.5,0,3,0,"High SED + moderate dyes (stress test for dye stability)",0.5,5,1,0,0,46
+2,0,0,0.5,0,3,0,"High SED + moderate dyes (stress test for dye stability)",0.5,5,1,0,0,47
+3,0,0,0.5,0,3,0,"High SED + moderate dyes (stress test for dye stability)",0.5,5,1,0,0,48
+4,0,0,0.5,0,3,0,"High SED + moderate dyes (stress test for dye stability)",0.5,5,1,0,0,49
+5,0,0,0.5,0,3,0,"High SED + moderate dyes (stress test for dye stability)",0.5,5,1,0,0,50
+4,0,0.25,0.75,0.5,1,0.5,"VANILLA_BO",0,6,0.5,0.75,0.1,51
+4,0,0.25,0,0.5,1.5,0,"VANILLA_BO",0.75,6,0,0.75,0.08,52
+4,0,0,0,0.5,0,0,"VANILLA_BO",0,6,1,0.75,0.02,53
+4,0,0,0,0.5,2.75,0,"VANILLA_BO",0,6,0,0.75,13.45,54
+4,0,0,0.25,0.5,0,0,"VANILLA_BO",4.25,6,0,0.75,0,55
+4,0,0.5,0.5,0.5,2.25,1.25,"VANILLA_BO",0,6,0,0.75,0.01,56
+4,0,0,2.75,0.5,0,0,"VANILLA_BO",0,6,0,0.75,2.02,57
+4,0,0,0.75,0.5,0,2,"VANILLA_BO",0,6,0,1,0,58
+4,0,0.25,0.25,0.75,3,0,"VANILLA_BO",0,6,0,0.75,11.32,59
+4,0,1,0,0.5,3.5,0,"VANILLA_BO",0,6,0,0.75,0.13,60
+3.6,0,0,0.5,0.5,1,0,"Local refinement around P10≈4 with sodium disilicate present",0,7,0,1,19.23,61
+3.8,0,0,0.5,0.5,1.5,0,"Local refinement around P10≈4 with sodium disilicate present",0,7,0,1,16.41,62
+4,0,0,0.5,0.5,2,0,"Local refinement around P10≈4 with sodium disilicate present",0,7,0,1,14.52,63
+4.2,0,0,0.25,0.5,2.5,0,"Local refinement around P10≈4 with sodium disilicate present",0,7,0,1,13.23,64
+4.4,0,0,0.75,0.5,0.75,0,"Local refinement around P10≈4 with sodium disilicate present",0,7,0,1,19.07,65
+3.6,0,0,0.5,0.5,3,0,"Local refinement around P10≈4 without sodium disilicate (silicate-off)",0,7,0,0,12.68,66
+3.8,0,0,0.5,0.5,2.5,0,"Local refinement around P10≈4 without sodium disilicate (silicate-off)",0,7,0,0,12.5,67
+4,0,0,0.75,0.5,2,0,"Local refinement around P10≈4 without sodium disilicate (silicate-off)",0,7,0,0,15.3,68
+4.2,0,0,0.75,0.5,1.25,0,"Local refinement around P10≈4 without sodium disilicate (silicate-off)",0,7,0,0,15.2,69
+4.4,0,0,0.25,0.5,3.5,0,"Local refinement around P10≈4 without sodium disilicate (silicate-off)",0,7,0,0,15.6,70
+4,0.5,0,0.75,0.5,1,0,"VANILLA_BO",0,8,0,0.75,16.5,71
+3.8,1.25,0,0.25,0.5,0.5,0,"VANILLA_BO",0,8,0,1.25,3.09,72
+3.8,0,0.25,0.25,0.5,0.75,0,"VANILLA_BO",0,8,0,1,9.58,73
+3.8,0,0.25,0.25,0.5,0.5,0,"VANILLA_BO",0,8,0,1.5,7.27,74
+3.8,0,0,0.5,0.75,0.75,0,"VANILLA_BO",0,8,0,1,19.84,75
+3.8,0,0,0.25,0.5,0.25,0,"VANILLA_BO",0,8,0,1.75,7.34,76
+3.8,0,0,0.25,0.25,0.5,0,"VANILLA_BO",0,8,0,1.25,10.66,77
+4.8,0,0,2,0.5,2.5,0,"VANILLA_BO",0,8,0,0.5,8.39,78
+4.6,0.25,1.5,0.25,0,0.5,1,"VANILLA_BO",0.75,8,0.5,0.75,0,79
+4,0.75,0.75,0.75,1,0,0.75,"VANILLA_BO",0.5,8,0.25,1,0.01,80
+3.8,0,0.25,0.25,0.5,1,0.5,"VANILLA_BO",0,9,0.75,0.75,0.13,81
+3.4,0.5,1,0.5,0,0.5,1,"VANILLA_BO",1,9,0.25,0.25,0,82
+4,0,0,1.5,0.75,1,0,"VANILLA_BO",0,9,0,1,23.37,83
+4.8,0.5,0,0.5,0.5,0.75,0,"VANILLA_BO",0.25,9,0.5,1.5,0.1,84
+2.4,0.25,0.5,1,0.25,1.25,0.5,"VANILLA_BO",0,9,0.75,0.5,0.03,85
+3.8,0.25,0,0.75,0.75,0.75,0.25,"VANILLA_BO",0.25,9,1,1,0.04,86
+3.6,0,0.75,0,0.25,0.25,0.5,"VANILLA_BO",0,9,0.5,1,0.02,87
+4,0,0,1.5,0.75,1,0,"VANILLA_BO",0,9,0,1,23.37,88
+3.6,0.75,0.5,0,0.5,0.5,1,"VANILLA_BO",0.25,9,1.25,1,0,89
+4.6,0.5,0.25,0.75,0.25,0.5,0.5,"VANILLA_BO",0.5,9,1,0.25,0.01,90
+3.6,0,0,1.75,0.75,1.25,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,1,17.33,91
+3.8,0,0,1.25,0.75,1.5,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,1,18.25,92
+4,0,0,1.75,0.75,1.25,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,0.5,21.02,93
+4.2,0,0,1.5,0.75,1,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,1,23.29,94
+4.4,0,0,1.25,0.75,1.5,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,0.5,22.29,95
+3.6,0,0,2,0.75,0.75,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,1,14.44,96
+3.8,0,0,1.5,0.5,2,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,1,13.15,97
+4,0,0,1.25,0.5,1.75,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,1,14.68,98
+4.2,0,0,2,0.75,0.75,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,0.5,17.9,99
+4.4,0,0,1.5,0.75,1,0,"Refined local search around best region (high NaCl, tune LCysteine & P10)",0,10,0,0.25,23,100
+4.4,0.25,0,1.5,1,0.5,0,"VANILLA_BO",0,11,0,0.75,13.38,101
+4.2,0,0,1.5,1,0.5,0,"VANILLA_BO",0,11,0,0.75,14.53,102
+3.8,0,0,1.5,1,0,0,"VANILLA_BO",0,11,0,0.75,4.95,103
+4.4,0,0,1.5,1,0.75,0.25,"VANILLA_BO",0,11,0,0.75,7.63,104
+4,0,0,1.5,0.75,0.25,0,"VANILLA_BO",0,11,0,0.75,11.05,105
+4.2,0,0,1.5,1,0.75,0,"VANILLA_BO",1.5,11,0,0.75,0,106
+4.2,0,0,1.5,0.75,0,0,"VANILLA_BO",1.5,11,0,1,0,107
+4.2,0.75,0,1.5,1,0.5,0,"VANILLA_BO",0,11,0,0.75,9.06,108
+2.6,1.75,0.25,1.25,0.25,0.25,0,"VANILLA_BO",0.25,11,0.25,4.75,0,109
+2,1.5,0,0.5,0.25,0.5,0,"VANILLA_BO",0.25,11,0.75,5,0,110
+3.6,0,0,1.25,0.75,1.25,0,"Silicate-assisted local refinement",0,12,0,1.25,18.51,111
+3.8,0,0,1.75,0.75,0.75,0,"Silicate-assisted local refinement",0,12,0,1,18.23,112
+4,0,0,1.5,1,1.25,0,"Silicate-assisted local refinement",0,12,0,0.75,21.64,113
+4.2,0,0,1.5,1,0.5,0,"Silicate-assisted local refinement",0,12,0,1,13.1,114
+4.4,0,0,1.25,0.75,2,0,"Silicate-assisted local refinement",0,12,0,0.5,19.68,115
+3.6,0,0,1.25,0.75,1.25,0,"Silicate-free neighborhood test",0,12,0,0,19.57,116
+3.8,0,0,1.75,0.75,0.75,0,"Silicate-free neighborhood test",0,12,0,0,18.3,117
+4,0,0,1.5,1,1.25,0,"Silicate-free neighborhood test",0,12,0,0,21.56,118
+4.2,0,0,1.5,1,0.5,0,"Silicate-free neighborhood test",0,12,0,0,13.01,119
+4.4,0,0,1.25,0.75,2,0,"Silicate-free neighborhood test",0,12,0,0,19.57,120
+4.2,0,0,1.5,1.25,1.75,0,"VANILLA_BO",0,13,0,0.5,18.08,121
+4.8,0,0,1,1.25,1.75,0,"VANILLA_BO",0,13,0,0,20.39,122
+5,0,0,1,1.25,1.75,0,"VANILLA_BO",0,13,0,0,19.95,123
+4.2,0,0,1.25,0.75,1,0,"VANILLA_BO",0,13,0,0.75,27.53,124
+5,0,0,0.5,1.25,2,0,"VANILLA_BO",0,13,0,0,18.06,125
+5,0,0,1.25,1,1.75,0,"VANILLA_BO",0,13,1,0,0.01,126
+4.8,0,0,0.5,1.25,2,0,"VANILLA_BO",0,13,1,0.25,0.01,127
+5,0,0,1.25,1.25,1.75,0,"VANILLA_BO",0.5,13,0.25,0,0.05,128
+4.6,0.25,1.5,0.25,0,0.5,1,"VANILLA_BO",0.75,13,0.5,0.75,0,129
+4,0.75,0.75,0.75,1,0,0.75,"VANILLA_BO",0.5,13,0.25,1,0.01,130
+4.4,0.25,0,1,1,2,0,"VANILLA_BO",0,14,0,0.25,18.24,131
+4.4,0.25,0,1,1,2,0,"VANILLA_BO",0,14,0,0.25,18.24,132
+4,0.75,0,1,1,2.25,0,"VANILLA_BO",0,14,0,0.25,7.16,133
+4.8,0.25,0.5,0.5,1,2.25,0.5,"VANILLA_BO",0,14,0,0.5,0.54,134
+4.2,0,0,1.25,1,2.25,0.25,"VANILLA_BO",0,14,0,0.25,7.47,135
+3.8,0.25,0.5,0.25,1.25,2,0.25,"VANILLA_BO",0,14,0.25,0.25,0.54,136
+4,0.25,0.25,0,1.25,2.25,0.5,"VANILLA_BO",0,14,0.5,0.25,0.02,137
+4.2,0,0.5,1,1.25,2,0.25,"VANILLA_BO",0,14,0,0,2.47,138
+4.6,0.25,1.5,0.25,0,0.5,1,"VANILLA_BO",0.75,14,0.5,0.75,0,139
+4,0.75,0.75,0.75,1,0,0.5,"VANILLA_BO",0.5,14,0.25,1,0.01,140
+4.6,0,0,1.5,0.75,1,0,"Higher P10 with increased ionic strength",0,15,0,0.5,23.48,141
+4.8,0,0,1.25,1,1,0,"Higher P10 with increased ionic strength",0,15,0,0.5,21.04,142
+5,0,0,1.5,1,1.25,0,"Higher P10 with increased ionic strength",0,15,0,0,19.29,143
+4.6,0,0,1.25,0.75,1.5,0,"Higher P10 with increased ionic strength",0,15,0,0.5,22.3,144
+4.4,0,0,1.25,1.25,1,0,"Tune NaOH / silicate near best P10",0,15,0,0,15.74,145
+4.2,0,0,1.5,1,1.25,0,"Tune NaOH / silicate near best P10",0,15,0,0.75,21.7,146
+4.2,0,0,1.25,1,0.75,0,"Tune NaOH / silicate near best P10",0,15,0,0.75,20.85,147
+4,0,0,1.25,0.75,1.25,0,"Boost LCysteine while keeping additives off",0,15,0,1,22.46,148
+4.2,0,0,1.5,0.75,1.25,0,"Boost LCysteine while keeping additives off",0,15,0,0.5,23.23,149
+3.8,0,0,1.5,0.75,1.5,0,"Boost LCysteine while keeping additives off",0,15,0,0.5,20.23,150

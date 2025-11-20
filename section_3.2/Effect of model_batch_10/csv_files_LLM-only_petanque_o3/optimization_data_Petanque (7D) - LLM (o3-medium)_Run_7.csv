@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1,20,7,7.28,0,0,34,"34° heavy ballistic",1,0,1
+1,22,7,29.29,0,0,34,"34° heavy ballistic",1,0,2
+1,24,7,76.76,0,0,34,"34° heavy ballistic",1,0,3
+1,22,7,23.8,0,0,32,"34° heavy ballistic",1,0,4
+1,22,7,34.97,0,0,36,"34° heavy ballistic",1,0,5
+1,22,5,11.85,0,1500,28,"Back-spin 28° lift",1,0,6
+1,24,5,42.41,0,1500,28,"Back-spin 28° lift",1,0,7
+1,22,5,15.94,0,1200,30,"Back-spin 28° lift",1,0,8
+1,24,5,50.6,0,1800,30,"Back-spin 28° lift",1,0,9
+1,24,5,29.96,0,1500,26,"Back-spin 28° lift",1,0,10
+1,22,6,7.34,-1,1200,34,"Left-curve side-spin",2,90,11
+1,22,6,10.96,-2,800,34,"Left-curve side-spin",2,90,12
+1,22,6,4.96,-3,1600,34,"Left-curve side-spin",2,90,13
+1,21,6,3.81,-1,1200,33,"Left-curve side-spin",2,90,14
+1,23,6,14.35,-1,1200,35,"Left-curve side-spin",2,90,15
+1,22,6,61.6,1,1200,34,"Right-curve side-spin",2,-90,16
+1,22,6,67.86,2,800,34,"Right-curve side-spin",2,-90,17
+1,22,6,29.48,3,1600,34,"Right-curve side-spin",2,-90,18
+1,21,6,57.58,1,1200,33,"Right-curve side-spin",2,-90,19
+1,23,6,23.83,1,1200,35,"Right-curve side-spin",2,-90,20
+1,22,8,29.88,0,0,34,"Ultra-heavy pure ballistic",3,0,21
+1,23,8,63.5,0,0,34,"Ultra-heavy pure ballistic",3,0,22
+1,21,8,14.89,0,0,34,"Ultra-heavy pure ballistic",3,0,23
+1,22,8,24.26,0,0,32,"Ultra-heavy pure ballistic",3,0,24
+1,22,8,35.72,0,0,36,"Ultra-heavy pure ballistic",3,0,25
+1,20,3,4.49,0,2000,32,"Medium-mass lift",3,0,26
+1,22,3,14.46,0,2000,32,"Medium-mass lift",3,0,27
+1,21,3,9.64,0,1800,34,"Medium-mass lift",3,0,28
+1,22,3,12.58,0,1800,30,"Medium-mass lift",3,0,29
+1,24,3,39.92,0,2200,32,"Medium-mass lift",3,0,30
+1,20,1,2.32,0,2500,30,"Low-mass back-spin",4,0,31
+1,22,1,6.22,0,2500,30,"Low-mass back-spin",4,0,32
+1,20,1,2.62,0,2500,32,"Low-mass back-spin",4,0,33
+1,22,1,5.45,0,2500,28,"Low-mass back-spin",4,0,34
+1,24,1,16.46,0,2500,30,"Low-mass back-spin",4,0,35
+1,22,1,0.63,-2,2500,34,"Low-mass side-spin hook",4,90,36
+1,22,1,24.14,2,2500,34,"Low-mass side-spin hook",4,-90,37
+1,22,1,0.53,-2,2500,32,"Low-mass side-spin hook",4,90,38
+1,22,1,13.44,2,2500,32,"Low-mass side-spin hook",4,-90,39
+1,22,1,0.44,0,2500,30,"Low-mass side-spin hook",4,90,40
+1.5,22,6,32.55,0,0,34,"High release 1.5 m",5,0,41
+1.5,22,6,26.58,0,0,32,"High release 1.5 m",5,0,42
+1.5,20,6,8.07,0,0,34,"High release 1.5 m",5,0,43
+1.5,24,6,71.51,0,0,34,"High release 1.5 m",5,0,44
+1.5,22,6,37.49,0,0,36,"High release 1.5 m",5,0,45
+0.5,22,6,25.09,0,0,34,"Low release 0.5 m",5,0,46
+0.5,22,6,19.68,0,0,32,"Low release 0.5 m",5,0,47
+0.5,20,6,6.15,0,0,34,"Low release 0.5 m",5,0,48
+0.5,24,6,91.05,0,0,34,"Low release 0.5 m",5,0,49
+0.5,22,6,30.04,0,0,36,"Low release 0.5 m",5,0,50
+0.5,24.2,6,78.57,0,0,34,"Fine ballistic tuning",6,0,51
+0.5,23.6,6,81.42,0,0,34,"Fine ballistic tuning",6,0,52
+0.5,24,6,94.24,0,0,33.7,"Fine ballistic tuning",6,0,53
+0.5,24,6,87.97,0,0,34.3,"Fine ballistic tuning",6,0,54
+0.5,23.8,6,90.14,0,0,33.8,"Fine ballistic tuning",6,0,55
+0.5,24,6,85.76,0,500,33.5,"Micro-lift back-spin",6,0,56
+0.5,23.6,6,72.41,0,500,33.5,"Micro-lift back-spin",6,0,57
+0.5,23.8,6,76.22,0,700,33.2,"Micro-lift back-spin",6,0,58
+0.5,24,6,90.11,0,300,33.8,"Micro-lift back-spin",6,0,59
+0.5,24.2,6,80.12,0,500,33.5,"Micro-lift back-spin",6,0,60
+0.5,24,6,97.4,0,0,33.65,"Ultra-fine ballistic",7,0,61
+0.5,23.9,6,97.19,0,0,33.7,"Ultra-fine ballistic",7,0,62
+0.5,24.05,6,92.72,0,0,33.7,"Ultra-fine ballistic",7,0,63
+0.5,23.95,6,96.11,0,0,33.75,"Ultra-fine ballistic",7,0,64
+0.5,24,6,96.66,0,0,33.6,"Ultra-fine ballistic",7,0,65
+0.5,24,6,93.87,0,150,33.55,"Micro-lift back-spin",7,0,66
+0.5,23.9,6,94.75,0,100,33.6,"Micro-lift back-spin",7,0,67
+0.5,24.1,6,90.21,0,200,33.5,"Micro-lift back-spin",7,0,68
+0.5,24.05,6,90.8,0,250,33.55,"Micro-lift back-spin",7,0,69
+0.5,23.95,6,90.95,0,300,33.65,"Micro-lift back-spin",7,0,70
+0.5,23.98,6,97.99,0,0,33.65,"Ridge micro-scan",8,0,71
+0.5,24,6,93.92,0,0,33.68,"Ridge micro-scan",8,0,72
+0.5,24.02,6,96.32,0,0,33.62,"Ridge micro-scan",8,0,73
+0.5,24.03,6,92.82,0,0,33.66,"Ridge micro-scan",8,0,74
+0.5,23.97,6,99.08,0,0,33.7,"Ridge micro-scan",8,0,75
+0.55,24,6,96.87,0,0,33.6,"Height-assisted trim",8,0,76
+0.55,23.95,6,99.06,0,0,33.65,"Height-assisted trim",8,0,77
+0.45,24,6,97.92,0,0,33.7,"Height-assisted trim",8,0,78
+0.45,24.05,6,91.86,0,0,33.65,"Height-assisted trim",8,0,79
+0.45,24.02,6,95.79,0,0,33.6,"Height-assisted trim",8,0,80
+0.5,23.97,6,98.74,0,0,33.68,"Ultra-precise ballistic",9,0,81
+0.5,23.96,6,98.87,0,0,33.68,"Ultra-precise ballistic",9,0,82
+0.5,23.97,6,98.92,0,0,33.69,"Ultra-precise ballistic",9,0,83
+0.5,23.97,6,98.56,0,0,33.67,"Ultra-precise ballistic",9,0,84
+0.5,23.95,6,96.98,0,80,33.65,"Micro back-spin trim",9,0,85
+0.5,23.92,6,95.59,0,120,33.65,"Micro back-spin trim",9,0,86
+0.5,23.94,6,96.48,0,100,33.66,"Micro back-spin trim",9,0,87
+0.5,23.8,7,93.84,0,0,33.7,"Heavier ballistic (7 kg)",9,0,88
+0.5,23.85,7,96.44,0,0,33.6,"Heavier ballistic (7 kg)",9,0,89
+0.5,23.9,7,98.13,0,0,33.7,"Heavier ballistic (7 kg)",9,0,90
+0.5,23.99,6,94.65,0,0,33.71,"Ballistic micro-refinement (6 kg)",10,0,91
+0.5,23.96,6,99.07,0,0,33.69,"Ballistic micro-refinement (6 kg)",10,0,92
+0.5,23.99,6,94.81,0,0,33.72,"Ballistic micro-refinement (6 kg)",10,0,93
+0.52,23.99,6,94.63,0,0,33.7,"Height tweak (6 kg)",10,0,94
+0.48,23.99,6,98.34,0,0,33.7,"Height tweak (6 kg)",10,0,95
+0.5,23.92,6.5,98.67,0,0,33.7,"Mid-mass exploration (6.5 kg)",10,0,96
+0.5,23.96,6.5,97.62,0,0,33.68,"Mid-mass exploration (6.5 kg)",10,0,97
+0.52,23.97,6.5,93.81,0,0,33.7,"Mid-mass exploration (6.5 kg)",10,0,98
+0.5,23.93,7,97.65,0,0,33.71,"Heaviest refinement (7 kg)",10,0,99
+0.5,23.96,7,92.59,0,0,33.69,"Heaviest refinement (7 kg)",10,0,100
+0.5,23.96,6,99.12,0,0,33.7,"Ultra-fine ballistic (6 kg)",11,0,101
+0.49,23.97,6,98.96,0,0,33.7,"Ultra-fine ballistic (6 kg)",11,0,102
+0.51,23.96,6,99.07,0,0,33.69,"Ultra-fine ballistic (6 kg)",11,0,103
+0.5,23.95,6.5,97.91,0,0,33.68,"Heavier ridge probe (6.5 kg)",11,0,104
+0.5,23.98,6.5,93.42,0,0,33.7,"Heavier ridge probe (6.5 kg)",11,0,105
+0.5,23.92,7,97.28,0,0,33.67,"Heaviest ridge probe (7 kg)",11,0,106
+0.5,24,7,91.8,0,0,33.72,"Heaviest ridge probe (7 kg)",11,0,107
+0.5,23.98,5.8,99.41,0,0,33.7,"Lighter probe (5.8 kg)",11,0,108
+0.5,23.97,6,98.02,0,50,33.68,"Control perturbations",11,0,109
+0.5,23.97,6,97.87,0.1,0,33.68,"Control perturbations",11,0,110
+0.5,23.99,5.8,95.02,0,0,33.7,"5.8 kg ridge refinement",12,0,111
+0.5,23.97,5.8,99.63,0,0,33.7,"5.8 kg ridge refinement",12,0,112
+0.49,23.98,5.8,99.23,0,0,33.7,"5.8 kg ridge refinement",12,0,113
+0.51,23.98,5.8,99.38,0,0,33.7,"5.8 kg ridge refinement",12,0,114
+0.5,23.98,5.7,99.67,0,0,33.7,"Mass sweep 5.7-5.9 kg",12,0,115
+0.5,23.98,5.75,99.56,0,0,33.7,"Mass sweep 5.7-5.9 kg",12,0,116
+0.5,23.98,5.85,99.25,0,0,33.7,"Mass sweep 5.7-5.9 kg",12,0,117
+0.5,23.98,5.9,99.08,0,0,33.7,"Mass sweep 5.7-5.9 kg",12,0,118
+0.5,23.98,5.8,98.9,0,30,33.7,"Ultra-mild back-spin test",12,0,119
+0.5,23.98,5.8,96.86,0,100,33.7,"Ultra-mild back-spin test",12,0,120
+0.5,23.98,5.68,99.64,0,0,33.7,"5.7 kg ridge micro-scan",13,0,121
+0.5,23.98,5.68,99.68,0,0,33.7,"5.7 kg ridge micro-scan",13,0,122
+0.5,23.98,5.68,99.61,0,0,33.7,"5.7 kg ridge micro-scan",13,0,123
+0.5,23.98,5.68,99.69,0,0,33.7,"5.7 kg ridge micro-scan",13,0,124
+0.5,23.98,5.72,99.63,0,0,33.7,"5.7 kg ridge micro-scan",13,0,125
+0.5,23.98,5.72,99.67,0,0,33.7,"5.7 kg ridge micro-scan",13,0,126
+0.5,23.98,5.72,99.63,0,0,33.7,"5.7 kg ridge micro-scan",13,0,127
+0.5,23.98,5.72,99.64,0,0,33.7,"5.7 kg ridge micro-scan",13,0,128
+0.5,23.98,5.7,99.52,0.02,0,33.7,"5.7 kg ridge micro-scan",13,0,129
+0.5,23.98,5.7,99.52,-0.02,0,33.7,"5.7 kg ridge micro-scan",13,0,130
+0.5,23.98,5.6,99.6,0,0,33.7,"Lighter mass ridge",14,0,131
+0.5,23.98,5.6,99.62,0,0,33.7,"Lighter mass ridge",14,0,132
+0.5,23.98,5.55,99.45,0,0,33.7,"Lighter mass ridge",14,0,133
+0.5,23.98,5.5,99.28,0,0,33.7,"Lighter mass ridge",14,0,134
+0.5,23.98,5.68,99.66,0,0,33.7,"Micro-ridge perturbations",14,0,135
+0.5,23.98,5.68,99.7,0,0,33.7,"Micro-ridge perturbations",14,0,136
+0.49,23.98,5.7,99.59,0,0,33.7,"Micro-ridge perturbations",14,0,137
+0.51,23.98,5.7,99.75,0,0,33.7,"Micro-ridge perturbations",14,0,138
+0.5,23.98,5.68,99.66,0,5,33.7,"Micro-ridge perturbations",14,0,139
+0.5,23.98,5.68,99.68,0.01,0,33.7,"Micro-ridge perturbations",14,0,140
+0.5,23.98,5.68,99.73,0,0,33.7,"Sub-mm ridge refinement",15,0,141
+0.5,23.98,5.68,99.71,0,0,33.7,"Sub-mm ridge refinement",15,0,142
+0.5,23.98,5.68,99.75,0,0,33.7,"Sub-mm ridge refinement",15,0,143
+0.5,23.98,5.7,99.7,0,0,33.7,"Sub-mm ridge refinement",15,0,144
+0.5,23.98,5.7,99.72,0,0,33.7,"Sub-mm ridge refinement",15,0,145
+0.5,23.98,5.7,99.7,0,0,33.7,"Sub-mm ridge refinement",15,0,146
+0.5,23.98,5.7,99.7,0,0,33.7,"Sub-mm ridge refinement",15,0,147
+0.5,23.98,5.72,99.67,0,0,33.7,"Sub-mm ridge refinement",15,0,148
+0.5,23.98,5.68,99.58,0,10,33.7,"Sub-mm ridge refinement",15,0,149
+0.51,23.98,5.68,99.8,0,0,33.7,"Sub-mm ridge refinement",15,0,150

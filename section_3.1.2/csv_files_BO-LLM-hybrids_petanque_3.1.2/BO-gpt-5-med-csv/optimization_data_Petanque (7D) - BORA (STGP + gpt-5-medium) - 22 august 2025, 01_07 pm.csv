@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,28,10,31.41,0,0,22,"Heavy, no-spin, mid-angle tuning",1,0,1
+2,27,10,35.91,0,0,24,"Heavy, no-spin, mid-angle tuning",1,0,2
+2,26,10,44.67,0,0,26,"Heavy, no-spin, mid-angle tuning",1,0,3
+2,25,10,62.39,0,0,28,"Heavy, no-spin, mid-angle tuning",1,0,4
+2,24,10,92.8,0,0,30,"Heavy, no-spin, mid-angle tuning",1,0,5
+2,30,10,16.32,0,0,20,"Heavy, no-spin, lower angle with higher speed",1,0,6
+2,29,10,16.23,0,0,22,"Heavy, no-spin, lower angle with higher speed",1,0,7
+2,28,10,17.81,0,0,24,"Heavy, no-spin, lower angle with higher speed",1,0,8
+2,27,10,21.4,0,0,26,"Heavy, no-spin, lower angle with higher speed",1,0,9
+2,26,10,29.1,0,0,28,"Heavy, no-spin, lower angle with higher speed",1,0,10
+2,28,1,0.07,0,1200,26,"Moderate mass with backspin lift",2,-90,11
+2,30,1,0,0,1500,28,"Moderate mass with backspin lift",2,-90,12
+2,26,1,0.74,0,1200,24,"Moderate mass with backspin lift",2,-90,13
+2,32,1,0,0,1800,30,"Moderate mass with backspin lift",2,-90,14
+2,29,1,0.01,0,1500,26,"Moderate mass with backspin lift",2,-90,15
+2,30,1,7.72,0,0,26,"Moderate mass without spin",2,0,16
+2,32,1,1.25,0,0,28,"Moderate mass without spin",2,0,17
+2,28,1,43.84,0,0,24,"Moderate mass without spin",2,0,18
+2,34,1,0.2,0,0,30,"Moderate mass without spin",2,0,19
+2,29,1,18.43,0,0,25,"Moderate mass without spin",2,0,20
+2,27,8,28.64,-2,0,25,"Yaw-only lateral correction (no spin)",3,0,21
+2,27,8,29.85,-1,0,25,"Yaw-only lateral correction (no spin)",3,0,22
+2,27,8,30.28,0,0,25,"Yaw-only lateral correction (no spin)",3,0,23
+2,27,8,29.85,1,0,25,"Yaw-only lateral correction (no spin)",3,0,24
+2,27,8,28.64,2,0,25,"Yaw-only lateral correction (no spin)",3,0,25
+2,27,8,17.23,0,1000,25,"Sidespin-induced lateral control",3,-15,26
+2,27,8,25.57,0,1000,25,"Sidespin-induced lateral control",3,-5,27
+2,27,8,29.9,0,1000,25,"Sidespin-induced lateral control",3,0,28
+2,27,8,36.54,0,1000,25,"Sidespin-induced lateral control",3,5,29
+2,27,8,50.28,0,1000,25,"Sidespin-induced lateral control",3,15,30
+2,30,0.2,5.68,0,1800,30,"Light mass with strong backspin lift",4,-90,31
+2,32,0.2,61.19,0,2200,32,"Light mass with strong backspin lift",4,-90,32
+2,28,0.2,4.22,0,1800,28,"Light mass with strong backspin lift",4,-90,33
+2,34,0.2,10.54,0,2500,34,"Light mass with strong backspin lift",4,-90,34
+2,31,0.2,23.07,0,2000,30,"Light mass with strong backspin lift",4,-90,35
+2,40,0.2,1.83,0,0,18,"Light mass, low angle and high speed (no spin)",4,0,36
+2,42,0.2,0.32,0,0,20,"Light mass, low angle and high speed (no spin)",4,0,37
+2,38,0.2,9.65,0,0,16,"Light mass, low angle and high speed (no spin)",4,0,38
+2,45,0.2,0.08,0,0,20,"Light mass, low angle and high speed (no spin)",4,0,39
+2,36,0.2,52.63,0,0,14,"Light mass, low angle and high speed (no spin)",4,0,40
+0.5,27,10,48.59,0,0,25,"Release height sweep at heavy mass",5,0,41
+1,27,10,39.06,0,0,25,"Release height sweep at heavy mass",5,0,42
+1.5,27,10,32.82,0,0,25,"Release height sweep at heavy mass",5,0,43
+1.8,27,10,30.09,0,0,25,"Release height sweep at heavy mass",5,0,44
+2,27,10,27.59,0,0,25,"Release height sweep at heavy mass",5,0,45
+2,27,0.5,92.18,0,0,25,"Mass sweep at high release height",5,0,46
+2,27,1,66.82,0,0,25,"Mass sweep at high release height",5,0,47
+2,27,2,48.27,0,0,25,"Mass sweep at high release height",5,0,48
+2,27,5,33.97,0,0,25,"Mass sweep at high release height",5,0,49
+2,27,9,28.23,0,0,25,"Mass sweep at high release height",5,0,50
+0.48,37.67,4.07,0,41.71,1897.83,62.9,"VANILLA_BO",6,94.63,51
+1.15,9.38,6.85,0.01,52.42,1170.11,-13.45,"VANILLA_BO",6,87.11,52
+1.25,35.96,0.01,0.01,-34.98,1375.61,-23.7,"VANILLA_BO",6,147.98,53
+0.81,9.07,8.38,0.01,40.34,1155.37,80.3,"VANILLA_BO",6,-57.32,54
+0.96,1.98,6.7,0.01,-24.15,1283.24,19.66,"VANILLA_BO",6,69.99,55
+0.77,50,10,0.04,50.8,304.09,1.22,"VANILLA_BO",6,65.17,56
+1.8,13.92,3.21,0.01,-41.43,440.19,-2.54,"VANILLA_BO",6,13.2,57
+0.48,40.96,5.81,0,79.69,1591.83,34.77,"VANILLA_BO",6,-4.33,58
+0.34,50,0.01,0,-89.88,1934.23,-45,"VANILLA_BO",6,-180,59
+1.66,50,0.01,0,-81.72,29.65,-45,"VANILLA_BO",6,-180,60
+2,23,10,45.99,0,0,29,"Heavy no-spin local refinement",7,0,61
+2,23,10,49.09,0,0,29.5,"Heavy no-spin local refinement",7,0,62
+2,23.5,10,68.95,0,0,29.5,"Heavy no-spin local refinement",7,0,63
+2,23.5,10,76.15,0,0,30,"Heavy no-spin local refinement",7,0,64
+2,24,10,97.88,0,0,29.5,"Heavy no-spin local refinement",7,0,65
+2,26.5,0.5,79.52,0,0,25,"Light (0.5 kg) no-spin local refinement",7,0,66
+2,27,0.5,96.49,0,0,24.5,"Light (0.5 kg) no-spin local refinement",7,0,67
+2,27,0.5,86.13,0,0,25.5,"Light (0.5 kg) no-spin local refinement",7,0,68
+2,26,0.5,65.28,0,0,25.5,"Light (0.5 kg) no-spin local refinement",7,0,69
+2,25,0.5,46.9,0,0,27,"Light (0.5 kg) no-spin local refinement",7,0,70
+1.34,30.4,4.68,0.2,28.69,1687.59,24.13,"VANILLA_BO",8,24.34,71
+2,25.73,6.91,0,89,380.7,-29.82,"VANILLA_BO",8,-32.19,72
+1.18,37.82,8.37,0.01,76.18,1851.13,-11.42,"VANILLA_BO",8,128.01,73
+2,27.27,0.32,47.65,0.35,974.34,22.9,"VANILLA_BO",8,1.04,74
+0.85,22.01,9.79,0.87,-2.54,2317.88,22.1,"VANILLA_BO",8,118.93,75
+1.08,17.97,3.75,0.73,2.19,18.68,24.04,"VANILLA_BO",8,-101.45,76
+1.84,49.3,4.39,0,-67.63,589.85,78.82,"VANILLA_BO",8,27.59,77
+1.98,44.33,3.47,0.02,-7.68,1308.04,-16.13,"VANILLA_BO",8,71.14,78
+1.83,38.96,5.5,0,17.82,1153.54,36.27,"VANILLA_BO",8,-2.46,79
+0.6,10.34,6.67,0,-57.06,740.64,-38.77,"VANILLA_BO",8,154.84,80
+2,23.9,10,95.53,0,0,29.6,"Heavy no-spin micro-refinement",9,0,81
+2,24.1,10,94.08,0,0,29.4,"Heavy no-spin micro-refinement",9,0,82
+2,24,10,99.85,0,0,29.6,"Heavy no-spin micro-refinement",9,0,83
+2,24,10,97.99,0,0,29.4,"Heavy no-spin micro-refinement",9,0,84
+2,23.95,10,95.41,0,0,29.5,"Heavy no-spin micro-refinement",9,0,85
+2,24.05,10,96.94,0,0,29.5,"Heavy no-spin micro-refinement",9,0,86
+1.95,24,10,97.32,0,0,29.5,"Heavy micro h0/spin scalpel",9,0,87
+2,24,10,64.19,0,300,29.45,"Heavy micro h0/spin scalpel",9,-90,88
+2,27.1,0.5,99.97,0,0,24.5,"Light (0.5 kg) no-spin refinement",9,0,89
+2,27,0.5,93.96,0,0,24.4,"Light (0.5 kg) no-spin refinement",9,0,90
+0.43,0.32,4.66,0,-7.82,1046.11,-8.14,"VANILLA_BO",10,161.58,91
+1.92,21.32,0.3,0,-89.86,2811.43,17.63,"VANILLA_BO",10,-137.36,92
+1.75,35,0.01,0,63.88,964.3,8.25,"VANILLA_BO",10,41.76,93
+0.33,7.71,4.87,0,89.29,2641.71,-39.58,"VANILLA_BO",10,-135.12,94
+0.37,48.67,1.15,0.85,-28.27,949.82,4.3,"VANILLA_BO",10,160.69,95
+1.36,24.17,10,35.15,-5.97,9.89,30.24,"VANILLA_BO",10,-25.78,96
+1.64,6.83,3.38,0.01,28.49,1436.64,85.1,"VANILLA_BO",10,65.09,97
+0.9,20.31,8.99,2.62,-13.14,117.43,59.79,"VANILLA_BO",10,60.92,98
+0.29,36.2,4,0,-85.61,2293.6,-25.12,"VANILLA_BO",10,-76.05,99
+1.38,11.92,9.24,0,-83.41,1415.59,10.79,"VANILLA_BO",10,-67.68,100
+2,27.11,0.5,95.5,0,0,24.5,"Light 0.5 kg no-spin micro-refinement",11,0,101
+2,27.09,0.5,99.66,0,0,24.5,"Light 0.5 kg no-spin micro-refinement",11,0,102
+2,27.1,0.5,95.84,0,0,24.51,"Light 0.5 kg no-spin micro-refinement",11,0,103
+2,27.1,0.5,99.79,0,0,24.49,"Light 0.5 kg no-spin micro-refinement",11,0,104
+2,27.1,0.49,99.58,0,0,24.5,"Light 0.5 kg no-spin micro-refinement",11,0,105
+2,24.02,10,98.94,0,0,29.58,"Heavy 10 kg no-spin micro-refinement",11,0,106
+2,23.98,10,99.08,0,0,29.62,"Heavy 10 kg no-spin micro-refinement",11,0,107
+2,24.01,10,99.42,0,0,29.59,"Heavy 10 kg no-spin micro-refinement",11,0,108
+2,23.99,10,99.56,0,0,29.61,"Heavy 10 kg no-spin micro-refinement",11,0,109
+2,24.03,10,94.28,0,0,29.57,"Heavy 10 kg no-spin micro-refinement",11,0,110
+1.42,42.63,3.12,0.22,-17.37,1227.17,88.1,"VANILLA_BO",12,50.56,111
+0.91,40.03,8.97,0.01,-53.44,2019.16,-1.93,"VANILLA_BO",12,105.05,112
+1.4,26.59,8.46,30.39,3.71,1584.09,24.27,"VANILLA_BO",12,40.66,113
+2,27.64,8.1,31.7,-3.3,1703,23.66,"VANILLA_BO",12,45.02,114
+0.06,41.9,1.49,0.35,-6.99,2921.22,42.77,"VANILLA_BO",12,33.15,115
+0.29,40.12,0.63,0,80.45,1703.03,-4.99,"VANILLA_BO",12,-116.35,116
+1.33,24.23,8.45,0.01,81.34,1281.13,-4.4,"VANILLA_BO",12,73.9,117
+1.38,17.73,1.58,0,73.87,2652,9.44,"VANILLA_BO",12,-37.7,118
+1.19,5.01,9.15,0.01,-34.14,87.62,-38.18,"VANILLA_BO",12,40.13,119
+0.58,30.49,5.66,0.01,-19.23,814.44,-36.93,"VANILLA_BO",12,65.82,120
+2,27.09,0.5,99.79,0,0,24.5,"Ultra-fine v0/pitch micro-grid (light, no spin)",13,0,121
+2,27.09,0.5,99.83,0,0,24.5,"Ultra-fine v0/pitch micro-grid (light, no spin)",13,0,122
+2,27.1,0.5,99.88,0,0,24.5,"Ultra-fine v0/pitch micro-grid (light, no spin)",13,0,123
+2,27.1,0.5,95.76,0,0,24.5,"Ultra-fine v0/pitch micro-grid (light, no spin)",13,0,124
+2,27.11,0.5,99.78,0,0,24.5,"Ultra-fine v0/pitch micro-grid (light, no spin)",13,0,125
+2,27.11,0.5,95.67,0,0,24.5,"Ultra-fine v0/pitch micro-grid (light, no spin)",13,0,126
+2,27.1,0.5,99.89,0,0,24.5,"Ultra-fine v0/pitch micro-grid (light, no spin)",13,0,127
+1.99,27.1,0.5,99.78,0,0,24.5,"h0/mass micro-scalpel (light, no spin)",13,0,128
+2,27.1,0.51,95.43,0,0,24.5,"h0/mass micro-scalpel (light, no spin)",13,0,129
+1.98,27.1,0.5,99.59,0,0,24.5,"h0/mass micro-scalpel (light, no spin)",13,0,130
+0.01,37.21,10,0,85.74,1556.53,19.44,"VANILLA_BO",14,53.33,131
+2,27.22,9.06,0.01,-36.41,215.72,-12.5,"VANILLA_BO",14,-101.82,132
+1.86,29.52,1.66,0.01,-28.92,1918.99,54.02,"VANILLA_BO",14,-40.57,133
+0,25.99,9.89,20.08,-2.8,276.41,20.71,"VANILLA_BO",14,7.22,134
+1.4,19.87,9.28,0.01,50.79,2677.21,62.59,"VANILLA_BO",14,-127.8,135
+2,27.71,9.22,0.03,-17.99,579.9,-9.63,"VANILLA_BO",14,-106.31,136
+0.92,49.19,7.34,0.01,-52.27,2289.83,10.62,"VANILLA_BO",14,-10.83,137
+2,45.61,0.01,0.01,17.84,1846.08,-34.61,"VANILLA_BO",14,-87.4,138
+1.58,22.16,8.02,0.05,48.38,357.91,23.44,"VANILLA_BO",14,169.02,139
+0.21,26.26,3.02,0.02,56.29,2670.92,28.91,"VANILLA_BO",14,141.09,140
+2,27.11,0.5,97.97,0,0,24.39,"Ridge: slight v0 increase with slight pitch decrease (light, no-spin)",15,0,141
+2,27.11,0.5,98,0,0,24.39,"Ridge: slight v0 increase with slight pitch decrease (light, no-spin)",15,0,142
+2,27.11,0.5,98.01,0,0,24.4,"Ridge: slight v0 increase with slight pitch decrease (light, no-spin)",15,0,143
+2,27.11,0.5,98.01,0,0,24.4,"Ridge: slight v0 increase with slight pitch decrease (light, no-spin)",15,0,144
+2,27.11,0.5,98.02,0,0,24.4,"Ridge: slight v0 increase with slight pitch decrease (light, no-spin)",15,0,145
+2,27.11,0.5,98.03,0,0,24.4,"Ridge: slight v0 increase with slight pitch decrease (light, no-spin)",15,0,146
+2,27.1,0.5,99.92,0,0,24.5,"Bracket around known best (light, no-spin)",15,0,147
+2,27.1,0.5,95.74,0,0,24.5,"Bracket around known best (light, no-spin)",15,0,148
+2,27.1,0.5,99.85,0,0,24.5,"Bracket around known best (light, no-spin)",15,0,149
+2,27.1,0.5,99.91,0,0,24.5,"Bracket around known best (light, no-spin)",15,0,150

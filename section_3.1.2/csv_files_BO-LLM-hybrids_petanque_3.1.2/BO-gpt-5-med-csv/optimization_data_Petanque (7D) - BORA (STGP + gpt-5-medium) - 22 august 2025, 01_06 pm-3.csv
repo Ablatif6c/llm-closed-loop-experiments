@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1.4,25,2,1.14,0,1500,34,"Backspin-assisted range tuning",1,-90,1
+1.2,24,1,7.48,0,2200,36,"Backspin-assisted range tuning",1,-90,2
+1.6,27,3,0.3,0,1200,33,"Backspin-assisted range tuning",1,-90,3
+1,26,4,0.29,0,1800,35,"Backspin-assisted range tuning",1,-90,4
+1.8,28,5,0.23,0,1000,32,"Backspin-assisted range tuning",1,-90,5
+1.4,28,8,2.23,0,0,35,"Minimal Magnus baseline",1,-90,6
+1.4,31,10,0.19,0,100,33,"Minimal Magnus baseline",1,0,7
+1.2,27,6,5.15,0,0,37,"Minimal Magnus baseline",1,0,8
+1.6,30,4,1.42,0,0,30,"Minimal Magnus baseline",1,0,9
+1,24,2,84.22,0,0,38,"Minimal Magnus baseline",1,0,10
+1.2,29,9.5,0.14,0,800,34,"Heavy mass reduces aero effects",2,-90,11
+1.4,31,10,0.04,0,600,32,"Heavy mass reduces aero effects",2,-90,12
+1.6,27,8,1.64,0,500,36,"Heavy mass reduces aero effects",2,-90,13
+1,30,7,0.03,0,1000,33,"Heavy mass reduces aero effects",2,-90,14
+1.8,28,6.5,0.41,0,700,35,"Heavy mass reduces aero effects",2,-90,15
+1.2,27,0.5,7.48,0,2200,33,"Light mass with high backspin",2,-90,16
+1.4,29,0.3,29.96,0,2600,31,"Light mass with high backspin",2,-90,17
+1.6,26,0.8,7.14,0,2400,35,"Light mass with high backspin",2,-90,18
+1,25,0.2,0.34,0,2800,37,"Light mass with high backspin",2,-90,19
+1.8,28,1,18.36,0,3000,34,"Light mass with high backspin",2,-90,20
+1.4,26,2,0.35,0,1600,34,"Backspin axis tuning",3,-100,21
+1.4,26,2,0.39,0,1600,35,"Backspin axis tuning",3,-80,22
+1.2,27,3,0.06,0,2000,33,"Backspin axis tuning",3,-110,23
+1.6,25,1.5,1.15,0,2200,36,"Backspin axis tuning",3,-70,24
+1,28,4,0.07,0,1400,32,"Backspin axis tuning",3,-90,25
+1.4,27,2,23.15,0,1500,32,"Topspin calibration",3,90,26
+1.2,30,3,48.88,0,1800,29,"Topspin calibration",3,90,27
+1.6,25,1.5,5.47,0,2000,35,"Topspin calibration",3,90,28
+1,24,4,7.85,0,2200,37,"Topspin calibration",3,90,29
+1.8,29,2.5,75.65,0,1200,31,"Topspin calibration",3,90,30
+1.4,26,2,0.32,-2,1600,34,"Yaw-only lateral control",4,-90,31
+1.4,26,2,0.32,2,1600,34,"Yaw-only lateral control",4,-90,32
+1.2,27,3,0.09,-1,1800,35,"Yaw-only lateral control",4,-90,33
+1.2,27,3,0.09,1,1800,35,"Yaw-only lateral control",4,-90,34
+1.6,28,2.5,0.05,3,1400,33,"Yaw-only lateral control",4,-90,35
+1.4,26,2,0.61,0,1600,34,"Oblique spin-induced steering",4,-60,36
+1.4,26,2,0.61,0,1600,34,"Oblique spin-induced steering",4,-120,37
+1.2,27,3,0.1,0,1800,35,"Oblique spin-induced steering",4,-75,38
+1.2,27,3,0.1,0,1800,35,"Oblique spin-induced steering",4,-105,39
+1.6,28,2.5,0.07,0,1400,33,"Oblique spin-induced steering",4,-70,40
+1.4,27,2,0.1,0,1700,34,"Near-optimum backspin manifold",5,-90,41
+1.4,27.5,2.5,0.06,0,1700,34.5,"Near-optimum backspin manifold",5,-90,42
+1.4,26.5,3,0.19,0,1600,33.5,"Near-optimum backspin manifold",5,-90,43
+1.4,28,2,0.04,0,1800,35,"Near-optimum backspin manifold",5,-90,44
+1.4,27.5,3.5,0.08,0,1500,33,"Near-optimum backspin manifold",5,-90,45
+0.4,27,2,0.12,0,1700,34,"Height and mass sensitivity sweep",5,-90,46
+1.8,27,2,0.09,0,1700,34,"Height and mass sensitivity sweep",5,-90,47
+1.4,27,1,0.18,0,1700,34,"Height and mass sensitivity sweep",5,-90,48
+1.4,27,6,0.11,0,1700,34,"Height and mass sensitivity sweep",5,-90,49
+1.4,27,0.5,0.95,0,1700,34,"Height and mass sensitivity sweep",5,-90,50
+1.84,44.89,0.39,0,-86.38,1502.53,84.64,"VANILLA_BO",6,3.25,51
+1.37,41.46,6.72,0.01,-74.25,302.97,-28.32,"VANILLA_BO",6,47.75,52
+1.35,47.13,4.06,0.01,7.07,333.96,-31.05,"VANILLA_BO",6,37.58,53
+0.94,23.32,0.94,54.59,-0.09,0,38.29,"VANILLA_BO",6,4.05,54
+0.23,0.04,3.58,0,-10.29,503.62,1.93,"VANILLA_BO",6,124.21,55
+0.63,27.12,5.69,15.11,-7.77,402.72,26.2,"VANILLA_BO",6,-16.01,56
+1.11,9.97,4.74,0,-66.6,1383.21,81.68,"VANILLA_BO",6,-57.57,57
+0.73,12.95,2.04,0.01,-19.04,2662.32,-22.68,"VANILLA_BO",6,-88.05,58
+0.9,5.06,7.84,0,6.77,1998.14,87.1,"VANILLA_BO",6,130.4,59
+1.26,28.84,1.63,0.01,-42.84,900.94,-39.56,"VANILLA_BO",6,129.07,60
+1,24,2,83.85,0,0,38.2,"No-spin trust-region refinement",7,0,61
+1,24,2,84.6,0,0,37.8,"No-spin trust-region refinement",7,0,62
+1,24.3,2,66.15,0,0,38,"No-spin trust-region refinement",7,0,63
+1,23.7,2,96.08,0,0,38,"No-spin trust-region refinement",7,0,64
+1.1,24,2,81.61,0,0,38,"No-spin trust-region refinement",7,0,65
+1,23.8,2,73.01,0,150,37.6,"Micro-spin assisted fine-tuning",7,-90,66
+1,23.9,2,56.55,0,250,37.8,"Micro-spin assisted fine-tuning",7,-90,67
+1,24,2,58.18,0,200,37.2,"Micro-spin assisted fine-tuning",7,-90,68
+1.1,23.8,2,70.4,0,150,38,"Micro-spin assisted fine-tuning",7,-90,69
+1,24,2,98.58,0,100,38.1,"Micro-spin assisted fine-tuning",7,90,70
+1.86,50,9.22,0,-64.62,1118.35,85.04,"VANILLA_BO",8,-143.75,71
+1.88,2.2,6.68,0.01,14.86,2615.92,-43.6,"VANILLA_BO",8,123.29,72
+1.94,50,10,0.03,-27.98,807.38,-7.8,"VANILLA_BO",8,71.96,73
+2,0,0.01,0.01,-41.27,2614.56,61.05,"VANILLA_BO",8,-57.48,74
+2,50,2.54,0,57.93,2549.03,40.47,"VANILLA_BO",8,100.64,75
+0,23.27,3.23,49.28,0.09,0,34.42,"VANILLA_BO",8,29.79,76
+0.99,44.64,1.73,0,37.4,2318.57,72.87,"VANILLA_BO",8,-74.99,77
+0.14,39.59,8.49,0,-73.47,2575.08,69.61,"VANILLA_BO",8,-100.17,78
+1.98,50,1.84,0.01,59.3,1702.99,-44.97,"VANILLA_BO",8,111.26,79
+2,50,0.01,0.37,35.17,1435.14,28,"VANILLA_BO",8,75.22,80
+1,24.02,2,98.59,0,100,38.05,"Micro-topspin ridge optimization",9,90,81
+1,23.98,2,97.57,0,100,38.15,"Micro-topspin ridge optimization",9,90,82
+1,24.03,2,97.97,0,110,38.12,"Micro-topspin ridge optimization",9,89,83
+1,23.97,2,97.71,0,90,38.08,"Micro-topspin ridge optimization",9,91,84
+1,24,2,97.89,0.1,100,38.1,"Micro-topspin ridge optimization",9,88.5,85
+1,24,2,97.89,-0.1,100,38.1,"Micro-topspin ridge optimization",9,91.5,86
+1,24,2,96.6,0,95,38.1,"Micro-topspin ridge optimization",9,90,87
+0.95,24,2,97.75,0,100,38.1,"Height/mass fine-tuning near the ridge",9,90,88
+1.05,24,2,99.06,0,100,38.1,"Height/mass fine-tuning near the ridge",9,90,89
+1,24,1.9,96.97,0,100,38.1,"Height/mass fine-tuning near the ridge",9,90,90
+0.02,23.19,2.01,0.03,9.67,751.29,6.38,"VANILLA_BO",10,78.1,91
+0.3,43.22,3.5,0,-39.44,1113.38,17.65,"VANILLA_BO",10,147.83,92
+2,15.19,10,0.09,17.08,2169.39,16.71,"VANILLA_BO",10,177.6,93
+1.04,21.49,2.08,0.41,-30.89,2954.85,35.19,"VANILLA_BO",10,-125.66,94
+2,47.51,2.52,0,-88.46,1539.91,73.08,"VANILLA_BO",10,-153.75,95
+2,22.04,2.19,4.31,3.08,2179.47,59.94,"VANILLA_BO",10,95.33,96
+0,22.06,1.05,0,73.75,2810.65,-5.1,"VANILLA_BO",10,56.2,97
+1.65,41.88,4.88,0.03,53.19,1946.82,1.27,"VANILLA_BO",10,98.7,98
+2,21.68,1.59,0.01,63.36,2803.21,-11.87,"VANILLA_BO",10,-66.79,99
+2,23.29,2.05,63.34,-2.61,0,41.19,"VANILLA_BO",10,82.53,100
+1.05,24,2,96.6,0,100,38.11,"Ultra-fine pitch–v0–h0 co-tuning on the ridge",11,90,101
+1.05,24,2,99.15,0,100,38.09,"Ultra-fine pitch–v0–h0 co-tuning on the ridge",11,90,102
+1.05,24.01,2,96.38,0,100,38.1,"Ultra-fine pitch–v0–h0 co-tuning on the ridge",11,90,103
+1.05,23.99,2,98.63,0,100,38.1,"Ultra-fine pitch–v0–h0 co-tuning on the ridge",11,90,104
+1.05,24,2,96.47,0,100,38.1,"Ultra-fine pitch–v0–h0 co-tuning on the ridge",11,90,105
+1.05,24,2,99.02,0,102,38.1,"Micro rpm/axis/yaw refinement at best h0",11,90,106
+1.05,24,2,96.78,0,98,38.1,"Micro rpm/axis/yaw refinement at best h0",11,90,107
+1.05,24,2,99.01,0.02,100,38.1,"Micro rpm/axis/yaw refinement at best h0",11,89.7,108
+1.05,24,2,99.01,-0.02,100,38.1,"Micro rpm/axis/yaw refinement at best h0",11,90.3,109
+1.05,24,2,99.07,0,101,38.1,"Micro rpm/axis/yaw refinement at best h0",11,90.1,110
+1.8,34.16,9.59,0,35.21,2516.06,76.9,"VANILLA_BO",12,-76.95,111
+1.07,23.21,3.64,59.16,-1.44,0,34.34,"VANILLA_BO",12,-42.64,112
+0,9.36,10,0.02,-16.9,1780.59,59.81,"VANILLA_BO",12,157.92,113
+1.08,24.09,2.56,4.35,-22.52,1057.84,66.96,"VANILLA_BO",12,179.21,114
+1.48,22.59,9.16,0.01,53.18,219.5,-13.98,"VANILLA_BO",12,155.93,115
+0.94,21.1,9.55,0.01,-33.38,1842.58,-14.75,"VANILLA_BO",12,130.43,116
+2,36.67,6.93,0,-51,2096.82,59.68,"VANILLA_BO",12,-48.7,117
+1.1,2.93,4.31,0,-87.57,2222.98,-31.13,"VANILLA_BO",12,-121.2,118
+2,29.35,1.75,0.21,20.02,1225.65,59.7,"VANILLA_BO",12,180,119
+1.85,35.4,3.62,0.03,2.02,504.08,57.93,"VANILLA_BO",12,-159.83,120
+1.05,24,2,99.24,0,100.3,38.09,"Ultra-fine micro-topspin ridge exploitation",13,90.02,121
+1.05,24,2,99.06,0,99.7,38.09,"Ultra-fine micro-topspin ridge exploitation",13,89.98,122
+1.05,24,2,99.44,0,100,38.09,"Ultra-fine micro-topspin ridge exploitation",13,90,123
+1.05,24,2,98.87,0,100,38.09,"Ultra-fine micro-topspin ridge exploitation",13,90,124
+1.05,24,2,99.2,0,100,38.09,"Ultra-fine micro-topspin ridge exploitation",13,89.95,125
+1.05,24,2,99.2,0,100,38.09,"Ultra-fine micro-topspin ridge exploitation",13,90.05,126
+1.05,24,2,99.18,0,100.1,38.09,"Ultra-fine micro-topspin ridge exploitation",13,90,127
+1.05,24,2,99.13,0,99.9,38.09,"Ultra-fine micro-topspin ridge exploitation",13,90,128
+1.05,24,2,99.32,0.01,100.2,38.09,"Ultra-fine micro-topspin ridge exploitation",13,90.03,129
+1.05,24,2,98.97,-0.01,99.8,38.09,"Ultra-fine micro-topspin ridge exploitation",13,89.97,130
+2,23.66,3.25,0.22,36.81,521.79,38.5,"VANILLA_BO",14,96.43,131
+0.3,43.22,3.5,0,-39.44,1113.38,17.65,"VANILLA_BO",14,147.83,132
+2,28.94,2.16,0,-79.07,1083.32,29.88,"VANILLA_BO",14,180,133
+1.55,0,9.94,0,-45.79,2959.95,75.61,"VANILLA_BO",14,-115.96,134
+1.3,18.96,5.26,0.01,-54.42,1546.43,69.98,"VANILLA_BO",14,-49.91,135
+1.07,18.69,6.6,0.08,-14.1,2182.21,68.47,"VANILLA_BO",14,-80.23,136
+0.29,13,0.01,0.01,62.35,2811.97,-6.05,"VANILLA_BO",14,56.39,137
+1.65,41.88,4.88,0.03,53.19,1946.82,1.27,"VANILLA_BO",14,98.7,138
+0.04,0,10,0,71.39,2819.76,-16.15,"VANILLA_BO",14,-0.73,139
+0.86,21.94,9.1,0.03,-54.47,685.51,28.6,"VANILLA_BO",14,51.06,140
+1.05,24,2.01,99.32,0,99,38.08,"Ultra-fine ridge co-tuning",15,90.02,141
+1.05,24,2.01,99.32,0,99,38.08,"Ultra-fine ridge co-tuning",15,90,142
+1.05,24,2.01,99.32,0,99,38.08,"Ultra-fine ridge co-tuning",15,89.98,143
+1.05,24,2.01,99.3,0,99,38.09,"Ultra-fine ridge co-tuning",15,89.98,144
+1.05,24,2,99.26,0,100,38.08,"Ultra-fine ridge co-tuning",15,90.02,145
+1.05,24,2,99.26,0,100,38.08,"Ultra-fine ridge co-tuning",15,90,146
+1.05,24,2,99.26,0,100,38.08,"Ultra-fine ridge co-tuning",15,89.98,147
+1.05,24,2,99.26,0,100,38.09,"Ultra-fine ridge co-tuning",15,89.98,148
+1.05,24,2,99.16,0,101,38.08,"Ultra-fine ridge co-tuning",15,90.02,149
+1.05,24,2,99.16,0,101,38.08,"Ultra-fine ridge co-tuning",15,90,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0,0.5,0.25,"EY + L-cys, no base",0,1,0,0,1.73,1
+2.6,0,0,0,0,0.5,0.5,"EY + L-cys, no base",0,1,0,0,0.25,2
+3.4,0,0,0,0,0.75,0.25,"EY + L-cys, no base",0,1,0,0,2.05,3
+2.8,0,0,0,0,0.75,0.5,"EY + L-cys, no base",0,1,0,0,0.28,4
+3.6,0,0,0,0,1,0.25,"EY + L-cys, no base",0,1,0,0,2.21,5
+3,0,0,0,0.25,0.5,0.25,"EY + L-cys with small NaOH",0,1,0,0,2.5,6
+2.6,0,0,0,0.25,0.5,0.5,"EY + L-cys with small NaOH",0,1,0,0,0.35,7
+3.4,0,0,0,0.25,0.75,0.25,"EY + L-cys with small NaOH",0,1,0,0,3.09,8
+2.8,0,0,0,0.25,0.75,0.5,"EY + L-cys with small NaOH",0,1,0,0,0.4,9
+3.6,0,0,0,0.25,1,0.25,"EY + L-cys with small NaOH",0,1,0,0,3.4,10
+2.4,0,0,0,0,0.5,0,"Baseline (no dye) with L-cys",0,2,0,0,3.98,11
+3,0,0,0,0,0.75,0,"Baseline (no dye) with L-cys",0,2,0,0,5.04,12
+3.6,0,0,0,0,1,0,"Baseline (no dye) with L-cys",0,2,0,0,4.81,13
+2.8,0,0,0,0,0.25,0,"Baseline (no dye) with L-cys",0,2,0,0,2.97,14
+4,0,0,0,0,0.75,0,"Baseline (no dye) with L-cys",0,2,0,0,4.27,15
+2.4,0,0,0,0,0.75,0.25,"EY sensitization vs baseline",0,2,0,0,1.93,16
+3,0,0,0,0,0.5,0.25,"EY sensitization vs baseline",0,2,0,0,1.73,17
+3.6,0,0,0,0,0.75,0.5,"EY sensitization vs baseline",0,2,0,0,0.33,18
+2.8,0,0,0,0,1,0.25,"EY sensitization vs baseline",0,2,0,0,2.17,19
+3.8,0,0,0,0,0.5,0.5,"EY sensitization vs baseline",0,2,0,0,0.3,20
+2.2,0,0,0,0,0.75,0.25,"No salt (preferred)",0,3,0,0,1.86,21
+2.8,0,0,0,0,0.75,0.5,"No salt (preferred)",0,3,0,0,0.28,22
+3.4,0,0,0,0,0.75,0.25,"No salt (preferred)",0,3,0,0,2.05,23
+4,0,0,0,0,0.75,0.5,"No salt (preferred)",0,3,0,0,0.36,24
+3,0,0,0,0,0.5,0.25,"No salt (preferred)",0,3,0,0,1.73,25
+2.2,0,0,0.25,0,0.75,0.25,"Low NaCl (0.25 mL)",0,3,0,0,1.97,26
+2.8,0,0,0.25,0,0.75,0.5,"Low NaCl (0.25 mL)",0,3,0,0,0.3,27
+3.4,0,0,0.25,0,0.75,0.25,"Low NaCl (0.25 mL)",0,3,0,0,2.23,28
+4,0,0,0.25,0,0.75,0.5,"Low NaCl (0.25 mL)",0,3,0,0,0.39,29
+3,0,0,0.25,0,0.5,0.25,"Low NaCl (0.25 mL)",0,3,0,0,1.84,30
+2.6,0,0,0,0,0.75,0,"RhodamineB sensitization",0.25,4,0,0,1,31
+3.2,0,0,0,0,0.5,0,"RhodamineB sensitization",0.25,4,0,0,0.92,32
+2.8,0,0,0,0,1,0,"RhodamineB sensitization",0.25,4,0,0,1.14,33
+3.8,0,0,0,0,0.75,0,"RhodamineB sensitization",0.25,4,0,0,1.11,34
+3,0,0,0,0,0.75,0,"RhodamineB sensitization",0.5,4,0,0,0.08,35
+2.6,0,0,0,0,0.75,0,"MethyleneBlue sensitization",0,4,0.25,0,0.83,36
+3.2,0,0,0,0,0.5,0,"MethyleneBlue sensitization",0,4,0.25,0,0.79,37
+2.8,0,0,0,0,1,0,"MethyleneBlue sensitization",0,4,0.25,0,0.93,38
+3.8,0,0,0,0,0.75,0,"MethyleneBlue sensitization",0,4,0.25,0,0.97,39
+3,0,0,0,0,0.75,0,"MethyleneBlue sensitization",0,4,0.5,0,0.3,40
+3,0,0,0,0,0.5,0.25,"High-pH boundary (sodium disilicate)",0,5,0,0.25,2.04,41
+2.4,0,0,0,0,0.75,0.25,"High-pH boundary (sodium disilicate)",0,5,0,0.25,2.23,42
+3.6,0,0,0,0,0.5,0.5,"High-pH boundary (sodium disilicate)",0,5,0,0.25,0.33,43
+2.8,0,0,0,0,1,0.25,"High-pH boundary (sodium disilicate)",0,5,0,0.25,2.48,44
+3.4,0,0,0,0,0.75,0.5,"High-pH boundary (sodium disilicate)",0,5,0,0.25,0.35,45
+2.4,0.25,0,0,0,0.75,0.25,"Minimal PVP capping",0,5,0,0,1.68,46
+3,0.25,0,0,0,0.5,0.25,"Minimal PVP capping",0,5,0,0,1.63,47
+3.6,0.25,0,0,0,0.75,0.5,"Minimal PVP capping",0,5,0,0,0.37,48
+2.8,0.25,0,0,0,1,0.25,"Minimal PVP capping",0,5,0,0,1.94,49
+3.4,0.25,0,0,0,0.5,0.5,"Minimal PVP capping",0,5,0,0,0.31,50
+3.2,0,0,0,0,0.75,0,"Exploit dye-free optimum ridge",0,6,0,0,4.96,51
+3.2,0,0,0,0,1,0,"Exploit dye-free optimum ridge",0,6,0,0,5.24,52
+3,0,0,0,0,1,0,"Exploit dye-free optimum ridge",0,6,0,0,5.36,53
+2.8,0,0,0,0,0.75,0,"Exploit dye-free optimum ridge",0,6,0,0,5.06,54
+3.4,0,0,0,0,1,0,"Exploit dye-free optimum ridge",0,6,0,0,5.05,55
+3.2,0,0,0,0.25,0.75,0,"Micro pH tuning with tiny base",0,6,0,0,7.4,56
+3.2,0,0,0,0.25,1,0,"Micro pH tuning with tiny base",0,6,0,0,8.1,57
+3,0,0,0,0.25,0.75,0,"Micro pH tuning with tiny base",0,6,0,0,7.39,58
+2.8,0,0,0,0.25,0.75,0,"Micro pH tuning with tiny base",0,6,0,0,7.3,59
+3,0,0,0,0.25,1,0,"Micro pH tuning with tiny base",0,6,0,0,8.09,60
+3.4,0,0,0,0.25,1,0,"Refine ridge at NaOH=0.25 mL",0,7,0,0,8.02,61
+3.6,0,0,0,0.25,1,0,"Refine ridge at NaOH=0.25 mL",0,7,0,0,7.86,62
+3.2,0,0,0,0.25,1.25,0,"Refine ridge at NaOH=0.25 mL",0,7,0,0,8,63
+3.4,0,0,0,0.25,0.75,0,"Refine ridge at NaOH=0.25 mL",0,7,0,0,7.34,64
+2.6,0,0,0,0.25,1,0,"Refine ridge at NaOH=0.25 mL",0,7,0,0,7.8,65
+3.2,0,0,0,0.5,1,0,"Test higher base (NaOH=0.5 mL)",0,7,0,0,10.22,66
+3,0,0,0,0.5,1,0,"Test higher base (NaOH=0.5 mL)",0,7,0,0,9.97,67
+3.4,0,0,0,0.5,0.75,0,"Test higher base (NaOH=0.5 mL)",0,7,0,0,9.22,68
+3.2,0,0,0,0.5,1.25,0,"Test higher base (NaOH=0.5 mL)",0,7,0,0,10.18,69
+3.2,0,0,0.25,0.25,1,0,"Ionic strength sentinel at optimum pH",0,7,0,0,8.94,70
+3.4,0,0,0,0.5,1,0,"Refine ridge at NaOH=0.50 mL",0,8,0,0,10.36,71
+3.2,0,0,0,0.5,0.75,0,"Refine ridge at NaOH=0.50 mL",0,8,0,0,9.15,72
+2.8,0,0,0,0.5,1,0,"Refine ridge at NaOH=0.50 mL",0,8,0,0,9.64,73
+3,0,0,0,0.5,1.25,0,"Refine ridge at NaOH=0.50 mL",0,8,0,0,9.85,74
+3.2,0,0,0.25,0.5,1,0,"Ionic strength synergy at NaOH=0.50 mL",0,8,0,0,11.7,75
+3.2,0,0,0.5,0.5,1,0,"Ionic strength synergy at NaOH=0.50 mL",0,8,0,0,13.01,76
+3.2,0,0,0.25,0.5,1.25,0,"Ionic strength synergy at NaOH=0.50 mL",0,8,0,0,11.42,77
+3.4,0,0,0.25,0.5,1,0,"Ionic strength synergy at NaOH=0.50 mL",0,8,0,0,11.95,78
+3.2,0,0,0,0.75,1,0,"Higher-base boundary (NaOH=0.75 mL)",0,8,0,0,10.91,79
+3,0,0,0,0.75,1,0,"Higher-base boundary (NaOH=0.75 mL)",0,8,0,0,10.54,80
+3.2,0,0,0.75,0.5,1,0,"Salt sweep around current best (NaOH=0.5 mL)",0,9,0,0,14.11,81
+3.4,0,0,0.75,0.5,1,0,"Salt sweep around current best (NaOH=0.5 mL)",0,9,0,0,14.64,82
+3.2,0,0,1,0.5,1,0,"Salt sweep around current best (NaOH=0.5 mL)",0,9,0,0,14.88,83
+3.4,0,0,1,0.5,1,0,"Salt sweep around current best (NaOH=0.5 mL)",0,9,0,0,15.55,84
+3.6,0,0,0.5,0.5,1,0,"Salt sweep around current best (NaOH=0.5 mL)",0,9,0,0,13.64,85
+3.2,0,0,0.5,0.75,1,0,"Salt–base synergy at higher base (NaOH=0.75 mL)",0,9,0,0,14.78,86
+3.2,0,0,0.25,0.75,1,0,"Salt–base synergy at higher base (NaOH=0.75 mL)",0,9,0,0,12.84,87
+3.4,0,0,0.5,0.75,1,0,"Salt–base synergy at higher base (NaOH=0.75 mL)",0,9,0,0,15.42,88
+3.2,0,0,0.5,0.5,1.25,0,"Boost hole scavenging under optimal base/salt",0,9,0,0,12.4,89
+3.2,0,0,0.5,0.5,1.5,0,"Boost hole scavenging under optimal base/salt",0,9,0,0,11.89,90
+3.4,0,0,1.25,0.5,1,0,"Extend NaCl beyond current best at NaOH=0.5 mL",0,10,0,0,15.98,91
+3.4,0,0,1.75,0.5,1,0,"Extend NaCl beyond current best at NaOH=0.5 mL",0,10,0,0,15.02,92
+3.2,0,0,1.25,0.5,1,0,"Extend NaCl beyond current best at NaOH=0.5 mL",0,10,0,0,15.2,93
+3.2,0,0,1.5,0.5,1,0,"Extend NaCl beyond current best at NaOH=0.5 mL",0,10,0,0,14.99,94
+3.4,0,0,0.75,0.75,1,0,"Salt–base synergy at higher base",0,10,0,0,17.41,95
+3.4,0,0,1,0.75,1,0,"Salt–base synergy at higher base",0,10,0,0,18.86,96
+3.2,0,0,1,1,1,0,"Salt–base synergy at higher base",0,10,0,0,16.95,97
+3.4,0,0,1,1,1,0,"Salt–base synergy at higher base",0,10,0,0,17.97,98
+3.8,0,0,1,0.5,1,0,"Fine-tune P10 and donor at best base/salt",0,10,0,0,16.3,99
+3.4,0,0,1,0.5,0.75,0,"Fine-tune P10 and donor at best base/salt",0,10,0,0,14.73,100
+3.4,0,0,1.25,0.75,1,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,19.51,101
+3.6,0,0,1.25,0.75,1,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,20.4,102
+3.8,0,0,1.25,0.75,1,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,21,103
+3.4,0,0,1.5,0.75,1,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,19.42,104
+3.6,0,0,1.5,0.75,1,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,20.28,105
+3.8,0,0,1.5,0.75,1,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,20.84,106
+3.4,0,0,1.25,0.75,0.75,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,17.74,107
+3.6,0,0,1.25,0.75,0.75,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,18.47,108
+3.4,0,0,1.75,0.75,1,0,"NaOH=0.75 mL with NaCl=1.25–1.5 mL maximizes HER; fine-tune P10 and LCysteine",0,11,0,0,18.77,109
+3.4,0,0,1.25,1,1,0,"Boundary check: NaOH=1.0 mL with elevated NaCl",0,11,0,0,18.92,110
+4,0,0,1.25,0.75,1,0,"Ionic strength push at NaOH=0.75 mL",0,12,0,0,21.25,111
+4,0,0,1.5,0.75,1,0,"Ionic strength push at NaOH=0.75 mL",0,12,0,0,21.07,112
+4,0,0,2,0.75,1,0,"Ionic strength push at NaOH=0.75 mL",0,12,0,0,18.62,113
+4.2,0,0,1.25,0.75,1,0,"P10 mass refinement at best salt/base",0,12,0,0,21.16,114
+4.2,0,0,1.5,0.75,1,0,"P10 mass refinement at best salt/base",0,12,0,0,20.96,115
+3.8,0,0,1.25,1,1,0,"Higher-base synergy with elevated salt",0,12,0,0,20.39,116
+3.8,0,0,1.5,1,1,0,"Higher-base synergy with elevated salt",0,12,0,0,20.71,117
+4,0,0,1.5,1.25,1,0,"Higher-base synergy with elevated salt",0,12,0,0,16.66,118
+4.2,0,0,1.5,1,1,0,"Higher-base synergy with elevated salt",0,12,0,0,20.77,119
+4,0,0,1.5,0.75,1.25,0,"Hole scavenger fine-tune near optimum",0,12,0,0,20.78,120
+4.4,0,0,1.25,0.75,1,0,"Scale P10 at NaOH=0.75 mL and NaCl=1.25 mL",0,13,0,0,20.74,121
+4.6,0,0,1.25,0.75,1,0,"Scale P10 at NaOH=0.75 mL and NaCl=1.25 mL",0,13,0,0,20.02,122
+4.8,0,0,1.25,0.75,1,0,"Scale P10 at NaOH=0.75 mL and NaCl=1.25 mL",0,13,0,0,19.05,123
+4.4,0,0,1.25,0.75,1.25,0,"Scale P10 at NaOH=0.75 mL and NaCl=1.25 mL",0,13,0,0,21.06,124
+4.8,0,0,1.25,0.75,1.25,0,"Scale P10 at NaOH=0.75 mL and NaCl=1.25 mL",0,13,0,0,20.09,125
+4.4,0,0,1.5,0.75,1,0,"Test higher NaCl edge at optimal base",0,13,0,0,20.53,126
+4.6,0,0,1.5,0.75,1,0,"Test higher NaCl edge at optimal base",0,13,0,0,19.8,127
+4.8,0,0,1.5,0.75,1,0,"Test higher NaCl edge at optimal base",0,13,0,0,18.82,128
+4.6,0,0,1.25,1,1,0,"Boundary check at NaOH=1.0 mL with high P10",0,13,0,0,19.43,129
+4.6,0,0,1.5,1,1,0,"Boundary check at NaOH=1.0 mL with high P10",0,13,0,0,19.51,130
+4,0,0,1.25,0.75,1.25,0,"Fine-tune LCys and NaCl at NaOH=0.75, P10=4.0",0,14,0,0,20.85,131
+4,0,0,1.25,0.75,0.75,0,"Fine-tune LCys and NaCl at NaOH=0.75, P10=4.0",0,14,0,0,19.04,132
+4,0,0,1,0.75,1,0,"Fine-tune LCys and NaCl at NaOH=0.75, P10=4.0",0,14,0,0,20.43,133
+4,0,0,0.75,0.75,1,0,"Fine-tune LCys and NaCl at NaOH=0.75, P10=4.0",0,14,0,0,18.62,134
+4,0,0,1.75,0.75,1,0,"Fine-tune LCys and NaCl at NaOH=0.75, P10=4.0",0,14,0,0,20.13,135
+4,0,0,1.25,1,1,0,"Check higher base (NaOH=1.0 mL) near the salt optimum",0,14,0,0,20.66,136
+4,0,0,1.5,1,1,0,"Check higher base (NaOH=1.0 mL) near the salt optimum",0,14,0,0,20.92,137
+4.2,0,0,1.25,0.75,1.25,0,"Assess P10 sensitivity at LCys=1.25",0,14,0,0,21.1,138
+3.8,0,0,1.5,0.75,1.25,0,"Assess P10 sensitivity at LCys=1.25",0,14,0,0,20.42,139
+4,0,0.25,1,0.75,1,0,"SDS sentinel for dispersion effects",0,14,0,0,13.07,140
+3.8,0,0,1.25,0.75,1.25,0,"Sharpen the optimum ridge with LCys=1.25 at NaOH=0.75",0,15,0,0,20.33,141
+4.2,0,0,1.5,0.75,1.25,0,"Sharpen the optimum ridge with LCys=1.25 at NaOH=0.75",0,15,0,0,20.87,142
+4.4,0,0,1,0.75,1.25,0,"Sharpen the optimum ridge with LCys=1.25 at NaOH=0.75",0,15,0,0,20.49,143
+4.2,0,0,1,0.75,1.25,0,"Sharpen the optimum ridge with LCys=1.25 at NaOH=0.75",0,15,0,0,20.45,144
+4,0,0,1.5,1,1.25,0,"Probe NaOH=1.0 mL plateau at elevated salt",0,15,0,0,21.56,145
+3.8,0,0,1.5,1,1.25,0,"Probe NaOH=1.0 mL plateau at elevated salt",0,15,0,0,21.06,146
+4,0,0,1.25,1,1.25,0,"Probe NaOH=1.0 mL plateau at elevated salt",0,15,0,0,21.48,147
+4.4,0,0,1.25,0.5,1.25,0,"Lower-base sentinel at NaOH=0.5 mL",0,15,0,0,16.64,148
+4.2,0,0,1.5,0.5,1.25,0,"Lower-base sentinel at NaOH=0.5 mL",0,15,0,0,16.8,149
+5,0,0,1.25,0.75,1,0,"Catalyst mass stress-test",0,15,0,0,17.89,150

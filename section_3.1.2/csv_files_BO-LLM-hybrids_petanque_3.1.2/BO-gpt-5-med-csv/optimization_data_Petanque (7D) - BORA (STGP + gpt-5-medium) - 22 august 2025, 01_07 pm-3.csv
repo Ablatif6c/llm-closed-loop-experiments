@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,38,10,0,0,0,25,"Heavy Ballistic (No Spin)",1,0,1
+2,40,8,0,0,0,22,"Heavy Ballistic (No Spin)",1,0,2
+2,35,9,0,0,1200,22,"Heavy Moderate Backspin",1,-90,3
+2,38,10,0,0,1000,20,"Heavy Moderate Backspin",1,-90,4
+2,45,10,0,0,800,18,"High v0, Low Pitch (Heavy)",1,-90,5
+2,50,9,0,0,600,15,"High v0, Low Pitch (Heavy)",1,-90,6
+2,37,8,0,-0.5,1000,23,"Yaw Symmetry Check",1,-90,7
+2,37,8,0,0.5,1000,23,"Yaw Symmetry Check",1,-90,8
+2,36,9,0,0,1200,22,"Spin-Axis Perturbation (Heavy)",1,-75,9
+2,36,9,0,0,1200,22,"Spin-Axis Perturbation (Heavy)",1,-105,10
+2,36,5,0,0,1200,24,"Medium Mass Backspin Baseline",2,-90,11
+2,34,4,0,0,1400,26,"Medium Mass Backspin Baseline",2,-90,12
+2,35,4,0.04,0,400,22,"Spin Ramp (CL Sensitivity)",2,-90,13
+2,35,4,0,0,1800,22,"Spin Ramp (CL Sensitivity)",2,-90,14
+2,35,5,0,0,1200,23,"Axis Sweep (Lift Orientation)",2,-60,15
+2,35,5,0,0,1200,23,"Axis Sweep (Lift Orientation)",2,-120,16
+2,40,5,0,0,1600,18,"Low Pitch, High Spin (Medium Mass)",2,-90,17
+2,42,3.5,0,0,1600,16,"Low Pitch, High Spin (Medium Mass)",2,-90,18
+2,38,5,0.01,0,1500,25,"Near-Ballistic Axis (CL≈0)",2,0,19
+2,38,5,0.01,0,1500,25,"Near-Ballistic Axis (CL≈0)",2,180,20
+2,32,1,0,0,1200,28,"Light Mass, Moderate Backspin",3,-90,21
+2,34,0.8,0,0,1000,26,"Light Mass, Moderate Backspin",3,-90,22
+2,35,0.8,0,0,2000,24,"Light Mass, Strong Backspin",3,-90,23
+2,37,0.6,0,0,2200,22,"Light Mass, Strong Backspin",3,-90,24
+2,30,1,3.43,0,0,30,"Light Mass, Near-Ballistic",3,0,25
+2,33,0.6,1.34,0,0,27,"Light Mass, Near-Ballistic",3,0,26
+2,40,1,0.89,0,1000,30,"Topspin Tests (Undershoot Control)",3,90,27
+2,42,0.8,6.42,0,1200,25,"Topspin Tests (Undershoot Control)",3,90,28
+2,34,1,0,-0.3,1200,26,"Tiny Yaw Lateral Check (Light)",3,-90,29
+2,34,1,0,0.3,1200,26,"Tiny Yaw Lateral Check (Light)",3,-90,30
+2,38,7,0,0,1000,22,"Mass Sensitivity: Heavy Pair",4,-90,31
+2,38,10,0,0,1000,22,"Mass Sensitivity: Heavy Pair",4,-90,32
+2,36,6,0,0,1200,23,"Mass Sensitivity: Medium Pair",4,-90,33
+2,36,4,0,0,1200,23,"Mass Sensitivity: Medium Pair",4,-90,34
+2,34,2,0,0,1400,24,"Mass Sensitivity: Light Pair",4,-90,35
+2,34,1,0,0,1400,24,"Mass Sensitivity: Light Pair",4,-90,36
+2,37,8,0.04,0,0,22,"Backspin vs No Spin @mass=8",4,0,37
+2,35,8,0,0,1200,22,"Backspin vs No Spin @mass=8",4,-90,38
+1.5,36,8,0,0,1200,22,"Release Height Sensitivity",4,-90,39
+2,36,8,0,0,1200,22,"Release Height Sensitivity",4,-90,40
+2,38,9,0,0,1200,24,"Sweet Spot Baseline (Heavy, Backspin)",5,-90,41
+2,40,9,0,0,1200,22,"Sweet Spot Baseline (Heavy, Backspin)",5,-90,42
+2,39,9,0,-0.2,1200,23,"Yaw Micro-Sweep",5,-90,43
+2,39,9,0,0.2,1200,23,"Yaw Micro-Sweep",5,-90,44
+2,39,9,0,0,1200,23,"Spin-Axis Micro-Perturbation",5,-85,45
+2,39,9,0,0,1200,23,"Spin-Axis Micro-Perturbation",5,-95,46
+2,39,9,0,0,1200,22,"Pitch Micro-Perturbation",5,-90,47
+2,39,9,0,0,1200,24,"Pitch Micro-Perturbation",5,-90,48
+2,38,9,0,0,1200,23,"v0 Micro-Perturbation",5,-90,49
+2,40,9,0,0,1200,23,"v0 Micro-Perturbation",5,-90,50
+1.19,32.86,6.83,0,-38.96,1894.8,50.43,"VANILLA_BO",6,-110.93,51
+0.73,35.44,5.72,0,-50.12,2169.18,85.71,"VANILLA_BO",6,-20.26,52
+1.7,24.31,7.08,1.78,-19.25,297.23,68.13,"VANILLA_BO",6,12.07,53
+0.93,32,3.31,0.01,35.49,1443.41,-29.96,"VANILLA_BO",6,88.57,54
+1.15,27.48,1.84,0.03,54.99,1977.83,49.16,"VANILLA_BO",6,28.91,55
+0.74,32.02,8.32,0,58,304.06,17.41,"VANILLA_BO",6,5.85,56
+2,25.61,2.91,0.01,16.5,2883.97,-29.22,"VANILLA_BO",6,-125.96,57
+1.95,50,0.01,0,73.67,1036.87,39.58,"VANILLA_BO",6,-7.8,58
+2,37.36,0.01,0.27,0,1321.76,23.96,"VANILLA_BO",6,90.51,59
+1.1,39.87,5.05,0,-46.74,1757.46,25.23,"VANILLA_BO",6,22.57,60
+2,44,0.8,9.24,0,1300,23,"Light-mass +90° axis: speed-up, lower pitch",7,90,61
+2,46,0.8,6.91,0,1300,22,"Light-mass +90° axis: speed-up, lower pitch",7,90,62
+2,40,0.8,7.65,0,1200,27,"Light-mass +90° axis: speed-down, higher pitch",7,90,63
+2,39,0.8,6.58,0,1200,29,"Light-mass +90° axis: speed-down, higher pitch",7,90,64
+2,42,0.8,1.03,0,800,25,"RPM sensitivity at best kinematics",7,90,65
+2,42,0.8,26.49,0,1600,25,"RPM sensitivity at best kinematics",7,90,66
+2,42,0.8,6.42,0,1200,25,"Axis micro-perturbation around +90°",7,85,67
+2,42,0.8,6.42,0,1200,25,"Axis micro-perturbation around +90°",7,95,68
+2,42,0.6,12.57,0,1200,25,"Mass bracketing near 0.8 kg",7,90,69
+2,42,1,4,0,1200,25,"Mass bracketing near 0.8 kg",7,90,70
+0,50,9.33,0,57.04,265.05,18.06,"VANILLA_BO",8,145.27,71
+0.16,34.13,1.75,0,-44.14,2899.08,-21.13,"VANILLA_BO",8,14.51,72
+0.31,10.58,6.56,0,72.68,2891.61,-29.06,"VANILLA_BO",8,-56.58,73
+1.63,17.21,8.49,0.01,72.07,2137.03,10.66,"VANILLA_BO",8,143.12,74
+1.85,14.24,2.82,0.01,-26.2,178.65,-43.79,"VANILLA_BO",8,93.93,75
+1.35,45.69,8.44,0,48.59,2762.16,18.68,"VANILLA_BO",8,-165.76,76
+1.37,14.27,8.65,0.01,-60.48,2668.84,51.31,"VANILLA_BO",8,-96.15,77
+0,21.52,4.45,0,78.03,2471.23,71.49,"VANILLA_BO",8,-140.44,78
+2,42.39,0.01,0.36,1.61,1691.57,29.55,"VANILLA_BO",8,91.34,79
+0.65,24.37,0.34,26.09,1.65,442.44,50.23,"VANILLA_BO",8,176.02,80
+2,42,0.8,37.53,0,1700,25,"RPM escalation at incumbent kinematics",9,90,81
+2,42,0.8,50.37,0,1800,25,"RPM escalation at incumbent kinematics",9,90,82
+2,41.5,0.8,42.25,0,1700,25,"v0 micro-perturbation @ higher rpm",9,90,83
+2,42.5,0.8,31.49,0,1700,25,"v0 micro-perturbation @ higher rpm",9,90,84
+2,42,0.8,48.38,0,1700,24,"Pitch micro-perturbation @ higher rpm",9,90,85
+2,42,0.8,27.72,0,1700,26,"Pitch micro-perturbation @ higher rpm",9,90,86
+2,42,0.8,37.52,0,1700,25,"Spin-axis micro-perturbation",9,88,87
+2,42,0.8,37.52,0,1700,25,"Spin-axis micro-perturbation",9,92,88
+2,42,0.6,68.38,0,1700,25,"Mass bracketing around 0.8 kg",9,90,89
+2,42,1,22.42,0,1700,25,"Mass bracketing around 0.8 kg",9,90,90
+0.19,2.14,6.07,0,-20.97,1069.02,-29.33,"VANILLA_BO",10,156.88,91
+1.13,44.32,8.73,0,26.25,1549.33,39.92,"VANILLA_BO",10,111.43,92
+0.4,28.82,8.31,0,-62.37,1816.43,-40.53,"VANILLA_BO",10,16.03,93
+2,41.62,0.01,0.01,-3.06,2512.17,-11.55,"VANILLA_BO",10,109.34,94
+0.18,31.32,4.93,0.29,-39,2905.98,75.59,"VANILLA_BO",10,-179.23,95
+0.62,9.11,7.91,0,-88.87,552.26,44.88,"VANILLA_BO",10,-134.65,96
+2,44.92,0.01,0.11,-2.38,1989.36,18.09,"VANILLA_BO",10,91.01,97
+0.22,4,6.15,0,46.71,1655.95,-14.13,"VANILLA_BO",10,-79.36,98
+0.23,23.24,7.45,0,-21.02,790.66,-34.58,"VANILLA_BO",10,117.53,99
+1.31,32.03,3.71,0,73.8,1911.4,67.53,"VANILLA_BO",10,107.39,100
+2,42,0.6,91.53,0,1800,25,"RPM escalation @ m=0.6, axis=+90°",11,90,101
+2,42,0.6,73.52,0,1900,24.5,"RPM escalation @ m=0.6, axis=+90°",11,90,102
+2,41.5,0.6,83.85,0,1800,24.5,"v0 micro-sweep @ m=0.6, rpm=1750–1850",11,90,103
+2,42.5,0.6,90.83,0,1800,24.5,"v0 micro-sweep @ m=0.6, rpm=1750–1850",11,90,104
+2,42,0.6,84.32,0,1800,24,"Pitch micro-sweep @ m=0.6, rpm≈1800",11,90,105
+2,42,0.6,71.22,0,1800,26,"Pitch micro-sweep @ m=0.6, rpm≈1800",11,90,106
+2,42,0.6,96.86,0,1800,24.5,"Spin-axis micro-perturbation @ m=0.6",11,88,107
+2,42,0.6,96.86,0,1800,24.5,"Spin-axis micro-perturbation @ m=0.6",11,92,108
+2,42,0.55,79.92,0,1800,24.5,"Mass bracket (0.55–0.65 kg) with best kinematics",11,90,109
+2,42,0.65,86.71,0,1800,24.5,"Mass bracket (0.55–0.65 kg) with best kinematics",11,90,110
+1.04,32.09,9.59,0,84.08,2512.42,-36.24,"VANILLA_BO",12,-38.23,111
+2,41.84,0.01,0.16,2.33,1817.22,20.63,"VANILLA_BO",12,115.93,112
+2,38.34,7.77,0,90,2503.25,90,"VANILLA_BO",12,-71.73,113
+0,14.63,0.15,0,11.35,93.79,90,"VANILLA_BO",12,-1.3,114
+0.46,17.4,2.06,0.01,74.49,1932.4,15.45,"VANILLA_BO",12,-84.24,115
+0,17.02,5.32,0,-65.35,2485.51,69.24,"VANILLA_BO",12,-67.37,116
+2,28.34,7.26,0.01,3.57,2056.99,-32.38,"VANILLA_BO",12,99.2,117
+0,23.08,5.37,1.61,-31.19,2348.78,71.33,"VANILLA_BO",12,104.15,118
+2,26.34,5.11,0,-75.45,2461.8,60.49,"VANILLA_BO",12,-79.67,119
+0,43.52,5.97,0,-57.28,717.7,-14.43,"VANILLA_BO",12,-59.68,120
+2,42,0.6,96.88,0,1800,24.5,"Axis detune around 90° at incumbent kinematics",13,88.2,121
+2,42,0.6,96.91,0,1800,24.5,"Axis detune around 90° at incumbent kinematics",13,88.8,122
+2,42,0.6,96.93,0,1800,24.5,"Axis detune around 90° at incumbent kinematics",13,89.4,123
+2,42,0.6,96.93,0,1800,24.5,"Axis detune around 90° at incumbent kinematics",13,90.6,124
+2,42,0.6,96.91,0,1800,24.5,"Axis detune around 90° at incumbent kinematics",13,91.2,125
+2,42,0.6,96.88,0,1800,24.5,"Axis detune around 90° at incumbent kinematics",13,91.8,126
+2,41.9,0.6,95.44,0,1800,24.5,"Kinematic micro co-tuning (v0, pitch)",13,89.4,127
+2,42.1,0.6,97.35,0,1800,24.5,"Kinematic micro co-tuning (v0, pitch)",13,90.6,128
+2,42,0.6,93.51,0,1800,24.4,"Kinematic micro co-tuning (v0, pitch)",13,89.4,129
+2,42,0.6,93.33,0,1805,24.5,"RPM fine-tune around 1800",13,89.4,130
+1.87,33.03,7.19,0,-38.83,1892.92,49.93,"VANILLA_BO",14,-117.43,131
+0.02,11.66,10,0.01,-40.3,2577.52,90,"VANILLA_BO",14,37.34,132
+0.08,23.83,9.86,0.1,16.77,313.54,82.2,"VANILLA_BO",14,49.71,133
+1.74,31.92,3.02,0.01,35.97,1443.31,-38.41,"VANILLA_BO",14,172.67,134
+0.91,20.87,5.03,0.01,73.57,1908.8,-4.22,"VANILLA_BO",14,126.96,135
+2,26.84,3.9,0.04,36.11,328.19,86.55,"VANILLA_BO",14,80.46,136
+1.99,10.4,0.01,0,41.06,2819.67,63.71,"VANILLA_BO",14,-65.44,137
+0.71,50,0.02,0.93,1.78,1408.36,47.74,"VANILLA_BO",14,-39.26,138
+1.88,0.78,9.74,0,55.03,1382.84,88.79,"VANILLA_BO",14,17.55,139
+2,41.8,0.34,0.01,-32.2,1829.04,-17.43,"VANILLA_BO",14,79.24,140
+2,42.15,0.6,96.95,0,1800,24.5,"Ultra-fine co-tuning around the observed peak ridge",15,90.6,141
+2,42.05,0.6,97.34,0,1800,24.5,"Ultra-fine co-tuning around the observed peak ridge",15,90.6,142
+2,42.1,0.6,97.68,0,1800,24.52,"Ultra-fine co-tuning around the observed peak ridge",15,90.6,143
+2,42.1,0.6,97,0,1800,24.48,"Ultra-fine co-tuning around the observed peak ridge",15,90.6,144
+2,42.1,0.6,97.34,0,1800,24.5,"Ultra-fine co-tuning around the observed peak ridge",15,90.7,145
+2,42.1,0.6,97.35,0,1800,24.5,"Ultra-fine co-tuning around the observed peak ridge",15,90.5,146
+2,42.1,0.6,98.58,0,1790,24.5,"Ultra-fine co-tuning around the observed peak ridge",15,90.6,147
+2,42.1,0.6,95.25,0,1810,24.5,"Ultra-fine co-tuning around the observed peak ridge",15,90.6,148
+2,42.1,0.59,96.7,0,1800,24.5,"Ultra-fine co-tuning around the observed peak ridge",15,90.6,149
+2,42.1,0.6,97.11,0.05,1800,24.5,"Ultra-fine co-tuning around the observed peak ridge",15,90.6,150

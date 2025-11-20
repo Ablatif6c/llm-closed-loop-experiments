@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3.6,0,0,0,0,0.25,0.25,"EY + Cys synergy at near-neutral with mild ionic strength",0,1,0,0,1.33,1
+4,0,0,0.25,0,0.5,0.5,"EY + Cys synergy at near-neutral with mild ionic strength",0,1,0,0,0.34,2
+4.4,0,0,0.25,0,0.75,0.75,"EY + Cys synergy at near-neutral with mild ionic strength",0,1,0,0,0.09,3
+4.8,0,0,0.5,0,0.75,1,"EY + Cys synergy at near-neutral with mild ionic strength",0,1,0,0,0.03,4
+5,0,0,0.5,0,1,0.5,"EY + Cys synergy at near-neutral with mild ionic strength",0,1,0,0,0.54,5
+4,0,0,0,0,0,0.25,"EY-only controls with NaCl sweep",0,1,0,0,0.94,6
+4.4,0,0,0.25,0,0,0.5,"EY-only controls with NaCl sweep",0,1,0,0,0.23,7
+4.8,0,0,0.5,0,0,0.75,"EY-only controls with NaCl sweep",0,1,0,0,0.06,8
+5,0,0,0.25,0,0,1,"EY-only controls with NaCl sweep",0,1,0,0,0.02,9
+4,0,0,0.5,0,0,0,"EY-only controls with NaCl sweep",0,1,0,0,2.04,10
+3,0,0,0.25,0,0.25,0.5,"P10 loading sweep under EY + low Cys",0,2,0,0,0.23,11
+3.6,0,0,0.25,0,0.25,0.5,"P10 loading sweep under EY + low Cys",0,2,0,0,0.26,12
+4.2,0,0,0.25,0,0.25,0.5,"P10 loading sweep under EY + low Cys",0,2,0,0,0.29,13
+4.8,0,0,0.25,0,0.25,0.5,"P10 loading sweep under EY + low Cys",0,2,0,0,0.31,14
+5,0,0,0.25,0,0.25,0.5,"P10 loading sweep under EY + low Cys",0,2,0,0,0.32,15
+4.4,0,0,0.25,0,0,0.5,"Cysteine dose scan under fixed EY",0,2,0,0,0.23,16
+4.4,0,0,0.25,0,0.25,0.5,"Cysteine dose scan under fixed EY",0,2,0,0,0.3,17
+4.4,0,0,0.25,0,0.5,0.5,"Cysteine dose scan under fixed EY",0,2,0,0,0.36,18
+4.4,0,0,0.25,0,0.75,0.5,"Cysteine dose scan under fixed EY",0,2,0,0,0.42,19
+4.4,0,0,0.25,0,1,0.5,"Cysteine dose scan under fixed EY",0,2,0,0,0.47,20
+3.6,0,0,0,0,0.25,0,"MB sensitization with and without donor",0,3,0.25,0,0.65,21
+4,0,0,0.25,0,0.5,0,"MB sensitization with and without donor",0,3,0.5,0,0.58,22
+4.4,0,0,0.25,0,0.75,0,"MB sensitization with and without donor",0,3,0.75,0,0.08,23
+4.8,0,0,0.5,0,1,0,"MB sensitization with and without donor",0,3,1,0,0.03,24
+5,0,0,0.5,0,0.25,0,"MB sensitization with and without donor",0,3,0.5,0,0.58,25
+4,0,0,0,0,0,0,"MB-only controls with NaCl sweep",0,3,0.25,0,0.48,26
+4.4,0,0,0.25,0,0,0,"MB-only controls with NaCl sweep",0,3,0.5,0,0.43,27
+4.8,0,0,0.5,0,0,0,"MB-only controls with NaCl sweep",0,3,0.75,0,0.05,28
+5,0,0,0.25,0,0,0,"MB-only controls with NaCl sweep",0,3,1,0,0.01,29
+4,0,0,0.5,0,0,0,"MB-only controls with NaCl sweep",0,3,0,0,2.04,30
+3.6,0,0,0,0,0.25,0,"Rhodamine B sensitization with and without donor",0.25,4,0,0,0.72,31
+4,0,0,0.25,0,0.5,0,"Rhodamine B sensitization with and without donor",0.5,4,0,0,0.08,32
+4.4,0,0,0.25,0,0.75,0,"Rhodamine B sensitization with and without donor",0.75,4,0,0,0.07,33
+4.8,0,0,0.5,0,1,0,"Rhodamine B sensitization with and without donor",1,4,0,0,0.03,34
+5,0,0,0.5,0,0.25,0,"Rhodamine B sensitization with and without donor",0.5,4,0,0,0.06,35
+4,0,0,0,0,0,0,"Rhodamine B-only controls with NaCl sweep",0.25,4,0,0,0.52,36
+4.4,0,0,0.25,0,0,0,"Rhodamine B-only controls with NaCl sweep",0.5,4,0,0,0.05,37
+4.8,0,0,0.5,0,0,0,"Rhodamine B-only controls with NaCl sweep",0.75,4,0,0,0.05,38
+5,0,0,0.25,0,0,0,"Rhodamine B-only controls with NaCl sweep",1,4,0,0,0.02,39
+4,0,0,0.5,0,0,0,"Rhodamine B-only controls with NaCl sweep",0,4,0,0,2.04,40
+4.4,0,0.25,0.25,0,0.5,0.5,"Minimal surfactant test under EY + Cys",0,5,0,0,0.37,41
+4.4,0.25,0,0.25,0,0.5,0.5,"Minimal surfactant test under EY + Cys",0,5,0,0,0.43,42
+4.4,0.25,0.25,0.25,0,0.5,0.5,"Minimal surfactant test under EY + Cys",0,5,0,0,0.48,43
+4.8,0,0,0.25,0,0.5,0.5,"Minimal surfactant test under EY + Cys",0,5,0,0,0.38,44
+5,0,0.5,0.25,0,0.5,0.5,"Minimal surfactant test under EY + Cys",0,5,0,0,0.34,45
+4.4,0,0,0.25,0.25,0.5,0.5,"Slight base titration under EY + Cys",0,5,0,0,0.56,46
+4.4,0,0,0.25,0.5,0.5,0.5,"Slight base titration under EY + Cys",0,5,0,0,0.73,47
+4.4,0,0,0.25,0,0.5,0.5,"Slight base titration under EY + Cys",0,5,0,0.25,0.41,48
+4.4,0,0,0.25,0.25,0.5,0.5,"Slight base titration under EY + Cys",0,5,0,0.25,0.61,49
+4.4,0,0,0.25,0,0.5,0.5,"Slight base titration under EY + Cys",0,5,0,0.5,0.46,50
+4,0,0,0,0,0,0,"Ionic strength optimization without dyes/donor (NaCl sweep @ P10 4.0 mg)",0,6,0,0,1.92,51
+4,0,0,0.25,0,0,0,"Ionic strength optimization without dyes/donor (NaCl sweep @ P10 4.0 mg)",0,6,0,0,1.99,52
+4,0,0,0.75,0,0,0,"Ionic strength optimization without dyes/donor (NaCl sweep @ P10 4.0 mg)",0,6,0,0,2.15,53
+4,0,0,1,0,0,0,"Ionic strength optimization without dyes/donor (NaCl sweep @ P10 4.0 mg)",0,6,0,0,2.36,54
+4,0,0,1.25,0,0,0,"Ionic strength optimization without dyes/donor (NaCl sweep @ P10 4.0 mg)",0,6,0,0,2.62,55
+3,0,0,0.5,0,0,0,"P10 loading sweep without dyes/donor (P10 sweep @ NaCl 0.5 mL)",0,6,0,0,2.06,56
+3.6,0,0,0.5,0,0,0,"P10 loading sweep without dyes/donor (P10 sweep @ NaCl 0.5 mL)",0,6,0,0,2.04,57
+4.4,0,0,0.5,0,0,0,"P10 loading sweep without dyes/donor (P10 sweep @ NaCl 0.5 mL)",0,6,0,0,2.07,58
+4.8,0,0,0.5,0,0,0,"P10 loading sweep without dyes/donor (P10 sweep @ NaCl 0.5 mL)",0,6,0,0,2.09,59
+5,0,0,0.5,0,0,0,"P10 loading sweep without dyes/donor (P10 sweep @ NaCl 0.5 mL)",0,6,0,0,2.08,60
+4,0,0,1.5,0,0,0,"Extend ionic strength beyond 1.25 mL at fixed P10",0,7,0,0,2.8,61
+4,0,0,1.75,0,0,0,"Extend ionic strength beyond 1.25 mL at fixed P10",0,7,0,0,2.82,62
+4,0,0,2,0,0,0,"Extend ionic strength beyond 1.25 mL at fixed P10",0,7,0,0,2.66,63
+4,0,0,2.5,0,0,0,"Extend ionic strength beyond 1.25 mL at fixed P10",0,7,0,0,1.97,64
+4,0,0,3,0,0,0,"Extend ionic strength beyond 1.25 mL at fixed P10",0,7,0,0,1.35,65
+3.6,0,0,2,0,0,0,"Probe P10×salt interaction at elevated NaCl",0,7,0,0,2.42,66
+4,0,0,2,0,0,0,"Probe P10×salt interaction at elevated NaCl",0,7,0,0,2.66,67
+4.4,0,0,2,0,0,0,"Probe P10×salt interaction at elevated NaCl",0,7,0,0,2.77,68
+4.8,0,0,2,0,0,0,"Probe P10×salt interaction at elevated NaCl",0,7,0,0,2.73,69
+5,0,0,2,0,0,0,"Probe P10×salt interaction at elevated NaCl",0,7,0,0,2.65,70
+4.6,0,0,1.25,0,0,0,"Fine NaCl scan at P10 = 4.6 mg (clean formulation)",0,8,0,0,2.69,71
+4.6,0,0,1.5,0,0,0,"Fine NaCl scan at P10 = 4.6 mg (clean formulation)",0,8,0,0,2.89,72
+4.6,0,0,1.75,0,0,0,"Fine NaCl scan at P10 = 4.6 mg (clean formulation)",0,8,0,0,2.93,73
+4.6,0,0,2,0,0,0,"Fine NaCl scan at P10 = 4.6 mg (clean formulation)",0,8,0,0,2.77,74
+4.6,0,0,2.25,0,0,0,"Fine NaCl scan at P10 = 4.6 mg (clean formulation)",0,8,0,0,2.46,75
+3.8,0,0,1.75,0,0,0,"Fine P10 scan at NaCl = 1.75 mL (clean formulation)",0,8,0,0,2.72,76
+4.2,0,0,1.75,0,0,0,"Fine P10 scan at NaCl = 1.75 mL (clean formulation)",0,8,0,0,2.9,77
+4.4,0,0,1.75,0,0,0,"Fine P10 scan at NaCl = 1.75 mL (clean formulation)",0,8,0,0,2.93,78
+4.8,0,0,1.75,0,0,0,"Fine P10 scan at NaCl = 1.75 mL (clean formulation)",0,8,0,0,2.89,79
+5,0,0,1.75,0,0,0,"Fine P10 scan at NaCl = 1.75 mL (clean formulation)",0,8,0,0,2.8,80
+4.4,0,0,1.5,0,0,0,"Refine clean NaCl×P10 ridge near the maximum",0,9,0,0,2.89,81
+4.2,0,0,1.5,0,0,0,"Refine clean NaCl×P10 ridge near the maximum",0,9,0,0,2.86,82
+4.8,0,0,1.5,0,0,0,"Refine clean NaCl×P10 ridge near the maximum",0,9,0,0,2.86,83
+5,0,0,1.5,0,0,0,"Refine clean NaCl×P10 ridge near the maximum",0,9,0,0,2.78,84
+4.2,0,0,2,0,0,0,"Refine clean NaCl×P10 ridge near the maximum",0,9,0,0,2.73,85
+4.4,0,0,1.25,0,0,0,"Shoulder confirmation and minimal-base risk probe",0,9,0,0,2.69,86
+4.8,0,0,1.25,0,0,0,"Shoulder confirmation and minimal-base risk probe",0,9,0,0,2.67,87
+4.4,0,0,2.25,0,0,0,"Shoulder confirmation and minimal-base risk probe",0,9,0,0,2.45,88
+4.4,0,0,1.75,0.25,0,0,"Shoulder confirmation and minimal-base risk probe",0,9,0,0,4.46,89
+4.4,0,0,1.5,0.25,0,0,"Shoulder confirmation and minimal-base risk probe",0,9,0,0,4.45,90
+4.4,0,0,1.75,0.5,0,0,"Base-dose synergy at NaCl peak",0,10,0,0,5.44,91
+4.4,0,0,1.75,0.75,0,0,"Base-dose synergy at NaCl peak",0,10,0,0,5.37,92
+4.4,0,0,1.5,0.5,0,0,"Base-dose synergy at NaCl peak",0,10,0,0,5.38,93
+4.4,0,0,2,0.25,0,0,"NaCl optimum shift under mild base",0,10,0,0,4.14,94
+4.4,0,0,1.25,0.25,0,0,"NaCl optimum shift under mild base",0,10,0,0,4.16,95
+4.2,0,0,1.75,0.25,0,0,"P10 fine-tune under base",0,10,0,0,4.42,96
+4.6,0,0,1.75,0.25,0,0,"P10 fine-tune under base",0,10,0,0,4.43,97
+4.8,0,0,1.75,0.25,0,0,"P10 fine-tune under base",0,10,0,0,4.34,98
+5,0,0,1.75,0.25,0,0,"P10 fine-tune under base",0,10,0,0,4.18,99
+4.4,0,0,1.75,0,0,0,"Alternative base (silicate) probe",0,10,0,0.25,3.2,100
+4.4,0,0,1.75,1,0,0,"Base-dose curve extension at NaCl peak",0,11,0,0,4.52,101
+4.4,0,0,1.5,1,0,0,"Base-dose curve extension at NaCl peak",0,11,0,0,4.33,102
+4.2,0,0,1.75,0.5,0,0,"P10 fine-tune under optimal base",0,11,0,0,5.41,103
+4.6,0,0,1.75,0.5,0,0,"P10 fine-tune under optimal base",0,11,0,0,5.38,104
+4.8,0,0,1.75,0.5,0,0,"P10 fine-tune under optimal base",0,11,0,0,5.24,105
+5,0,0,1.75,0.5,0,0,"P10 fine-tune under optimal base",0,11,0,0,5.02,106
+4.4,0,0,1.25,0.5,0,0,"NaCl bracketing under optimal base",0,11,0,0,4.94,107
+4.4,0,0,2,0.5,0,0,"NaCl bracketing under optimal base",0,11,0,0,5.04,108
+4.4,0,0,2.25,0.5,0,0,"NaCl bracketing under optimal base",0,11,0,0,4.31,109
+4.4,0,0,1.75,0.25,0,0,"Mixed-base probe (buffering/synergy)",0,11,0,0.25,4.85,110
+4,0,0,1.5,0.5,0,0,"Fine-tune P10 under optimal base and salt",0,12,0,0,5.29,111
+4,0,0,1.75,0.5,0,0,"Fine-tune P10 under optimal base and salt",0,12,0,0,5.31,112
+4.2,0,0,1.5,0.5,0,0,"Fine-tune P10 under optimal base and salt",0,12,0,0,5.38,113
+4.6,0,0,1.5,0.5,0,0,"Fine-tune P10 under optimal base and salt",0,12,0,0,5.32,114
+4.2,0,0,1.5,0.75,0,0,"Assess 0.75 mL base at NaCl 1.5 mL",0,12,0,0,5.24,115
+4.4,0,0,1.5,0.75,0,0,"Assess 0.75 mL base at NaCl 1.5 mL",0,12,0,0,5.22,116
+4.4,0,0,1.75,0.5,0,0,"Mixed-base synergy (NaOH + silicate)",0,12,0,0.25,5.91,117
+4.4,0,0,1.5,0.5,0,0,"Mixed-base synergy (NaOH + silicate)",0,12,0,0.25,5.98,118
+4.4,0,0.25,1.75,0.5,0,0,"Controlled dispersion tests at optimum",0,12,0,0,3.7,119
+4.4,0.25,0,1.75,0.5,0,0,"Controlled dispersion tests at optimum",0,12,0,0,6.9,120
+4.8,0.75,0,1.5,0.5,0,0,"PVP dose optimization at the NaCl–NaOH ridge (no silicate)",0,13,0,0,5.2,121
+4.2,0.5,0,1.75,0.5,0,0,"PVP dose optimization at the NaCl–NaOH ridge (no silicate)",0,13,0,0,6.08,122
+4.6,0.5,0,1.75,0.5,0,0,"Synergy of PVP with a small silicate co-base at optimal NaOH",0,13,0,0.25,6.61,123
+4.6,0.5,0,1.5,0.5,0,0,"Synergy of PVP with a small silicate co-base at optimal NaOH",0,13,0,0.25,7,124
+4.8,0.5,0,1.75,0.5,0,0,"Synergy of PVP with a small silicate co-base at optimal NaOH",0,13,0,0.25,6.52,125
+4.4,0.5,0,1.75,0.5,0,0,"Synergy of PVP with a small silicate co-base at optimal NaOH",0,13,0,0.25,6.59,126
+4.6,0.25,0,1.75,0.75,0,0,"Base bracketing under PVP + silicate to confirm pH/ionic optimum and NaCl shoulder",0,13,0,0.25,6.93,127
+4.6,0.25,0,1.5,0.75,0,0,"Base bracketing under PVP + silicate to confirm pH/ionic optimum and NaCl shoulder",0,13,0,0.25,7,128
+4.6,0.25,0,1.75,0.25,0,0,"Base bracketing under PVP + silicate to confirm pH/ionic optimum and NaCl shoulder",0,13,0,0.25,6.12,129
+4.4,0.25,0,2,0.5,0,0,"Base bracketing under PVP + silicate to confirm pH/ionic optimum and NaCl shoulder",0,13,0,0.25,6.68,130
+4.4,0.25,0,1.5,0.75,0,0,"PVP 0.25 + silicate buffering tunes the NaCl–NaOH ridge",0,14,0,0.25,7.06,131
+4.8,0.25,0,1.5,0.75,0,0,"PVP 0.25 + silicate buffering tunes the NaCl–NaOH ridge",0,14,0,0.25,6.83,132
+4.6,0.25,0,1.5,0.5,0,0,"PVP 0.25 + silicate buffering tunes the NaCl–NaOH ridge",0,14,0,0.5,7.51,133
+4.4,0.25,0,1.75,0.5,0,0,"PVP 0.25 + silicate buffering tunes the NaCl–NaOH ridge",0,14,0,0.5,7.34,134
+4.2,0.25,0,1.5,0.5,0,0,"PVP 0.25 + silicate buffering tunes the NaCl–NaOH ridge",0,14,0,0.5,7.44,135
+4.6,0.25,0,1.5,1,0,0,"PVP 0.25 + silicate buffering tunes the NaCl–NaOH ridge",0,14,0,0.25,5.43,136
+4.4,0.5,0,1.5,0.75,0,0,"Higher PVP (0.5 mL) may further improve dispersion at the ridge",0,14,0,0.25,6.69,137
+4.6,0.5,0,1.5,0.75,0,0,"Higher PVP (0.5 mL) may further improve dispersion at the ridge",0,14,0,0.25,6.67,138
+4.6,0.5,0,1.75,0.75,0,0,"Higher PVP (0.5 mL) may further improve dispersion at the ridge",0,14,0,0.25,6.27,139
+4.2,0.5,0,1.5,0.75,0,0,"Higher PVP (0.5 mL) may further improve dispersion at the ridge",0,14,0,0.25,6.6,140
+4.4,0.25,0,1.5,0.5,0,0,"P10 fine scan at the tuned medium",0,15,0,0.5,7.54,141
+4.8,0.25,0,1.5,0.5,0,0,"P10 fine scan at the tuned medium",0,15,0,0.5,7.35,142
+5,0.25,0,1.5,0.5,0,0,"P10 fine scan at the tuned medium",0,15,0,0.5,7.07,143
+4.6,0.25,0,1.5,0.75,0,0,"Base intensification under silicate buffering",0,15,0,0.5,7.1,144
+4.4,0.25,0,1.5,0.75,0,0,"Base intensification under silicate buffering",0,15,0,0.5,7.18,145
+4.6,0.25,0,1.75,0.5,0,0,"NaCl shoulder check at tuned base/dispersion",0,15,0,0.5,7.32,146
+4.6,0.25,0,1.25,0.5,0,0,"NaCl shoulder check at tuned base/dispersion",0,15,0,0.5,7.19,147
+4.6,0.5,0,1.5,0.5,0,0,"PVP dose confirmation at the ridge",0,15,0,0.5,6.98,148
+4.6,0.25,0,1.5,0.5,0,0,"Silicate level tuning around 0.5 mL",0,15,0,0.75,7.1,149
+4.6,0.25,0,1.5,0.5,0,0,"Silicate level tuning around 0.5 mL",0,15,0,0.25,7.45,150

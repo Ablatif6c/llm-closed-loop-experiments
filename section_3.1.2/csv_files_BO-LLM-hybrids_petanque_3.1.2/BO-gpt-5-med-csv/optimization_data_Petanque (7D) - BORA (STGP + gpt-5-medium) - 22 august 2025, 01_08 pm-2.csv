@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,27,8,65.37,0,0,22,"Ballistic high-mass, zero spin",1,0,1
+2,25.5,9,83.59,0,0,25,"Ballistic high-mass, zero spin",1,0,2
+2,24.5,9.5,89.54,0,0,28,"Ballistic high-mass, zero spin",1,0,3
+2,23.8,10,92.32,0,0,31,"Ballistic high-mass, zero spin",1,0,4
+2,23.5,8.5,84.37,0,0,34,"Ballistic high-mass, zero spin",1,0,5
+2,28,0.25,0,0,3000,10,"Lift-assisted low-mass, high spin (upward Magnus)",1,-90,6
+2,26,0.3,0.93,0,2800,12,"Lift-assisted low-mass, high spin (upward Magnus)",1,-90,7
+2,25,0.2,9.05,0,2600,15,"Lift-assisted low-mass, high spin (upward Magnus)",1,-90,8
+2,24,0.4,0.5,0,2400,18,"Lift-assisted low-mass, high spin (upward Magnus)",1,-90,9
+2,23,0.5,0.41,0,2200,20,"Lift-assisted low-mass, high spin (upward Magnus)",1,-90,10
+2,27,2,0.36,0,1500,18,"Mid-mass with moderate upward Magnus",2,-90,11
+2,26,2.5,0.19,0,1800,20,"Mid-mass with moderate upward Magnus",2,-90,12
+2,25,3,9.03,0,1200,22,"Mid-mass with moderate upward Magnus",2,-90,13
+2,24.5,3.5,2.64,0,1600,24,"Mid-mass with moderate upward Magnus",2,-90,14
+2,24,4,1.1,0,2000,26,"Mid-mass with moderate upward Magnus",2,-90,15
+2,28,3,34.4,0,1500,28,"Mid-mass with downward Magnus (+90°)",2,90,16
+2,27,3.5,22.66,0,1800,30,"Mid-mass with downward Magnus (+90°)",2,90,17
+2,26.5,2.5,43.48,0,1200,32,"Mid-mass with downward Magnus (+90°)",2,90,18
+2,26,4,22.57,0,2000,34,"Mid-mass with downward Magnus (+90°)",2,90,19
+2,25.5,2,19.07,0,1600,36,"Mid-mass with downward Magnus (+90°)",2,90,20
+0,25.5,9,56.58,0,0,30,"Ballistic high-mass with varied release height",3,0,21
+0.5,25,9,85.08,0,0,29,"Ballistic high-mass with varied release height",3,0,22
+1,24.5,9,80.91,0,0,28,"Ballistic high-mass with varied release height",3,0,23
+1.5,24,9,53.62,0,0,27,"Ballistic high-mass with varied release height",3,0,24
+2,23.5,9,38.26,0,0,26,"Ballistic high-mass with varied release height",3,0,25
+0,27,0.3,4.48,0,2500,18,"Low-mass high-spin with varied release height",3,-90,26
+0.5,26,0.3,3.15,0,2500,17,"Low-mass high-spin with varied release height",3,-90,27
+1,25.5,0.3,2.02,0,2500,16,"Low-mass high-spin with varied release height",3,-90,28
+1.5,25,0.3,1.26,0,2500,15,"Low-mass high-spin with varied release height",3,-90,29
+2,24.5,0.3,0.82,0,2500,14,"Low-mass high-spin with varied release height",3,-90,30
+2,25.5,0.1,18.78,0,0,25,"No-spin baseline across log-spaced masses",4,0,31
+2,25.5,0.3,35.48,0,0,25,"No-spin baseline across log-spaced masses",4,0,32
+2,25.5,1,61.58,0,0,25,"No-spin baseline across log-spaced masses",4,0,33
+2,25.5,3,90.7,0,0,25,"No-spin baseline across log-spaced masses",4,0,34
+2,25.5,10,82.02,0,0,25,"No-spin baseline across log-spaced masses",4,0,35
+2,25,0.3,3.62,0,0,15,"Spin-rate sweep at fixed geometry (upward Magnus)",4,-90,36
+2,25,0.3,30.37,0,500,15,"Spin-rate sweep at fixed geometry (upward Magnus)",4,-90,37
+2,25,0.3,8.74,0,1000,15,"Spin-rate sweep at fixed geometry (upward Magnus)",4,-90,38
+2,25,0.3,0.12,0,1500,15,"Spin-rate sweep at fixed geometry (upward Magnus)",4,-90,39
+2,25,0.3,0.08,0,2000,15,"Spin-rate sweep at fixed geometry (upward Magnus)",4,-90,40
+2,24,9,53.68,0,0,26,"Fine sweep around ballistic sweet spot",5,0,41
+2,24.3,9,72.91,0,0,26.5,"Fine sweep around ballistic sweet spot",5,0,42
+2,24.6,9,97.56,0,0,27,"Fine sweep around ballistic sweet spot",5,0,43
+2,24.9,9,73.96,0,0,27.5,"Fine sweep around ballistic sweet spot",5,0,44
+2,25.2,9,54.34,0,0,28,"Fine sweep around ballistic sweet spot",5,0,45
+2,24.5,0.3,1.37,0,2600,14,"Fine sweep around lift-assisted sweet spot",5,-90,46
+2,24.8,0.3,0.87,0,2500,14.5,"Fine sweep around lift-assisted sweet spot",5,-90,47
+2,25,0.3,0.56,0,2400,15,"Fine sweep around lift-assisted sweet spot",5,-90,48
+2,25.2,0.3,0.35,0,2300,15.5,"Fine sweep around lift-assisted sweet spot",5,-90,49
+2,25.5,0.3,0.21,0,2200,16,"Fine sweep around lift-assisted sweet spot",5,-90,50
+0.51,47.84,8.16,0.02,-7.91,9.73,-3.64,"VANILLA_BO",6,162.35,51
+1.69,3.88,1.23,0.01,20.51,2945.72,-37.93,"VANILLA_BO",6,-95.85,52
+0.19,24.68,5.36,0,84.54,1819.43,-34.78,"VANILLA_BO",6,-9.91,53
+0.58,33.38,9.83,0.01,-40.68,1581.96,-8.61,"VANILLA_BO",6,150.09,54
+0.13,21.19,0.97,0.08,-38.57,1591.74,67.28,"VANILLA_BO",6,30.03,55
+0.31,41.4,8.49,0.01,63.49,1711.04,-1.38,"VANILLA_BO",6,-123.5,56
+2,30.25,10,0.17,0,84.52,49.17,"VANILLA_BO",6,-0.07,57
+0.41,25.13,0.98,0.01,59.22,2135.3,-20.69,"VANILLA_BO",6,111.2,58
+0.34,1.56,7.71,0,-80.61,2499.85,67.64,"VANILLA_BO",6,-121.5,59
+0.48,37.33,3.92,0,16.94,832.04,22.03,"VANILLA_BO",6,-77.61,60
+2,24.56,9,94.37,0,0,26.94,"Ultra-fine local search on ballistic ridge",7,0,61
+2,24.59,9,95.13,0,0,26.98,"Ultra-fine local search on ballistic ridge",7,0,62
+2,24.61,9,98.19,0,0,27.02,"Ultra-fine local search on ballistic ridge",7,0,63
+2,24.64,9,99.41,0,0,27.06,"Ultra-fine local search on ballistic ridge",7,0,64
+2,24.66,9,95.14,0,0,27.1,"Ultra-fine local search on ballistic ridge",7,0,65
+2,24.68,8.7,98.12,0,0,27,"Coupled mass/pitch/speed tweaks around ridge",7,0,66
+2,24.52,9.3,92.95,0,0,27,"Coupled mass/pitch/speed tweaks around ridge",7,0,67
+2,24.54,9,90.43,0,0,26.9,"Coupled mass/pitch/speed tweaks around ridge",7,0,68
+2,24.63,9,99.13,0,0,27.05,"Coupled mass/pitch/speed tweaks around ridge",7,0,69
+2,24.58,9,94.69,0,0,27,"Coupled mass/pitch/speed tweaks around ridge",7,0,70
+1.63,0.14,9.67,0,-16.82,1219.08,-13.55,"VANILLA_BO",8,-115.02,71
+2,25.27,7.16,0.01,-66.13,0,76.98,"VANILLA_BO",8,89.29,72
+2,25.24,7.29,0,80.53,0,88.4,"VANILLA_BO",8,75.3,73
+1.87,0,8.16,0,24.94,2402.42,-7.26,"VANILLA_BO",8,136.63,74
+2,0,10,0,90,945.35,-45,"VANILLA_BO",8,130.88,75
+2,1.04,0.01,0,79.14,2622.21,-23.02,"VANILLA_BO",8,57.29,76
+2,25.42,7.28,0,-88.05,347.9,-44.65,"VANILLA_BO",8,125.25,77
+1.13,36.08,5.25,0.01,-0.98,1524.83,-16.17,"VANILLA_BO",8,-108.88,78
+0,10.66,10,0,83.09,2161.46,30.03,"VANILLA_BO",8,63.97,79
+1.86,45.89,6.99,0,-7.76,2153.78,72.43,"VANILLA_BO",8,-43.74,80
+2,24.63,9,99.27,0,0,27.06,"Sub-millimeter tuning on ballistic ridge",9,0,81
+2,24.63,9,99.34,0,0,27.06,"Sub-millimeter tuning on ballistic ridge",9,0,82
+2,24.64,9,99.38,0,0,27.06,"Sub-millimeter tuning on ballistic ridge",9,0,83
+2,24.64,9,99.45,0,0,27.06,"Sub-millimeter tuning on ballistic ridge",9,0,84
+2,24.64,9,99.48,0,0,27.06,"Sub-millimeter tuning on ballistic ridge",9,0,85
+2,24.64,9,99.53,0,0,27.06,"Sub-millimeter tuning on ballistic ridge",9,0,86
+2,24.64,9,99.55,0,0,27.07,"Sub-millimeter tuning on ballistic ridge",9,0,87
+2,24.64,9,99.6,0,0,27.07,"Sub-millimeter tuning on ballistic ridge",9,0,88
+2,24.65,9,99.59,0,0,27.07,"Sub-millimeter tuning on ballistic ridge",9,0,89
+2,24.65,9,99.57,0,0,27.08,"Sub-millimeter tuning on ballistic ridge",9,0,90
+1.77,8.12,7.44,0.01,39.7,952.21,28.46,"VANILLA_BO",10,-168.26,91
+1.64,0.04,7.54,0,89.98,2490,24.58,"VANILLA_BO",10,94,92
+1.45,25.28,8.71,2.79,17.73,556.38,15.13,"VANILLA_BO",10,-17.9,93
+1.43,11.02,1.22,0.01,72.39,2269.16,25.43,"VANILLA_BO",10,29.32,94
+1.96,0.38,7.73,0,77.34,1588.39,46.91,"VANILLA_BO",10,-105.72,95
+2,50,10,0,-90,0,30.07,"VANILLA_BO",10,180,96
+2,39.85,8.04,0,-82.63,1139.85,33.42,"VANILLA_BO",10,-147.23,97
+0,8.56,0.97,0.01,-57.28,623.29,77.95,"VANILLA_BO",10,-112.55,98
+2,0,9.74,0,90,0,30.08,"VANILLA_BO",10,180,99
+0.83,25.81,4.91,0.02,13.6,2983.66,-1.94,"VANILLA_BO",10,105.45,100
+2,24.64,9,99.56,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,101
+2,24.64,9,99.58,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,102
+2,24.64,9,99.59,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,103
+2,24.64,9,99.61,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,104
+2,24.64,9,99.61,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,105
+2,24.65,9,99.6,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,106
+2,24.64,9,99.65,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,107
+2,24.64,9,99.56,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,108
+2,24.64,9,99.67,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,109
+2,24.65,9,99.52,0,0,27.07,"Ridge-aligned micro-tuning of ballistic sweet spot",11,0,110
+2,18.91,0.33,0.01,66.61,1036.09,1.17,"VANILLA_BO",12,-141.43,111
+1.33,50,9.71,0,66.63,2779.97,35.17,"VANILLA_BO",12,-58.55,112
+2,0,7.4,0,-90,0,30.32,"VANILLA_BO",12,23.2,113
+0.01,15.46,9.76,0.17,34.57,2807.72,43.17,"VANILLA_BO",12,-60.24,114
+0.2,28.28,7.33,0,68.08,1908.15,45.87,"VANILLA_BO",12,-68.21,115
+0.91,11.91,5.2,0.02,40.17,610.1,71.72,"VANILLA_BO",12,6.2,116
+0.22,31.01,8.28,0,-32.94,1882.12,43.2,"VANILLA_BO",12,-64.8,117
+0.01,15.38,9.8,0.2,32.83,2821.98,43.11,"VANILLA_BO",12,-60.19,118
+0,50,0.01,0,90,1173.33,56.11,"VANILLA_BO",12,-180,119
+0.37,24.01,8.16,0.35,-33.66,51.12,29.86,"VANILLA_BO",12,100.19,120
+2,24.64,9,99.7,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,121
+2,24.64,9,99.64,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,122
+2,24.64,9,99.72,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,123
+2,24.64,9,99.61,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,124
+2,24.64,9,99.68,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,125
+2,24.64,9,99.66,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,126
+2,24.64,9,99.68,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,127
+2,24.64,9,99.65,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,128
+2,24.64,9,99.69,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,129
+2,24.64,9,99.62,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",13,0,130
+2,20.9,10,0,-90,2763.33,-45,"VANILLA_BO",14,3.63,131
+2,36.84,7.7,0,-65.57,1187.06,60.73,"VANILLA_BO",14,-67.63,132
+2,50,9.33,0,6.21,0,30.34,"VANILLA_BO",14,180,133
+2,0,0.01,0,-90,1373.22,1.09,"VANILLA_BO",14,-133.6,134
+1.65,2.28,6.27,0,-6.92,2226.82,85.79,"VANILLA_BO",14,-36.12,135
+1.38,8.73,3.2,0.02,-7.03,2789.46,62.6,"VANILLA_BO",14,99.6,136
+1.48,43.58,6.48,0,84.07,723.41,60.66,"VANILLA_BO",14,-69.88,137
+0.35,23.72,1.14,0,73.54,1850.66,-17.41,"VANILLA_BO",14,93.88,138
+0,50,0.01,0,-32.34,1266.99,-45,"VANILLA_BO",14,-155.27,139
+0.78,19.19,3.49,0.01,70.47,2039.19,2.3,"VANILLA_BO",14,60.53,140
+2,24.64,9,99.66,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,141
+2,24.64,9,99.66,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,142
+2,24.64,9,99.66,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,143
+2,24.64,9,99.66,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,144
+2,24.64,9,99.66,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,145
+2,24.64,9,99.73,0,0,27.08,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,146
+2,24.65,9,99.57,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,147
+2,24.64,8.98,99.69,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,148
+2,24.64,9.02,99.63,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,149
+2,24.64,9,99.66,0,0,27.07,"Ridge + Perpendicular Micro-Search (ballistic, high-mass, zero-spin)",15,0,150

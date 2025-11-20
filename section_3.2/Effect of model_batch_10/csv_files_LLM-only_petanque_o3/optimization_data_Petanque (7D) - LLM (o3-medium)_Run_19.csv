@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1,24,1,10.01,0,0,22,"Baseline 1 kg, no spin",1,0,1
+1,26,1,47.63,0,0,24,"Baseline 1 kg, no spin",1,0,2
+1,28,1,39.18,0,0,26,"Baseline 1 kg, no spin",1,0,3
+1,30,1,6.63,0,0,28,"Baseline 1 kg, no spin",1,0,4
+1,32,1,1.08,0,0,30,"Baseline 1 kg, no spin",1,0,5
+1,22,5,3,0,0,20,"Baseline 5 kg, no spin",1,0,6
+1,24,5,14.3,0,0,22,"Baseline 5 kg, no spin",1,0,7
+1,26,5,80.62,0,0,24,"Baseline 5 kg, no spin",1,0,8
+1,28,5,18.8,0,0,26,"Baseline 5 kg, no spin",1,0,9
+1,30,5,2.37,0,0,28,"Baseline 5 kg, no spin",1,0,10
+1,24,1,77.24,0,1000,18,"Lifted 1 kg, 1000 rpm back-spin",2,-90,11
+1,25,1,18.52,0,1000,20,"Lifted 1 kg, 1000 rpm back-spin",2,-90,12
+1,26,1,4.32,0,1000,22,"Lifted 1 kg, 1000 rpm back-spin",2,-90,13
+1,27,1,1.11,0,1000,24,"Lifted 1 kg, 1000 rpm back-spin",2,-90,14
+1,28,1,0.3,0,1000,26,"Lifted 1 kg, 1000 rpm back-spin",2,-90,15
+1,24,0.5,1.29,0,1500,16,"Lifted 0.5 kg, 1500 rpm back-spin",2,-90,16
+1,25,0.5,0.33,0,1500,18,"Lifted 0.5 kg, 1500 rpm back-spin",2,-90,17
+1,26,0.5,0.11,0,1500,20,"Lifted 0.5 kg, 1500 rpm back-spin",2,-90,18
+1,27,0.5,0.04,0,1500,22,"Lifted 0.5 kg, 1500 rpm back-spin",2,-90,19
+1,28,0.5,0.02,0,1500,24,"Lifted 0.5 kg, 1500 rpm back-spin",2,-90,20
+1,34,1,32.16,0,1000,28,"Top-spin high-speed 1 kg",3,90,21
+1,36,1,7.88,0,1000,30,"Top-spin high-speed 1 kg",3,90,22
+1,38,1,1.84,0,1000,32,"Top-spin high-speed 1 kg",3,90,23
+1,40,1,0.41,0,1000,34,"Top-spin high-speed 1 kg",3,90,24
+1,42,1,0.09,0,1000,36,"Top-spin high-speed 1 kg",3,90,25
+1,35,2,8.78,0,500,12,"High-speed slight lift 2 kg",3,-90,26
+1,38,2,0.26,0,500,14,"High-speed slight lift 2 kg",3,-90,27
+1,41,2,0.01,0,500,16,"High-speed slight lift 2 kg",3,-90,28
+1,44,2,0,0,500,18,"High-speed slight lift 2 kg",3,-90,29
+1,47,2,0,0,500,20,"High-speed slight lift 2 kg",3,-90,30
+1,26,1,40.88,0,1000,24,"Side-spin axis +x, yaw sweep",4,0,31
+1,26,1,47.26,2,1000,24,"Side-spin axis +x, yaw sweep",4,0,32
+1,26,1,32.32,-2,1000,24,"Side-spin axis +x, yaw sweep",4,0,33
+1,26,1,48.52,4,1000,24,"Side-spin axis +x, yaw sweep",4,0,34
+1,26,1,25.19,-4,1000,24,"Side-spin axis +x, yaw sweep",4,0,35
+1,26,1,40.88,0,1000,24,"Side-spin axis −x, yaw sweep",4,180,36
+1,26,1,32.32,2,1000,24,"Side-spin axis −x, yaw sweep",4,180,37
+1,26,1,47.26,-2,1000,24,"Side-spin axis −x, yaw sweep",4,180,38
+1,26,1,25.19,4,1000,24,"Side-spin axis −x, yaw sweep",4,180,39
+1,26,1,48.52,-4,1000,24,"Side-spin axis −x, yaw sweep",4,180,40
+1,30,0.05,4.14,0,500,30,"Extreme light 0.05 kg high spin",5,-90,41
+1,30,0.05,2.13,0,1000,25,"Extreme light 0.05 kg high spin",5,-90,42
+1,35,0.05,6.4,0,1500,20,"Extreme light 0.05 kg high spin",5,-90,43
+1,35,0.05,0,0,2000,15,"Extreme light 0.05 kg high spin",5,-90,44
+1,40,0.05,0,0,2500,10,"Extreme light 0.05 kg high spin",5,-90,45
+1,20,10,3.98,0,0,28,"Extreme heavy 10 kg no spin",5,0,46
+1,22,10,10.44,0,0,26,"Extreme heavy 10 kg no spin",5,0,47
+1,24,10,25.35,0,0,24,"Extreme heavy 10 kg no spin",5,0,48
+1,26,10,55.07,0,0,22,"Extreme heavy 10 kg no spin",5,0,49
+1,28,10,92.24,0,0,20,"Extreme heavy 10 kg no spin",5,0,50
+1,28,10,43.28,0,0,17.5,"Fine-tuned ballistic heavy",6,0,51
+1,28,10,51.23,0,0,18,"Fine-tuned ballistic heavy",6,0,52
+1,28,10,63.49,0,0,18.5,"Fine-tuned ballistic heavy",6,0,53
+1,27.5,10,39.73,0,0,18,"Fine-tuned ballistic heavy",6,0,54
+1,28.5,10,69.56,0,0,18,"Fine-tuned ballistic heavy",6,0,55
+1,28,10,79.37,0,300,17.5,"Micro-lift compensation",6,-90,56
+1,28,10,97.55,0,300,18,"Micro-lift compensation",6,-90,57
+1,28,10,86.69,0,300,18.5,"Micro-lift compensation",6,-90,58
+1,27.5,10,68.62,0,300,18,"Micro-lift compensation",6,-90,59
+1,28.5,10,74.39,0,300,18,"Micro-lift compensation",6,-90,60
+1,28,10,93.92,0,300,17.9,"Pitch/v0 micro-tune",7,-90,61
+1,28,10,97.11,0,300,18.1,"Pitch/v0 micro-tune",7,-90,62
+1,27.9,10,90.41,0,300,18,"Pitch/v0 micro-tune",7,-90,63
+1,28.1,10,98.48,0,300,18,"Pitch/v0 micro-tune",7,-90,64
+1,28.1,10,97.28,0,300,17.9,"Pitch/v0 micro-tune",7,-90,65
+1,28,10,70.99,0,150,18,"Spin micro-tune",7,-90,66
+1,28,10,85.35,0,250,18,"Spin micro-tune",7,-90,67
+1,28,10,92.96,0,350,18,"Spin micro-tune",7,-90,68
+1,28,10,84.94,0,400,18,"Spin micro-tune",7,-90,69
+1,28,10,73.94,0,450,18,"Spin micro-tune",7,-90,70
+1,28.05,10,95.39,0,300,17.95,"Fine pitch/v0 grid",8,-90,71
+1,28.05,10,99.49,0,300,18.05,"Fine pitch/v0 grid",8,-90,72
+1,28.15,10,96.54,0,300,17.95,"Fine pitch/v0 grid",8,-90,73
+1,28.15,10,92.56,0,300,18.05,"Fine pitch/v0 grid",8,-90,74
+1,28.1,10,97.99,0,290,18,"Spin rpm micro",8,-90,75
+1,28.1,10,98.27,0,295,18,"Spin rpm micro",8,-90,76
+1,28.1,10,93.69,0,305,18,"Spin rpm micro",8,-90,77
+1,28.1,10,98.47,0,300,18,"Axis/height tweak",8,-88,78
+1,28.1,10,98.47,0,300,18,"Axis/height tweak",8,-92,79
+1.05,28.1,10,93.77,0,300,18,"Axis/height tweak",8,-90,80
+1,28.05,10,99.27,0,300,18.02,"Ultra-fine pitch/v₀",9,-90,81
+1,28.02,10,98.42,0,300,18.05,"Ultra-fine pitch/v₀",9,-90,82
+1,28.08,10,94.57,0,300,18.05,"Ultra-fine pitch/v₀",9,-90,83
+1,28.05,10,95.69,0,300,18.08,"Ultra-fine pitch/v₀",9,-90,84
+1,28.03,10,98.73,0,300,18.03,"Ultra-fine pitch/v₀",9,-90,85
+1,28.05,10,99.27,0,295,18.05,"Spin amplitude/axis micro-tune",9,-90,86
+1,28.05,10,95.55,0,305,18.05,"Spin amplitude/axis micro-tune",9,-90,87
+1,28.05,10,99.49,0,300,18.05,"Spin amplitude/axis micro-tune",9,-89.5,88
+1,28.05,10,98.99,0.05,300,18.05,"Yaw micro-tune",9,-90,89
+1,28.05,10,98.99,-0.05,300,18.05,"Yaw micro-tune",9,-90,90
+1,28.05,10,99.66,0,300,18.05,"Sub-centimetre grid search",10,-90,91
+1,28.05,10,95.28,0,300,18.05,"Sub-centimetre grid search",10,-90,92
+1,28.05,10,99.31,0,300,18.05,"Sub-centimetre grid search",10,-90,93
+1,28.05,10,99.3,0,300,18.05,"Sub-centimetre grid search",10,-90,94
+1,28.06,10,99.84,0,300,18.05,"Sub-centimetre grid search",10,-90,95
+1,28.05,10,95.46,0,300,18.06,"Sub-centimetre grid search",10,-90,96
+1,28.05,10,99.46,0,300,18.04,"Sub-centimetre grid search",10,-90,97
+1,28.05,10,99.46,0,299,18.05,"Sub-centimetre grid search",10,-90,98
+1,28.05,10,99.49,0,301,18.05,"Sub-centimetre grid search",10,-90,99
+1,28.05,10,99.49,0,300,18.05,"Sub-centimetre grid search",10,-89.8,100
+1,28.06,10,99.87,0,300,18.05,"Ultra-fine local grid",11,-90,101
+1,28.06,10,99.99,0,300,18.05,"Ultra-fine local grid",11,-90,102
+1,28.06,10,99.76,0,300,18.04,"Ultra-fine local grid",11,-90,103
+1,28.07,10,94.92,0,300,18.05,"Ultra-fine local grid",11,-90,104
+1,28.07,10,99.94,0,299.5,18.05,"Ultra-fine local grid",11,-90,105
+1,28.07,10,94.95,0,300.5,18.05,"Ultra-fine local grid",11,-90,106
+1,28,10,84.72,0,200,18.2,"RPM-pitch compensation",11,-90,107
+1,28.1,10,85.08,0,400,17.8,"RPM-pitch compensation",11,-90,108
+1,28,10,93.11,0,350,18.02,"RPM-pitch compensation",11,-90,109
+1,28.06,9.9,95.28,0,300,18.05,"Mass tweak",11,-90,110
+1,28.06,10,94.96,0,300,18.05,"Nano-grid v0/pitch coupling",12,-90,111
+1,28.06,10,99.97,0,300,18.05,"Nano-grid v0/pitch coupling",12,-90,112
+1,28.06,10,94.98,0,300,18.05,"Nano-grid v0/pitch coupling",12,-90,113
+1,28.06,10,99.98,0,300,18.05,"Nano-grid v0/pitch coupling",12,-90,114
+1,28.06,10,99.98,0,299.8,18.05,"Nano-grid spin/axis/yaw",12,-90,115
+1,28.06,10,94.98,0,300.2,18.05,"Nano-grid spin/axis/yaw",12,-90,116
+1,28.06,10,99.99,0,300,18.05,"Nano-grid spin/axis/yaw",12,-89.9,117
+1,28.06,10,99.99,0,300,18.05,"Nano-grid spin/axis/yaw",12,-90.1,118
+1,28.06,10,99.65,0.02,300,18.05,"Nano-grid spin/axis/yaw",12,-90,119
+1,28.06,10,99.65,-0.02,300,18.05,"Nano-grid spin/axis/yaw",12,-90,120
+1,28.06,10,99.99,0,300,18.05,"Micro v0-pitch grid",13,-90,121
+1,28.06,10,99.97,0,300,18.05,"Micro v0-pitch grid",13,-90,122
+1,28.06,10,94.96,0,300,18.05,"Micro v0-pitch grid",13,-90,123
+1,28.06,10,99.97,0,300,18.05,"Micro v0-pitch grid",13,-90,124
+1,28.06,10,99.98,0,299.9,18.05,"Spin-rpm refinement",13,-90,125
+1,28.06,10,99.99,0,300.05,18.05,"Spin-rpm refinement",13,-90,126
+1,28.06,10,99.98,0,299.85,18.05,"Spin-rpm refinement",13,-90,127
+1,28.06,10,99.99,0,300,18.05,"Axis/Yaw micro-tweak",13,-89.95,128
+1,28.06,10,99.99,0,300,18.05,"Axis/Yaw micro-tweak",13,-90.05,129
+1,28.06,10,99.91,0.01,300,18.05,"Axis/Yaw micro-tweak",13,-90,130
+1,28.06,10,99.99,0,300,18.05,"Sub-milliradian pitch/v₀ coupling",14,-90,131
+1,28.06,10,99.98,0,300,18.05,"Sub-milliradian pitch/v₀ coupling",14,-90,132
+1,28.06,10,99.99,0,300,18.05,"Sub-milliradian pitch/v₀ coupling",14,-90,133
+1,28.06,10,99.98,0,300,18.05,"Sub-milliradian pitch/v₀ coupling",14,-90,134
+1,28.06,10,99.99,0,299.95,18.05,"Fine Magnus/axis/yaw trim",14,-90,135
+1,28.06,10,94.97,0,300.07,18.05,"Fine Magnus/axis/yaw trim",14,-90,136
+1,28.06,10,99.99,0,300,18.05,"Fine Magnus/axis/yaw trim",14,-89.85,137
+1,28.06,10,99.99,0,300,18.05,"Fine Magnus/axis/yaw trim",14,-90.15,138
+1,28.06,10,99.96,0,300,18.05,"Fine Magnus/axis/yaw trim",14,-90,139
+1,28.06,10,95.01,0,300,18.05,"Fine Magnus/axis/yaw trim",14,-90,140
+1,28.07,10,94.93,0,300,18.05,"v0-pitch micro-grid",15,-90,141
+1,28.06,10,99.97,0,300,18.05,"v0-pitch micro-grid",15,-90,142
+1,28.06,10,99.95,0,300,18.05,"v0-pitch micro-grid",15,-90,143
+1,28.07,10,94.96,0,300,18.05,"v0-pitch micro-grid",15,-90,144
+1,28.06,10,99.99,0,299.96,18.05,"Spin/axis nano-tune",15,-90,145
+1,28.06,10,99.99,0,300.02,18.05,"Spin/axis nano-tune",15,-90,146
+1,28.06,10,99.99,0,300,18.05,"Spin/axis nano-tune",15,-89.97,147
+0.99,28.06,10,99.89,0,300,18.05,"Height & yaw tweak",15,-90,148
+1,28.06,10,99.98,0,300,18.05,"Height & yaw tweak",15,-90,149
+1,28.06,10,99.98,0,300,18.05,"Height & yaw tweak",15,-90,150

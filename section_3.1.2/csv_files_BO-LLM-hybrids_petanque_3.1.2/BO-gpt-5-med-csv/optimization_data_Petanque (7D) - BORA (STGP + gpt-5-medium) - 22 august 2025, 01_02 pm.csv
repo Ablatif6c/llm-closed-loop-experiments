@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+2,24,10,36.74,0,0,39,"Heavy, high release, zero spin (vacuum-like)",1,0,1
+2,25,10,18.25,0,0,37,"Heavy, high release, zero spin (vacuum-like)",1,0,2
+2,26,10,8.74,0,0,36,"Heavy, high release, zero spin (vacuum-like)",1,0,3
+2,27,10,4.27,0,0,35,"Heavy, high release, zero spin (vacuum-like)",1,0,4
+2,28,10,2.06,0,0,34,"Heavy, high release, zero spin (vacuum-like)",1,0,5
+1.5,25,10,17.58,0,0,39,"Heavy, mid release, zero spin",1,0,6
+1.5,26,9,9.41,0,0,37,"Heavy, mid release, zero spin",1,0,7
+1.5,27,9,4.44,0,0,36,"Heavy, mid release, zero spin",1,0,8
+1.5,28,8,2.23,0,0,35,"Heavy, mid release, zero spin",1,0,9
+1.5,29,8,1.07,0,0,34,"Heavy, mid release, zero spin",1,0,10
+2,26,8,7.18,0,0,40,"Moderate mass, zero spin",2,0,11
+2,27,7,3.61,0,0,38,"Moderate mass, zero spin",2,0,12
+2,28,7,1.65,0,0,37,"Moderate mass, zero spin",2,0,13
+2,29,6,0.86,0,0,36,"Moderate mass, zero spin",2,0,14
+2,30,6,0.4,0,0,35,"Moderate mass, zero spin",2,0,15
+2,24,6,27.71,0,400,36,"Moderate mass with modest backspin (lift)",2,-90,16
+2,25,7,8.66,0,600,35,"Moderate mass with modest backspin (lift)",2,-90,17
+2,26,8,2.48,0,800,34,"Moderate mass with modest backspin (lift)",2,-90,18
+2,27,7,1.61,0,600,33,"Moderate mass with modest backspin (lift)",2,-90,19
+2,28,6,1.27,0,400,32,"Moderate mass with modest backspin (lift)",2,-90,20
+1.5,24,5,10.59,0,1000,38,"Light mass with backspin",3,-90,21
+2,25,4.5,2.42,0,1200,36,"Light mass with backspin",3,-90,22
+2,26,4,1.36,0,1000,35,"Light mass with backspin",3,-90,23
+2,27,4.5,0.69,0,900,34,"Light mass with backspin",3,-90,24
+2,24,4,13.46,0,800,37,"Light mass with backspin",3,-90,25
+2,28,5,8.21,0,800,40,"Light mass with topspin (downforce)",3,90,26
+2,29,4.5,5.54,0,1000,42,"Light mass with topspin (downforce)",3,90,27
+2,30,4,5.81,0,1200,40,"Light mass with topspin (downforce)",3,90,28
+1.5,31,4.5,2.35,0,1000,38,"Light mass with topspin (downforce)",3,90,29
+1.5,32,5,0.82,0,800,36,"Light mass with topspin (downforce)",3,90,30
+2,20,10,13.68,0,0,45,"Very heavy, low speed, higher pitch",4,0,31
+2,21,10,28.8,0,0,43,"Very heavy, low speed, higher pitch",4,0,32
+2,22,10,60.31,0,0,41,"Very heavy, low speed, higher pitch",4,0,33
+2,23,10,80.17,0,0,39,"Very heavy, low speed, higher pitch",4,0,34
+2,24,10,41.11,0,0,37,"Very heavy, low speed, higher pitch",4,0,35
+0,26,10,14.09,0,0,36,"Release height sweep, heavy zero-spin",4,0,36
+0.5,26,10,12.61,0,0,36,"Release height sweep, heavy zero-spin",4,0,37
+1,26,10,11.3,0,0,36,"Release height sweep, heavy zero-spin",4,0,38
+1.5,26,10,9.75,0,0,36,"Release height sweep, heavy zero-spin",4,0,39
+2,26,10,8.74,0,0,36,"Release height sweep, heavy zero-spin",4,0,40
+2,24,2,3.29,0,1500,36,"Very light with strong backspin",5,-90,41
+2,23,1.5,9.35,0,1800,38,"Very light with strong backspin",5,-90,42
+2,22,1,55.58,0,2000,40,"Very light with strong backspin",5,-90,43
+2,24,1.5,2.05,0,1800,35,"Very light with strong backspin",5,-90,44
+2,26,2,0.34,0,1500,34,"Very light with strong backspin",5,-90,45
+2,30,10,0.75,0,0,30,"Low pitch, higher speed, heavy zero-spin",5,0,46
+2,31,9.5,0.42,0,0,29,"Low pitch, higher speed, heavy zero-spin",5,0,47
+2,32,9,0.25,0,0,28,"Low pitch, higher speed, heavy zero-spin",5,0,48
+2,33,9.5,0.14,0,0,27,"Low pitch, higher speed, heavy zero-spin",5,0,49
+2,35,10,0.05,0,0,25,"Low pitch, higher speed, heavy zero-spin",5,0,50
+1.26,10.52,5.22,0.01,-26.76,1472.31,-40.31,"VANILLA_BO",6,173.55,51
+0.66,29.79,9.01,0.06,-10.15,1872.3,18.58,"VANILLA_BO",6,-114.73,52
+0.73,10.32,3.39,0,82.32,11.06,-19.44,"VANILLA_BO",6,33.55,53
+1.37,27.26,1.38,5.49,-7.08,1123.17,14.69,"VANILLA_BO",6,-94.93,54
+0.56,27.91,8.96,0.25,31.18,1994.83,38.25,"VANILLA_BO",6,149.67,55
+1.51,5.72,0.51,0.01,64.81,191.58,43.8,"VANILLA_BO",6,33.7,56
+0.89,46.08,6.7,0,2.31,2084.95,67.22,"VANILLA_BO",6,-6.09,57
+0.77,26.43,7.73,0.01,-29.7,2115.95,-29.17,"VANILLA_BO",6,-81.66,58
+1.93,29.83,4.2,0.48,-30,1262.53,3.23,"VANILLA_BO",6,-135.45,59
+1.5,25.92,1.65,4.62,7.33,843.43,43.51,"VANILLA_BO",6,-50.25,60
+2,22.7,10,97.15,0,0,39.2,"Zero-spin fine sweep around best (exploit)",7,0,61
+2,22.9,10,89.22,0,0,39,"Zero-spin fine sweep around best (exploit)",7,0,62
+2,23.1,10,74.77,0,0,38.8,"Zero-spin fine sweep around best (exploit)",7,0,63
+2,22.8,10,91.96,0,0,39.4,"Zero-spin fine sweep around best (exploit)",7,0,64
+2,23.2,10,70.77,0,0,38.7,"Zero-spin fine sweep around best (exploit)",7,0,65
+2,22.9,10,70.72,0,200,38.9,"Micro-Magnus nudges (range correction)",7,-90,66
+2,22.8,10,84.58,0,100,39,"Micro-Magnus nudges (range correction)",7,-90,67
+2,23.1,10,87.18,0,150,39.1,"Micro-Magnus nudges (range correction)",7,90,68
+2,23.2,10,86.39,0,200,39.2,"Micro-Magnus nudges (range correction)",7,90,69
+2,23,10,67.53,0,150,39,"Micro-Magnus nudges (range correction)",7,-90,70
+1.97,50,0.04,0,-62.28,2205.39,31.07,"VANILLA_BO",8,150.17,71
+0.16,48.79,9.98,0,-85.4,2365.43,23.66,"VANILLA_BO",8,68.46,72
+2,22.75,10,0,82.63,144.63,7.72,"VANILLA_BO",8,152.89,73
+1.83,48.25,1.75,0,67.51,2309.93,84.53,"VANILLA_BO",8,165.95,74
+0,44.25,0.6,0,67.62,797.11,5.73,"VANILLA_BO",8,16.02,75
+2,22.78,10,0.23,-35.38,0,48.08,"VANILLA_BO",8,180,76
+0.44,47.96,3.92,0,-63.99,144.74,51.75,"VANILLA_BO",8,-112.81,77
+0.21,45.91,7.94,0,-17.27,1320.72,9.87,"VANILLA_BO",8,-75.41,78
+2,27.79,5.55,0,70.12,2249.2,86.13,"VANILLA_BO",8,-76.39,79
+0.43,33.13,2.15,0.29,76.33,1998.21,83.39,"VANILLA_BO",8,107.21,80
+2,22.66,10,94.74,0,0,39.26,"Ultra-fine zero-spin exploitation (ridge tracking)",9,0,81
+2,22.68,10,95.93,0,0,39.23,"Ultra-fine zero-spin exploitation (ridge tracking)",9,0,82
+2,22.69,10,96.49,0,0,39.22,"Ultra-fine zero-spin exploitation (ridge tracking)",9,0,83
+2,22.71,10,97.81,0,0,39.18,"Ultra-fine zero-spin exploitation (ridge tracking)",9,0,84
+2,22.72,10,98.37,0,0,39.17,"Ultra-fine zero-spin exploitation (ridge tracking)",9,0,85
+2,22.64,10,93.65,0,0,39.28,"Ultra-fine zero-spin exploitation (ridge tracking)",9,0,86
+2,22.74,10,99.6,0,0,39.14,"Ultra-fine zero-spin exploitation (ridge tracking)",9,0,87
+2,22.67,10,95.64,0,0,39.21,"Ultra-fine zero-spin exploitation (ridge tracking)",9,0,88
+2,22.7,9.95,96.95,0,0,39.21,"Micro ballistic-coefficient / height probe",9,0,89
+1.98,22.7,10,96.77,0,0,39.23,"Micro ballistic-coefficient / height probe",9,0,90
+0.9,27.78,3.78,0.85,-25.04,454.58,70.65,"VANILLA_BO",10,33.54,91
+1.56,32.76,4.88,0.01,54.09,23.93,14.72,"VANILLA_BO",10,143.91,92
+0.76,45.38,8.87,0.01,32.77,2276.74,-43.87,"VANILLA_BO",10,11.28,93
+2,22.72,10,2.34,7.46,0,15.65,"VANILLA_BO",10,180,94
+0.86,33.79,4.8,0.01,45.6,1217.18,-8.97,"VANILLA_BO",10,-135.26,95
+1.17,24.62,1.42,0.01,-21.62,1302.22,-29.93,"VANILLA_BO",10,-32.39,96
+1.21,47.3,3.78,0,12.03,726.21,35.69,"VANILLA_BO",10,63.19,97
+1.54,46.65,7.95,0.01,-25.22,1038.17,-20.05,"VANILLA_BO",10,-142.79,98
+1.73,24.83,1.38,0.01,38.1,1470.05,-36.55,"VANILLA_BO",10,-33.75,99
+0.13,16.24,4.35,0.08,24.28,883.97,70.12,"VANILLA_BO",10,-21.91,100
+2,22.73,10,98.76,0,0,39.15,"Ultra-fine on-ridge tracking (zero spin)",11,0,101
+2,22.73,10,99.04,0,0,39.15,"Ultra-fine on-ridge tracking (zero spin)",11,0,102
+2,22.73,10,99.32,0,0,39.14,"Ultra-fine on-ridge tracking (zero spin)",11,0,103
+2,22.75,10,99.88,0,0,39.14,"Ultra-fine on-ridge tracking (zero spin)",11,0,104
+2,22.75,10,95.65,0,0,39.13,"Ultra-fine on-ridge tracking (zero spin)",11,0,105
+2,22.74,10,99.57,0,0,39.15,"Orthogonal cross-ridge nudges (zero spin)",11,0,106
+2,22.74,10,99.61,0,0,39.13,"Orthogonal cross-ridge nudges (zero spin)",11,0,107
+2,22.74,10,99.51,0,0,39.15,"Orthogonal cross-ridge nudges (zero spin)",11,0,108
+2,22.74,10,99.58,0,0,39.13,"Orthogonal cross-ridge nudges (zero spin)",11,0,109
+2,22.73,10,99.07,0,0,39.14,"Orthogonal cross-ridge nudges (zero spin)",11,0,110
+1.87,39.58,3.01,0,-26.7,1692.63,48.49,"VANILLA_BO",12,-39.11,111
+1.6,39.76,3.57,0,-28.32,1935.01,42.78,"VANILLA_BO",12,-48.73,112
+1,48.57,2.29,0.85,-19.28,1705.55,87.86,"VANILLA_BO",12,78.91,113
+1.42,7.67,4.65,0.02,-33.03,2497.04,37.98,"VANILLA_BO",12,-153.42,114
+0,38.94,8.66,0,-78.08,2763.41,54.19,"VANILLA_BO",12,-176.7,115
+1.55,38.29,3.94,0,-68.64,441.97,82.87,"VANILLA_BO",12,-107.32,116
+2,22.83,10,0.22,-32.08,2644.03,19.9,"VANILLA_BO",12,81.67,117
+2,13.3,1.42,0,-77.97,1169.11,44.61,"VANILLA_BO",12,-19.86,118
+2,21.46,10,9.95,-3.17,786.43,23.91,"VANILLA_BO",12,-160.29,119
+0,41.35,4.53,0.01,-30.79,1147.71,12.85,"VANILLA_BO",12,-50.49,120
+2,22.74,10,99.8,0,0,39.14,"Ultra-fine on-ridge tracking (zero spin)",13,0,121
+2,22.74,10,99.83,0,0,39.14,"Ultra-fine on-ridge tracking (zero spin)",13,0,122
+2,22.74,10,99.85,0,0,39.14,"Ultra-fine on-ridge tracking (zero spin)",13,0,123
+2,22.75,10,99.9,0,0,39.14,"Ultra-fine on-ridge tracking (zero spin)",13,0,124
+2,22.75,10,99.92,0,0,39.14,"Ultra-fine on-ridge tracking (zero spin)",13,0,125
+2,22.75,10,99.94,0,0,39.14,"Ultra-fine on-ridge tracking (zero spin)",13,0,126
+2,22.75,10,99.88,0,0,39.14,"Orthogonal cross-ridge micro-nudges (zero spin)",13,0,127
+2,22.75,10,99.88,0,0,39.14,"Orthogonal cross-ridge micro-nudges (zero spin)",13,0,128
+2,22.75,10,99.87,0,0,39.13,"Orthogonal cross-ridge micro-nudges (zero spin)",13,0,129
+2,22.75,10,99.88,0,0,39.14,"Orthogonal cross-ridge micro-nudges (zero spin)",13,0,130
+1.35,46.26,2.81,0,-72.86,2205.62,29.47,"VANILLA_BO",14,148.97,131
+0.6,11.83,9.58,0,-85.01,2365.22,23.56,"VANILLA_BO",14,68.39,132
+0.01,36.42,10,0,90,169.24,-36.07,"VANILLA_BO",14,88.93,133
+0,39.62,0.01,0,90,2320.71,90,"VANILLA_BO",14,180,134
+2,41.33,10,0,90,786.63,-13.09,"VANILLA_BO",14,180,135
+2,22.48,0.01,0,39.24,20.18,90,"VANILLA_BO",14,-41.3,136
+1.46,14.54,3.07,0.01,-66.23,144.65,51.89,"VANILLA_BO",14,-111.3,137
+0.7,8.77,6.85,0.01,-15.9,1320.5,9.87,"VANILLA_BO",14,-74.86,138
+0,36.47,10,0,90,2248.22,78.4,"VANILLA_BO",14,115.24,139
+2,44.83,0.01,0,90,2013.63,90,"VANILLA_BO",14,180,140
+2,22.75,10,99.94,0,0,39.14,"Ultra-fine on-ridge v0–pitch co-tuning",15,0,141
+2,22.75,10,99.92,0,0,39.14,"Ultra-fine on-ridge v0–pitch co-tuning",15,0,142
+2,22.75,10,99.96,0,0,39.14,"Ultra-fine on-ridge v0–pitch co-tuning",15,0,143
+2,22.75,10,99.91,0,0,39.14,"Ultra-fine on-ridge v0–pitch co-tuning",15,0,144
+2,22.75,10,99.97,0,0,39.13,"Ultra-fine on-ridge v0–pitch co-tuning",15,0,145
+2,22.75,10,99.89,0,0,39.14,"Ultra-fine on-ridge v0–pitch co-tuning",15,0,146
+2,22.75,10,99.93,0,0,39.14,"Cross-ridge pitch micro-nudges at fixed v0",15,0,147
+2,22.75,10,99.93,0,0,39.14,"Cross-ridge pitch micro-nudges at fixed v0",15,0,148
+2,22.75,10,99.93,0,0,39.14,"Cross-ridge pitch micro-nudges at fixed v0",15,0,149
+2,22.75,10,99.93,0,0,39.14,"Cross-ridge pitch micro-nudges at fixed v0",15,0,150

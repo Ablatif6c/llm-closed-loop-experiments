@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4.8,0,0,0.25,1,3,0,"Mixed-base synergy (NaOH + silicate) near top region",0,1,0,0.5,18.96,1
+5,0,0,0,1.25,2.5,0,"Mixed-base synergy (NaOH + silicate) near top region",0,1,0,0.5,17.2,2
+4.6,0,0,0.5,1,2,0,"Mixed-base synergy (NaOH + silicate) near top region",0,1,0,0.75,22.27,3
+4.8,0,0,0.25,0.75,2.75,0,"Mixed-base synergy (NaOH + silicate) near top region",0,1,0,0.5,15.15,4
+4.8,0,0,0.25,0.75,3.25,0,"Mixed-base synergy (NaOH + silicate) near top region",0,1,0,0.25,18.32,5
+4,0,0,0,1,2.5,0,"NaOH-only (silicate-free) near top region",0,1,0,0,14.11,6
+4.4,0,0,0,0.75,3,0,"NaOH-only (silicate-free) near top region",0,1,0,0,14.96,7
+4.8,0,0,0,1.25,1.75,0,"NaOH-only (silicate-free) near top region",0,1,0,0,13.89,8
+4.6,0,0,0,1.5,2.25,0,"NaOH-only (silicate-free) near top region",0,1,0,0,16.13,9
+4.2,0,0,0,0.5,3.25,0,"NaOH-only (silicate-free) near top region",0,1,0,0,13.24,10
+5,0,0,0,0.5,3.5,0,"High-cysteine, low-base window",0,2,0,0,10.15,11
+4.8,0,0,0.25,0.75,3.25,0,"High-cysteine, low-base window",0,2,0,0,16.23,12
+4.8,0,0,0.5,1,3,0,"High-cysteine, low-base window",0,2,0,0,14.1,13
+4.6,0,0,0.25,0.75,3.25,0,"High-cysteine, low-base window",0,2,0,0,16.71,14
+4.8,0,0,0,0.75,3,0,"High-cysteine, low-base window",0,2,0,0,14.27,15
+4.8,0,0,0.25,2,1.5,0,"Moderate cysteine with higher base and silicate",0,2,0,0.5,14.41,16
+4.6,0,0,0,1.75,1.75,0,"Moderate cysteine with higher base and silicate",0,2,0,0.5,17.06,17
+5,0,0,0,2.25,1.25,0,"Moderate cysteine with higher base and silicate",0,2,0,0.25,11.31,18
+4.8,0,0,0,1.5,2,0,"Moderate cysteine with higher base and silicate",0,2,0,0.75,17.97,19
+4.6,0,0,0,2.5,1,0,"Moderate cysteine with higher base and silicate",0,2,0,0.25,6.98,20
+4.6,0,0,0,1,2,0,"P10 loading curve (high range)",0,3,0,0.5,15.86,21
+4.8,0,0,0,1,2,0,"P10 loading curve (high range)",0,3,0,0.5,16.08,22
+5,0,0,0,1,2,0,"P10 loading curve (high range)",0,3,0,0.5,16.23,23
+4.4,0,0,0,1,2,0,"P10 loading curve (high range)",0,3,0,0.5,15.59,24
+4.2,0,0,0,1,2,0,"P10 loading curve (high range)",0,3,0,0.5,15.27,25
+3.2,0,0,0,1,2,0,"P10 loading curve (lower-to-mid range)",0,3,0,0.5,12.38,26
+3.6,0,0,0,1,2,0,"P10 loading curve (lower-to-mid range)",0,3,0,0.5,13.79,27
+4,0,0,0,1,2,0,"P10 loading curve (lower-to-mid range)",0,3,0,0.5,14.87,28
+3.8,0,0,0,1,2,0,"P10 loading curve (lower-to-mid range)",0,3,0,0.5,14.38,29
+3.4,0,0,0,1,2,0,"P10 loading curve (lower-to-mid range)",0,3,0,0.5,13.12,30
+4.8,0,0,0,1,2.25,0,"NaCl scan with mixed-base",0,4,0,0.5,15.75,31
+4.8,0,0,0.25,1,2.25,0,"NaCl scan with mixed-base",0,4,0,0.5,18.08,32
+4.8,0,0,0.5,1,2.25,0,"NaCl scan with mixed-base",0,4,0,0.5,19.3,33
+4.8,0,0,0.75,1,2.25,0,"NaCl scan with mixed-base",0,4,0,0.5,19.31,34
+4.8,0,0,1,1,2.25,0,"NaCl scan with mixed-base",0,4,0,0.5,18.41,35
+4.8,0,0,0,1.25,2.25,0,"NaCl scan with NaOH-only",0,4,0,0,15.14,36
+4.8,0,0,0.25,1.25,2.25,0,"NaCl scan with NaOH-only",0,4,0,0,16.55,37
+4.8,0,0,0.5,1.25,2.25,0,"NaCl scan with NaOH-only",0,4,0,0,17.09,38
+4.8,0,0,0.75,1.25,2.25,0,"NaCl scan with NaOH-only",0,4,0,0,16.8,39
+4.8,0,0,1,1.25,2.25,0,"NaCl scan with NaOH-only",0,4,0,0,15.87,40
+4.8,0,0,0,0.75,2,0,"Silicate-heavy buffered base",0,5,0,1,17.43,41
+4.8,0,0,0,0.5,2.25,0,"Silicate-heavy buffered base",0,5,0,1,12.08,42
+4.8,0,0,0,1,1.75,0,"Silicate-heavy buffered base",0,5,0,0.75,18.2,43
+4.8,0,0,0,0.5,2.5,0,"Silicate-heavy buffered base",0,5,0,0.75,11.51,44
+4.8,0,0,0.25,1,2.25,0,"Silicate-heavy buffered base",0,5,0,0.5,18.08,45
+4.6,0,0,0.25,1.5,2.25,0,"Strong NaOH, silicate-free",0,5,0,0,17.12,46
+4.8,0,0,0,1.75,2.5,0,"Strong NaOH, silicate-free",0,5,0,0,17.03,47
+5,0,0,0,2.25,1.75,0,"Strong NaOH, silicate-free",0,5,0,0,16.71,48
+4.4,0,0,0,2.5,2.25,0,"Strong NaOH, silicate-free",0,5,0,0,17.83,49
+4.8,0,0,0.5,2,2,0,"Strong NaOH, silicate-free",0,5,0,0,15.46,50
+2.4,0.5,0.5,2.25,0.25,0.25,0,"VANILLA_BO",0.75,6,0.25,4.25,0,51
+2.6,0,0.75,1.5,0.5,1.5,0.25,"VANILLA_BO",0,6,0,4.25,0.1,52
+2.6,0.25,1,1,2,0.5,0,"VANILLA_BO",0.25,6,0,4.25,0,53
+2.8,0.25,1,1,2,0.5,0,"VANILLA_BO",0,6,0.25,4.25,0,54
+3.6,0.25,0,0.75,0.5,0.25,0.75,"VANILLA_BO",1,6,0.5,3.5,0,55
+4.4,0.25,0.25,1.5,0.75,0,1.5,"VANILLA_BO",0.25,6,0,2.5,0,56
+4.6,0,0.5,0.75,0,0.75,2,"VANILLA_BO",0,6,0.75,3.25,0,57
+4.2,0.25,0.5,0,0.75,0,2,"VANILLA_BO",0,6,1,2.75,0,58
+2.4,0.5,1.5,0.25,0.75,0.75,0.5,"VANILLA_BO",0,6,0,3.5,0,59
+2.8,0.75,0.25,0.25,1.25,0.75,0.5,"VANILLA_BO",0.25,6,0.5,3.25,0,60
+4.6,0,0,0.5,1,2.5,0,"Boosted silicate buffer + modest NaCl",0,7,0,1,17.62,61
+4.6,0,0,0.5,1,1.75,0,"Boosted silicate buffer + modest NaCl",0,7,0,1,21.93,62
+4.6,0,0,1,1,1.75,0,"Boosted silicate buffer + modest NaCl",0,7,0,1,20.02,63
+4.6,0,0,0.75,1,2.25,0,"Boosted silicate buffer + modest NaCl",0,7,0,1,19.44,64
+4.6,0,0,0.75,1.25,2,0,"Boosted silicate buffer + modest NaCl",0,7,0,1,19.81,65
+4.6,0,0,0.75,1,2,0,"Moderate-silicate with NaOH sweep and higher NaCl",0,7,0,0.75,22.24,66
+4.6,0,0,0.75,1.5,2,0,"Moderate-silicate with NaOH sweep and higher NaCl",0,7,0,0.75,17.66,67
+4.6,0,0,0.75,1,2.5,0,"Moderate-silicate with NaOH sweep and higher NaCl",0,7,0,0.75,16.56,68
+4.6,0,0,0.5,1,2.25,0,"Moderate-silicate with NaOH sweep and higher NaCl",0,7,0,0.75,19.95,69
+4.6,0,0,0.75,0.75,2,0,"Moderate-silicate with NaOH sweep and higher NaCl",0,7,0,1,19.68,70
+5,0,0.25,0.5,1,2,0.5,"VANILLA_BO",0.5,8,0,1,0.04,71
+5,0.5,0,0.5,1,1.75,0,"VANILLA_BO",0,8,0,0.75,12.88,72
+5,0,0,0.75,1,1.75,0.5,"VANILLA_BO",0,8,0.25,0.75,0.36,73
+5,0,0.5,0.75,1,1.75,0,"VANILLA_BO",0,8,0,0.75,5.48,74
+4.4,0.5,0.5,0.75,1,1.75,0.25,"VANILLA_BO",0.25,8,0,0.75,0.73,75
+5,0,0,1,1,1.75,0,"VANILLA_BO",0,8,0,0.25,23.09,76
+5,0,0,0.75,1,1.75,0,"VANILLA_BO",0,8,0.75,0.75,0.02,77
+4.8,0.5,0.5,1,1,1.5,0,"VANILLA_BO",0,8,0.5,0,0.06,78
+5,0,0,0.75,1,1.75,0,"VANILLA_BO",1,8,0,0.75,0.02,79
+3.4,0.75,0.25,0.75,0.25,1,0.75,"VANILLA_BO",1.25,8,0,2.5,0,80
+2.6,1.25,0,0,0.75,0.5,0,"VANILLA_BO",1.5,9,1,0.75,0,81
+2.8,0.25,1.25,0.25,1,0,0,"VANILLA_BO",0.25,9,1.25,0.75,0,82
+4,0.5,0.25,0.25,1.5,0.5,0,"VANILLA_BO",1.25,9,0.5,1,0,83
+2.2,0.5,0.25,0,1.5,0,0,"VANILLA_BO",1.75,9,0.75,1.5,0,84
+1.2,0,0.5,0.25,0.5,1,0.25,"VANILLA_BO",2,9,0,0.5,0.05,85
+1.4,0.5,0,0.75,0.25,1.25,0.5,"VANILLA_BO",1.5,9,0.25,0.5,0,86
+1.6,0.5,0.25,0,0.5,1.25,0.5,"VANILLA_BO",1,9,0.25,0.5,0.02,87
+1.4,0,0.75,0,0.5,0.25,1.25,"VANILLA_BO",0.75,9,1.25,0.25,0,88
+1.8,0,1.5,0,0.5,0.75,1,"VANILLA_BO",0.25,9,0.25,0.5,0.01,89
+1.6,0,2.25,0.25,0.75,0.25,0.75,"VANILLA_BO",0,9,0.25,1.5,0,90
+5,0,0,1.25,1,1.75,0,"Silicate-boosted buffered optimum",0,10,0,1,18.21,91
+4.8,0,0,1,1.25,1.75,0,"Silicate-boosted buffered optimum",0,10,0,1,17.62,92
+4.6,0,0,1.25,1,1.75,0,"Silicate-boosted buffered optimum",0,10,0,1,18.4,93
+4.6,0,0,1,1,2,0,"Silicate-boosted buffered optimum",0,10,0,1,19.76,94
+4.8,0,0,1,1,2,0,"Silicate-boosted buffered optimum",0,10,0,1,20.13,95
+4.8,0,0,1.5,1,1.75,0,"High-ionic-strength edge test",0,10,0,0.75,18.6,96
+5,0,0,1.5,1,1.75,0,"High-ionic-strength edge test",0,10,0,0.75,18.12,97
+4.8,0,0,1.5,0.75,1.75,0,"High-ionic-strength edge test",0,10,0,1,16.52,98
+4.6,0,0,1.5,1,1.75,0,"High-ionic-strength edge test",0,10,0,0.75,18.83,99
+4.8,0,0,1.5,0.75,2,0,"High-ionic-strength edge test",0,10,0,0.75,16.95,100
+1.4,2.75,0,0,2,0,0,"VANILLA_BO",0,11,0.25,1.25,0,101
+3.6,0,0,1.25,1,1.5,0,"VANILLA_BO",0,11,0,0,19.48,102
+4.2,0,0,1,1,1.75,0,"VANILLA_BO",0.25,11,0,0.25,4,103
+1.4,2,0,0,0.5,0.25,1.5,"VANILLA_BO",0.5,11,0,0.75,0,104
+5,0,0,0.75,1,1.75,0,"VANILLA_BO",0,11,0,0.5,23.28,105
+2.6,0.25,0,1.75,0.25,0.5,0,"VANILLA_BO",0,11,0,1.75,3.61,106
+2.8,0,0,1.25,0.75,1.25,0,"VANILLA_BO",0,11,0,0,15.01,107
+2.2,0.25,0,0,0.75,0.75,1.5,"VANILLA_BO",0.25,11,0.5,0.5,0.01,108
+2.6,0,0.25,0.5,0.5,0.25,2.25,"VANILLA_BO",0.25,11,0.25,0.25,0,109
+3.2,0.5,0.75,1,0,0,1.75,"VANILLA_BO",0.25,11,0.75,1.25,0,110
+3.8,0.25,0.75,0.75,0.25,0.25,1,"VANILLA_BO",0.25,12,1,3.5,0,111
+4,0.25,1.25,0,0,1.25,0.75,"VANILLA_BO",0.25,12,1.25,4.5,0,112
+3,0.25,0.5,0.75,0.5,0.25,1.25,"VANILLA_BO",0.25,12,1,3.25,0,113
+2.8,0.25,0.5,0.75,0.5,0.25,1.25,"VANILLA_BO",0.25,12,1,3.25,0,114
+2.2,0.5,0,0,0.75,0,0,"VANILLA_BO",1.25,12,2.25,2.75,0,115
+3,0.5,0.25,0.25,0.75,0,0.5,"VANILLA_BO",0,12,2.25,3.25,0,116
+4,0.25,0.25,0.75,0.75,0.5,0,"VANILLA_BO",0.25,12,2.25,4,0,117
+4.6,0.25,1,0.25,0,0.75,1,"VANILLA_BO",0.25,12,1.25,4,0,118
+3.8,0.25,1.5,0,0.75,0,0.75,"VANILLA_BO",1,12,0.25,2,0,119
+3.4,0,0.5,0,1.25,1,0.75,"VANILLA_BO",0.25,12,0.25,1.5,0.03,120
+5,0,0,0.75,1.25,2,0,"Ionic strength and buffering fine-tune near current best",0,13,0,0.5,20.63,121
+5,0,0,0.75,1.25,1.75,0,"Ionic strength and buffering fine-tune near current best",0,13,0,0.5,20.7,122
+5,0,0,0.75,1,2,0,"Ionic strength and buffering fine-tune near current best",0,13,0,0.75,22.93,123
+4.8,0,0,1,1,2,0,"Ionic strength and buffering fine-tune near current best",0,13,0,0.5,21.68,124
+5,0,0,0.5,1,1.75,0,"Ionic strength and buffering fine-tune near current best",0,13,0,0.75,23.2,125
+5,0,0,0.5,1,2,0,"Silicate-boosted microbuffer with reduced NaCl",0,13,0,1,24.32,126
+5,0,0,0.5,1.25,1.75,0,"Silicate-boosted microbuffer with reduced NaCl",0,13,0,0.75,20.52,127
+5,0,0,0.5,1,2.25,0,"Silicate-boosted microbuffer with reduced NaCl",0,13,0,0.5,19.32,128
+4.8,0,0,0.5,1.25,2,0,"Silicate-boosted microbuffer with reduced NaCl",0,13,0,0.5,20.47,129
+5,0,0,0.75,1,1.75,0,"Silicate-boosted microbuffer with reduced NaCl",0,13,0,0.75,23.11,130
+4.2,2.75,0.25,0.25,0.25,0,0.25,"VANILLA_BO",0.5,14,0.5,0.75,0,131
+3.6,3.25,0,0.25,0,0.25,0.25,"VANILLA_BO",0,14,0.25,0.25,0.03,132
+4.4,2.75,0.25,0,0.75,0,0.5,"VANILLA_BO",0.5,14,0.25,0.5,0,133
+4.4,2.5,0.5,0.25,0.25,0,0,"VANILLA_BO",0.5,14,0.5,0.75,0,134
+4.4,2.75,0.25,0.75,0.25,0,0.25,"VANILLA_BO",0.25,14,0.25,1.25,0,135
+4.2,2.25,0.25,0.5,0.25,0.25,0,"VANILLA_BO",0.5,14,1,1,0,136
+3.8,1.75,0.25,0.25,0.5,0.5,0.25,"VANILLA_BO",1,14,0.25,1.25,0,137
+4.2,1.25,0.25,0.5,0.25,0.25,0.25,"VANILLA_BO",1.5,14,0.5,2,0,138
+4.2,1.75,0,0.25,0.25,0.25,0,"VANILLA_BO",1.25,14,0,1.25,0,139
+4,2.25,0,0.25,0,0.25,0.25,"VANILLA_BO",1.5,14,0,1.75,0,140
+5,0,0,0.5,1.25,2,0,"NaOH upshift (1.25 mL) with silicate ladder at NaCl 0.5, LCys 2.0",0,15,0,0.25,19.43,141
+5,0,0,0.5,1.25,2,0,"NaOH upshift (1.25 mL) with silicate ladder at NaCl 0.5, LCys 2.0",0,15,0,0.5,20.5,142
+5,0,0,0.5,1.25,2,0,"NaOH upshift (1.25 mL) with silicate ladder at NaCl 0.5, LCys 2.0",0,15,0,0.75,21.3,143
+5,0,0,0.5,1.25,2,0,"NaOH upshift (1.25 mL) with silicate ladder at NaCl 0.5, LCys 2.0",0,15,0,1,21.44,144
+4.6,0,0,0.5,1.25,2,0,"NaOH upshift (1.25 mL) with silicate ladder at NaCl 0.5, LCys 2.0",0,15,0,0.25,19.32,145
+5,0,0,0.75,1.25,2,0,"Low-silicate (0.25 mL) sweet spot with ionic strength and P10 curvature",0,15,0,0.25,19.91,146
+5,0,0,1,1.25,1.75,0,"Low-silicate (0.25 mL) sweet spot with ionic strength and P10 curvature",0,15,0,0.25,20.64,147
+4.8,0,0,0.5,1.25,1.75,0,"Low-silicate (0.25 mL) sweet spot with ionic strength and P10 curvature",0,15,0,0.25,19.44,148
+5,0,0,1,1.25,2,0,"High-ionic-strength edge test at NaCl=1.0 with balanced buffers",0,15,0,0.75,19.08,149
+5,0,0,0.5,1.25,1.75,0,"Slightly lower cysteine at high silicate",0,15,0,1,20.12,150

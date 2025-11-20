@@ -1,0 +1,501 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0.5,2.5,0.75,"EY+Cys+NaOH synergy (P10 mid, moderate EY)",0,1,0,0,0.08,1
+2.6,0,0,0,0.5,2.75,0.5,"EY+Cys+NaOH synergy (slightly lower P10, higher Cys)",0,2,0,0,0.83,2
+3.4,0,0,0,0.5,2.25,1,"EY+Cys+NaOH synergy (higher EY)",0,3,0,0,0.01,3
+2,0,0,0,0.5,3,0.5,"EY+Cys+NaOH synergy (low P10)",0,4,0,0,0.99,4
+4,0,0,0,0.25,2.75,0.75,"EY+Cys+NaOH synergy (higher P10, lower base)",0,5,0,0,0.07,5
+1.8,0,0,0,0.5,3.5,0.25,"EY+Cys+NaOH synergy (very high Cys, low dye)",0,6,0,0,6.29,6
+4.6,0,0,0,0.5,2,0.75,"EY+Cys+NaOH synergy (high P10)",0,7,0,0,0.08,7
+3.8,0,0,0,0.5,2,1.25,"EY+Cys+NaOH synergy (higher EY, lower Cys)",0,8,0,0,0.01,8
+2.2,0,0,0,1,2,0.5,"EY+Cys+NaOH synergy (more base)",0,9,0,0,0.42,9
+3.2,0,0,0,1,2,0.75,"EY+Cys+NaOH synergy (more base, mid P10)",0,10,0,0,0.09,10
+2.4,0,0,0,1,2.5,0.25,"EY+Cys+NaOH synergy (low dye, more base)",0,11,0,0,5.03,11
+4.2,0,0,0,1,1.75,1,"EY+Cys+NaOH synergy (higher EY, more base)",0,12,0,0,0.02,12
+3,0,0,0,0.5,2.5,0,"Cys + NaOH baseline (no dye, mid P10)",0,13,0,0,9.43,13
+2,0,0,0,0.5,3,0,"Cys + NaOH baseline (lower P10, higher Cys)",0,14,0,0,10.3,14
+4,0,0,0,1,2.25,0,"Cys + NaOH baseline (higher P10, more base)",0,15,0,0,13.42,15
+1.6,0,0,0,0.25,3.5,0,"Cys + NaOH baseline (very low P10)",0,16,0,0,9.53,16
+4.8,0,0,0,1,2,0,"Cys + NaOH baseline (very high P10)",0,17,0,0,13.77,17
+3,0,0.25,0,0.5,2.5,0.75,"EY+Cys+NaOH with minimal SDS (dispersion probe)",0,18,0,0,0.07,18
+2.6,0,0.25,0,0.25,2.75,0.5,"EY+Cys+NaOH with minimal SDS (lower base)",0,19,0,0,0.51,19
+3.4,0,0.25,0,0.5,2,1,"EY+Cys+NaOH with minimal SDS (higher EY)",0,20,0,0,0.03,20
+3,0,0,0,0.25,2.5,0.75,"EY+Cys with mixed bases (NaOH + silicate)",0,21,0,0.25,0.06,21
+2.8,0,0,0,0,2.75,0.5,"EY+Cys with sodium disilicate only (no NaOH)",0,22,0,0.5,0.46,22
+3.6,0,0,0,0.25,2.25,1,"EY+Cys with low silicate and NaOH",0,23,0,0.25,0.01,23
+3,0,0,0,0.5,2.5,0,"MB+Cys+NaOH exploratory (low MB)",0,24,0.25,0,1.55,24
+2.4,0,0,0,0.5,2.5,0,"MB+Cys+NaOH exploratory (higher MB)",0,25,0.5,0,0.17,25
+3.2,0,0,0.25,0.5,2.5,0.75,"EY+Cys+NaOH with low NaCl",0,26,0,0,0.08,26
+1.8,0,0,0,0.5,3,0,"MB+Cys+NaOH exploratory (low MB, higher Cys)",0,27,0.25,0,0.96,27
+3.2,0,0,0,0.5,2.5,0,"RB+Cys+NaOH exploratory (low RB)",0.25,28,0,0,2.24,28
+2,0,0,0,0.5,2.5,0,"RB+Cys+NaOH exploratory (higher RB)",0.5,29,0,0,0.1,29
+3,0,0,0,0,2.75,0.75,"EY+Cys (no base) control",0,30,0,0,0.06,30
+5,0,0,0,1,2,0,"Boundary mass loading at 5.0 mg P10 (dye/surfactant/salt-free)",0,31,0,0,13.71,31
+4.8,0,0,0,1.25,2,0,"Alkalinity bump near current optimum (slightly higher base)",0,32,0,0,14.34,32
+4.8,0,0,0,1.5,2,0,"Higher alkalinity at high P10 maintains dye-free optimum",0,33,0,0,16.2,33
+5,0,0,0,1.25,1.75,0,"Max P10 with optimized base and slightly reduced donor",0,34,0,0,13.95,34
+5,0,0,0,1.5,2,0,"Max P10 at elevated base in clean formulation",0,35,0,0,16.1,35
+4.8,0,0,0,1.75,2,0,"Alkalinity sweep extension at current P10",0,36,0,0,18.11,36
+4.8,0,0,0,2,2,0,"Push alkalinity at current optimum",0,37,0,0,17.81,37
+5,0,0,0,1.75,2,0,"Assess P10 mass effect at elevated base",0,38,0,0,17.71,38
+4.8,0,0,0,1.75,1.75,0,"LCys down-titration at optimal base",0,39,0,0,17.72,39
+4.8,0,0,0,2,1.75,0,"Recover performance at higher base by reducing LCys",0,40,0,0,16.59,40
+4.8,0.25,0,0,1.75,2,0,"Dispersant-assisted optimum (trace PVP)",0,41,0,0,13.24,41
+4.6,0,0,0,1.75,2,0,"Mitigate optical shading by slight P10 reduction",0,42,0,0,18.27,42
+4.4,0,0,0,1.75,2,0,"Mitigate shading via slightly lower P10 at optimal base/donor",0,43,0,0,18.19,43
+4.6,0,0,0,2,2,0,"Confirm NaOH optimum at current best P10",0,44,0,0,17.76,44
+4.2,0,0,0,1.75,2,0,"Shading-minimized loading",0,45,0,0,17.92,45
+4.4,0,0,0,2,2,0,"Base-boost at lower shading",0,46,0,0,17.48,46
+4.6,0,0,0,2,2.25,0,"Higher base + more donor synergy",0,47,0,0,17.7,47
+4.6,0,0,0,1.75,2.25,0,"Donor increase at optimal base",0,48,0,0,17.1,48
+4.6,0,0,0,1.75,1.5,0,"Lower donor at optimal base (P10=4.6 mg)",0,49,0,0,15.26,49
+4.4,0,0,0,1.75,1.5,0,"Lower donor + slight shading relief (P10=4.4 mg)",0,50,0,0,15.26,50
+4.6,0,0,0.25,1.75,2,0,"Ionic strength tuning with NaCl at the clean optimum",0,51,0,0,18.37,51
+4.6,0,0,0.5,1.75,2,0,"Ionic strength tuning with NaCl at the clean optimum",0,52,0,0,17.17,52
+4.4,0,0,0.25,1.75,2,0,"P10 shading optimum under mild ionic strength (NaCl=0.25 mL)",0,53,0,0,18.33,53
+4.8,0,0,0.25,1.75,2,0,"P10 shading optimum under mild ionic strength (NaCl=0.25 mL)",0,54,0,0,18.19,54
+4.6,0,0,0.25,1.5,2,0,"Base down-titration under mild ionic strength",0,55,0,0,17.36,55
+4.6,0,0,0.25,2,2,0,"Base up-titration under mild ionic strength",0,56,0,0,17.22,56
+4.6,0,0,0.75,1.75,2,0,"Higher ionic strength window",0,57,0,0,15.34,57
+4.6,0,0,0.25,1.75,2.25,0,"Donor optimum shift under mild salt",0,58,0,0,17.49,58
+4.6,0,0,0.25,1.75,1.75,0,"LCys slightly lower at salt-assisted optimum",0,59,0,0,17.82,59
+4.2,0,0,0.25,1.75,2,0,"Shading-minimized P10 under mild ionic strength",0,60,0,0,18.12,60
+4.6,0,0.25,0,1.75,2,0,"Trace SDS replaces NaCl at clean optimum",0,61,0,0,11.49,61
+4.6,0,0.25,0.25,1.75,2,0,"NaCl + trace SDS synergy at clean optimum",0,62,0,0,11.7,62
+5,0,0,0.25,1.75,2,0,"Salt-stabilized high P10 mass loading",0,63,0,0,17.78,63
+4.6,0,0,0.25,1.5,2,0,"Co-base buffering with silicate (clean system)",0,64,0,0.25,18.28,64
+4.6,0,0,0.25,1.75,2,0,"Co-base buffering at base optimum",0,65,0,0.25,18.88,65
+4.4,0,0,0.25,1.75,2,0,"Shading relief + co-base synergy",0,66,0,0.25,18.91,66
+4.4,0,0,0.25,2,2,0,"Co-base buffering enables higher NaOH",0,67,0,0.25,17.56,67
+4.4,0,0,0.25,1.75,2,0,"Silicate dose response (0.25→0.50 mL)",0,68,0,0.5,18.62,68
+4.4,0,0,0,1.75,2,0,"Silicate-only co-base (remove NaCl) at best settings",0,69,0,0.25,18.71,69
+4.4,0,0,0,1.75,2,0,"Silicate dose without NaCl",0,70,0,0.5,18.37,70
+4.4,0,0,0.25,1.5,2,0,"Dual-base with slightly lower NaOH",0,71,0,0.25,18.15,71
+4.2,0,0,0.25,1.75,2,0,"Shading relief at P10=4.2 mg with dual-base",0,72,0,0.25,18.77,72
+4.4,0,0,0.25,1.75,1.75,0,"LCys bracketing at dual-base optimum",0,73,0,0.25,17.74,73
+4.4,0,0,0.25,1.75,2.25,0,"LCys bracketing at dual-base optimum",0,74,0,0.25,18.18,74
+4.2,0,0,0,1.75,2,0,"Dual-base optimum without NaCl",0,75,0,0.25,18.56,75
+4.6,0,0,0,1.75,2,0,"Dual-base optimum without NaCl",0,76,0,0.25,18.7,76
+4.8,0,0,0.25,1.75,2,0,"Dual-base optimum with higher P10 (4.8 mg)",0,77,0,0.25,18.67,77
+5,0,0,0.25,1.75,2,0,"Dual-base optimum at boundary P10 (5.0 mg)",0,78,0,0.25,18.26,78
+4,0,0,0.25,1.75,2,0,"Deeper shading relief at fixed chemistry",0,79,0,0.25,18.52,79
+4.4,0,0,0.25,1.5,2,0,"Base repartitioning toward silicate",0,80,0,0.5,18.87,80
+4.4,0,0,0.25,1.25,2,0,"High-silicate co-base (base_total=2.0)",0,81,0,0.75,18.97,81
+4.4,0,0,0.25,1,2,0,"Balanced co-base 1:1 (base_total=2.0)",0,82,0,1,20.24,82
+4.4,0,0,0.25,0.75,2,0,"More-silicate co-base (fraction=0.625 at base_total=2.0)",0,83,0,1.25,17.07,83
+4.4,0,0,0.25,0.5,2,0,"High-silicate co-base (fraction=0.75 at base_total=2.0)",0,84,0,1.5,11.5,84
+4.6,0,0,0.25,1,2,0,"P10 mass-loading optimum at 1:1 co-base",0,85,0,1,21.44,85
+4.4,0,0,0.25,1.25,2,0,"Higher base_total at 1:1 co-base",0,86,0,1.25,18.35,86
+4.8,0,0,0.25,1,2,0,"1:1 co-base, higher P10 (4.8 mg)",0,87,0,1,22.53,87
+4.6,0,0,0,1,2,0,"1:1 co-base, no NaCl (salt necessity check)",0,88,0,1,18.08,88
+4.8,0,0,0.5,1,2,0,"Higher ionic strength at co-base 1:1",0,89,0,1,23.69,89
+4.8,0,0,0.25,1,1.75,0,"Slightly lower donor at co-base 1:1",0,90,0,1,21.89,90
+5,0,0,0.5,1,2,0,"High P10 at co-base 1:1 + NaCl 0.5",0,91,0,1,24.32,91
+4.8,0,0,0.5,1,2.25,0,"Higher donor at co-base 1:1 + NaCl 0.5",0,92,0,1,20.86,92
+5,0,0,0.75,1,2,0,"Ionic strength escalation at 1:1 co-base (NaCl sweep)",0,93,0,1,22.79,93
+5,0,0,1,1,2,0,"Ionic strength escalation at 1:1 co-base (NaCl sweep)",0,94,0,1,20.2,94
+5,0,0,0.5,1.25,2,0,"Higher base_total at 1:1 co-base (salt at current optimum)",0,95,0,1.25,20.36,95
+5,0,0,0.25,1.25,2,0,"Higher base_total with reduced salt to manage ionic strength",0,96,0,1.25,19.86,96
+5,0,0,0.5,1,1.75,0,"Slight donor downshift at 1:1 co-base + NaCl 0.5",0,97,0,1,23.14,97
+5,0,0,0.5,1.25,2,0,"NaOH-biased co-base at NaCl 0.5",0,98,0,0.75,21.3,98
+5,0,0,0.5,0.75,2,0,"Silicate-biased co-base (base_total=2.0) at NaCl=0.5",0,99,0,1.25,20.22,99
+5,0,0,0.25,1,2,0,"Lower-salt bracket at 1:1 co-base (confirm NaCl optimum)",0,100,0,1,23.31,100
+4.6,0,0,0.75,1,2,0,"Silicate-biased dual-base at higher ionic strength and slightly elevated base_total",0,101,0,1.25,20.13,101
+4.6,0,0,0.75,1.25,2,0,"Silicate-biased dual-base at higher ionic strength and slightly elevated base_total",0,102,0,1,19.81,102
+5,0,0,0.5,1,2.25,0,"Donor up-titration at 1:1 dual-base, NaCl 0.5, max P10",0,103,0,1,21.17,103
+5,0,0,0.5,1,2.5,0,"Donor up-titration at 1:1 dual-base, NaCl 0.5, max P10",0,104,0,1,17.68,104
+4.6,0,0,0.5,1,2,0,"Shading-relief at dual-base 1:1 with NaCl=0.5",0,105,0,1,22.67,105
+5,0,0,0.5,0.75,2,0,"Silicate-dominant, slightly higher base_total at NaCl=0.5",0,106,0,1.5,17.69,106
+5,0,0,0.5,0.75,2,0,"Slightly lower base_total with near 1:1 co-base may surpass 1:1@2.0 mL",0,107,0,1,21.29,107
+5,0,0,0.5,1,2,0,"Slightly lower base_total with near 1:1 co-base may surpass 1:1@2.0 mL",0,108,0,0.75,23.37,108
+5,0,0.25,0.25,1,2,0,"Trace SDS replaces half NaCl at 1:1 co-base optimum",0,109,0,1,13.72,109
+4.8,0,0,0.5,1,1.75,0,"Shading relief with slightly lean donor at 1:1 co-base",0,110,0,1,22.71,110
+5,0,0,0.5,0.75,2,0,"Lower base_total (1.5 mL) with salt-stabilized ionic strength",0,111,0,0.75,21,111
+5,0,0,0.5,1,1.5,0,"Donor-lean regime at 1:1 co-base optimum",0,112,0,1,18.59,112
+5,0,0,0.5,1,2,0,"Base_total 2.25, silicate-heavy",0,113,0,1.25,23.57,113
+5,0,0,0.5,1.25,2,0,"Base_total 2.25, NaOH-heavy",0,114,0,1,21.44,114
+5,0,0,0.75,1,1.75,0,"Higher ionic strength + lean donor at 1:1 bases",0,115,0,1,22.07,115
+5,0,0,0.5,1,1.75,0,"Silicate-biased co-base + lean donor at optimal salt",0,116,0,1.25,21.36,116
+5,0.25,0,0.5,1,2,0,"Trace PVP at the exact 1:1 dual-base optimum",0,117,0,1,16.62,117
+5,0,0,0.5,0.75,1.75,0,"Silicate-biased co-base with lean donor",0,118,0,1.25,19.13,118
+4.4,0,0,0.5,1,2,0,"Shading relief at 1:1 dual-base + NaCl 0.5",0,119,0,1,21.44,119
+4.8,0,0,0.5,1,2,0,"Slight silicate-lean dual-base at same ionic strength",0,120,0,0.75,22.99,120
+5,0,0,0.5,1,1.75,0,"Silicate-lean co-base with lean donor",0,121,0,0.75,23.2,121
+5,0,0,1,1,1.5,0,"Higher ionic strength with lean donor",0,122,0,1,18.62,122
+5,0,0,0.5,1,2,0,"RhB-assisted sensitization on 1:1 dual-base ridge",0.25,123,0,1,3.76,123
+5,0,0,0.5,1,2,0,"MB-assisted sensitization on 1:1 dual-base ridge",0,124,0.25,1,3.27,124
+4.8,0,0,0.5,1,1.75,0,"Lean donor + silicate-lean co-base at shading-relieved P10",0,125,0,0.75,22.96,125
+4.8,0,0,0.5,1,1.75,0,"Lean donor + silicate-heavy co-base at shading-relieved P10",0,126,0,1.25,20.82,126
+5,0,0,0.5,0,2,0,"Silicate-only co-base at optimal ridge",0,127,0,2,9.43,127
+5,0,0,0.5,2,2,0,"NaOH-only base at optimal ridge",0,128,0,0,15.21,128
+4.8,0,0,0.5,1,2,0,"4.8 mg P10 + 2.25 mL co-base (silicate-heavy)",0,129,0,1.25,22.81,129
+4.8,0,0,0.5,1.25,2,0,"4.8 mg P10 + 2.25 mL co-base (NaOH-heavy)",0,130,0,1,21.17,130
+4.8,0,0,0.75,1,2,0,"Higher-ionic-strength with reduced shading",0,131,0,1,22.45,131
+4.8,0,0,0.75,1,2,0,"Higher-ionic-strength with slight silicate-lean co-base",0,132,0,0.75,22.76,132
+5,0,0,0.75,1,1.75,0,"Higher ionic strength + lean donor near 1:1 co-base",0,133,0,0.75,23.11,133
+4.8,0,0,0.5,1,2.25,0,"Shading relief with silicate-lean co-base + richer donor",0,134,0,0.75,20.37,134
+5,0,0,0.25,1,2,0,"Silicate-lean co-base at lower ionic strength",0,135,0,0.75,21.58,135
+5,0,0,0.75,1,2,0,"Silicate-lean co-base at higher ionic strength",0,136,0,0.75,22.93,136
+5,0,0,0.5,1.25,1.5,0,"Higher base_total (2.5 mL) with lean donor (1.5 mL)",0,137,0,1.25,13.67,137
+5,0,0,0.5,1.25,1.75,0,"Higher base_total (2.5 mL) with slightly richer donor (1.75 mL)",0,138,0,1.25,18.56,138
+4.8,0,0,0.75,1,1.75,0,"Lean donor under higher ionic strength at shading-relieved P10",0,139,0,1,21.86,139
+4.8,0,0,0.75,1,1.75,0,"Higher ionic strength with slightly lean co-base (silicate-lean) and lean donor",0,140,0,0.75,23.06,140
+5,0,0,0.25,1,1.75,0,"NaCl downshift + lean donor under 1:1 co-base",0,141,0,1,22.43,141
+5,0,0,0.75,0.75,2,0,"Lower base_total at higher ionic strength",0,142,0,0.75,20.92,142
+5,0,0,0.25,1,2,0,"Silicate-heavy, low-salt (LCys=2.0)",0,143,0,1.25,23.38,143
+5,0,0,0.25,1,1.75,0,"Silicate-heavy, low-salt with lean donor (LCys=1.75)",0,144,0,1.25,21.41,144
+5,0,0,0.75,1,2,0,"Higher-ionic-strength, silicate-heavy co-base near the ridge",0,145,0,1.25,21.34,145
+5,0,0,0.25,1,1.75,0,"Low-salt, slight NaOH bias with lean donor",0,146,0,0.75,21.6,146
+4.8,0,0,0.25,1,2,0,"Shading relief + low-salt, silicate-heavy co-base",0,147,0,1.25,22.43,147
+4.6,0,0,0.5,1,1.75,0,"Shading relief + silicate-lean co-base with lean donor",0,148,0,0.75,22.39,148
+4.8,0,0,1,1,1.75,0,"Higher-ionic-strength window with lean donor (silicate-lean co-base) at shading-relieved P10",0,149,0,0.75,22.13,149
+5,0,0,1,1,1.75,0,"Same ionic-strength/lean-donor concept at max P10 loading",0,150,0,0.75,21.97,150
+5,0,0,0.75,1,2.25,0,"Higher-ionic-strength, donor-compensated 1:1 co-base at max P10",0,151,0,1,20.03,151
+4.6,0,0,0.5,1,2,0,"Silicate-heavy dual-base with shading relief at low salt peak",0,152,0,1.25,21.64,152
+5,0,0,0.5,1.25,1.75,0,"NaOH-biased co-base with lean donor at salt optimum",0,153,0,1,20.12,153
+4.8,0,0,0.25,1,2,0,"Low-salt, silicate-lean with shading relief (co-base ~1:1)",0,154,0,0.75,21.12,154
+4.6,0,0,0.5,1,2,0,"Shading-relief at P10=4.6 mg with 1:1 dual-base ridge tuning",0,155,0,0.75,22.27,155
+4.6,0,0,0.5,1,1.75,0,"Shading-relief at P10=4.6 mg with 1:1 dual-base ridge tuning",0,156,0,1,21.93,156
+4.6,0,0,0.75,1,1.75,0,"Shading-relief + lean-donor at higher ionic strength",0,157,0,0.75,22.65,157
+4.8,0,0,1,1,2,0,"Shading-relief + lean-donor at higher ionic strength",0,158,0,0.75,21.25,158
+5,0,0,0.75,0.75,1.75,0,"High ionic strength with reduced base_total at max P10",0,159,0,0.75,21.83,159
+4.8,0,0,0.75,0.75,1.75,0,"Shading-relieved analogue of high-ionic/low-base regime",0,160,0,0.75,21.83,160
+4.6,0,0,0.75,1,2,0,"High ionic strength + silicate-lean co-base with shading relief",0,161,0,0.75,22.24,161
+4.8,0,0,0.25,1,1.75,0,"Low-salt, silicate-lean co-base with lean donor and shading relief",0,162,0,0.75,21.3,162
+5,0,0,0.75,0.75,1.75,0,"High ionic strength with slightly reduced base_total at max P10",0,163,0,1,20.61,163
+4.8,0,0,0.75,0.75,1.75,0,"Shading relief at elevated ionic strength with reduced base_total",0,164,0,1,20.48,164
+5,0,0,0.75,0.75,2,0,"Higher ionic strength with reduced base_total (EDL/mass-transfer probe)",0,165,0,1,20.47,165
+5,0,0,1,1,2,0,"Higher ionic strength with silicate-lean co-base at 5 mg",0,166,0,0.75,21.19,166
+5,0,0,0.75,1,2.25,0,"High ionic strength + richer donor with silicate-lean co-base",0,167,0,0.75,19.97,167
+4.8,0,0,0.5,0.75,1.75,0,"Lower base_total at shading-relieved loading with lean donor",0,168,0,0.75,21.66,168
+5,0,0,0.5,0.75,1.75,0,"Lower base_total (1.75 mL) + lean donor at salt optimum",0,169,0,1,21.18,169
+5,0,0,0.5,1,2.25,0,"Silicate-lean (0.75 mL) + richer donor at salt optimum",0,170,0,0.75,20.54,170
+4.8,0,0,0.75,1,2,0,"High ionic strength, silicate-heavy, shading-relieved P10",0,171,0,1.25,20.91,171
+4.4,0,0,0.75,1,1.75,0,"High ionic strength with lean donor and lean-silicate co-base",0,172,0,0.75,21.97,172
+5,0,0,0.5,0.75,1.75,0,"Lean dual-base (0.75/0.75) with lean donor at max P10",0,173,0,0.75,21.76,173
+4.6,0,0,0.5,1,1.75,0,"Silicate-leaning co-base at shading-relieved P10",0,174,0,1.25,19.99,174
+4.6,0,0,0.75,1,2,0,"High-ionic-strength, 1:1 dual-base with shading-relieved P10",0,175,0,1,21.75,175
+4.6,0,0,0.75,1,1.75,0,"High-ionic-strength with lean donor",0,176,0,1,21.34,176
+5,0,0,0.5,1,2,0,"Reduced silicate may relieve surface passivation at the 1:1 ridge",0,177,0,0.5,21.86,177
+5,0,0,0.5,1,2,0,"Increased silicate buffering may further stabilize charge separation",0,178,0,1.5,20.64,178
+4.4,0,0,0.5,1,1.75,0,"Silicate-lean, low-salt bracketing (lean donor, reduced shading)",0,179,0,0.75,21.58,179
+4.4,0,0,0.75,1,2,0,"Silicate-lean at higher ionic strength (baseline donor)",0,180,0,0.75,21.46,180
+4.2,0,0,0.5,1,2,0,"Shading relief at co-base optimum",0,181,0,1,20.15,181
+4.8,0,0,0.5,1.25,2,0,"Slight NaOH bias at shading-relieved loading",0,182,0,0.75,21.15,182
+4.6,0,0,1,1,1.75,0,"High ionic strength + lean donor with slight silicate-lean co-base",0,183,0,0.75,21.95,183
+4.8,0,0,1,0.75,1.75,0,"High ionic strength + lean donor with lower base_total (EDL/mass transfer probe)",0,184,0,0.75,21.18,184
+5,0,0,0.25,1.25,2.25,0,"Higher 1:1 base_total with salt–donor bracketing",0,185,0,1.25,18.08,185
+5,0,0,0.75,1.25,1.75,0,"Higher 1:1 base_total with salt–donor bracketing",0,186,0,1.25,17.21,186
+5,0,0,0.5,1.25,1.75,0,"NaOH-biased co-base with lean donor at salt optimum",0,187,0,0.75,20.52,187
+4.8,0,0,0.5,0.75,2,0,"Silicate-heavy buffer with reduced NaOH at shading-relieved P10",0,188,0,1.25,19.64,188
+4.8,0,0,0.5,0.75,2,0,"Shading-relief with slightly lean dual-base (silicate-leaning)",0,189,0,1,20.85,189
+4.6,0,0,0.5,1.25,2,0,"NaOH-biased, higher base_total under stronger shading relief",0,190,0,1,20.67,190
+4.8,0,0,1,1,1.75,0,"Ionic-strength bracketing at 1:1 dual-base ridge",0,191,0,1,20.28,191
+5,0,0,0.25,1,2.25,0,"Ionic-strength bracketing at 1:1 dual-base ridge",0,192,0,1,20.26,192
+4.6,0,0,0.25,1,1.75,0,"Shading relief + low salt at 1:1 dual-base",0,193,0,1,21.07,193
+4.6,0,0,0.5,0.75,1.75,0,"Shading relief + lower base_total at optimal salt",0,194,0,0.75,21.24,194
+4.6,0,0,0.25,1,2,0,"Low-salt, silicate-lean co-base with modest shading relief",0,195,0,0.75,20.42,195
+4.4,0,0,0.5,1,2,0,"Standard salt with silicate-lean co-base and deeper shading relief",0,196,0,0.75,21.34,196
+5,0,0,0.5,1,2.25,0,"Silicate-heavy co-base with richer donor at salt optimum",0,197,0,1.25,20.6,197
+4.8,0,0,0.5,1,2.25,0,"Silicate-heavy co-base with richer donor at salt optimum",0,198,0,1.25,20.21,198
+4.6,0,0,1,1,2,0,"High ionic strength with silicate-lean co-base at shading-relieved P10",0,199,0,0.75,20.99,199
+4.8,0,0,0.25,1,1.75,0,"Low-salt, silicate-heavy buffer with lean donor at shading-relieved P10",0,200,0,1.25,20.74,200
+4.4,0,0,0.75,0.75,2,0,"High ionic strength with reduced base_total at shading-relieved P10",0,201,0,1,18.93,201
+4.6,0,0,0.75,0.75,2,0,"High ionic strength with reduced base_total at shading-relieved P10",0,202,0,1,19.68,202
+4.4,0,0,0.5,1,2.25,0,"Shading-relief (P10=4.4 mg) + richer donor at 1:1 bases, NaCl=0.5",0,203,0,1,19.48,203
+4.8,0,0,0.5,1,1.5,0,"Shading-relief (P10=4.8 mg) + lean donor at 1:1 bases, NaCl=0.5",0,204,0,1,18.61,204
+4.6,0,0,0.5,1,2.25,0,"Shading-relieved 1:1 co-base with richer donor",0,205,0,1,20.26,205
+4.8,0,0,0.5,1,2,0,"Silicate-lean co-base to reduce surface passivation",0,206,0,0.5,21.72,206
+5,0,0,0.75,1,1.75,0,"High-ionic-strength, silicate-lean co-base with lean donor",0,207,0,0.5,23.28,207
+4.8,0,0,0.5,1.25,1.75,0,"NaOH-biased dual-base at shading-relieved P10 (lean donor)",0,208,0,1,19.96,208
+5,0,0,0.75,1,2,0,"Silicate-lean co-base at higher ionic strength (NaCl=0.75)",0,209,0,0.5,22.35,209
+5,0,0,1.25,1,2,0,"Ionic-strength escalation with silicate-lean co-base (NaCl=1.25)",0,210,0,0.5,19.81,210
+5,0,0,0.5,1,1.75,0,"Silicate-lean co-base with lean donor at max P10",0,211,0,0.5,22.39,211
+4.8,0,0,0.75,1,1.75,0,"Higher-ionic-strength, silicate-lean at shading-relieved P10",0,212,0,0.5,23.38,212
+4.8,0,0,0.5,1,1.75,0,"Silicate-lean, donor-lean at shading-relieved loading (4.8 mg)",0,213,0,0.5,22.34,213
+4.6,0,0,0.5,1,1.75,0,"Silicate-lean, donor-lean with deeper shading relief (4.6 mg)",0,214,0,0.5,21.95,214
+4.8,0,0,0.75,1,2,0,"Shading-relief with higher ionic strength and silicate-lean co-base",0,215,0,0.5,22.35,215
+5,0,0,0.5,1.5,2,0,"NaOH-biased, lower-total co-base at salt optimum",0,216,0,0.5,18.84,216
+5,0,0,0.5,0.5,2,0,"High-silicate co-base at NaCl=0.5 (base_total=2.0)",0,217,0,1.5,13.22,217
+4.8,0,0,1,1,1.75,0,"High-ionic-strength with silicate-lean co-base and shading relief",0,218,0,0.5,23.24,218
+4.8,0,0,0.75,1.25,1.75,0,"Shading-relief with NaOH-biased, silicate-lean at NaCl 0.75",0,219,0,0.5,20.83,219
+5,0,0,0.25,1.25,2,0,"Low-salt NaOH-biased, silicate-lean at max P10",0,220,0,0.5,18.74,220
+5,0,0,1,1,2,0,"Silicate-lean, higher-ionic-strength at max P10",0,221,0,0.5,21.49,221
+5,0,0,0.25,1,1.75,0,"Low-salt, silicate-lean with lean donor",0,222,0,0.5,20.12,222
+5,0,0,0.75,1.25,2,0,"Higher ionic strength with NaOH-biased co-base (base_total=2.0)",0,223,0,0.75,20.83,223
+5,0,0,0.25,1.25,2,0,"Low-salt with NaOH-biased, silicate-lean co-base",0,224,0,0.75,19.75,224
+4.6,0,0,0.5,1,1.5,0,"Deeper donor-lean at exact ridge with stronger shading relief",0,225,0,1,18.48,225
+4.8,0,0,0.75,1,1.5,0,"Silicate-lean, higher-ionic-strength window at shading-relieved P10",0,226,0,0.5,21.91,226
+4.4,0,0,1,0.75,2,0,"High-ionic-strength, low-total, silicate-lean co-base with shading relief",0,227,0,0.5,20.17,227
+4.6,0,0,1,0.75,1.75,0,"High-ionic-strength, low-total, silicate-lean co-base with shading relief",0,228,0,0.5,22.17,228
+5,0,0,0.75,1,1.75,0,"High-ionic-strength with silicate-heavy buffer + lean donor",0,229,0,1.25,19.81,229
+5,0,0,0.25,0.75,1.75,0,"Low-salt, low-base_total test with lean donor",0,230,0,0.75,20.47,230
+5,0,0,1,0.75,1.75,0,"High ionic strength with reduced, near-1:1 base_total at max P10",0,231,0,0.75,21.05,231
+4.8,0,0,1,0.75,1.75,0,"Shading-relieved P10 with high ionic strength and silicate-lean buffer",0,232,0,0.5,22.24,232
+5,0,0,1,1,1.75,0,"Silicate-lean + higher ionic strength window",0,233,0,0.5,22.95,233
+4.6,0,0,0.75,1,2,0,"Silicate-lean + higher ionic strength window",0,234,0,0.5,22.03,234
+4.8,0,0,0,0.5,1.5,0,"Low-base (1.0 mL) with zero-salt, lean-donor to reduce passivation",0,235,0,0.5,14.2,235
+5,0,0,0.25,0.5,1.5,0,"Low-base (1.0 mL) with mild salt, lean-donor at max P10",0,236,0,0.5,15.58,236
+5,0,0,0.75,1,1.5,0,"Higher ionic strength with lean donor and near-1:1 dual-base",0,237,0,0.75,20.62,237
+5,0,0,1,1,1.5,0,"Higher ionic strength with lean donor and near-1:1 dual-base",0,238,0,0.5,22.14,238
+4.6,0,0,1,1,1.75,0,"High-ionic-strength, silicate-lean at shading-relieved P10",0,239,0,0.5,23.16,239
+4.6,0,0,0.75,1,1.75,0,"High-ionic-strength, silicate-lean at shading-relieved P10",0,240,0,0.5,23.1,240
+4.4,0,0,0.75,1,1.75,0,"Silicate-lean buffer + higher ionic strength at shading-minimized P10",0,241,0,0.5,22.5,241
+4.4,0,0,1,1,1.75,0,"Silicate-lean buffer + higher ionic strength (upper bracket)",0,242,0,0.5,22.73,242
+4.8,0,0,1,1,2,0,"High-ionic-strength 1:1 dual-base at shading-relieved loading",0,243,0,1,20.13,243
+5,0,0,0.5,1.25,2,0,"Silicate-lean, OH−-biased co-base at salt optimum",0,244,0,0.5,20.5,244
+4.4,0,0,0.5,1,1.75,0,"Shading relief + silicate-lean at salt optimum",0,245,0,0.5,21.29,245
+4.8,0,0,0.75,0.75,1.75,0,"High-ionic-strength with lower base_total at shading-relieved P10",0,246,0,0.5,22.35,246
+4.8,0,0,0.5,0.75,1.75,0,"Lower-OH−, silicate-buffered at shading-relieved loading",0,247,0,1,20.91,247
+4.6,0,0,0.5,0.75,2,0,"Silicate-heavy buffering with reduced OH− at deeper shading relief",0,248,0,1.25,18.75,248
+4.8,0,0,1,1,2,0,"Silicate-lean at higher ionic strength (shading-relieved P10)",0,249,0,0.5,21.68,249
+4.6,0,0,0.25,1,2,0,"Low-salt buffer with shading-relief and slightly higher silicate",0,250,0,1.25,21.1,250
+4.2,0,0,1,1,1.75,0,"High ionic strength + shading relief with 1:1 bases, silicate-lean",0,251,0,0.5,22.01,251
+4.8,0,0,0.5,0.75,1.75,0,"Lower base_total, silicate-lean at salt optimum with shading-relieved P10",0,252,0,0.5,21.41,252
+5,0,0,0.5,1,2,0,"Silicate-minimized near the 1:1 ridge",0,253,0,0.25,20.34,253
+4.8,0,0,0.75,1,1.75,0,"High-ionic-strength, minimal-silicate with shading relief",0,254,0,0.25,22.99,254
+5,0,0,0.75,1,2,0,"High P10, high ionic strength, minimal silicate",0,255,0,0.25,21.37,255
+5,0,0,0.75,1,1.75,0,"High P10, high ionic strength, minimal silicate",0,256,0,0.25,22.78,256
+5,0,0,1,1,1.75,0,"High-ionic-strength with minimal silicate to relieve passivation",0,257,0,0.25,23.09,257
+4.8,0,0,1,1,1.75,0,"High-ionic-strength with minimal silicate to relieve passivation",0,258,0,0.25,23.49,258
+4.8,0,0,1,1,2,0,"High NaCl (1.0), minimal silicate (0.25) with donor-rich at shading-relieved P10=4.8 mg",0,259,0,0.25,21.46,259
+4.6,0,0,1,1,2,0,"High NaCl (1.0), minimal silicate (0.25) with donor-rich at deeper shading relief P10=4.6 mg",0,260,0,0.25,21.45,260
+4.8,0,0,1,1.25,1.75,0,"Ridge B with slight OH− bias (minimal silicate)",0,261,0,0.25,21.03,261
+4.6,0,0,1,1,1.75,0,"Ridge B with deeper shading relief (minimal silicate)",0,262,0,0.25,23.48,262
+4.8,0,0,1,1,1.5,0,"Ridge B donor-lean at high ionic strength (P10=4.8 mg)",0,263,0,0.25,23.03,263
+4.6,0,0,1,1,1.5,0,"Ridge B donor-lean with deeper shading relief (P10=4.6 mg)",0,264,0,0.25,23.27,264
+4.8,0,0,1.25,1,1.75,0,"Ridge B extension: higher ionic strength (NaCl=1.25) at minimal silicate",0,265,0,0.25,22.88,265
+4.6,0,0,1.25,1,1.5,0,"Ridge B extension: higher ionic strength (NaCl=1.25) at minimal silicate",0,266,0,0.25,23.54,266
+4.6,0,0,1.5,1,1.5,0,"Ridge B: higher ionic strength extension",0,267,0,0.25,22.57,267
+4.6,0,0,1.25,1,1.25,0,"Ridge B: donor-lean optimization",0,268,0,0.25,22.88,268
+4.6,0,0,1.25,1,1.75,0,"Ridge B: NaCl 1.25, minimal silicate with donor=1.75 at P10=4.6 mg",0,269,0,0.25,23.07,269
+4.8,0,0,1.25,1,1.5,0,"Ridge B: NaCl 1.25, minimal silicate with lean donor at P10=4.8 mg",0,270,0,0.25,23.14,270
+4.6,0,0,0.75,1,1.75,0,"Ridge B at minimal silicate, moderate-high NaCl (shading-relieved P10)",0,271,0,0.25,22.81,271
+5,0,0,1.25,1,1.5,0,"Max-P10 variant on Ridge B with stronger EDL compression and lean donor",0,272,0,0.25,22.36,272
+4.4,0,0,1.25,1,1.5,0,"Ridge B: deeper shading relief + maximal EDL compression",0,273,0,0.25,23.54,273
+4.4,0,0,1,1,1.75,0,"Ridge B: deeper shading relief + moderate ionic strength",0,274,0,0.25,23.08,274
+4.4,0,0,1,1,1.5,0,"Ridge B at NaCl=1.0 with deeper shading relief (P10=4.4 mg)",0,275,0,0.25,23.13,275
+4.2,0,0,1.25,1,1.5,0,"Ridge B at NaCl=1.25 with maximal EDL compression and stronger shading relief (P10=4.2 mg)",0,276,0,0.25,23.18,276
+4.4,0,0,1.5,1,1.25,0,"Ridge B extension with maximal EDL compression",0,277,0,0.25,22.85,277
+4.4,0,0,1.25,1,1.25,0,"Ridge B donor-lean bracket at optimal ionic strength",0,278,0,0.25,23.37,278
+4.2,0,0,1.25,1,1.75,0,"Ridge B: low-P10, lean-donor with minimal silicate",0,279,0,0.25,22.34,279
+4.4,0,0,1.5,1,1.5,0,"Ridge B: ionic-strength escalation at P10=4.4 mg",0,280,0,0.25,22.74,280
+4.4,0,0,1.25,1,1.75,0,"Ridge B: 1.25 mL NaCl with minimal silicate and moderate-lean donor",0,281,0,0.25,22.88,281
+4.6,0,0,0.75,1,1.5,0,"Ridge B: moderate ionic strength with minimal silicate and lean donor",0,282,0,0.25,21.92,282
+4.8,0,0,1.25,0.75,1.75,0,"Ridge B at P10=4.8 mg with reduced OH−",0,283,0,0.25,21.77,283
+4.6,0,0,1.25,0.75,1.5,0,"Ridge B at P10=4.6 mg with reduced OH− and lean donor",0,284,0,0.25,22.37,284
+5,0,0,1.25,1,1.75,0,"Ridge B at max P10 with minimal silicate",0,285,0,0.25,22.29,285
+4.6,0,0,1.5,1,1.75,0,"High-ionic-strength Ridge B with shading relief",0,286,0,0.25,21.65,286
+4.4,0,0,1.25,1.25,1.5,0,"Ridge B: high NaCl + minimal silicate with slight OH− bias",0,287,0,0.25,20.8,287
+4.4,0,0,1.25,1,1.5,0,"Ridge B: high NaCl with moderate silicate to offset minimal-silicate limits",0,288,0,0.5,22.96,288
+4.4,0,0,1,1,1.25,0,"Ridge B: low-silicate, moderate ionic strength with lean donor (P10=4.4 mg)",0,289,0,0.25,22.56,289
+4.6,0,0,1,1,1.25,0,"Ridge B: low-silicate, moderate ionic strength with lean donor (P10=4.6 mg)",0,290,0,0.25,22.13,290
+4.6,0,0,1.25,1,1.5,0,"Ridge B with moderated silicate",0,291,0,0.5,22.92,291
+4.8,0,0,1.25,1,1.5,0,"Ridge B with moderated silicate",0,292,0,0.5,22.53,292
+4.8,0,0,1.25,1,1.75,0,"Ridge B, moderated silicate at high ionic strength (P10=4.8 mg)",0,293,0,0.5,22.18,293
+4.4,0,0,1.5,1,1.5,0,"Ridge B extension with stronger EDL compression (P10=4.4 mg)",0,294,0,0.5,21.94,294
+4.8,0,0,1.25,1,1.25,0,"Ridge B, lean-donor at shading-relieved loading",0,295,0,0.25,22.05,295
+4.6,0,0,1.25,1,1.25,0,"Ridge B, lean-donor with moderated silicate",0,296,0,0.5,23.03,296
+4,0,0,1.25,1,1.5,0,"Ridge B shading-relief extension",0,297,0,0.25,22.48,297
+4,0,0,1,1,1.5,0,"Ridge B shading-relief extension",0,298,0,0.25,21.86,298
+5,0,0,1.25,1,1.5,0,"1:1 co-base + high ionic strength with lean donor (max P10)",0,299,0,1,17.97,299
+4.8,0,0,1.25,1,1.5,0,"1:1 co-base + high ionic strength with lean donor (shading-relieved P10)",0,300,0,1,18.44,300
+4.8,0,0,0.75,1,1.75,0,"NaCl 0.75 + silicate-heavy buffer at shading-relieved P10",0,301,0,1.25,19.52,301
+4.6,0,0,1.25,1,1.75,0,"Ridge B with moderated silicate at higher ionic strength",0,302,0,0.5,22.31,302
+4.2,0,0,1.25,1,1.25,0,"Ridge B, low P10 with lean donor and minimal silicate",0,303,0,0.25,23.5,303
+4.2,0,0,1.25,1,1.5,0,"Ridge B, low P10 with moderate donor and moderated silicate",0,304,0,0.5,22.67,304
+4.4,0,0,1.25,1,1.25,0,"Ridge B with moderated silicate and lean donor at P10=4.4 mg",0,305,0,0.5,23.64,305
+4.4,0,0,0.75,1,1.75,0,"Ridge B with minimal silicate and moderate ionic strength at P10=4.4 mg",0,306,0,0.25,22.27,306
+4.2,0,0,1.25,1,1.25,0,"Ridge B at P10=4.2 mg with moderate silicate",0,307,0,0.5,23.9,307
+4.8,0,0,1.25,1,1.25,0,"Ridge B at P10=4.8 mg with moderate silicate and lean donor",0,308,0,0.5,22.11,308
+4.2,0,0,1.5,1,1.25,0,"Ridge B extension: higher ionic strength and donor-lean probe",0,309,0,0.25,23.05,309
+4.2,0,0,1.25,1,1,0,"Ridge B extension: higher ionic strength and donor-lean probe",0,310,0,0.5,24.42,310
+4.2,0,0,1.25,1,0.75,0,"Ridge B donor-lean bracket (LCys 0.75) at new optimum chemistry",0,311,0,0.5,21.2,311
+4.4,0,0,1.25,1,1,0,"Slight P10 increase at Ridge B optimum chemistry",0,312,0,0.5,23.63,312
+4.2,0,0,1.25,1.25,1,0,"Ridge B: slight OH− bias at fixed chemistry",0,313,0,0.5,16.48,313
+4.2,0,0,1.25,1,1,0,"Ridge B: minimal silicate to relieve passivation",0,314,0,0.25,23.12,314
+4.2,0,0,1.5,1,1,0,"Stronger EDL compression at Ridge B",0,315,0,0.5,23.4,315
+4,0,0,1.5,1,1,0,"Shading relief + higher ionic strength",0,316,0,0.5,23.64,316
+4,0,0,1.25,1,1,0,"Deeper shading relief at Ridge B",0,317,0,0.5,24.74,317
+4.2,0,0,1,1,1,0,"Ionic strength downshift at Ridge B",0,318,0,0.5,23.71,318
+3.8,0,0,1.25,1,1,0,"Further shading relief on Ridge B",0,319,0,0.5,24.55,319
+3.6,0,0,1.25,1,1,0,"Further shading relief on Ridge B",0,320,0,0.5,23.86,320
+4,0,0,1.25,0.75,1,0,"1:1 co-base at base_total=1.5 mL",0,321,0,0.75,27.94,321
+4,0,0,1.25,0.5,1,0,"Silicate-heavy co-base at base_total=1.5 mL",0,322,0,1,20.74,322
+4,0,0,1,0.75,1,0,"Ionic strength bracketing at 1:1 co-base (base_total=1.5)",0,323,0,0.75,28.37,323
+4,0,0,1.5,0.75,1,0,"Ionic strength bracketing at 1:1 co-base (base_total=1.5)",0,324,0,0.75,25.27,324
+4,0,0,0.75,0.75,1,0,"Ionic-strength downshift at 1:1 co-base (base_total=1.5 mL)",0,325,0,0.75,25.98,325
+3.8,0,0,1,0.75,1,0,"Shading-relief P10 tweak at new ridge",0,326,0,0.75,28.3,326
+4,0,0,1,1,1,0,"NaOH-biased co-base at the new ridge",0,327,0,0.5,24.15,327
+4.2,0,0,1,0.75,1,0,"P10 fine-scan at fixed optimal chemistry",0,328,0,0.75,27.73,328
+4,0,0,1,0.75,0.75,0,"LCys 0.75 at Ridge C",0,329,0,0.75,26.07,329
+4,0,0,1,0.75,1.25,0,"LCys 1.25 at Ridge C",0,330,0,0.75,24.22,330
+3.8,0,0,1.25,0.75,1,0,"Ridge C: NaCl upshift with P10 bracketing",0,331,0,0.75,27.72,331
+4.2,0,0,1.25,0.75,1,0,"Ridge C: NaCl upshift with P10 bracketing",0,332,0,0.75,27.53,332
+4,0,0,1,0.75,1,0,"Lower base_total (1.25 mL) with NaOH-biased co-base",0,333,0,0.5,27.41,333
+4,0,0,1,0.5,1,0,"Lower base_total (1.25 mL) with silicate-biased co-base",0,334,0,0.75,21.44,334
+3.8,0,0,1,0.75,1,0,"Lower base_total with NaOH-leaning co-base at Ridge C + slight shading relief",0,335,0,0.5,27.3,335
+3.6,0,0,1,0.75,1,0,"Shading-relief push at exact Ridge C chemistry",0,336,0,0.75,27.52,336
+4,0,0,1,0.75,1,0,"Ridge C: base_total↑ (1.75 mL), slight silicate bias, P10=4.0",0,337,0,1,26.32,337
+3.8,0,0,1,0.75,1,0,"Ridge C: base_total↑ (1.75 mL), slight silicate bias, shading relief P10=3.8",0,338,0,1,26.27,338
+3.2,0,0,0.75,0.5,0.75,0,"Lower P10 + rebalanced dual-base (NaOH 0.5, silicate 1.0) with moderate NaCl and lean donor boosts HER",0,339,0,1,19.3,339
+3.4,0,0,1,0.5,1,0,"Lower P10 + rebalanced dual-base (NaOH 0.5, silicate 1.0) with moderate NaCl and lean donor boosts HER",0,340,0,1,20.38,340
+4,0,0,1,0.5,1,0,"Silicate-heavy co-base (2:1 Si:OH−) at Ridge C, P10=4.0 mg",0,341,0,1,21.03,341
+3.8,0,0,1,0.5,1,0,"Silicate-heavy co-base at Ridge C with shading relief, P10=3.8 mg",0,342,0,1,21.11,342
+4.4,0,0,1,0.75,1,0,"Shading-overshoot test at Ridge C",0,343,0,0.75,26.53,343
+3.6,0,0,1.25,0.75,1,0,"EDL compression at reduced shading",0,344,0,0.75,26.86,344
+3.8,0,0,1,0.75,0.75,0,"Ridge C, lean donor at shading-relieved loading",0,345,0,0.75,26.19,345
+3.8,0,0,1.25,0.75,0.75,0,"Ridge C, lean donor + ionic-strength upshift",0,346,0,0.75,25.77,346
+3.8,0,0,1.5,0.75,1,0,"Ridge C refinement: ionic strength upshift and deeper shading relief",0,347,0,0.75,24.96,347
+3.4,0,0,1,0.75,1,0,"Ridge C refinement: ionic strength upshift and deeper shading relief",0,348,0,0.75,26.17,348
+4,0,0,1.25,0.75,1,0,"Ridge C refinement: ionic strength–silicate tradeoff",0,349,0,0.5,27.34,349
+3.8,0,0,0.75,0.75,1,0,"Ridge C refinement: ionic strength–silicate tradeoff",0,350,0,0.75,26.07,350
+3.6,0,0,1,0.75,1,0,"Ridge C, silicate-lean shading-relief",0,351,0,0.5,26.57,351
+3.4,0,0,1,0.75,1,0,"Ridge C, silicate-lean shading-relief",0,352,0,0.5,25.31,352
+4,0,0,1.25,0.75,1,0,"Higher-ionic-strength, silicate-upshift at Ridge C",0,353,0,1,25.9,353
+3.8,0,0,1.25,0.75,1,0,"Higher-ionic-strength, silicate-upshift at Ridge C",0,354,0,1,25.67,354
+4,0,0,1,0.75,0.5,0,"Donor bracketing at Ridge C (fixed optimum chemistry)",0,355,0,0.75,18.39,355
+4,0,0,1,0.75,1.5,0,"Donor bracketing at Ridge C (fixed optimum chemistry)",0,356,0,0.75,20.74,356
+3.8,0,0,1,0.75,1.25,0,"Ridge C: donor-enriched check at 3.8 mg",0,357,0,0.75,23.82,357
+3.8,0,0,1.25,0.75,1,0,"Ridge C: EDL-upshift with silicate-lean co-base",0,358,0,0.5,27.11,358
+4,0,0,1,0.75,0.75,0,"Silicate-lean at Ridge C (lean donor)",0,359,0,0.5,25.05,359
+3.8,0,0,1,0.75,1.25,0,"Silicate-upshift at Ridge C (modest donor+, P10 3.8)",0,360,0,1,22.27,360
+4,0,0,1,1,1,0,"Ridge C with modest OH− upshift",0,361,0,0.75,23.67,361
+4.2,0,0,1,0.75,1,0,"Slight shading relief + silicate downshift",0,362,0,0.5,26.91,362
+4.2,0,0,1.25,0.75,1,0,"High-ionic-strength, silicate-lean at upper shading relief",0,363,0,0.5,26.99,363
+3.6,0,0,1.25,0.75,1,0,"High-ionic-strength, silicate-lean at deeper shading relief",0,364,0,0.5,26.3,364
+3.6,0,0,0.75,0.75,1,0,"Ridge C with salt downshift and shading relief",0,365,0,0.75,25.57,365
+4,0,0,0.75,0.75,1,0,"Ridge C with silicate downshift (less passivation)",0,366,0,0.5,25.11,366
+4,0,0,1,1.25,1,0,"Asymmetric co-base: OH−-rich",0,367,0,0.25,15.8,367
+4,0,0,1,0.25,1,0,"Asymmetric co-base: silicate-rich",0,368,0,1.25,13.58,368
+4.2,0,0,0.75,0.75,1,0,"Ridge C: NaCl downshift at slightly higher P10",0,369,0,0.75,25.34,369
+3.6,0,0,1,0.75,0.75,0,"Ridge C: donor-lean at deeper shading relief",0,370,0,0.75,25.69,370
+4.4,0,0,1.25,0.75,1,0,"Ridge C extension at slightly higher P10 and ionic strength",0,371,0,0.75,26.58,371
+4.4,0,0,1,0.75,1,0,"Ridge C extension at slightly higher P10 and ionic strength",0,372,0,0.5,25.88,372
+4.4,0,0,1.25,0.75,1,0,"Ridge C robustness: EDL compression vs. silicate passivation",0,373,0,0.5,26.12,373
+3.6,0,0,1,0.75,1,0,"Ridge C robustness: EDL compression vs. silicate passivation",0,374,0,1,25.61,374
+4,0,0,1,0.5,1,0,"Gentler co-base (1.0 mL total) at NaCl 1.0 mL",0,375,0,0.5,20.7,375
+3.8,0,0,1.25,0.5,1,0,"EDL compression + gentler co-base",0,376,0,0.5,20.85,376
+4.6,0,0,1,0.75,1,0,"Mass-loading check: P10=4.6 at Ridge C chemistry",0,377,0,0.75,24.99,377
+4.8,0,0,1,0.75,1,0,"Mass-loading check: P10=4.8 at Ridge C chemistry",0,378,0,0.75,23.26,378
+3.8,0,0,1,1,1,0,"OH−-biased dual-base at Ridge C with lower shading (P10=3.8 mg)",0,379,0,0.5,24.07,379
+3.6,0,0,1,1,1,0,"OH−-biased dual-base at Ridge C with deeper shading relief (P10=3.6 mg)",0,380,0,0.5,23.48,380
+3.2,0,0,1,0.75,1,0,"Deeper shading relief on Ridge C",0,381,0,0.75,24.4,381
+5,0,0,1,0.75,1,0,"Photon absorption-limited boost on Ridge C",0,382,0,0.75,21.46,382
+4.2,0,0,1,0.75,1,0,"Silicate-upshift buffering at high P10",0,383,0,1,25.78,383
+4.4,0,0,1,0.75,1,0,"Silicate-upshift buffering at high P10",0,384,0,1,24.77,384
+3.4,0,0,1.25,0.75,1,0,"Lower-P10 with NaCl-shoulder at 1:1 co-base",0,385,0,0.75,25.48,385
+3.4,0,0,1,1,1,0,"Lower-P10 with OH−-biased 1.5 mL co-base",0,386,0,0.5,22.44,386
+3.6,0,0,1,0.5,1,0,"Silicate-heavy buffering at reduced shading (base_total=1.5)",0,387,0,1,20.93,387
+4.2,0,0,1,0.5,1,0,"Silicate-heavy buffering at slightly higher mass loading (base_total=1.5)",0,388,0,1,20.76,388
+3.8,0,0,1.25,0.5,1,0,"Reduced silicate, higher ionic strength near Ridge C",0,389,0,0.75,21.36,389
+4.2,0,0,1.25,0.5,1,0,"Reduced silicate, higher ionic strength near Ridge C",0,390,0,0.75,21.25,390
+3.8,0,0,1,1,0.75,0,"OH− upshift with compensated lean donor/silicate at low-shading P10",0,391,0,0.5,21.12,391
+3.6,0,0,1.25,1,0.75,0,"EDL upshift variant of compensated OH− regime (slightly deeper shading relief)",0,392,0,0.5,21.21,392
+4.2,0,0,1.25,0.75,1.25,0,"Ridge C: donor upshift at elevated ionic strength",0,393,0,0.75,24.26,393
+3.8,0,0,0.75,0.75,1.25,0,"Ridge C: donor upshift at lower ionic strength",0,394,0,0.75,22.56,394
+3.6,0,0,1.25,0.5,0.75,0,"Lower base_total + higher ionic strength",0,395,0,0.5,20.79,395
+3.8,0,0,1.5,0.5,1,0,"Lower base_total + higher ionic strength",0,396,0,0.5,19.85,396
+4,0,0,1,0.75,1,0,"Ridge C with minimal silicate (0.25 mL)",0,397,0,0.25,24.32,397
+3.8,0,0,1,0.75,1,0,"Shading-relief bracket of minimal-silicate ridge",0,398,0,0.25,24.15,398
+4,0,0,0.75,1,1,0,"Lower-salt, OH−-biased, silicate-lean near Ridge C",0,399,0,0.5,21.75,399
+4,0,0,1.25,0.75,0.75,0,"Higher-ionic-strength with lean donor on Ridge C",0,400,0,0.75,25.82,400
+4,0,0,1.75,0.75,1,0,"Ridge C + higher ionic strength (NaCl=1.75) at P10=4.0 mg",0,401,0,0.75,21.75,401
+3.8,0,0,1.75,0.75,1,0,"Ridge C + higher ionic strength with shading relief (P10=3.8 mg)",0,402,0,0.75,21.46,402
+3.8,0,0,1,0.5,1,0,"Ridge C OH−-lean variant",0,403,0,0.75,21.66,403
+3.8,0,0,1,1,1,0,"Ridge C OH−-rich variant",0,404,0,0.75,23.72,404
+4.2,0,0,1,0.75,0.75,0,"Ridge C lean-donor at slightly higher P10",0,405,0,0.75,25.33,405
+4.2,0,0,1.25,0.75,0.75,0,"Ridge C lean-donor with stronger EDL compression",0,406,0,0.75,25.28,406
+3.6,0,0,1.25,0.75,0.75,0,"Low-P10, high-ionic-strength shoulder (lean donor)",0,407,0,0.75,25.14,407
+3.4,0,0,1.25,0.75,0.75,0,"Deeper shading relief at the shoulder",0,408,0,0.75,23.99,408
+4.4,0,0,0.75,0.5,1.25,0,"Gentler co-base with moderate ionic strength",0,409,0,0.5,17.75,409
+3.6,0,0,0.75,1,0.75,0,"Deeper shading relief with stronger buffering",0,410,0,1,17.13,410
+4,0,0,1.25,1,1,0,"EDL-compressed, strongly buffered ridge (P10=4.0 mg)",0,411,0,1,21.48,411
+3.8,0,0,1.25,1,1,0,"EDL-compressed, shading-relieved variant (P10=3.8 mg)",0,412,0,1,21.45,412
+3.8,0,0,1.25,0.75,0.75,0,"Silicate-lean, donor-lean at higher ionic strength",0,413,0,0.5,25.13,413
+3.6,0,0,1.25,0.75,0.75,0,"Shading-relief variant of silicate-lean, donor-lean",0,414,0,0.5,24.52,414
+3.8,0,0,1,0.75,0.75,0,"Donor-lean, silicate-moderate near Ridge C",0,415,0,1,24.49,415
+4.2,0,0,1.25,0.75,1,0,"EDL-compressed, balanced co-base at higher P10",0,416,0,1,25.6,416
+3.4,0,0,1.25,0.75,1,0,"Silicate-lean EDL tuning near Ridge C",0,417,0,0.5,25,417
+3.8,0,0,0.75,0.75,1,0,"Silicate-lean EDL tuning near Ridge C",0,418,0,0.5,25.12,418
+4.2,0,0,1,0.75,1,0,"Silicate-lean at ridge chemistry (P10=4.2 mg, salt=1.0 mL)",0,419,0,0.25,24.03,419
+3.8,0,0,1.25,0.75,1,0,"Silicate-lean at ridge shoulder (P10=3.8 mg, salt=1.25 mL)",0,420,0,0.25,24.5,420
+3.6,0,0,1.25,0.5,0.75,0,"Lean-OH / silicate-heavy co-base with stronger EDL compression (Ridge C+)",0,421,0,1,20.45,421
+4,0,0,1.25,0.5,0.75,0,"Same chemistry, higher absorption to bracket shading optimum",0,422,0,1,20.85,422
+4,0,0,1,0.75,0.75,0,"Silicate-upshift with lean donor",0,423,0,1,24.37,423
+3.8,0,0,0.75,0.75,0.75,0,"Uniform ionic-strength downshift at shading-relieved P10",0,424,0,0.75,24.15,424
+4,0,0,0.25,0.75,1,0,"Low-salt flank at ridge chemistry",0,425,0,0.75,18.76,425
+3.6,0,0,1,0.5,0.75,0,"Lower-shading, OH−-lean / silicate-heavy with lean donor",0,426,0,1,21.39,426
+4,0,0,0.5,0.75,1,0,"Ridge C salt-downshift at peak P10",0,427,0,0.75,22.35,427
+3.8,0,0,0.5,0.75,1,0,"Ridge C salt-downshift with shading relief",0,428,0,0.75,22.49,428
+3.8,0,0,1.25,0.5,1,0,"EDL-compressed, silicate-leaning shoulder at P10=3.8 mg",0,429,0,1,20.57,429
+4.2,0,0,0.75,1,1,0,"Lower-ionic-strength, OH−-leaning kinetics at P10=4.2 mg",0,430,0,0.5,21.25,430
+3.6,0,0,0.75,0.75,1,0,"Low-shading with moderate ionic strength and reduced silicate",0,431,0,0.5,24.61,431
+3.6,0,0,1.25,0.75,1,0,"EDL-compressed, buffered variant at deeper shading relief",0,432,0,1,24.89,432
+4.2,0,0,1,0.75,1.25,0,"Ridge C: donor-compensated higher P10",0,433,0,0.75,24.24,433
+3.2,0,0,1,0.75,1,0,"Ridge C: deeper shading relief + lean-silicate",0,434,0,0.5,23.66,434
+3.8,0,0,1.25,1,0.75,0,"EDL-compressed, OH−-biased, silicate-lean flank",0,435,0,0.5,21.66,435
+3.6,0,0,1,1,0.75,0,"Shading-relief with OH−-biased, silicate-lean buffer",0,436,0,0.5,20.8,436
+4.2,0,0,1.5,0.75,1,0,"EDL-compressed ridge extension (high salt, modest shading relief)",0,437,0,0.75,25.1,437
+3,0,0,1.25,0.75,1,0,"Deeper shading relief with higher ionic strength (low P10 shoulder)",0,438,0,0.5,21.43,438
+3.4,0,0,1,0.75,1,0,"Shading-relief with enhanced silicate buffering",0,439,0,1,24.43,439
+4.6,0,0,1.25,0.75,1,0,"Higher-absorption with stronger EDL compression",0,440,0,0.75,25.24,440
+3.8,0,0,1,0.75,0.75,0,"Silicate-lean flank of Ridge C",0,441,0,0.5,25.15,441
+3.6,0,0,1,0.75,0.75,0,"Silicate-lean flank of Ridge C",0,442,0,0.5,24.66,442
+4,0,0,1.25,1,1,0,"Ridge C flank: higher ionic strength + modest OH− upshift (P10=4.0)",0,443,0,0.75,24.18,443
+3.8,0,0,1.25,1,1,0,"Ridge C flank: higher ionic strength + modest OH− upshift (P10=3.8)",0,444,0,0.75,24.07,444
+4.2,0,0,1,0.5,1,0,"Ridge C, gentler co-base at optimal salt",0,445,0,0.75,21.08,445
+3.8,0,0,0.75,0.5,1,0,"Ridge C, low-salt flank with silicate compensation",0,446,0,1,20.64,446
+4,0,0,0.75,1,1,0,"NaCl downshift with OH− up-bias at base_total=1.5 mL",0,447,0,0.75,21.17,447
+4,0,0,1,0.5,0.75,0,"Lean-base/lean-donor flank of Ridge C",0,448,0,0.75,22.17,448
+3.8,0,0,1,1,1,0,"OH−-biased, minimal-silicate flank at peak ionic strength",0,449,0,0.25,22.28,449
+4,0,0,1.25,1,1,0,"Ionic-strength upshift with minimal silicate at optimal loading",0,450,0,0.25,23.32,450
+3.8,0,0,1.25,0.75,0.75,0,"EDL-upshift shoulder with shading relief (P10=3.8 mg)",0,451,0,1,23.94,451
+3.6,0,0,1.25,0.75,0.75,0,"EDL-upshift shoulder with deeper shading relief (P10=3.6 mg)",0,452,0,1,23.37,452
+4.2,0,0,1,1,1,0,"P10-up with modest OH− bias at Ridge C",0,453,0,0.75,23.1,453
+3.8,0,0,1,0.5,1,0,"Lower base_total at slightly lower P10",0,454,0,0.5,20.86,454
+4,0,0,1,1,1,0,"Buffer-strength and ionic-strength/ donor lean probes near Ridge C",0,455,0,1,20.83,455
+4.2,0,0,0.75,0.75,0.75,0,"Buffer-strength and ionic-strength/ donor lean probes near Ridge C",0,456,0,0.75,23.12,456
+4.4,0,0,1,0.75,0.75,0,"Lean-donor shading relief at P10=4.4 mg",0,457,0,0.75,24.09,457
+4.6,0,0,1,0.75,0.75,0,"Lean-donor shading relief at P10=4.6 mg",0,458,0,0.75,22.51,458
+4,0,0,1,1,0.75,0,"OH−-biased, donor-lean tweak around Ridge C",0,459,0,0.75,20.84,459
+4,0,0,0.75,0.75,1,0,"Salt-downshift with silicate-upshift at fixed base_total",0,460,0,1,24.34,460
+4.4,0,0,0.75,0.75,1,0,"Ionic-strength downshift at deeper shading relief",0,461,0,0.75,24.24,461
+3.8,0,0,0.75,0.75,1,0,"Silicate-upshift at lower ionic strength and reduced shading",0,462,0,1,24.45,462
+3.6,0,0,1,0.5,1,0,"Lower-alkalinity at deeper shading relief",0,463,0,0.75,21.64,463
+4.4,0,0,1,1,1,0,"Higher-alkalinity at higher mass loading",0,464,0,0.75,22.09,464
+4.4,0,0,1.25,0.75,1,0,"Buffered high-ionic-strength variant on Ridge C",0,465,0,1,24.83,465
+4.2,0,0,0.75,0.75,1,0,"Passivation-minimized, lower-ionic-strength variant",0,466,0,0.5,24.59,466
+4,0,0,1.5,0.75,0.75,0,"EDL-compressed, donor-lean variant at Ridge C",0,467,0,0.75,23.52,467
+3.8,0,0,1.5,0.75,0.75,0,"Shading-relief mass variant under high ionic strength",0,468,0,0.75,23.34,468
+4,0,0,1,0.5,1.25,0,"Donor-compensated OH− downshift at optimal salt",0,469,0,0.75,18.25,469
+4,0,0,1,0.75,1.25,0,"Donor-compensated silicate downshift at optimal salt",0,470,0,0.5,24.13,470
+3.6,0,0,1.25,0.75,1.25,0,"Salt-upshift + donor-enriched shoulder (balanced co-base)",0,471,0,0.75,22.84,471
+4,0,0,1.25,0.75,1.25,0,"Asymmetric co-base (1.25 total) at higher ionic strength + donor-enriched",0,472,0,0.5,24.27,472
+3.4,0,0,0.75,0.75,1,0,"Deeper shading relief at Ridge C (low-salt variant)",0,473,0,0.75,24.54,473
+4.4,0,0,0.75,0.75,1,0,"Silicate-relief at slightly higher mass loading",0,474,0,0.5,23.64,474
+3.4,0,0,1,0.5,1.25,0,"Lower base_total (1.0 mL) with donor compensation",0,475,0,0.5,16.99,475
+4.2,0,0,1,0.75,1.25,0,"OH−-lean, silicate-lean with donor-enrichment at shading-relieved mass",0,476,0,0.5,24.26,476
+4.2,0,0,1.25,0.75,0.75,0,"EDL-compressed, low-silicate flank (Ridge C+)",0,477,0,0.5,24.72,477
+4.4,0,0,0.75,0.75,1,0,"Lower-salt, stronger-buffer at deeper shading relief",0,478,0,1,22.76,478
+3.4,0,0,1.25,0.75,1,0,"Low-P10 with stronger EDL and buffered surface",0,479,0,1,23.65,479
+4.4,0,0,1.5,0.75,1,0,"Higher-P10 with maximal ionic strength at 1:1 co-base",0,480,0,0.75,24.49,480
+3.4,0,0,1,0.75,0.75,0,"Lean-donor, low-mass variant at 1:1 co-base",0,481,0,0.75,24.61,481
+4.4,0,0,1.25,0.75,0.75,0,"Higher P10 with EDL compression and silicate-lean co-base",0,482,0,0.5,23.77,482
+4,0,0,0.75,0.75,0.75,0,"Lower-salt, donor-lean flank of Ridge C",0,483,0,0.75,23.89,483
+4,0,0,1.25,0.75,1.25,0,"Higher-salt, donor-enriched flank of Ridge C",0,484,0,0.75,24.15,484
+3.8,0,0,0.75,0.75,0.75,0,"Silicate-lean, donor-lean at NaCl 0.75 with shading relief",0,485,0,0.5,23.04,485
+3.6,0,0,0.75,0.75,1,0,"Deeper shading relief with stronger silicate buffering at NaCl 0.75",0,486,0,1,24.04,486
+3.8,0,0,1,1.25,1,0,"OH−-dominant flank at Ridge C",0,487,0,0.25,15.74,487
+4.2,0,0,1,0.25,1,0,"Silicate-dominant flank at Ridge C",0,488,0,1.25,13.76,488
+4,0,0,0.75,0.5,1,0,"Lower-OH flank mapping at Ridge C (base_total=1.25 mL)",0,489,0,0.75,20.7,489
+4,0,0,1.25,0.5,1,0,"Lower-OH flank mapping at Ridge C (base_total=1.25 mL)",0,490,0,0.75,21.4,490
+4.2,0,0,1,0.75,0.75,0,"Silicate-lean, donor-lean flank of Ridge C",0,491,0,0.5,24.41,491
+3.8,0,0,1,0.75,1.25,0,"Silicate-lean with donor-enriched, shading-relieved mass",0,492,0,0.5,23.64,492
+3.6,0,0,1,1,1,0,"Edge-of-apex tuning around Ridge C",0,493,0,0.75,23.23,493
+3.6,0,0,1,0.75,1.25,0,"Edge-of-apex tuning around Ridge C",0,494,0,0.75,23.05,494
+3.6,0,0,1.5,0.75,1,0,"High-ionic-strength Ridge C with shading relief",0,495,0,0.75,24.19,495
+4.2,0,0,1.5,0.75,0.75,0,"High-ionic-strength Ridge C with shading relief",0,496,0,0.75,23.23,496
+4,0,0,1.5,0.75,1,0,"EDL compression + stronger silicate buffering",0,497,0,1,23.37,497
+4,0,0,1.5,0.75,1,0,"EDL compression + leaner silicate buffering",0,498,0,0.5,25.3,498
+4,0,0,0.75,0.75,1.25,0,"Ionic-strength downshift + donor compensation",0,499,0,0.75,22.85,499
+3.8,0,0,1,1,0.75,0,"OH−-biased, donor-lean at shading-relieved mass",0,500,0,0.75,21.05,500

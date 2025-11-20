@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,0,1,0,0,"High P10, Moderate NaOH",0,1,0,0,2.06,1
+4.2,0,0,0,1.25,0,0,"High P10, Moderate NaOH",0,1,0,0,1.6,2
+4.4,0,0,0,1.5,0,0,"High P10, Moderate NaOH",0,1,0,0,1.13,3
+4.6,0,0,0,1.75,0,0,"High P10, Moderate NaOH",0,1,0,0,0.8,4
+4.8,0,0,0,2,0,0,"High P10, Moderate NaOH",0,1,0,0,0.63,5
+2,0,0,0,0,3,0,"High LCysteine, Moderate P10",0,1,0,0,4.84,6
+2.2,0,0,0,0,3.25,0,"High LCysteine, Moderate P10",0,1,0,0,5.76,7
+2.4,0,0,0,0,3.5,0,"High LCysteine, Moderate P10",0,1,0,0,6.74,8
+2.6,0,0,0,0,3.75,0,"High LCysteine, Moderate P10",0,1,0,0,7.16,9
+2.8,0,0,0,0,4,0,"High LCysteine, Moderate P10",0,1,0,0,7.34,10
+2,0,0,0,0,0,1,"Dye Synergy (AcidRed871, RhodamineB1)",0.5,2,0,0,0.03,11
+2.2,0,0,0,0,0,1.25,"Dye Synergy (AcidRed871, RhodamineB1)",0.75,2,0,0,0.01,12
+2.4,0,0,0,0,0,1.5,"Dye Synergy (AcidRed871, RhodamineB1)",1,2,0,0,0.04,13
+2.6,0,0,0,0,0,1.75,"Dye Synergy (AcidRed871, RhodamineB1)",1.25,2,0,0,0,14
+2.8,0,0,0,0,0,2,"Dye Synergy (AcidRed871, RhodamineB1)",1.5,2,0,0,0,15
+2,0,0.5,0,0,0,0,"MethyleneBlue & SDS Influence",0,2,1,0,0.01,16
+2.2,0,0.75,0,0,0,0,"MethyleneBlue & SDS Influence",0,2,1.25,0,0.01,17
+2.4,0,1,0,0,0,0,"MethyleneBlue & SDS Influence",0,2,1.5,0,0,18
+2.6,0,1.25,0,0,0,0,"MethyleneBlue & SDS Influence",0,2,1.75,0,0,19
+2.8,0,1.5,0,0,0,0,"MethyleneBlue & SDS Influence",0,2,2,0,0,20
+2,0,0,3,0,0,0,"Ionic Strength Impact (NaCl)",0,3,0,0,0.53,21
+2.2,0,0,3.25,0,0,0,"Ionic Strength Impact (NaCl)",0,3,0,0,0.48,22
+2.4,0,0,3.5,0,0,0,"Ionic Strength Impact (NaCl)",0,3,0,0,0.45,23
+2.6,0,0,3.75,0,0,0,"Ionic Strength Impact (NaCl)",0,3,0,0,0.46,24
+2.8,0,0,4,0,0,0,"Ionic Strength Impact (NaCl)",0,3,0,0,0.48,25
+2,0,0,0,0,0,0,"Sodium Disilicate pH",0,3,0,3,3.2,26
+2.2,0,0,0,0,0,0,"Sodium Disilicate pH",0,3,0,3.25,3.65,27
+2.4,0,0,0,0,0,0,"Sodium Disilicate pH",0,3,0,3.5,4.12,28
+2.6,0,0,0,0,0,0,"Sodium Disilicate pH",0,3,0,3.75,4.47,29
+2.8,0,0,0,0,0,0,"Sodium Disilicate pH",0,3,0,4,4.59,30
+2,0,0,0,0,2,1,"Scavenger-Sensitizer Combo",0,4,0,0,0.01,31
+2.2,0,0,0,0,2.25,1.25,"Scavenger-Sensitizer Combo",0,4,0,0,0.01,32
+2.4,0,0,0,0,2.5,1.5,"Scavenger-Sensitizer Combo",0,4,0,0,0,33
+2.6,0,0,0,0,2.75,1.75,"Scavenger-Sensitizer Combo",0,4,0,0,0,34
+2.8,0,0,0,0,3,2,"Scavenger-Sensitizer Combo",0,4,0,0,0,35
+2,0,0.5,0,1,0,0,"pH & Surfactant Interaction",0,4,0,0,0.79,36
+2.2,0,0.75,0,1.25,0,0,"pH & Surfactant Interaction",0,4,0,0,0.34,37
+2.4,0,1,0,1.5,0,0,"pH & Surfactant Interaction",0,4,0,0,0.12,38
+2.6,0,1.25,0,1.75,0,0,"pH & Surfactant Interaction",0,4,0,0,0.03,39
+2.8,0,1.5,0,2,0,0,"pH & Surfactant Interaction",0,4,0,0,0.01,40
+1,0.5,0.5,0.5,0.5,0.5,0.5,"Low P10 Broad Scan",0.5,5,0.5,0.5,0.03,41
+1.2,1,1,1,1,0,1,"Low P10 Broad Scan",0,5,0,0,0.02,42
+1.4,0,0,0,0,1,0,"Low P10 Broad Scan",1,5,1,1,0,43
+1.6,0,0,0,2,0,0,"Low P10 Broad Scan",0,5,0,2,0.43,44
+1.8,0,2,2,0,0,0,"Low P10 Broad Scan",0,5,0,0,0.03,45
+3,0.25,0.25,0.25,0.25,0.25,0.25,"High P10 Broad Scan",0.25,5,0.25,0.25,0.22,46
+3.2,0.75,0,0,0,0.75,0.75,"High P10 Broad Scan",0,5,0,0.75,0.15,47
+3.4,0,0,0.75,0.75,0,0,"High P10 Broad Scan",0.75,5,0.75,0,0,48
+3.6,1,1,1,1,0,0,"High P10 Broad Scan",0,5,0,0,0.44,49
+3.8,0,0,0,0,1,0,"High P10 Broad Scan",1,5,0,1,0.02,50
+4.2,0,0,0,0,0,0,"VANILLA_BO",0,6,0,4,4.12,51
+4.2,0,0,0,0,0,0,"VANILLA_BO",0,6,0,4,4.12,52
+1,0,0,0.25,0,4,0,"VANILLA_BO",0,6,0,0,5.59,53
+4.8,0,0,0,0.5,0.25,1.25,"VANILLA_BO",0,6,0,4,0,54
+1.4,0,0,3.5,0.5,1,0,"VANILLA_BO",0,6,0,4.25,0.06,55
+1,0.75,0,1.5,0.25,0.75,1.5,"VANILLA_BO",0,6,0,4.5,0,56
+2.8,0.5,0,0,0,4,0,"VANILLA_BO",0,6,0,0.75,3.41,57
+4.8,0,0,0,0.25,4,0,"VANILLA_BO",0,6,0,0,12.14,58
+1.6,1,0.5,0,1.5,1.5,0.25,"VANILLA_BO",0,6,0,2,0.21,59
+2,1,1,0.5,0,1,0.25,"VANILLA_BO",0.5,6,0.5,0.25,0,60
+3.4,1.75,0,0.5,0.5,0.25,0,"VANILLA_BO",1.5,7,0.25,2.25,0,61
+5,0,0,0,0.5,4,0,"VANILLA_BO",0,7,0,0,13.98,62
+3.8,0,0.25,0,0.25,1.75,1,"VANILLA_BO",1,7,0.5,3.5,0,63
+3.4,0.25,0.25,0.75,0.5,1,1,"VANILLA_BO",0.75,7,0.5,3.25,0,64
+3,0.25,0.5,0,0.75,1.75,0,"VANILLA_BO",0.75,7,0.75,2.75,0,65
+2.2,0.75,0.25,0.25,0.5,2.5,0.25,"VANILLA_BO",0.5,7,0,2.25,0.03,66
+1,0.25,0,0,0.5,2.75,0,"VANILLA_BO",1.5,7,0,4.25,0,67
+1,0.75,0.25,0.5,1.25,0.25,0,"VANILLA_BO",0.25,7,0.25,2.75,0.03,68
+1.6,1.25,0.25,0.75,0.25,0.25,0,"VANILLA_BO",0.5,7,1,3.75,0,69
+1.2,0.75,0,0.25,1.5,0,0.25,"VANILLA_BO",0,7,0.25,3.25,0.02,70
+5,0,0,0,0.25,4.25,0,"Optimize LCysteine and pH at High P10",0,8,0,0,13.61,71
+5,0,0,0,0,4.5,0,"Optimize LCysteine and pH at High P10",0,8,0,0,6.14,72
+4.8,0,0,0,0.75,4,0,"Optimize LCysteine and pH at High P10",0,8,0,0,13.29,73
+4.8,0,0,0,0.5,4.25,0,"Optimize LCysteine and pH at High P10",0,8,0,0,15.21,74
+4.6,0,0,0,0.5,4.5,0,"Optimize LCysteine and pH at High P10",0,8,0,0,12.91,75
+4.6,0,0,0,0.25,4.75,0,"Optimize LCysteine and pH at High P10",0,8,0,0,7.49,76
+5,0,0,0,0,4,0,"Optimize LCysteine and pH at High P10",0,8,0,0.75,8.82,77
+5,0,0,0,0,4.25,0,"Optimize LCysteine and pH at High P10",0,8,0,0.5,8.73,78
+4.8,0,0,0,0,4.5,0,"Optimize LCysteine and pH at High P10",0,8,0,0.5,6.66,79
+4.8,0,0,0,0,4.75,0,"Optimize LCysteine and pH at High P10",0,8,0,0.25,4.62,80
+1.8,0.5,0,0,2.75,0.5,0.25,"VANILLA_BO",0.25,9,0,1,0.09,81
+1.8,0.5,0,0,2.75,0.5,0.25,"VANILLA_BO",0.25,9,0,1,0.09,82
+1.2,0.5,0,0,3,0.25,0,"VANILLA_BO",0.25,9,0,2.75,0.02,83
+1.2,0.75,0.25,0.25,2.75,0,0,"VANILLA_BO",0.25,9,0,2,0.02,84
+1,0,0,0,3.5,0.5,0,"VANILLA_BO",0,9,0,2.5,0.04,85
+1,0.5,0.5,0.5,1.25,1.5,0,"VANILLA_BO",0.5,9,0.25,2.5,0.01,86
+5,0,0,0,3.5,0,0,"VANILLA_BO",0,9,0,3,0.03,87
+1.4,1.25,1.25,0,1,0,0.25,"VANILLA_BO",1,9,0,3.5,0,88
+1.6,1.25,0.75,0.25,0.75,0,0.75,"VANILLA_BO",0.5,9,0.5,3,0,89
+1.2,0,0.5,0.25,0.75,1,0.75,"VANILLA_BO",1.5,9,0.25,4.25,0,90
+4.8,0,0,0,0,4,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,7.33,91
+4.8,0,0,0,0.25,3.75,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,7.74,92
+4.8,0,0,0,0,4.5,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,6.34,93
+5,0,0,0,0,4,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,7.21,94
+5,0,0,0,0.25,3.75,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,7.98,95
+4.6,0,0,0,0.75,4,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,13.24,96
+4.6,0,0,0,0.5,4.25,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,15.51,97
+4.6,0,0,0,0.25,4.5,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,11.53,98
+4.8,0,0,0,0,4.75,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,4.59,99
+5,0,0,0,0.25,4.75,0,"Refined LCysteine and NaOH at High P10",0,10,0,0,7.04,100
+1.8,0.5,0,0,0.5,3.5,0,"VANILLA_BO",0.25,11,0.25,3,0.08,101
+2,0.75,1.75,0.5,0,0.25,1.25,"VANILLA_BO",0.25,11,0.25,1,0,102
+4.6,0.5,0,0,0,4,0.25,"VANILLA_BO",0,11,0,4,0.11,103
+4.2,0.75,0,0,0,3.75,0,"VANILLA_BO",0,11,0,1.5,1.64,104
+4.8,0.25,0.25,0,0,4,0,"VANILLA_BO",0,11,0,5,0.04,105
+3,2.25,0,0.5,1.25,1,0,"VANILLA_BO",0,11,0,4.75,0,106
+4.8,0,0,0,0.5,4.25,0,"VANILLA_BO",0,11,0,1.75,5.46,107
+5,0,0.25,0,0.5,4,0,"VANILLA_BO",0,11,0,4.75,0.07,108
+3,0.75,0.5,0.5,0,0,0.25,"VANILLA_BO",0.5,11,0.5,4.25,0,109
+3.2,0.25,2,0,0,0,2,"VANILLA_BO",0,11,0,5,0,110
+4.6,0,0,0,0.5,4,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,13.6,111
+4.6,0,0,0,0.25,4.25,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,14.37,112
+4.6,0,0,0,0,4.5,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,6.47,113
+4.8,0,0,0,0.5,4,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,13.92,114
+4.8,0,0,0,0.75,4.25,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,12.31,115
+4.8,0,0,0,0.25,4.5,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,11.22,116
+5,0,0,0,0.5,3.75,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,11.65,117
+5,0,0,0,0,4.25,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,7.86,118
+5,0,0,0,0.25,4.5,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,10.73,119
+4.4,0,0,0,0.5,4.25,0,"Refined LCysteine and NaOH at High P10 - Micro-adjustments",0,12,0,0,15.61,120
+1,0.5,0.25,0.5,1.25,1,0,"VANILLA_BO",0.5,13,0.25,3,0.01,121
+3.8,0.25,0.25,0,1,2.75,0.25,"VANILLA_BO",0,13,0.25,2.5,0.48,122
+3.8,0.25,0.25,0,1,2.75,0.25,"VANILLA_BO",0,13,0.25,2.5,0.48,123
+4.6,0,0.25,0,0.75,4,0,"VANILLA_BO",0,13,0,0,8.6,124
+3.8,0.25,0.25,0,1,2.75,0.25,"VANILLA_BO",0,13,0.25,2.5,0.48,125
+1,0.5,0.25,0.5,1.25,1,0,"VANILLA_BO",0.5,13,0.25,3,0.01,126
+3.4,0.25,0.25,0,1.5,2,0.25,"VANILLA_BO",0.25,13,0,2.25,0.66,127
+5,0,0.75,0,1,3.25,0,"VANILLA_BO",0,13,0,0,0.78,128
+3,0.75,0.5,0.5,0.5,0.5,0,"VANILLA_BO",0.5,13,0.5,4.25,0,129
+3.4,0.5,1.75,0.25,0.25,0,1.75,"VANILLA_BO",0,13,0,4,0,130
+4.4,0,0,0,0.25,4,0,"Very Fine-tuning around the current optimum",0,14,0,0,11.75,131
+4.4,0,0,0,0.75,4,0,"Very Fine-tuning around the current optimum",0,14,0,0,13.06,132
+4.4,0,0,0,0.25,4.5,0,"Very Fine-tuning around the current optimum",0,14,0,0,11.66,133
+4.4,0,0,0,0,4.75,0,"Very Fine-tuning around the current optimum",0,14,0,0,4.59,134
+4.2,0,0,0,0.25,4.25,0,"Very Fine-tuning around the current optimum",0,14,0,0,14.14,135
+4.2,0,0,0,0.75,4.25,0,"Very Fine-tuning around the current optimum",0,14,0,0,12.92,136
+4.2,0,0,0,0.25,4.5,0,"Very Fine-tuning around the current optimum",0,14,0,0,11.62,137
+4.6,0,0,0,0.25,4,0,"Very Fine-tuning around the current optimum",0,14,0,0,12.02,138
+4.6,0,0,0,0.75,4.25,0,"Very Fine-tuning around the current optimum",0,14,0,0,12.63,139
+4.8,0,0,0,0.25,4.25,0,"Very Fine-tuning around the current optimum",0,14,0,0,14.14,140
+3,0,0.5,0,0.75,2.25,0.25,"VANILLA_BO",1,15,0.25,2.5,0,141
+1.6,1.25,0.25,0.75,0.25,0.25,0,"VANILLA_BO",0.5,15,0.75,3.75,0,142
+3,0,0,0,2,3,0,"VANILLA_BO",0,15,0,3.25,0.53,143
+1.8,1.25,0.25,0.75,0.25,0.25,0,"VANILLA_BO",0.5,15,1.25,3.5,0,144
+3.2,0.25,0.25,0.75,0,0.5,0.5,"VANILLA_BO",0.25,15,2.5,3.5,0,145
+2.4,1,0,0.75,0,1.75,0,"VANILLA_BO",1.25,15,0,5,0,146
+1.8,0,0,0.5,0,0,0.25,"VANILLA_BO",0.25,15,2.5,5,0,147
+1,0,2,0,3,0,0,"VANILLA_BO",0,15,0,5,0,148
+1.6,0.25,0.25,0.75,0.25,0.5,0.5,"VANILLA_BO",0.5,15,0.75,4.25,0,149
+1.8,0,0,0,0,0,0,"VANILLA_BO",0,15,3.5,5,0,150

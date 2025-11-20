@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,1,0.75,1,0,"Near-best: low cysteine with mixed bases and NaCl",0,1,0,0.75,28.37,1
+4.2,0,0,0.75,0.75,1.25,0,"Near-best: low cysteine with mixed bases and NaCl",0,1,0,0.5,22.76,2
+4.4,0,0,1,1,1,0,"Near-best: low cysteine with mixed bases and NaCl",0,1,0,0.5,22.83,3
+4.6,0,0,1,1,1.25,0,"Near-best: low cysteine with mixed bases and NaCl",0,1,0,0.25,22.13,4
+3.8,0,0,0.75,1,0.75,0,"Near-best: low cysteine with mixed bases and NaCl",0,1,0,0.75,19.07,5
+4,0,0,0.5,1.5,1.5,0,"NaOH-only base, moderate NaCl (no disilicate)",0,1,0,0,14.29,6
+4.2,0,0,0.25,1.75,1.25,0,"NaOH-only base, moderate NaCl (no disilicate)",0,1,0,0,11.46,7
+3.6,0,0,0.5,2,1,0,"NaOH-only base, moderate NaCl (no disilicate)",0,1,0,0,6.52,8
+4.4,0,0,0.75,1.25,1.5,0,"NaOH-only base, moderate NaCl (no disilicate)",0,1,0,0,18.17,9
+4.8,0,0,0.25,2.25,1,0,"NaOH-only base, moderate NaCl (no disilicate)",0,1,0,0,7.12,10
+4.6,0,0,0.25,1,3,0,"High-cysteine with small disilicate",0,2,0,0.5,19.71,11
+4.2,0,0,0.25,1,3.25,0,"High-cysteine with small disilicate",0,2,0,0.25,18.56,12
+4.8,0,0,0.25,0.75,3.5,0,"High-cysteine with small disilicate",0,2,0,0.25,20.52,13
+4,0,0,0.25,1.25,2.75,0,"High-cysteine with small disilicate",0,2,0,0.5,16.79,14
+5,0,0,0.25,0.5,3.25,0,"High-cysteine with small disilicate",0,2,0,0.5,13.91,15
+4.4,0,0,0.5,1.25,3,0,"High-cysteine without disilicate",0,2,0,0,14.5,16
+3.8,0,0,0.5,1,3.25,0,"High-cysteine without disilicate",0,2,0,0,15.25,17
+4.2,0,0,0.25,1.25,3.5,0,"High-cysteine without disilicate",0,2,0,0,14.79,18
+4.6,0,0,0.25,1.5,2.5,0,"High-cysteine without disilicate",0,2,0,0,16.88,19
+5,0,0,0.75,1,2.75,0,"High-cysteine without disilicate",0,2,0,0,12.01,20
+4,0,0,0,2.5,2,0,"Upper NaOH window, no NaCl",0,3,0,0,18.5,21
+4.4,0,0,0,2.5,1.5,0,"Upper NaOH window, no NaCl",0,3,0,0.25,16.16,22
+3.6,0,0,0,2.25,2.25,0,"Upper NaOH window, no NaCl",0,3,0,0,17.78,23
+4.8,0,0,0,2,1.75,0,"Upper NaOH window, no NaCl",0,3,0,0.25,16.71,24
+4.2,0,0,0,2,2.5,0,"Upper NaOH window, no NaCl",0,3,0,0.5,16.31,25
+4.6,0,0,0.25,2.25,2,0,"Upper NaOH window with NaCl",0,3,0,0,16.92,26
+3.8,0,0,0.25,2.5,1.75,0,"Upper NaOH window with NaCl",0,3,0,0,16.93,27
+4,0,0,0.5,2,2.25,0,"Upper NaOH window with NaCl",0,3,0,0.25,16.17,28
+4.2,0,0,0.25,2.25,1.5,0,"Upper NaOH window with NaCl",0,3,0,0.25,14.96,29
+5,0,0,0.25,2,2.5,0,"Upper NaOH window with NaCl",0,3,0,0,17.26,30
+4.4,0,0,0.25,0.75,2.5,0,"Small disilicate buffering with low NaOH and modest NaCl",0,4,0,0.75,15.22,31
+4,0,0,0.25,1,2.75,0,"Small disilicate buffering with low NaOH and modest NaCl",0,4,0,0.5,17.82,32
+4.8,0,0,0.5,1.25,2.25,0,"Small disilicate buffering with low NaOH and modest NaCl",0,4,0,0.5,19.51,33
+4.2,0,0,0.25,0.5,3,0,"Small disilicate buffering with low NaOH and modest NaCl",0,4,0,1,15.61,34
+3.6,0,0,0.25,0.75,3.25,0,"Small disilicate buffering with low NaOH and modest NaCl",0,4,0,0.75,16.86,35
+4.2,0,0,0,1.25,2.5,0,"No NaCl control at same base/disilicate levels",0,4,0,0.5,17.26,36
+4.6,0,0,0,1,2.75,0,"No NaCl control at same base/disilicate levels",0,4,0,0.75,17.76,37
+4,0,0,0,0.5,3,0,"No NaCl control at same base/disilicate levels",0,4,0,1,14.98,38
+4.8,0,0,0,1,2.25,0,"No NaCl control at same base/disilicate levels",0,4,0,0.75,16.52,39
+3.8,0,0,0,0.5,3.25,0,"No NaCl control at same base/disilicate levels",0,4,0,1,15,40
+4,0,0,0.5,1,0.75,0,"Low-cysteine exploratory with balanced bases",0,5,0,0.5,16.09,41
+4.4,0,0,0.25,0.75,1,0,"Low-cysteine exploratory with balanced bases",0,5,0,0.75,17.78,42
+3.6,0,0,0.5,1,1.25,0,"Low-cysteine exploratory with balanced bases",0,5,0,0.25,16.87,43
+4.8,0,0,0.25,1.25,1,0,"Low-cysteine exploratory with balanced bases",0,5,0,0.5,9.12,44
+5,0,0,0.25,0.75,1.25,0,"Low-cysteine exploratory with balanced bases",0,5,0,0.5,16.47,45
+4.2,0,0,0,1.25,3.5,0,"High-cysteine without salt (control)",0,5,0,0.25,15.27,46
+4.6,0,0,0,1.5,3.25,0,"High-cysteine without salt (control)",0,5,0,0.25,15.8,47
+4,0,0,0,1.75,3,0,"High-cysteine without salt (control)",0,5,0,0,14.42,48
+4.8,0,0,0,1.5,2.75,0,"High-cysteine without salt (control)",0,5,0,0,17.03,49
+3.8,0,0,0,1.25,3.25,0,"High-cysteine without salt (control)",0,5,0,0.5,16.49,50
+3.6,0.25,0,1.25,0.75,1,0.25,"VANILLA_BO",0,6,0.25,0.75,1.43,51
+4.2,0.25,0,1.25,0.5,0.5,0,"VANILLA_BO",0.25,6,0,1,2.62,52
+2,0,0,1.75,0,0.75,0.75,"VANILLA_BO",1.75,6,0,0.75,0,53
+4,0,0,1.25,0.75,1,0,"VANILLA_BO",0,6,0.25,0.75,2.75,54
+3.2,0.25,0,1.25,0.5,0.5,0.25,"VANILLA_BO",0.75,6,0,0.5,0.22,55
+4,0,0,1.25,0.75,1.25,0,"VANILLA_BO",0,6,0,0.75,24.15,56
+4.8,0,0,1.25,0.75,1,0,"VANILLA_BO",0,6,0,0.75,23.65,57
+2.8,0.25,0,0.25,1.75,0.5,0,"VANILLA_BO",1,6,0.25,1.25,0,58
+3.4,0,0,1.25,0.75,0.75,0,"VANILLA_BO",0,6,0,0.75,23.99,59
+4,0,0.25,0,1,0.75,1.5,"VANILLA_BO",0.25,6,0.25,2,0,60
+4.6,0,0,1,0.5,1.25,0,"Low-Cys sweet spot micro-tuning",0,7,0,0.75,18.45,61
+4.4,0,0,1,0.5,1,0,"Low-Cys sweet spot micro-tuning",0,7,0,1,20.35,62
+4.8,0,0,1,0.75,1.25,0,"Low-Cys sweet spot micro-tuning",0,7,0,0.5,22.66,63
+4.2,0,0,1,1,1,0,"Low-Cys sweet spot micro-tuning",0,7,0,0.5,23.71,64
+4.6,0,0,0.75,0.75,1,0,"Low-Cys sweet spot micro-tuning",0,7,0,1,21.53,65
+4.6,0,0,1,0.75,1.5,0,"Slightly higher cysteine (1.5 mL) with balanced bases",0,7,0,0.5,22.66,66
+4.4,0,0,1,0.5,1.5,0,"Slightly higher cysteine (1.5 mL) with balanced bases",0,7,0,0.75,17.54,67
+4.8,0,0,0.75,1,1.5,0,"Slightly higher cysteine (1.5 mL) with balanced bases",0,7,0,0.5,21.91,68
+4.2,0,0,0.75,0.75,1.5,0,"Slightly higher cysteine (1.5 mL) with balanced bases",0,7,0,0.75,20.89,69
+4,0,0,1,0.5,1.5,0,"Slightly higher cysteine (1.5 mL) with balanced bases",0,7,0,0.5,17.26,70
+1.8,0,1.5,1.75,0.25,0.25,0.25,"VANILLA_BO",0.75,8,0,4,0,71
+2.4,0.5,0.5,1.75,0,0.25,0.5,"VANILLA_BO",1,8,0.25,3.25,0,72
+1.6,0,0.75,1.5,0,0,0.75,"VANILLA_BO",0.75,8,0.5,3.25,0,73
+2.2,1,0.25,0.75,0.5,1.5,0.25,"VANILLA_BO",0.5,8,0,4.25,0,74
+2.6,1,0,1.25,0,1,0.25,"VANILLA_BO",0.25,8,0.25,4.5,0.02,75
+2.8,0,0.25,1.25,0.75,1.25,0,"VANILLA_BO",0,8,0,1.25,9.63,76
+3.2,0.75,0.75,0.5,0,1.25,0.25,"VANILLA_BO",0.75,8,0.25,4.5,0,77
+3.2,0.5,0.5,0.25,0.25,1.5,0.5,"VANILLA_BO",0.5,8,0.25,3.75,0,78
+3.8,1.25,0.25,0,0.25,1.5,0.25,"VANILLA_BO",0.75,8,0.75,4.75,0,79
+4.6,0.75,0.25,0.75,0.5,0.25,0.75,"VANILLA_BO",0.25,8,0.75,4.25,0,80
+4,0,0,1.25,0.5,1,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,20.74,81
+4.2,0,0,1.25,0.5,1,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,20.72,82
+4.6,0,0,1,0.5,1,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,19.83,83
+4,0,0,1.25,0.5,0.75,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,20.85,84
+4.4,0,0,1.25,0.5,1.25,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,18.46,85
+4.2,0,0,1,0.5,0.75,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,20.88,86
+4.8,0,0,1,0.5,1,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,19.19,87
+5,0,0,1,0.5,1,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,18.39,88
+4,0,0,0.75,0.5,1,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,20.45,89
+4.6,0,0,1,0.5,0.75,0,"Lower-NaOH, higher-silicate, chloride-optimized microtuning",0,9,0,1,19.15,90
+3,0.75,0.25,0.5,0.75,0.25,0.75,"VANILLA_BO",0.25,10,1,1.5,0.01,91
+3.2,0,0.25,0.5,0.25,0,1,"VANILLA_BO",0.25,10,0.75,2,0.01,92
+2.2,0.25,1.5,0.75,0.25,1,0.5,"VANILLA_BO",0.25,10,0.25,2,0.01,93
+4,0,0,1.25,0.75,1,0.75,"VANILLA_BO",0,10,0,0.75,0.15,94
+3.2,2.5,0.25,0,0,0,0.25,"VANILLA_BO",0.5,10,1,3.75,0,95
+2,0,0.75,0.25,0.25,0.5,1.25,"VANILLA_BO",0.5,10,0.75,2.75,0,96
+3.4,0.5,0.25,0.75,1.5,1,0.25,"VANILLA_BO",0,10,0.75,3.5,0,97
+3,0.75,0.5,0.25,0.25,1,0.5,"VANILLA_BO",0,10,0.25,4.75,0.02,98
+2.2,0,0,0,0,1.5,2.25,"VANILLA_BO",0,10,0.25,4.25,0,99
+3.2,0.5,0.25,0.25,0.5,1.75,0.5,"VANILLA_BO",0,10,0.5,3.75,0.01,100
+4,0.5,1.25,0.25,0.75,0.5,0.75,"VANILLA_BO",0,11,0,1,0.25,101
+3.8,0.25,0.25,0.25,0.5,0.25,0,"VANILLA_BO",0,11,3,0.5,0,102
+2.6,2.5,0,0.5,0.75,1,0,"VANILLA_BO",0.25,11,0,0.5,0.05,103
+4,1.25,0,1.25,0.75,1,0,"VANILLA_BO",0,11,0,0.75,4.79,104
+3.6,0.5,0.5,1,1.25,0.5,0.25,"VANILLA_BO",0.75,11,0,1.75,0.04,105
+3,0.25,0.25,0,0.75,0.25,0.25,"VANILLA_BO",0.5,11,0.75,1.5,0.01,106
+3.6,1,0.25,0.75,1.25,0,0.25,"VANILLA_BO",0.5,11,1,1.25,0,107
+5,0.25,0.25,0.75,0.75,0.5,0,"VANILLA_BO",0.75,11,1,0.75,0.04,108
+3.4,0.75,0.5,0,1.25,0,0.5,"VANILLA_BO",1,11,0.5,1.25,0,109
+3.8,0.25,1.75,0.75,0.75,0,0.75,"VANILLA_BO",0.5,11,0.25,2.25,0,110
+3.8,0,0,1,0.75,1,0,"Fixed optimal liquids; scan P10",0,12,0,0.75,28.3,111
+4.2,0,0,1,0.75,1,0,"Fixed optimal liquids; scan P10",0,12,0,0.75,27.73,112
+4.4,0,0,1,0.75,1,0,"Fixed optimal liquids; scan P10",0,12,0,0.75,26.53,113
+4.6,0,0,1,0.75,1,0,"Fixed optimal liquids; scan P10",0,12,0,0.75,24.99,114
+4.8,0,0,1,0.75,1,0,"Fixed optimal liquids; scan P10",0,12,0,0.75,23.26,115
+4,0,0,1,0.75,1,0,"Lower disilicate variant (0.5 mL)",0,12,0,0.5,27.41,116
+4.2,0,0,1,0.75,1,0,"Lower disilicate variant (0.5 mL)",0,12,0,0.5,26.91,117
+4.6,0,0,1,0.75,1,0,"Lower disilicate variant (0.5 mL)",0,12,0,0.5,24.49,118
+4,0,0,1,0.75,1.25,0,"Slightly higher cysteine (1.25 mL)",0,12,0,0.75,24.22,119
+4.2,0,0,1,0.75,1.25,0,"Slightly higher cysteine (1.25 mL)",0,12,0,0.75,24.24,120
+1.4,0.25,0.75,0.25,0.25,0.5,0,"VANILLA_BO",1,13,0.75,4.25,0,121
+3,0.5,1,0,0.25,1,0.25,"VANILLA_BO",1.25,13,0.25,3.5,0,122
+3.2,0.5,0.25,0,0.5,0.5,0.5,"VANILLA_BO",0.75,13,0.75,2,0,123
+3.6,0.25,0.75,0.25,2,0.25,0.75,"VANILLA_BO",0.25,13,0,3.25,0,124
+3.4,0.5,0.25,0.25,2.75,0,0,"VANILLA_BO",0.5,13,0.5,3.75,0,125
+3.4,0,0,0,3,0,0.25,"VANILLA_BO",0.25,13,0.5,3.5,0,126
+3.6,0.25,0,0.25,2,0.5,0,"VANILLA_BO",0,13,0.25,3.25,0.15,127
+3.6,0,0,1.25,0.75,0.75,0,"VANILLA_BO",1.25,13,0.25,3,0,128
+3.8,0,0,1,0.75,1,0,"VANILLA_BO",1,13,0,0,0.04,129
+1.8,1,0.5,0.25,1.75,0.25,0,"VANILLA_BO",0.25,13,0.75,2.25,0,130
+3.2,0.75,0.25,0.5,0.75,0.25,0.75,"VANILLA_BO",0.25,14,1,1.5,0.01,131
+2.4,0.25,0.25,0.25,0.5,0.25,2.5,"VANILLA_BO",1,14,0,1.5,0,132
+2.8,0.75,0.25,0.5,0.75,0.25,0.5,"VANILLA_BO",0.25,14,1,2,0.01,133
+2.6,0.25,0.25,0,0,0,2.75,"VANILLA_BO",1.5,14,0,0.25,0,134
+3.6,0.25,0,0.25,0.5,0.75,1,"VANILLA_BO",0.25,14,1.5,0.75,0,135
+3.4,0.5,0.5,0.25,1,0.25,0.75,"VANILLA_BO",0.25,14,1.25,1.5,0,136
+3,0.25,0,0.25,0.25,0,3,"VANILLA_BO",0,14,0.75,0.75,0,137
+3,0.25,0.25,0,0.25,0,3,"VANILLA_BO",0.25,14,0.25,0.5,0,138
+1.6,0.75,0.25,0.25,1,0.25,1,"VANILLA_BO",0,14,1.25,0.75,0,139
+3.4,0.25,0.5,0,0.5,0,3,"VANILLA_BO",0.25,14,0.25,0.5,0,140
+3.8,0,0,1,0.5,1,0,"Lower-NaOH microtuning at best liquids",0,15,0,0.75,21.66,141
+4,0,0,1,0.5,1,0,"Lower-NaOH microtuning at best liquids",0,15,0,0.75,21.44,142
+4.2,0,0,1,0.5,1,0,"Lower-NaOH microtuning at best liquids",0,15,0,0.75,21.08,143
+4,0,0,1,0.5,0.75,0,"Lower-cysteine (0.75 mL) regime",0,15,0,0.75,22.17,144
+4.2,0,0,1,0.5,0.75,0,"Lower-cysteine (0.75 mL) regime",0,15,0,0.75,21.52,145
+3.6,0,0,1,0.75,1,0,"Robustness and edge probes around the sweet spot",0,15,0,0.75,27.52,146
+3.8,0,0,1,0.75,1,0,"Robustness and edge probes around the sweet spot",0,15,0,0.5,27.3,147
+4,0,0,0.75,0.75,1,0,"Robustness and edge probes around the sweet spot",0,15,0,0.75,25.98,148
+4,0,0,1.25,0.5,0.75,0,"Robustness and edge probes around the sweet spot",0,15,0,0.5,21.12,149
+4,0,0,1.25,0.5,1,0,"Robustness and edge probes around the sweet spot",0,15,0,0.75,21.4,150

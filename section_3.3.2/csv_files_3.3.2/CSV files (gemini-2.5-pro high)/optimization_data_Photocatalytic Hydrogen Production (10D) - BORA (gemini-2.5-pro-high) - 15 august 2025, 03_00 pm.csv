@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0.5,1,1,0,"Baseline with Moderate L-Cysteine",0,1,0,0,13.17,1
+3.2,0,0,0.5,1,1.25,0,"Baseline with Moderate L-Cysteine",0,1,0,0,13.64,2
+3.4,0,0,0.5,1,1.5,0,"Baseline with Moderate L-Cysteine",0,1,0,0,14.11,3
+3.6,0,0,0.5,1,1.75,0,"Baseline with Moderate L-Cysteine",0,1,0,0,15.22,4
+3.8,0,0,0.5,1,2,0,"Baseline with Moderate L-Cysteine",0,1,0,0,16.07,5
+4,0,0,0.5,1.5,2.5,0,"High L-Cysteine Concentration",0,1,0,0,15.69,6
+4.2,0,0,0.5,1.25,2.75,0,"High L-Cysteine Concentration",0,1,0,0,14.26,7
+4.4,0,0,0.25,1.25,3,0,"High L-Cysteine Concentration",0,1,0,0,16.75,8
+4.6,0,0,0.25,1,3.25,0,"High L-Cysteine Concentration",0,1,0,0,17.01,9
+4.8,0,0,0,1,3.5,0,"High L-Cysteine Concentration",0,1,0,0,16.06,10
+3,1,0,0.25,0.5,2,0,"PVP as a Nanostructuring Surfactant",0,2,0,0,5.22,11
+3.2,1.25,0,0.25,0.5,2,0,"PVP as a Nanostructuring Surfactant",0,2,0,0,2.85,12
+3.4,1.5,0,0.25,0.5,1.75,0,"PVP as a Nanostructuring Surfactant",0,2,0,0,1.81,13
+3.6,1.75,0,0,0.5,1.75,0,"PVP as a Nanostructuring Surfactant",0,2,0,0,0.76,14
+3.8,2,0,0,0.5,1.5,0,"PVP as a Nanostructuring Surfactant",0,2,0,0,0.38,15
+3,0,1,0.25,0.5,2,0,"SDS as a Nanostructuring Surfactant",0,2,0,0,0.34,16
+3.2,0,1.25,0.25,0.5,2,0,"SDS as a Nanostructuring Surfactant",0,2,0,0,0.1,17
+3.4,0,1.5,0.25,0.5,1.75,0,"SDS as a Nanostructuring Surfactant",0,2,0,0,0.06,18
+3.6,0,1.75,0,0.5,1.75,0,"SDS as a Nanostructuring Surfactant",0,2,0,0,0.05,19
+3.8,0,2,0,0.5,1.5,0,"SDS as a Nanostructuring Surfactant",0,2,0,0,0.04,20
+4,0,0,0.25,1,2.5,0,"pH Optimization with NaOH",0,3,0,0,14.49,21
+4,0,0,0.25,1.5,2.25,0,"pH Optimization with NaOH",0,3,0,0,16.8,22
+4,0,0,0.25,2,2,0,"pH Optimization with NaOH",0,3,0,0,16.32,23
+4,0,0,0.25,2.5,1.75,0,"pH Optimization with NaOH",0,3,0,0,17.34,24
+4,0,0,0.25,3,1.5,0,"pH Optimization with NaOH",0,3,0,0,9.66,25
+4,0,0,0.25,0,2.5,0,"pH Optimization with Sodium Disilicate",0,3,0,1,9,26
+4,0,0,0.25,0,2.25,0,"pH Optimization with Sodium Disilicate",0,3,0,1.5,9.71,27
+4,0,0,0.25,0,2,0,"pH Optimization with Sodium Disilicate",0,3,0,2,11.23,28
+4,0,0,0.25,0,1.75,0,"pH Optimization with Sodium Disilicate",0,3,0,2.5,11.97,29
+4,0,0,0.25,0,1.5,0,"pH Optimization with Sodium Disilicate",0,3,0,3,11.78,30
+3.6,0,0,0.5,1.5,2.5,0,"Effect of Ionic Strength (NaCl)",0,4,0,0,15.95,31
+3.6,0,0,1,1,2.5,0,"Effect of Ionic Strength (NaCl)",0,4,0,0,13.16,32
+3.6,0,0,1.5,1,2,0,"Effect of Ionic Strength (NaCl)",0,4,0,0,17.01,33
+3.6,0,0,2,1,1.5,0,"Effect of Ionic Strength (NaCl)",0,4,0,0,17.74,34
+3.6,0,0,2.5,1,1,0,"Effect of Ionic Strength (NaCl)",0,4,0,0,15.32,35
+1,0,0,0.5,1,3,0,"Optimal P10 Catalyst Loading",0,4,0,0,14.15,36
+2,0,0,0.5,1,3,0,"Optimal P10 Catalyst Loading",0,4,0,0,15.64,37
+3,0,0,0.5,1.5,2.5,0,"Optimal P10 Catalyst Loading",0,4,0,0,16.98,38
+4,0,0,0.5,1.5,2.5,0,"Optimal P10 Catalyst Loading",0,4,0,0,15.69,39
+5,0,0,0.5,1.75,2.25,0,"Optimal P10 Catalyst Loading",0,4,0,0,16.17,40
+4,0.5,0,0.5,1,2.5,0,"Synergy of Promising Components",0,5,0,0,10.12,41
+4.2,0,0.5,0.5,1,2.5,0,"Synergy of Promising Components",0,5,0,0,4.01,42
+4.4,0.75,0,0.25,1.5,2,0,"Synergy of Promising Components",0,5,0,0,4.31,43
+4.6,0,0.75,0.25,1.5,2,0,"Synergy of Promising Components",0,5,0,0,1.14,44
+4.8,1,0,0,2,1.5,0,"Synergy of Promising Components",0,5,0,0,0.96,45
+1,0.25,0,0.25,4,0.25,0,"Boundary Exploration",0,5,0,0,0.04,46
+5,0,0.25,0.25,0.25,4,0,"Boundary Exploration",0,5,0,0,8.41,47
+3,1,1,1,1,1,0,"Boundary Exploration",0,5,0,0,0.47,48
+1.2,0,0,0,0,0.5,0,"Boundary Exploration",0,5,0,4,4.61,49
+4.8,0,0,4.5,0,0.25,0,"Boundary Exploration",0,5,0,0,1.55,50
+2.4,0,0,1.75,1.75,1.5,0,"VANILLA_BO",0,6,0,3.5,0.41,51
+1,0,0,2.5,1,1.5,0,"VANILLA_BO",0,6,0,5,0.06,52
+1,0,0,0,2.5,2.5,0,"VANILLA_BO",0,6,0,0,9.96,53
+1.4,0,0,1.75,0.75,1.5,0.25,"VANILLA_BO",0.25,6,0.5,0,0.04,54
+4.4,0,0,2,1,1.5,0.25,"VANILLA_BO",0,6,0,3.25,0.9,55
+5,0,0,2.25,0.75,1.5,0,"VANILLA_BO",0,6,0.5,0,0.21,56
+5,0,0,2,0.75,1.5,0,"VANILLA_BO",0.5,6,0.25,0,0.04,57
+1,0,0,1.5,1.75,1.5,0,"VANILLA_BO",0.25,6,0,0,0.81,58
+1,0,0,1.25,1.5,1.5,0.5,"VANILLA_BO",0,6,0,0,0.41,59
+1,0,0,1.5,1.75,1.5,0,"VANILLA_BO",0,6,0.25,0,0.64,60
+3.6,0,0,2.25,1,1.5,0,"Refined Exploration Around the Optimum",0,7,0,0,15.65,61
+3.6,0,0,1.75,1,1.75,0,"Refined Exploration Around the Optimum",0,7,0,0,18.06,62
+3.6,0,0,2,1.25,1.25,0,"Refined Exploration Around the Optimum",0,7,0,0,15.95,63
+4,0,0,2,1,1.5,0,"Refined Exploration Around the Optimum",0,7,0,0,18.31,64
+3.4,0,0,2,1,1.5,0,"Refined Exploration Around the Optimum",0,7,0,0,17.15,65
+3.8,0,0,2.5,1.5,0.75,0,"High Ionic Strength and Basicity",0,7,0,0,7.26,66
+3.8,0,0,3,1,0.75,0,"High Ionic Strength and Basicity",0,7,0,0,7.56,67
+4,0,0,1.5,2.5,0.75,0,"High Ionic Strength and Basicity",0,7,0,0,1.48,68
+3.6,0,0,2.25,1.75,0.5,0,"High Ionic Strength and Basicity",0,7,0,0,3.4,69
+4.2,0,0,2.5,1.5,1,0,"High Ionic Strength and Basicity",0,7,0,0,8.03,70
+5,0,0,2,0.75,0,0,"VANILLA_BO",0,8,0,0,4.61,71
+4,0.75,0,0.25,0.5,0,0.25,"VANILLA_BO",1,8,0.75,4.75,0,72
+4.6,0,0,0,0.25,1,0.75,"VANILLA_BO",0.25,8,1.5,3.5,0,73
+4.2,0.25,0.25,0,0,1.5,0.5,"VANILLA_BO",0.5,8,1.5,2.5,0,74
+4.4,0.25,0.5,0.25,0,1.5,0.25,"VANILLA_BO",0.25,8,1.75,2,0,75
+4.4,0.5,0,0,0,0.5,0.25,"VANILLA_BO",0.5,8,1.5,1,0,76
+4.6,0,1.25,0.25,0.5,0.25,0.5,"VANILLA_BO",0,8,1.75,0.5,0,77
+4.2,0.5,0.75,1,0,0.5,0.75,"VANILLA_BO",0.75,8,0.75,0.5,0,78
+4.8,0.5,1.5,0.25,0.5,1.5,0,"VANILLA_BO",0,8,0.25,0.5,0.04,79
+4.2,0,1,0.75,0.5,0.25,0.25,"VANILLA_BO",0,8,0.5,0.5,0.02,80
+3.8,0,0,2,1,1.5,0,"P10-LCysteine-NaCl Interaction Tuning",0,9,0,0,18.13,81
+4.2,0,0,2,1,1.5,0,"P10-LCysteine-NaCl Interaction Tuning",0,9,0,0,18.26,82
+4,0,0,2.25,1,1.25,0,"P10-LCysteine-NaCl Interaction Tuning",0,9,0,0,17,83
+4,0,0,1.75,1,1.75,0,"P10-LCysteine-NaCl Interaction Tuning",0,9,0,0,19.25,84
+4,0,0,2.25,1,1.5,0,"P10-LCysteine-NaCl Interaction Tuning",0,9,0,0,15.74,85
+4,0,0,0.5,2,1.75,0,"High-NaOH Region Exploration",0,9,0,0,14.26,86
+4,0,0,0.75,2.25,1.75,0,"High-NaOH Region Exploration",0,9,0,0,11.59,87
+4.2,0,0,0.5,2.5,1.5,0,"High-NaOH Region Exploration",0,9,0,0,13.11,88
+3.8,0,0,0.5,2,2,0,"High-NaOH Region Exploration",0,9,0,0,15.1,89
+4,0,0,1,2.5,1.5,0,"High-NaOH Region Exploration",0,9,0,0,7.65,90
+4.8,0.25,0.75,0.5,0.5,0.75,1.25,"VANILLA_BO",0,10,0.5,2,0,91
+4.8,0.5,1.75,1.25,0.25,0,0,"VANILLA_BO",0.75,10,0,2.5,0,92
+3,0.5,0.5,0.5,0,0.25,2,"VANILLA_BO",0.75,10,0,3,0,93
+1.8,1.25,0.5,0.25,0.25,0.25,1.75,"VANILLA_BO",0.5,10,0.25,3.5,0,94
+2,1,0.5,0,0.25,0.5,1.5,"VANILLA_BO",0.25,10,0.5,3.75,0,95
+2,0.25,0.75,0.25,0.75,0.75,1.25,"VANILLA_BO",0.25,10,0,4.25,0,96
+2.4,0.5,0.75,1,0,0.75,0.25,"VANILLA_BO",1,10,0.75,4.5,0,97
+2.4,0.25,0,0.5,0,0,0,"VANILLA_BO",0,10,0,4.75,2.45,98
+3.2,0.75,0.5,0.5,0.5,0.5,1.5,"VANILLA_BO",0.25,10,0.25,4.25,0,99
+5,0,0,1.5,1,1.5,0,"VANILLA_BO",0,10,0,0,20.59,100
+1.4,0,1,0.5,0.25,0.25,0.25,"VANILLA_BO",0.75,11,2,4.25,0,101
+1.4,0,0,0.25,1.25,1.75,0,"VANILLA_BO",0,11,0,4,1.18,102
+3.6,0,0,1.5,0.75,1,0,"VANILLA_BO",0,11,0,0,20.28,103
+2.2,0,0,0,1.5,3,0,"VANILLA_BO",0,11,0,1.5,7,104
+2.8,0.5,0.75,0.5,1,0,0.5,"VANILLA_BO",0.75,11,0.25,4.5,0,105
+1.6,0.75,0.75,0.75,0.25,0,0.25,"VANILLA_BO",1.25,11,1,3.75,0,106
+1.2,1.25,0,0,0,0.5,0.25,"VANILLA_BO",1.25,11,0.5,5,0,107
+1.6,1.25,0,1,0.5,0.25,0.5,"VANILLA_BO",0.25,11,1.25,4.5,0,108
+1.2,1.25,0.5,0.25,0.25,0.25,0.25,"VANILLA_BO",0.25,11,1.75,4.25,0,109
+1.6,1.25,1,0.25,0,0,0.5,"VANILLA_BO",0.5,11,1.25,3.25,0,110
+5,0,0,1.25,1,1.5,0,"Fine-Tuning at Maximum P10",0,12,0,0,21.62,111
+5,0,0,1.75,1,1.5,0,"Fine-Tuning at Maximum P10",0,12,0,0,18.5,112
+5,0,0,1.5,0.75,1.75,0,"Fine-Tuning at Maximum P10",0,12,0,0,18.9,113
+5,0,0,1.5,1.25,1.25,0,"Fine-Tuning at Maximum P10",0,12,0,0,16.84,114
+5,0,0,1.25,1.25,1.5,0,"Fine-Tuning at Maximum P10",0,12,0,0,19.56,115
+4.8,0,0,1.75,1,1.25,0,"LCysteine-NaCl Trade-off at High P10",0,12,0,0,18.94,116
+4.8,0,0,1.25,1,1.75,0,"LCysteine-NaCl Trade-off at High P10",0,12,0,0,22.3,117
+5,0,0,2,1,1,0,"LCysteine-NaCl Trade-off at High P10",0,12,0,0,14.95,118
+5,0,0,1,1,2,0,"LCysteine-NaCl Trade-off at High P10",0,12,0,0,20.02,119
+4.6,0,0,1.5,1,2,0,"LCysteine-NaCl Trade-off at High P10",0,12,0,0,18.74,120
+1.8,0,2,0.5,0,2,0.5,"VANILLA_BO",0,13,0,0.5,0,121
+1,0,0,0,2,0,0,"VANILLA_BO",0,13,2.75,0.25,0,122
+2,0,0,0,2.5,1.5,0,"VANILLA_BO",0.25,13,0,0,1.62,123
+1.6,0,0,0,2.5,0.5,0,"VANILLA_BO",0,13,2,1,0,124
+2,0,0,0,2.25,1,0,"VANILLA_BO",0.25,13,0.25,0,0.25,125
+3,0,0,0,2.5,1.75,0,"VANILLA_BO",0.25,13,0.5,0,0.02,126
+2.6,0,0,0,2.5,1.75,0,"VANILLA_BO",0,13,0,1.25,7.73,127
+3,0,0,0,2.5,1.75,0,"VANILLA_BO",0.5,13,0.25,0.5,0.03,128
+3.4,0,0,0,2.25,1,0,"VANILLA_BO",0,13,0.75,0,0,129
+3.2,0,0,0,2.5,1.75,0,"VANILLA_BO",0.5,13,0,0,0.08,130
+4.6,0,0,1.25,1,1.75,0,"Fine-Tuning Around the Optimum",0,14,0,0,22.53,131
+5,0,0,1.25,1,1.75,0,"Fine-Tuning Around the Optimum",0,14,0,0,21.67,132
+4.8,0,0,1.25,1,1.5,0,"Fine-Tuning Around the Optimum",0,14,0,0,22.39,133
+4.8,0,0,1.25,1,2,0,"Fine-Tuning Around the Optimum",0,14,0,0,19.76,134
+4.8,0,0,1,1,1.75,0,"Fine-Tuning Around the Optimum",0,14,0,0,22.59,135
+5,0,0,1,1,2.25,0,"Exploring the Boundaries of the High-Performing Region",0,14,0,0,16.42,136
+4.8,0,0,1.5,1,2,0,"Exploring the Boundaries of the High-Performing Region",0,14,0,0,18.32,137
+5,0,0,1.5,1,1.75,0,"Exploring the Boundaries of the High-Performing Region",0,14,0,0,20.15,138
+4.6,0,0,1.25,1,2.25,0,"Exploring the Boundaries of the High-Performing Region",0,14,0,0,16.31,139
+5,0,0,2,1,1.5,0,"Exploring the Boundaries of the High-Performing Region",0,14,0,0,15.77,140
+1.4,0,0,0.25,1.25,1.75,0,"VANILLA_BO",0,15,0,4,1.18,141
+1.6,0,0,0,1.5,1.5,0,"VANILLA_BO",0,15,0,4.75,0.39,142
+1.6,0,0,0,1.75,2.75,0,"VANILLA_BO",0,15,0,0,12.92,143
+1,0,0,0,1.75,0.75,0,"VANILLA_BO",0,15,0,5,0.1,144
+1.6,0.75,0.5,0.75,0.5,1.25,0,"VANILLA_BO",0,15,1,0,0.01,145
+1.8,0.75,0,0.25,2,1,0.5,"VANILLA_BO",0.25,15,0.25,0.75,0.04,146
+2.2,0.25,0.25,0.25,2,1,0,"VANILLA_BO",0.25,15,0.5,1.5,0.02,147
+1.8,1,0,0,2,0.75,0.25,"VANILLA_BO",0,15,0.5,1.25,0.01,148
+2,0.75,0.25,0,1.75,0.75,0.25,"VANILLA_BO",0.5,15,0.5,1.25,0.01,149
+2,0.25,0.25,0.5,2.25,0.25,0.25,"VANILLA_BO",0.75,15,0.25,0.5,0.01,150

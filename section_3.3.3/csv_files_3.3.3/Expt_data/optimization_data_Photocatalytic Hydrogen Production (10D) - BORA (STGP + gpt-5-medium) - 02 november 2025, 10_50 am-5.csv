@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,1,0.75,1,0,"Balanced alkali + Cys + modest NaCl",0,1,0,0.75,28.37,1
+4.4,0,0,0.75,1,1.5,0,"Balanced alkali + Cys + modest NaCl",0,1,0,0.5,21.78,2
+4.8,0,0,0.5,1.25,2,0,"Balanced alkali + Cys + modest NaCl",0,1,0,0.25,19.48,3
+5,0,0,0.25,1.25,2.5,0,"Balanced alkali + Cys + modest NaCl",0,1,0,0.5,18.01,4
+4.6,0,0,0.5,1.25,1.75,0,"Balanced alkali + Cys + modest NaCl",0,1,0,0.75,20.12,5
+4.2,0,0,0,0.75,3.5,0,"High Cys, low salt",0,1,0,0.25,17.02,6
+4.8,0,0,0.25,0.75,3,0,"High Cys, low salt",0,1,0,0.25,16.04,7
+4,0,0,0,0.25,3.75,0,"High Cys, low salt",0,1,0,0,7.09,8
+4.6,0,0,0.25,0.5,3.25,0,"High Cys, low salt",0,1,0,0,14.19,9
+5,0,0,0,1,3,0,"High Cys, low salt",0,1,0,0,16.43,10
+4.8,0,0,0.5,1.5,2,0,"NaOH-dominant base",0,2,0,0,17.6,11
+4.2,0,0,0.25,1.25,2.25,0,"NaOH-dominant base",0,2,0,0,16.22,12
+5,0,0,0.25,1.5,1.5,0,"NaOH-dominant base",0,2,0,0,14.65,13
+4.6,0,0,0,1.25,2.5,0,"NaOH-dominant base",0,2,0,0.25,17.09,14
+4,0,0,0.25,1.5,2.25,0,"NaOH-dominant base",0,2,0,0,16.8,15
+4.8,0,0,0.25,0.75,2,0,"Disilicate-buffered base",0,2,0,0.75,19.32,16
+4.4,0,0,0.5,1,1.5,0,"Disilicate-buffered base",0,2,0,0.5,20.03,17
+5,0,0,0,0.75,2.5,0,"Disilicate-buffered base",0,2,0,1,14.1,18
+4.2,0,0,0.25,0.5,2.25,0,"Disilicate-buffered base",0,2,0,0.75,13.27,19
+4.6,0,0,0.25,1,1.75,0,"Disilicate-buffered base",0,2,0,0.75,20.74,20
+4.8,0,0,0,1.25,2,0,"Ionic strength sweep",0,3,0,0.5,15.72,21
+4.8,0,0,0.25,1.25,2,0,"Ionic strength sweep",0,3,0,0.5,18.62,22
+4.8,0,0,0.5,1.25,2,0,"Ionic strength sweep",0,3,0,0.5,20.47,23
+4.8,0,0,0.75,1.25,2,0,"Ionic strength sweep",0,3,0,0.5,20.72,24
+4.8,0,0,1,1.25,2,0,"Ionic strength sweep",0,3,0,0.5,19.74,25
+5,0,0,0.25,1,1,0,"Cysteine loading sweep",0,3,0,0.5,12.34,26
+5,0,0,0.25,1,1.5,0,"Cysteine loading sweep",0,3,0,0.5,18.13,27
+5,0,0,0.25,1,2,0,"Cysteine loading sweep",0,3,0,0.5,19.66,28
+5,0,0,0.25,1,2.5,0,"Cysteine loading sweep",0,3,0,0.5,16.59,29
+5,0,0,0.25,1,3,0,"Cysteine loading sweep",0,3,0,0.5,17.96,30
+3.8,0,0,0.25,1,2.5,0,"P10 loading effect",0,4,0,0.5,16.34,31
+4.2,0,0,0.25,1,2.5,0,"P10 loading effect",0,4,0,0.5,16.74,32
+4.6,0,0,0.25,1,2.5,0,"P10 loading effect",0,4,0,0.5,16.83,33
+5,0,0,0.25,1,2.5,0,"P10 loading effect",0,4,0,0.5,16.59,34
+4,0,0,0.25,1,2.5,0,"P10 loading effect",0,4,0,0.5,16.58,35
+4.6,0.25,0,0.25,1,2,0,"Micro-dose PVP exploration",0,4,0,0.5,15.91,36
+4.8,0.25,0,0.25,0.75,2.5,0,"Micro-dose PVP exploration",0,4,0,0.5,12.73,37
+5,0.25,0,0.5,1,1.5,0,"Micro-dose PVP exploration",0,4,0,0.5,17.87,38
+4.2,0.25,0,0.25,1.25,2.25,0,"Micro-dose PVP exploration",0,4,0,0,13.7,39
+4.4,0.25,0,0,1.25,2,0,"Micro-dose PVP exploration",0,4,0,0.75,12.94,40
+4.8,0,0,0,1,2.5,0,"Zero-salt alkaline baseline",0,5,0,0.5,15.72,41
+5,0,0,0,1.25,2,0,"Zero-salt alkaline baseline",0,5,0,0.25,15.13,42
+4.6,0,0,0,0.75,3,0,"Zero-salt alkaline baseline",0,5,0,0.25,16.91,43
+4,0,0,0,1,2.75,0,"Zero-salt alkaline baseline",0,5,0,0.5,18.4,44
+4.2,0,0,0,1.5,2.25,0,"Zero-salt alkaline baseline",0,5,0,0,15.72,45
+4.8,0,0,1,1,2,0,"Moderate-salt alkaline",0,5,0,0.25,21.46,46
+5,0,0,1,1.25,1.5,0,"Moderate-salt alkaline",0,5,0,0.25,19.51,47
+4.6,0,0,1,0.75,2.5,0,"Moderate-salt alkaline",0,5,0,0,13.46,48
+4.2,0,0,1,0.75,2.25,0,"Moderate-salt alkaline",0,5,0,0.25,17.36,49
+4,0,0,1,1.25,2,0,"Moderate-salt alkaline",0,5,0,0,17.65,50
+4.2,0,0.25,0.5,0.75,1,0,"VANILLA_BO",0,6,0.25,0.75,1.99,51
+4.8,0,0.5,0.25,0,0.5,0.75,"VANILLA_BO",0,6,2.5,0.5,0,52
+5,0,1,0.25,0.5,0.5,0.25,"VANILLA_BO",0,6,2.25,0.5,0,53
+4.8,0,1.25,0.25,0,0,0.5,"VANILLA_BO",0,6,2.75,0.5,0,54
+3.4,0,0,1,0.5,1,0,"VANILLA_BO",0,6,0,1,20.38,55
+3.6,0,0,1.25,0.75,1,0,"VANILLA_BO",0,6,0,1,24.89,56
+4,0,0,1.25,0.75,1,0,"VANILLA_BO",0,6,0.25,1,2.65,57
+4.2,0,0,1,0.5,1,0,"VANILLA_BO",0,6,0,1,20.76,58
+3.8,0,0,1.25,0.75,1,0,"VANILLA_BO",0,6,0,0.5,27.11,59
+4.8,0,0.25,0.25,1,1.75,0.25,"VANILLA_BO",0.5,6,0,1.25,0.09,60
+4,0,0,1.25,0.75,1,0,"Hyper-ionic tweak around best motif",0,7,0,0.75,27.94,61
+4.2,0,0,1.25,0.75,1,0,"Hyper-ionic tweak around best motif",0,7,0,0.5,26.99,62
+3.8,0,0,1.5,0.75,1,0,"Hyper-ionic tweak around best motif",0,7,0,0.5,25.02,63
+4.4,0,0,1.25,1,1,0,"Hyper-ionic tweak around best motif",0,7,0,0.5,23.63,64
+4,0,0,1.25,0.5,1,0,"Hyper-ionic tweak around best motif",0,7,0,1,20.74,65
+4,0,0,1,1,0.75,0,"Lean donor, stronger base",0,7,0,0.75,20.84,66
+4.2,0,0,1.25,1,0.75,0,"Lean donor, stronger base",0,7,0,0.5,21.2,67
+4.4,0,0,1,1.25,0.75,0,"Lean donor, stronger base",0,7,0,0.5,11.87,68
+3.8,0,0,1.25,0.75,0.75,0,"Lean donor, stronger base",0,7,0,1,23.94,69
+4,0,0,1.25,1.25,0.75,0,"Lean donor, stronger base",0,7,0,0.25,13.97,70
+2,0.25,0,1.75,0.5,0.5,0,"VANILLA_BO",1,8,0.75,3.25,0,71
+2.6,0.75,0.25,2.25,0,0.75,0.75,"VANILLA_BO",0,8,0,3,0.02,72
+2,1,0,2.25,0.75,0,0.75,"VANILLA_BO",0.25,8,0,2.5,0.01,73
+1.2,0.25,0.5,1.5,0,0.75,0.25,"VANILLA_BO",0.5,8,0.75,2.5,0,74
+1.4,1.25,0.75,0.5,0.5,1,0,"VANILLA_BO",0,8,0.75,2.75,0,75
+1.6,0.5,0.5,0.25,0.5,0.25,0.75,"VANILLA_BO",0.75,8,0.75,3,0,76
+1,0.75,0.75,0.25,0.75,0.75,0,"VANILLA_BO",0.25,8,0.5,3.5,0,77
+2,0.5,0.5,0.5,0.75,0.5,0.5,"VANILLA_BO",1,8,0,3.75,0,78
+1.4,1,0.5,0.5,0,1.5,0.25,"VANILLA_BO",0.5,8,0.5,5,0,79
+1.4,1,0.25,0.5,0.75,1.25,0,"VANILLA_BO",0.25,8,0.75,4.25,0,80
+4,0,0,1.5,0.75,1,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.75,25.27,81
+4.2,0,0,1.5,0.75,1,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.5,25.11,82
+3.8,0,0,1.5,0.75,1,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.75,24.96,83
+4,0,0,1.75,0.75,1,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.5,22.4,84
+4.2,0,0,1.75,0.75,1,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.75,21.69,85
+4,0,0,1.5,1,1,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.5,23.64,86
+4.2,0,0,1.5,1,1,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.75,22.48,87
+3.8,0,0,1.75,1,1,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.5,21.51,88
+4,0,0,1.5,0.75,0.75,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,1,21.68,89
+4,0,0,1.5,0.75,1.25,0,"Ionic-strength and base-balance micro-optimization around Cys=1.0",0,9,0,0.5,23.11,90
+3.6,1.75,0.25,0.25,0,0.25,0.5,"VANILLA_BO",0.25,10,0.75,0.75,0,91
+4,2,0,0.5,0.75,0.25,0,"VANILLA_BO",0.75,10,0.25,2.25,0,92
+4,0.75,0.5,1.25,0.5,0.5,0.75,"VANILLA_BO",0,10,0,1.25,0.24,93
+4.6,0.25,0.25,0.25,0.25,3.25,0.25,"VANILLA_BO",0.25,10,0.25,0,0.21,94
+4.4,0.25,1.25,0.25,0.25,0.75,0.25,"VANILLA_BO",1,10,0.75,1.75,0,95
+4.8,0,1.5,0.25,1.25,0.75,0.25,"VANILLA_BO",0,10,0.75,2.25,0,96
+4.2,0.25,0,1.25,1,1.25,0,"VANILLA_BO",0,10,0,0.5,19.29,97
+4,0,0,1,0.75,1,0.25,"VANILLA_BO",0,10,0,0.75,9.83,98
+4.6,0.25,0.75,1.25,0.75,0.25,1,"VANILLA_BO",0.25,10,0.5,0.75,0.01,99
+2.6,0.25,0,1.25,0.75,0.25,0.5,"VANILLA_BO",0.5,10,1,0.5,0.01,100
+4.2,0.25,0,0.75,0.5,0,0.75,"VANILLA_BO",1,11,1,4,0,101
+4.6,0.25,0,1.25,0.5,0.25,1.25,"VANILLA_BO",0.75,11,0.25,4,0,102
+4.4,0.25,0,1.5,0.5,1.25,0,"VANILLA_BO",0,11,1,3.5,0,103
+4.8,0.25,0.5,1.5,0.25,0.25,1.5,"VANILLA_BO",0.25,11,0.25,4.75,0,104
+4.8,0.5,0.5,1.25,0.5,0.5,0,"VANILLA_BO",1,11,0.75,5,0,105
+5,0.25,1.25,1,0.5,0,1.5,"VANILLA_BO",0.25,11,0.25,4.75,0,106
+4.2,0,1,0.75,0.25,0.25,0,"VANILLA_BO",0.75,11,1.25,4.75,0,107
+4.6,0,1.25,0.5,0.75,0.25,0,"VANILLA_BO",0.25,11,1.5,3.75,0,108
+4.6,0.75,0.25,0.5,1.25,0.25,0,"VANILLA_BO",1.25,11,0,4.5,0,109
+4.8,0.5,0.25,0.5,0.5,1.25,0.5,"VANILLA_BO",1.25,11,0.25,4.75,0,110
+3.8,0,0,1,0.75,1,0,"P10–disilicate micro-optimization at NaCl=1.0",0,12,0,0.75,28.3,111
+4.2,0,0,1,0.75,1,0,"P10–disilicate micro-optimization at NaCl=1.0",0,12,0,0.75,27.73,112
+4,0,0,1,0.75,1,0,"P10–disilicate micro-optimization at NaCl=1.0",0,12,0,0.5,27.41,113
+4,0,0,1,0.75,1,0,"P10–disilicate micro-optimization at NaCl=1.0",0,12,0,1,26.32,114
+4.2,0,0,1,0.75,1,0,"P10–disilicate micro-optimization at NaCl=1.0",0,12,0,0.5,26.91,115
+4,0,0,0.75,0.75,1,0,"Tight ionic-strength scan with fixed base/donor",0,12,0,0.75,25.98,116
+3.8,0,0,1.25,0.75,1,0,"Tight ionic-strength scan with fixed base/donor",0,12,0,0.75,27.72,117
+4.2,0,0,1.25,0.75,1,0,"Tight ionic-strength scan with fixed base/donor",0,12,0,0.75,27.53,118
+3.8,0,0,0.75,0.75,1,0,"Tight ionic-strength scan with fixed base/donor",0,12,0,0.75,26.07,119
+4.2,0,0,0.75,0.75,1,0,"Tight ionic-strength scan with fixed base/donor",0,12,0,0.75,25.34,120
+2.8,0,0.75,0.25,0.25,1,0,"VANILLA_BO",0.25,13,0,0,0.42,121
+4.2,0,0,1,1,0.75,0.5,"VANILLA_BO",0,13,0,0.5,1.12,122
+2.4,0.5,0.25,0.25,0.25,0,0.75,"VANILLA_BO",1.5,13,0.25,0.75,0,123
+3.6,0.25,0.25,0.75,0.5,0.25,0.5,"VANILLA_BO",2.25,13,0.25,1,0,124
+3.2,0.25,0.25,0.25,0.25,0,0.75,"VANILLA_BO",2.25,13,0.25,1,0,125
+3,0.75,0,0.5,0.25,0.25,0.75,"VANILLA_BO",1.75,13,0.25,1,0,126
+2.8,0.75,0,0.75,0,0,0.5,"VANILLA_BO",2,13,0.25,1.25,0,127
+3.2,0.5,0,0.5,0.25,0.25,0.75,"VANILLA_BO",2.25,13,0.25,1.25,0,128
+2.8,0.25,0.25,0.75,0.25,0,0.5,"VANILLA_BO",2.75,13,0.25,0.75,0,129
+2,1,0.75,0.5,0,0,0,"VANILLA_BO",1.75,13,0.5,2.25,0,130
+5,0,0.25,1,0,1,0.5,"VANILLA_BO",0.5,14,0.25,5,0,131
+4.6,0,0.5,0,0.25,1.5,0.25,"VANILLA_BO",0,14,0.5,4,0.01,132
+3.2,0.5,0.5,0.25,0.25,1,0.5,"VANILLA_BO",0,14,0.5,4.5,0,133
+1.8,0.25,0.5,0.25,0.25,1.5,0.5,"VANILLA_BO",0.75,14,1,3.75,0,134
+2.8,0.25,0.25,0,0.75,1,0,"VANILLA_BO",1.5,14,1,4.75,0,135
+4.4,1.25,0.25,0.75,0.25,0.25,0.25,"VANILLA_BO",0.5,14,0.5,4.75,0,136
+4.8,1.75,0.5,0,0.5,0.25,0.5,"VANILLA_BO",0.5,14,0.5,3.5,0,137
+4.8,1.5,1,0.25,0.25,0.25,1.25,"VANILLA_BO",0.25,14,0.25,2.5,0,138
+4.2,2.25,0.25,0.25,0,0,0,"VANILLA_BO",1.5,14,0,2.5,0,139
+4.6,1.75,0,0,0.25,0.75,0.5,"VANILLA_BO",0.75,14,0.5,3.75,0,140
+4,0,0,1,1,1,0,"Stronger base at the optimal motif",0,15,0,0.75,23.67,141
+3.8,0,0,1,1,1,0,"Stronger base at the optimal motif",0,15,0,0.75,23.72,142
+4.2,0,0,1,1,1,0,"Stronger base at the optimal motif",0,15,0,0.75,23.1,143
+4,0,0,1,1,1,0,"Stronger base at the optimal motif",0,15,0,0.5,24.15,144
+4,0,0,1,1,1,0,"Buffer flank at stronger base",0,15,0,1,20.83,145
+3.8,0,0,1,1,1,0,"Buffer flank at stronger base",0,15,0,0.5,24.07,146
+3.8,0,0,1,1,1,0,"Buffer flank at stronger base",0,15,0,1,21.01,147
+4,0,0,1.25,1,1,0,"Ionic strength micro-tuning + donor tweak at stronger base",0,15,0,0.75,24.18,148
+4.2,0,0,1.25,1,1,0,"Ionic strength micro-tuning + donor tweak at stronger base",0,15,0,0.75,23.77,149
+4,0,0,1,1,1.25,0,"Ionic strength micro-tuning + donor tweak at stronger base",0,15,0,0.75,22.22,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,0.5,1,2.5,0,"Balanced base + moderate salt (zero dyes/surfactants)",0,1,0,0.5,16.25,1
+4.4,0,0,0.5,1,2.25,0,"Balanced base + moderate salt (zero dyes/surfactants)",0,1,0,0.5,18.67,2
+3.8,0,0,0.5,0.75,2.75,0,"Balanced base + moderate salt (zero dyes/surfactants)",0,1,0,0.5,14.93,3
+4.2,0,0,0.5,0.75,2.5,0,"Balanced base + moderate salt (zero dyes/surfactants)",0,1,0,0.75,15.42,4
+4.6,0,0,0.5,1,2,0,"Balanced base + moderate salt (zero dyes/surfactants)",0,1,0,0.75,22.27,5
+4.2,0,0,0.5,1.25,2.5,0,"Higher base to maximize thiolate",0,1,0,0.25,16.5,6
+4.6,0,0,0.5,1.25,2.25,0,"Higher base to maximize thiolate",0,1,0,0.25,18.46,7
+4,0,0,0.5,1,2.75,0,"Higher base to maximize thiolate",0,1,0,0.5,16.12,8
+4.8,0,0,0.5,1,2.25,0,"Higher base to maximize thiolate",0,1,0,0.5,19.3,9
+4.4,0,0,0.25,1.5,2.5,0,"Higher base to maximize thiolate",0,1,0,0.25,17.23,10
+4.2,0,0,0.5,1.25,2.5,0,"NaOH-dominant base (minimal silicate)",0,2,0,0,15.42,11
+4.6,0,0,0.5,1.25,2.25,0,"NaOH-dominant base (minimal silicate)",0,2,0,0,17.08,12
+4,0,0,0.25,1,2.75,0,"NaOH-dominant base (minimal silicate)",0,2,0,0,15.03,13
+3.6,0,0,0.25,1,3,0,"NaOH-dominant base (minimal silicate)",0,2,0,0,16.02,14
+4.8,0,0,0.75,1,2.25,0,"NaOH-dominant base (minimal silicate)",0,2,0,0,16.98,15
+4.2,0,0,0,1,2.5,0,"Low-salt limit (ionic strength minimization)",0,2,0,0.5,16.11,16
+4.6,0,0,0,0.75,2.75,0,"Low-salt limit (ionic strength minimization)",0,2,0,0.5,15.52,17
+4,0,0,0,0.75,3,0,"Low-salt limit (ionic strength minimization)",0,2,0,0.25,16.71,18
+3.8,0,0,0.25,1,2.25,0,"Low-salt limit (ionic strength minimization)",0,2,0,0.5,16.27,19
+4.4,0,0,0.25,1,1.75,0,"Low-salt limit (ionic strength minimization)",0,2,0,0.75,20.02,20
+4.2,0,0,0,1,2.5,0,"NaCl sweep at fixed chemistry",0,3,0,0.5,16.11,21
+4.2,0,0,0.25,1,2.5,0,"NaCl sweep at fixed chemistry",0,3,0,0.5,16.74,22
+4.2,0,0,0.5,1,2.5,0,"NaCl sweep at fixed chemistry",0,3,0,0.5,16.49,23
+4.2,0,0,0.75,1,2.5,0,"NaCl sweep at fixed chemistry",0,3,0,0.5,15.79,24
+4.2,0,0,1,1,2.5,0,"NaCl sweep at fixed chemistry",0,3,0,0.5,14.84,25
+3.6,0,0,0.5,1,2.5,0,"P10 loading sweep at a good chemistry",0,3,0,0.5,15.61,26
+4,0,0,0.5,1,2.5,0,"P10 loading sweep at a good chemistry",0,3,0,0.5,16.25,27
+4.4,0,0,0.5,1,2.5,0,"P10 loading sweep at a good chemistry",0,3,0,0.5,16.67,28
+4.8,0,0,0.5,1,2.5,0,"P10 loading sweep at a good chemistry",0,3,0,0.5,16.79,29
+5,0,0,0.5,1,2.5,0,"P10 loading sweep at a good chemistry",0,3,0,0.5,16.66,30
+4.4,0,0,0.5,1.25,2.5,0,"Base split tradeoff at fixed total base",0,4,0,0,15.58,31
+4.4,0,0,0.5,1,2.5,0,"Base split tradeoff at fixed total base",0,4,0,0.25,15.7,32
+4.4,0,0,0.5,0.75,2.5,0,"Base split tradeoff at fixed total base",0,4,0,0.5,14.8,33
+4.4,0,0,0.5,0.5,2.5,0,"Base split tradeoff at fixed total base",0,4,0,0.75,13.86,34
+4.4,0,0,0.5,0.25,2.5,0,"Base split tradeoff at fixed total base",0,4,0,1,11.88,35
+4.4,0,0,0.5,0.75,1.5,0,"Cysteine sweep at moderate base",0,4,0,0.25,19.66,36
+4.4,0,0,0.5,0.75,2,0,"Cysteine sweep at moderate base",0,4,0,0.25,18.21,37
+4.4,0,0,0.5,0.75,2.5,0,"Cysteine sweep at moderate base",0,4,0,0.25,13.99,38
+4.4,0,0,0.5,0.75,3,0,"Cysteine sweep at moderate base",0,4,0,0.25,15.3,39
+4.4,0,0,0.5,0.75,3.5,0,"Cysteine sweep at moderate base",0,4,0,0.25,21.44,40
+5,0,0,0.25,0.75,2,0,"Low-volume, high-concentration regime",0,5,0,0.25,16.63,41
+4.8,0,0,0.25,1,1.75,0,"Low-volume, high-concentration regime",0,5,0,0,16.96,42
+4.6,0,0,0.25,0.75,2.25,0,"Low-volume, high-concentration regime",0,5,0,0.25,14.5,43
+4.4,0,0,0.5,1,2,0,"Low-volume, high-concentration regime",0,5,0,0,18.23,44
+4.2,0,0,0.25,1,1.5,0,"Low-volume, high-concentration regime",0,5,0,0.25,16.49,45
+4.4,0,0,0.5,0.25,2.25,0,"Silicate-buffered variant (higher silicate fraction)",0,5,0,1,11.95,46
+4.8,0,0,0.5,0.25,2,0,"Silicate-buffered variant (higher silicate fraction)",0,5,0,1,12.06,47
+4.6,0,0,0.25,0.25,2.5,0,"Silicate-buffered variant (higher silicate fraction)",0,5,0,1,10.97,48
+4.2,0,0,0.75,0.5,2,0,"Silicate-buffered variant (higher silicate fraction)",0,5,0,0.75,15.97,49
+4,0,0,0.75,0.25,2.25,0,"Silicate-buffered variant (higher silicate fraction)",0,5,0,1,12.51,50
+1.8,0.25,1,0.75,1,1,0,"VANILLA_BO",0.25,6,0.25,1.75,0.04,51
+1.4,0.75,0,0.5,0.25,0.25,0.75,"VANILLA_BO",0.5,6,0.5,3,0,52
+1.6,0.25,0,0.5,0.75,1,0.5,"VANILLA_BO",1.25,6,0.25,1,0,53
+1.8,0,0.5,0.5,0.75,0.25,0.75,"VANILLA_BO",1,6,0.75,0.75,0,54
+1.4,1.75,0.25,0.75,0.5,0.25,0.25,"VANILLA_BO",0.25,6,0.25,1.75,0.02,55
+1.4,0.5,0.25,1,0.25,0.5,0.75,"VANILLA_BO",0.75,6,0.5,1.25,0.01,56
+1.8,0.5,0.25,0.5,0.25,0,0.75,"VANILLA_BO",1.25,6,1.5,0.5,0,57
+1.2,0.5,0.5,0,1,0.25,0,"VANILLA_BO",1.75,6,0.5,1.25,0,58
+1.4,1,0,0,1,0.25,0,"VANILLA_BO",2.25,6,0.25,1.25,0,59
+1.6,0.5,0.25,0.25,1,0.75,0.5,"VANILLA_BO",1.5,6,0.25,2.5,0,60
+4.6,0,0,0.5,1.25,2,0,"NaOH-dominant high-base ridge near best",0,7,0,0.5,20.23,61
+4.8,0,0,0.5,1,2,0,"NaOH-dominant high-base ridge near best",0,7,0,0.75,22.99,62
+4.6,0,0,0.75,1.25,1.75,0,"NaOH-dominant high-base ridge near best",0,7,0,0.5,20.67,63
+4.8,0,0,0.25,1.25,2.25,0,"NaOH-dominant high-base ridge near best",0,7,0,0.5,18.91,64
+4.4,0,0,0.5,1.5,2,0,"NaOH-dominant high-base ridge near best",0,7,0,0.25,18.46,65
+4.8,0,0,0.5,0.75,3.5,0,"High-cysteine ridge at moderate base",0,7,0,0.25,20.3,66
+4.6,0,0,0.5,1,3.25,0,"High-cysteine ridge at moderate base",0,7,0,0.25,16.85,67
+4.4,0,0,0.25,1,3.5,0,"High-cysteine ridge at moderate base",0,7,0,0.25,18.49,68
+5,0,0,0.75,0.75,3.25,0,"High-cysteine ridge at moderate base",0,7,0,0.25,14.48,69
+4.2,0,0,0.25,0.75,3.5,0,"High-cysteine ridge at moderate base",0,7,0,0.5,20.71,70
+5,0,0,0.75,1,1.75,0,"VANILLA_BO",0,8,0.75,1.25,0.02,71
+4.4,1.75,0,0.5,0.25,1.5,0,"VANILLA_BO",0,8,1,1,0,72
+5,0.75,0,0.75,1,1.75,0,"VANILLA_BO",0,8,0,1.25,6.75,73
+5,0,0,0.75,1,1.75,0,"VANILLA_BO",0,8,0,1.25,19.81,74
+5,0,0,1,1.25,0.75,0,"VANILLA_BO",0,8,0.25,1.75,1.07,75
+5,2,0,1.5,1,0.25,0,"VANILLA_BO",0,8,0,0.5,0.12,76
+5,2,0,0.75,0.75,0.75,0,"VANILLA_BO",0,8,0,0,0.32,77
+4.2,1.75,0,1,0.75,0.75,0.25,"VANILLA_BO",0.25,8,0,0.75,0.44,78
+3.8,0.25,0.5,0.75,0.5,1,0.5,"VANILLA_BO",0.5,8,0.75,1,0.01,79
+3.6,0,1.25,0.5,1,0.5,0.25,"VANILLA_BO",0,8,1.5,0.5,0,80
+4.8,0,0,0.25,1,2,0,"Micro-tuning near current best",0,9,0,0.75,21.12,81
+5,0,0,0.5,1,2,0,"Micro-tuning near current best",0,9,0,0.75,23.37,82
+4.8,0,0,0.5,1.25,1.75,0,"Micro-tuning near current best",0,9,0,0.5,20.14,83
+4.8,0,0,0.75,1,2.25,0,"Micro-tuning near current best",0,9,0,0.5,19.31,84
+4.8,0,0,0.5,1.25,2,0,"Micro-tuning near current best",0,9,0,0.5,20.47,85
+5,0,0,0.25,1,3.5,0,"High-cysteine ridge refinement",0,9,0,0.25,17.8,86
+4.8,0,0,0.25,1,3.25,0,"High-cysteine ridge refinement",0,9,0,0.25,18.66,87
+4.8,0,0,0.5,0.75,3.25,0,"High-cysteine ridge refinement",0,9,0,0.25,17.26,88
+4.8,0,0,0.25,0.75,3.5,0,"High-cysteine ridge refinement",0,9,0,0.5,20.78,89
+4.6,0,0,0.25,1.25,3.25,0,"High-cysteine ridge refinement",0,9,0,0.25,17.29,90
+5,0,0,0.75,1,1.75,0,"VANILLA_BO",0,10,0,0.5,23.28,91
+3,0.25,1.75,0.25,1,0.25,0,"VANILLA_BO",0.5,10,0.75,0.75,0,92
+3.4,0.5,0.75,0.25,0.25,0.5,0,"VANILLA_BO",0,10,0.25,1.5,0.28,93
+3.8,1,0.25,0.5,0.75,0.25,1,"VANILLA_BO",0.25,10,0.5,2.25,0,94
+4,0,0.5,0.25,0.5,1.75,0.25,"VANILLA_BO",0.75,10,1,1.25,0,95
+4,1,0.25,0.25,0.5,0.25,0.25,"VANILLA_BO",0.5,10,1,0.5,0.01,96
+4,1.25,1.25,0.25,0,0,1.25,"VANILLA_BO",0,10,0.5,0.75,0,97
+3.8,1.25,0,0.25,1,0,0.5,"VANILLA_BO",0.25,10,0.25,2,0.03,98
+3.2,1.5,0.25,0.5,0.5,0.25,0.25,"VANILLA_BO",0.75,10,0.25,1.75,0.01,99
+3,0.75,0.25,0.25,0,0.25,0.25,"VANILLA_BO",0.25,10,0.25,2.25,0.08,100
+5,0,0,0.5,1.25,2,0,"NaOH-biased micro-tuning near best (lower silicate fraction)",0,11,0,0.5,20.5,101
+5,0,0,0.75,1.25,2,0,"NaOH-biased micro-tuning near best (lower silicate fraction)",0,11,0,0.5,20.63,102
+5,0,0,0.75,1.25,1.75,0,"NaOH-biased micro-tuning near best (lower silicate fraction)",0,11,0,0.5,20.7,103
+5,0,0,0.5,1.25,2.25,0,"NaOH-biased micro-tuning near best (lower silicate fraction)",0,11,0,0.5,19.43,104
+5,0,0,0.5,1.25,2,0,"NaOH-biased micro-tuning near best (lower silicate fraction)",0,11,0,0.75,21.3,105
+5,0,0,0.75,1,2,0,"Ionic strength and silicate-fraction sweep around apex",0,11,0,0.5,22.35,106
+5,0,0,0.25,1,2,0,"Ionic strength and silicate-fraction sweep around apex",0,11,0,0.5,19.66,107
+5,0,0,0.5,1,1.75,0,"Ionic strength and silicate-fraction sweep around apex",0,11,0,0.5,22.39,108
+5,0,0,0.5,1.5,2,0,"Ionic strength and silicate-fraction sweep around apex",0,11,0,0.25,18.36,109
+5,0,0,0.5,0.75,2,0,"Ionic strength and silicate-fraction sweep around apex",0,11,0,1,21.29,110
+4.4,0,0,1.5,1,0,0,"VANILLA_BO",0,12,2.5,4.5,0,111
+4.8,0,0.75,0.5,0.25,0.25,1,"VANILLA_BO",0.25,12,1.75,4.5,0,112
+4.8,0,1,0.25,0.25,0.25,1.5,"VANILLA_BO",0.25,12,1.5,3.75,0,113
+5,0,0.75,0.75,0.25,0.25,0.5,"VANILLA_BO",0,12,2.25,5,0,114
+3.6,0,1,0.25,0.5,0.25,0.25,"VANILLA_BO",1.5,12,0.75,4,0,115
+3.2,0.5,0.25,0.5,1,0.25,0.5,"VANILLA_BO",1.5,12,0.25,3,0,116
+5,0,0.75,0.75,1,1.75,0,"VANILLA_BO",0,12,0,0.75,1.66,117
+3.2,0,0.25,1,1.25,0,0.25,"VANILLA_BO",0,12,0.75,2.25,0.01,118
+3.2,0.5,0.5,0.75,0,0,1.5,"VANILLA_BO",1,12,0.25,3.25,0,119
+3.4,0.5,1.25,0.75,0,0.75,0.75,"VANILLA_BO",0.75,12,0.25,3.25,0,120
+5,0,0,0.75,1,2,0,"Ionic-strength bump at the current apex",0,13,0,0.75,22.93,121
+5,0,0,1,1,2,0,"Ionic-strength bump at the current apex",0,13,0,0.75,21.19,122
+5,0,0,0.75,1,1.75,0,"Ionic-strength bump at the current apex",0,13,0,0.75,23.11,123
+5,0,0,1,1,1.75,0,"Ionic-strength bump at the current apex",0,13,0,0.75,21.97,124
+5,0,0,1.25,1,2,0,"Ionic-strength bump at the current apex",0,13,0,0.75,18.93,125
+5,0,0,1,1,2,0,"Base–silicate split microtuning at NaCl 0.75–1.0",0,13,0,0.5,21.49,126
+5,0,0,1,1,1.75,0,"Base–silicate split microtuning at NaCl 0.75–1.0",0,13,0,0.5,22.95,127
+5,0,0,0.75,0.75,1.75,0,"Base–silicate split microtuning at NaCl 0.75–1.0",0,13,0,0.75,21.83,128
+5,0,0,0.75,0.75,2,0,"Base–silicate split microtuning at NaCl 0.75–1.0",0,13,0,0.75,20.92,129
+5,0,0,0.75,1.25,2,0,"Base–silicate split microtuning at NaCl 0.75–1.0",0,13,0,0.75,20.83,130
+3.6,0.5,1,0.75,0.25,0.5,0.75,"VANILLA_BO",0.75,14,0.25,3.25,0,131
+1.6,0.25,0.75,0.5,0.5,0.25,1.75,"VANILLA_BO",0.5,14,0.5,1.25,0,132
+1.8,0.75,0,1.25,0.25,0.5,0.25,"VANILLA_BO",0.5,14,0.5,1.25,0.02,133
+1.2,0.25,0,0.5,0.25,2.25,0.25,"VANILLA_BO",0,14,0.25,1.25,0.56,134
+1.2,0.25,0.25,1.25,0.25,2,0,"VANILLA_BO",0.25,14,0.25,2,0.17,135
+1.2,0.25,0.25,1.25,0,1.75,0.25,"VANILLA_BO",0.5,14,0.75,2.25,0,136
+3.8,0,0,0.75,0.5,3.75,0,"VANILLA_BO",0,14,0,0.25,21.13,137
+1.4,0,0.75,1.5,0,2.5,0,"VANILLA_BO",0,14,0.25,3.5,0.03,138
+1.6,0,0.5,1,0,2,0.25,"VANILLA_BO",1,14,0,3,0,139
+1.2,0,0.75,1.75,0,2.25,0,"VANILLA_BO",0,14,0,2.75,0.13,140
+5,0,0,1.25,0.75,1.5,0,"VANILLA_BO",0,15,0,0,20.37,141
+3.2,0.5,1.25,0.5,0.25,0.25,0.75,"VANILLA_BO",0.75,15,0.25,1,0,142
+2.6,0,0,0.25,0,2,1.25,"VANILLA_BO",0.5,15,0,0.75,0.14,143
+4.4,0,0,0.5,0.25,2,0,"VANILLA_BO",0,15,0,1,12.53,144
+2,0.5,0.5,1.75,0.25,0.25,0.25,"VANILLA_BO",0.75,15,0.5,1.5,0,145
+1.4,0.25,0,0.5,3,1,0,"VANILLA_BO",0.25,15,0,0,0.29,146
+4,0,0,0.25,2.25,1.5,0,"VANILLA_BO",0,15,0,0,14.23,147
+1.2,0,1.25,0.75,0,0.5,0.25,"VANILLA_BO",0,15,0,1.25,0.07,148
+1.6,0.25,1.25,1,0.5,0,0.5,"VANILLA_BO",0.25,15,0.25,2.5,0.01,149
+2.2,1.25,1,0.25,0.25,1,0,"VANILLA_BO",0.5,15,0.75,3.25,0,150

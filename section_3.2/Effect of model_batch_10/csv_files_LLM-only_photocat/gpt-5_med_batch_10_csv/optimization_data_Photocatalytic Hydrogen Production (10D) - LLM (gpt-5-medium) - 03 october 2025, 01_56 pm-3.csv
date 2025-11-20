@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3.4,0,0,0,0.5,1,0,"Mild base + cysteine with trace/no SDS",0,1,0,0,10.36,1
+3.4,0,0.25,0,0.5,1,0,"Mild base + cysteine with trace/no SDS",0,1,0,0,6.78,2
+3.2,0,0,0,0,1.5,0,"Neutral cysteine (no base) ± low SDS",0,1,0,0,5.05,3
+3.2,0,0.25,0,0,1.5,0,"Neutral cysteine (no base) ± low SDS",0,1,0,0,3.74,4
+3.6,0,0,0,0.75,1,0,"Higher mild base (0.75 mL NaOH) + cysteine",0,1,0,0,11.32,5
+3.6,0,0.25,0,0.75,1,0,"Higher mild base (0.75 mL NaOH) + cysteine",0,1,0,0,7.51,6
+3.8,0,0,0,0.5,0.5,0,"Low cysteine with mild base ± SDS",0,1,0,0,6.87,7
+3.8,0,0.25,0,0.5,0.5,0,"Low cysteine with mild base ± SDS",0,1,0,0,4.64,8
+2,0,0,0,0.5,1,0,"P10 loading sweep (fixed chem)",0,1,0,0,7.54,9
+4.2,0,0,0,0.5,1,0,"P10 loading sweep (fixed chem)",0,1,0,0,9.98,10
+3.2,0,0,0,0.5,1.25,0,"NaOH-only mild alkalinity",0,2,0,0,10.18,11
+3.2,0,0.25,0,0.5,1.25,0,"NaOH-only mild alkalinity",0,2,0,0,6.92,12
+3.2,0,0,0,0,1,0,"Disilicate-only mild alkalinity",0,2,0,0.5,7.19,13
+3.2,0,0.25,0,0,1,0,"Disilicate-only mild alkalinity",0,2,0,0.5,4.71,14
+3.4,0,0,0,0.25,1,0,"Mixed base (NaOH + disilicate)",0,2,0,0.25,9.56,15
+3.4,0,0.25,0,0.25,1,0,"Mixed base (NaOH + disilicate)",0,2,0,0.25,6.14,16
+3.6,0,0,0,1,0.75,0,"Higher NaOH (1.0 mL) with lower cysteine",0,2,0,0,9.33,17
+3.6,0,0.25,0,1,0.75,0,"Higher NaOH (1.0 mL) with lower cysteine",0,2,0,0,6.11,18
+3,0,0,0,0,1.5,0,"No-base cysteine control",0,2,0,0,5.05,19
+3,0,0.25,0,0,1.5,0,"No-base cysteine control",0,2,0,0,3.69,20
+3.4,0,0,0,0.5,1,0,"No SDS baseline (salt-free)",0,3,0,0,10.36,21
+4,0,0,0,0.5,1,0,"No SDS baseline (salt-free)",0,3,0,0,10.2,22
+3.4,0,0.25,0,0.5,1,0,"Low SDS (0.25 mL)",0,3,0,0,6.78,23
+4,0,0.25,0,0.5,1,0,"Low SDS (0.25 mL)",0,3,0,0,6.84,24
+3.4,0,0.5,0,0.5,1,0,"Higher SDS (0.5 mL)",0,3,0,0,3.36,25
+4,0,0.5,0,0.5,1,0,"Higher SDS (0.5 mL)",0,3,0,0,3.46,26
+3.4,0,0.25,0.25,0.5,1,0,"SDS + NaCl coupling",0,3,0,0,7.92,27
+4,0,0.25,0.25,0.5,1,0,"SDS + NaCl coupling",0,3,0,0,8.08,28
+3.4,0,0,0.25,0.5,1,0,"NaCl without SDS",0,3,0,0,11.95,29
+4,0,0,0.25,0.5,1,0,"NaCl without SDS",0,3,0,0,11.96,30
+3.2,0,0,0,0.5,2,0,"High cysteine (2.0 mL) + mild base",0,4,0,0,9.05,31
+3.2,0,0.25,0,0.5,2,0,"High cysteine (2.0 mL) + mild base",0,4,0,0,6.48,32
+3.2,0,0,0,0.25,2.5,0,"Very high cysteine (2.5 mL) + light base",0,4,0,0,8.09,33
+3.2,0,0.25,0,0.25,2.5,0,"Very high cysteine (2.5 mL) + light base",0,4,0,0,5.13,34
+3.4,0,0,0,0,2,0,"High cysteine without base",0,4,0,0,5.79,35
+3.4,0,0.25,0,0,2,0,"High cysteine without base",0,4,0,0,3.82,36
+3.6,0,0,0,1,1.5,0,"Moderate cysteine + higher base (1.0 mL)",0,4,0,0,11.14,37
+3.6,0,0.25,0,1,1.5,0,"Moderate cysteine + higher base (1.0 mL)",0,4,0,0,8.15,38
+3.8,0,0,0,0,0.5,0,"Low cysteine control (no base)",0,4,0,0,3.84,39
+3.8,0,0.25,0,0,0.5,0,"Low cysteine control (no base)",0,4,0,0,2.7,40
+3.2,0,0,0,0.25,1,0,"Methylene Blue (0.25 mL) + donor + mild base",0,5,0.25,0,1.34,41
+3.2,0,0.25,0,0.25,1,0,"Methylene Blue (0.25 mL) + donor + mild base",0,5,0.25,0,1.01,42
+3.2,0,0,0,0.25,1,0,"Rhodamine B (0.25 mL) + donor + mild base",0.25,5,0,0,1.66,43
+3.2,0,0.25,0,0.25,1,0,"Rhodamine B (0.25 mL) + donor + mild base",0.25,5,0,0,1.29,44
+3.2,0,0,0,0.25,1,0.25,"Acid Red 871 (0.25 mL) + donor + mild base",0,5,0,0,3.29,45
+3.2,0,0.25,0,0.25,1,0.25,"Acid Red 871 (0.25 mL) + donor + mild base",0,5,0,0,2.5,46
+3.2,0,0,0,0.25,1,0,"No-dye control (donor + mild base)",0,5,0,0,8.1,47
+3.2,0,0.25,0,0.25,1,0,"No-dye control (donor + mild base)",0,5,0,0,5.32,48
+3.2,0,0,0,0,1,0,"MB + disilicate variant",0,5,0.25,0.25,1.12,49
+3.2,0,0.25,0,0,1,0,"MB + disilicate variant",0,5,0.25,0.25,0.85,50
+3.8,0,0,0.25,0.75,1,0,"NaOH upshift at NaCl=0.25",0,6,0,0,13.69,51
+4,0,0,0.25,0.75,1,0,"NaOH upshift at NaCl=0.25",0,6,0,0,13.67,52
+3.8,0,0,0.25,0.5,0.75,0,"Lower cysteine (0.75 mL) at NaCl=0.25",0,6,0,0,10.73,53
+4,0,0,0.25,0.5,0.75,0,"Lower cysteine (0.75 mL) at NaCl=0.25",0,6,0,0,10.54,54
+3.8,0,0,0.5,0.5,1,0,"Higher NaCl (0.5 mL) without SDS",0,6,0,0,13.72,55
+4,0,0,0.5,0.5,1,0,"Higher NaCl (0.5 mL) without SDS",0,6,0,0,13.66,56
+4.4,0,0,0.25,0.5,1,0,"P10 loading extension at best chemistry",0,6,0,0,11.44,57
+4.8,0,0,0.25,0.5,1,0,"P10 loading extension at best chemistry",0,6,0,0,10.67,58
+4,0,0,0.25,0.25,1,0,"NaOH sweep extremes at NaCl=0.25",0,6,0,0,8.4,59
+4,0,0,0.25,1,1,0,"NaOH sweep extremes at NaCl=0.25",0,6,0,0,12.67,60
+3.8,0,0,0.5,0.75,1,0,"Base upshift at NaCl = 0.5 mL",0,7,0,0,16.15,61
+4,0,0,0.5,1,1,0,"Base upshift at NaCl = 0.5 mL",0,7,0,0,15.11,62
+3.8,0,0,0.75,0.5,1,0,"Ionic strength increment beyond 0.5 mL NaCl",0,7,0,0,15.18,63
+4,0,0,1,0.5,1,0,"Ionic strength increment beyond 0.5 mL NaCl",0,7,0,0,16.38,64
+3.8,0,0,0.5,0.5,0.75,0,"Cysteine bracketing at best chem (NaCl=0.5, NaOH=0.5)",0,7,0,0,12.43,65
+3.8,0,0,0.5,0.5,1.25,0,"Cysteine bracketing at best chem (NaCl=0.5, NaOH=0.5)",0,7,0,0,13.64,66
+3.6,0,0,0.5,0.5,1,0,"P10 loading refinement at best chem",0,7,0,0,13.64,67
+3.2,0,0,0.5,0.5,1,0,"P10 loading refinement at best chem",0,7,0,0,13.01,68
+3.8,0,0,0.25,0.75,0.75,0,"Alternate ridge: adjust cysteine at NaCl=0.25, NaOH=0.75",0,7,0,0,11.84,69
+4,0,0,0.25,0.75,1.25,0,"Alternate ridge: adjust cysteine at NaCl=0.25, NaOH=0.75",0,7,0,0,14.26,70
+3.8,0,0,1,0.75,1,0,"Base sweep at NaCl = 1.0 mL",0,8,0,0,20.21,71
+4,0,0,1,1,1,0,"Base sweep at NaCl = 1.0 mL",0,8,0,0,19.53,72
+4,0,0,1.25,0.5,1,0,"Ionic strength beyond 1.0 mL NaCl",0,8,0,0,17.08,73
+4,0,0,1.25,0.75,1,0,"Ionic strength beyond 1.0 mL NaCl",0,8,0,0,21.25,74
+4,0,0,1,0.5,0.75,0,"Cysteine bracketing at (NaCl=1.0, NaOH=0.5)",0,8,0,0,15.37,75
+4,0,0,1,0.5,1.25,0,"Cysteine bracketing at (NaCl=1.0, NaOH=0.5)",0,8,0,0,15.9,76
+3.8,0,0,1,0.5,1,0,"P10 loading refinement at best chemistry",0,8,0,0,16.3,77
+4.2,0,0,1,0.5,1,0,"P10 loading refinement at best chemistry",0,8,0,0,16.28,78
+4,0,0,0.75,0.75,1,0,"Base optimization at NaCl = 0.75 mL",0,8,0,0,18.62,79
+4,0,0,0.75,1,1,0,"Base optimization at NaCl = 0.75 mL",0,8,0,0,17.56,80
+4,0,0,1.5,0.75,1,0,"Extend NaCl beyond 1.25 mL (hold base/donor)",0,9,0,0,21.07,81
+4,0,0,1.75,0.75,1,0,"Extend NaCl beyond 1.25 mL (hold base/donor)",0,9,0,0,20.13,82
+4,0,0,1.5,0.5,1,0,"Base bracketing at higher NaCl",0,9,0,0,17.07,83
+4,0,0,1.5,1,1,0,"Base bracketing at higher NaCl",0,9,0,0,20.92,84
+4,0,0,1.5,0.75,0.75,0,"LCysteine bracketing at higher NaCl",0,9,0,0,19.12,85
+4,0,0,1.5,0.75,1.25,0,"LCysteine bracketing at higher NaCl",0,9,0,0,20.78,86
+3.8,0,0,1.5,0.75,1,0,"P10 mass refinement under new chemistry",0,9,0,0,20.84,87
+4.2,0,0,1.5,0.75,1,0,"P10 mass refinement under new chemistry",0,9,0,0,20.96,88
+4,0,0,1.25,1,1,0,"Edge confirmation near current optimum",0,9,0,0,20.66,89
+4.2,0,0,1.25,0.75,1,0,"Edge confirmation near current optimum",0,9,0,0,21.16,90
+3.8,0,0,1.25,0.75,1,0,"Refine around (NaCl 1.25, NaOH 0.75) ridge",0,10,0,0,21,91
+4,0,0,1.25,0.75,0.75,0,"Refine around (NaCl 1.25, NaOH 0.75) ridge",0,10,0,0,19.04,92
+4,0,0,1.25,0.75,1.25,0,"Refine around (NaCl 1.25, NaOH 0.75) ridge",0,10,0,0,20.85,93
+4.2,0,0,1.25,0.75,0.75,0,"Refine around (NaCl 1.25, NaOH 0.75) ridge",0,10,0,0,18.84,94
+3.8,0,0,1.25,0.75,1.25,0,"Refine around (NaCl 1.25, NaOH 0.75) ridge",0,10,0,0,20.33,95
+4.4,0,0,1.25,0.75,1,0,"Refine around (NaCl 1.25, NaOH 0.75) ridge",0,10,0,0,20.74,96
+3.6,0,0,1.25,0.75,1,0,"Refine around (NaCl 1.25, NaOH 0.75) ridge",0,10,0,0,20.4,97
+4,0,0,1,0.75,1,0,"Boundary confirmation of NaCl and base/P10 effects",0,10,0,0,20.43,98
+4,0,0,1.25,1,0.75,0,"Boundary confirmation of NaCl and base/P10 effects",0,10,0,0,17.58,99
+4,0,0,2,0.75,1,0,"Boundary confirmation of NaCl and base/P10 effects",0,10,0,0,18.62,100
+4.2,0,0,1.25,0.75,1.25,0,"LCys refinement at elevated ionic strength (NaOH=0.75)",0,11,0,0,21.1,101
+4.2,0,0,1.5,0.75,1.25,0,"LCys refinement at elevated ionic strength (NaOH=0.75)",0,11,0,0,20.87,102
+4.4,0,0,1.25,0.75,1.25,0,"LCys refinement at elevated ionic strength (NaOH=0.75)",0,11,0,0,21.06,103
+4.4,0,0,1.5,0.75,1.25,0,"LCys refinement at elevated ionic strength (NaOH=0.75)",0,11,0,0,20.68,104
+3.8,0,0,1.5,0.75,1.25,0,"LCys refinement at elevated ionic strength (NaOH=0.75)",0,11,0,0,20.42,105
+4.2,0,0,1.75,0.75,1.25,0,"LCys refinement at elevated ionic strength (NaOH=0.75)",0,11,0,0,19.79,106
+4.4,0,0,1.5,0.75,1,0,"P10 mass tuning at high ionic strength (NaOH=0.75, LCys=1.0)",0,11,0,0,20.53,107
+3.6,0,0,1.5,0.75,1,0,"P10 mass tuning at high ionic strength (NaOH=0.75, LCys=1.0)",0,11,0,0,20.28,108
+4.2,0,0,1.75,0.75,1,0,"P10 mass tuning at high ionic strength (NaOH=0.75, LCys=1.0)",0,11,0,0,19.95,109
+3.8,0,0,1.75,0.75,1,0,"P10 mass tuning at high ionic strength (NaOH=0.75, LCys=1.0)",0,11,0,0,19.99,110
+4,0.25,0,1.25,0.75,1,0,"Mild PVP dispersion additive at the ionic-strength ridge",0,12,0,0,18.34,111
+4,0.5,0,1.25,0.75,1,0,"Mild PVP dispersion additive at the ionic-strength ridge",0,12,0,0,14.81,112
+4,0.25,0,1.5,0.75,1,0,"Mild PVP dispersion additive at the ionic-strength ridge",0,12,0,0,18.21,113
+4,0.5,0,1.5,0.75,1,0,"Mild PVP dispersion additive at the ionic-strength ridge",0,12,0,0,13.92,114
+4.2,0.25,0,1.25,0.75,1,0,"Mild PVP dispersion additive at the ionic-strength ridge",0,12,0,0,18.61,115
+3.8,0.25,0,1.25,0.75,1,0,"Mild PVP dispersion additive at the ionic-strength ridge",0,12,0,0,17.82,116
+4,0.25,0,1.25,0.75,0.75,0,"LCysteine bracketing with PVP present",0,12,0,0,17.71,117
+4,0.25,0,1.25,0.75,1.25,0,"LCysteine bracketing with PVP present",0,12,0,0,17.25,118
+4,0.25,0,1,0.75,1,0,"Edge breadth tests of the ridge with PVP",0,12,0,0,17.69,119
+4,0.25,0,1.75,0.75,1,0,"Edge breadth tests of the ridge with PVP",0,12,0,0,17.37,120
+4,0,0,1.25,0.75,1.5,0,"Stronger hole scavenging at the ionic-strength ridge",0,13,0,0,20.42,121
+4.2,0,0,1.25,0.75,1.5,0,"Stronger hole scavenging at the ionic-strength ridge",0,13,0,0,21,122
+4,0,0,1.5,0.75,1.5,0,"Stronger hole scavenging at the ionic-strength ridge",0,13,0,0,20.25,123
+4.2,0,0,1.5,0.75,1.5,0,"Stronger hole scavenging at the ionic-strength ridge",0,13,0,0,20.54,124
+4.6,0,0,1.25,0.75,1,0,"P10 mass overshoot at the ridge",0,13,0,0,20.02,125
+4.6,0,0,1.25,0.75,1.25,0,"P10 mass overshoot at the ridge",0,13,0,0,20.72,126
+4,0,0,1.5,1,1.25,0,"Base upshift at higher ionic strength",0,13,0,0,21.56,127
+4.2,0,0,1.5,1,1.25,0,"Base upshift at higher ionic strength",0,13,0,0,21.76,128
+4,0,0,1.75,1,1,0,"Ridge extension to higher NaCl with stronger base",0,13,0,0,20.55,129
+4,0,0,2,1,1,0,"Ridge extension to higher NaCl with stronger base",0,13,0,0,19.64,130
+4.2,0,0,1.5,1.25,1.25,0,"Base intensification at NaCl = 1.5 mL",0,14,0,0,18.74,131
+4.2,0,0,1.5,1.25,1,0,"Base intensification at NaCl = 1.5 mL",0,14,0,0,16.58,132
+4.4,0,0,1.5,1,1.25,0,"P10 and LCys micro-tuning at the current apex (NaCl 1.5, NaOH 1.0)",0,14,0,0,21.61,133
+3.8,0,0,1.5,1,1.25,0,"P10 and LCys micro-tuning at the current apex (NaCl 1.5, NaOH 1.0)",0,14,0,0,21.06,134
+4.2,0,0,1.5,1,1,0,"P10 and LCys micro-tuning at the current apex (NaCl 1.5, NaOH 1.0)",0,14,0,0,20.77,135
+4.2,0,0,1.25,1,1.25,0,"Salt–base cross-checks flanking the ridge",0,14,0,0,21.79,136
+4.2,0,0,1.75,1,1.25,0,"Salt–base cross-checks flanking the ridge",0,14,0,0,20.75,137
+4.2,0,0,1.5,1,0.75,0,"LCysteine bracketing at NaCl 1.5, NaOH 1.0",0,14,0,0,17.85,138
+4.2,0,0,1.5,1.25,1.5,0,"LCysteine bracketing at NaCl 1.5, NaOH 1.0",0,14,0,0,20.04,139
+4.2,0,0,1.25,1.25,1,0,"Base intensification at NaCl = 1.25 mL",0,14,0,0,16,140
+4,0,0,1.25,1,1.25,0,"P10 micro-tuning at the apex (NaCl 1.25, NaOH 1.0, LCys 1.25)",0,15,0,0,21.48,141
+4.4,0,0,1.25,1,1.25,0,"P10 micro-tuning at the apex (NaCl 1.25, NaOH 1.0, LCys 1.25)",0,15,0,0,21.77,142
+4.6,0,0,1.25,1,1.25,0,"P10 micro-tuning at the apex (NaCl 1.25, NaOH 1.0, LCys 1.25)",0,15,0,0,21.41,143
+3.8,0,0,1.25,1,1.25,0,"P10 micro-tuning at the apex (NaCl 1.25, NaOH 1.0, LCys 1.25)",0,15,0,0,20.86,144
+4.2,0,0,1.25,1,1,0,"LCysteine window at the apex chemistry",0,15,0,0,20.57,145
+4.2,0,0,1.25,1,1.5,0,"LCysteine window at the apex chemistry",0,15,0,0,22.34,146
+4.4,0,0,1.25,1,1,0,"LCysteine window at the apex chemistry",0,15,0,0,20.15,147
+4.4,0,0,1.25,1,1.5,0,"LCysteine window at the apex chemistry",0,15,0,0,22.74,148
+4.2,0,0,1,1,1.25,0,"Ridge breadth checks (NaCl shift and high-P10 at 1.5 mL NaCl)",0,15,0,0,20.76,149
+4.6,0,0,1.5,1,1.25,0,"Ridge breadth checks (NaCl shift and high-P10 at 1.5 mL NaCl)",0,15,0,0,21.14,150

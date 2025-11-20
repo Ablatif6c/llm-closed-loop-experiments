@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1.5,24,10,78.88,0,0,32,"Heavy no-spin baseline",1,0,1
+1.5,26,10,12.32,0,0,34,"Heavy no-spin baseline",1,0,2
+1.5,28,10,1.78,0,0,36,"Heavy no-spin baseline",1,0,3
+1.5,30,5,0.84,0,0,32,"Heavy no-spin baseline",1,0,4
+1.5,26,5,41.87,0,0,28,"Heavy no-spin baseline",1,0,5
+1.5,24,0.5,34.69,0,0,30,"Light no-spin baseline",1,0,6
+1.5,28,0.5,14.96,0,0,34,"Light no-spin baseline",1,0,7
+1.5,30,0.5,2.91,0,0,38,"Light no-spin baseline",1,0,8
+1.5,26,0.2,49.72,0,0,28,"Light no-spin baseline",1,0,9
+1.5,22,0.2,8.99,0,0,32,"Light no-spin baseline",1,0,10
+1.4,26,1.5,5.83,0,600,32,"Moderate mass + backspin",2,-90,11
+1.4,28,1.5,0.41,0,800,34,"Moderate mass + backspin",2,-90,12
+1.4,30,1.5,0.03,0,1000,36,"Moderate mass + backspin",2,-90,13
+1.4,24,1.5,28.15,0,700,30,"Moderate mass + backspin",2,-90,14
+1.4,32,1.5,0,0,1200,38,"Moderate mass + backspin",2,-90,15
+1.4,24,0.5,46.19,0,500,32,"Light mass + backspin",2,-90,16
+1.4,26,0.5,4.49,0,700,34,"Light mass + backspin",2,-90,17
+1.4,28,0.5,0.54,0,900,36,"Light mass + backspin",2,-90,18
+1.4,22,0.5,41.58,0,500,30,"Light mass + backspin",2,-90,19
+1.4,30,0.5,0.14,0,1100,38,"Light mass + backspin",2,-90,20
+1.4,30,1.5,21.43,0,700,32,"Topspin to shorten range",3,90,21
+1.5,32,1.5,8.42,0,900,34,"Topspin to shorten range",3,90,22
+1.4,34,1.5,3.75,0,1100,36,"Topspin to shorten range",3,90,23
+1.4,28,1.5,93.95,0,700,30,"Topspin to shorten range",3,90,24
+1.4,30,1.5,84.13,0,900,28,"Topspin to shorten range",3,90,25
+1.4,28,1,0.7,-0.5,800,34,"Angled backspin (-60°) + yaw trim",3,-60,26
+1.4,26,1,8.15,0.5,600,32,"Angled backspin (-60°) + yaw trim",3,-60,27
+1.4,30,1,0.07,-0.5,1000,36,"Angled backspin (-60°) + yaw trim",3,-60,28
+1.4,24,1,37.33,0.5,700,30,"Angled backspin (-60°) + yaw trim",3,-60,29
+1.4,32,1,0.01,-0.5,1200,38,"Angled backspin (-60°) + yaw trim",3,-60,30
+1,24,10,91.22,0,0,32,"Very heavy mass, no spin, h0 sweep",4,0,31
+1.5,26,10,12.32,0,0,34,"Very heavy mass, no spin, h0 sweep",4,0,32
+2,28,10,1.59,0,0,36,"Very heavy mass, no spin, h0 sweep",4,0,33
+0.5,26,10,22.12,0,0,32,"Very heavy mass, no spin, h0 sweep",4,0,34
+1.8,28,10,2.14,0,0,34,"Very heavy mass, no spin, h0 sweep",4,0,35
+1.2,24,0.1,87.82,0,400,34,"Very light mass with capped spin",4,-90,36
+1.2,22,0.1,50.74,0,600,32,"Very light mass with capped spin",4,-90,37
+1.2,26,0.1,16.12,0,800,36,"Very light mass with capped spin",4,-90,38
+1.2,24,0.1,58.08,0,400,30,"Very light mass with capped spin",4,-60,39
+1.2,28,0.1,7.53,0,700,38,"Very light mass with capped spin",4,-90,40
+1.5,28,1.5,0.4,-1,800,34,"Yaw refinement around backspin sweet spot",5,-90,41
+1.5,28,1.5,0.28,-0.5,900,34,"Yaw refinement around backspin sweet spot",5,-90,42
+1.5,28,1.5,0.4,0,800,34,"Yaw refinement around backspin sweet spot",5,-90,43
+1.5,28,1.5,0.28,0.5,900,34,"Yaw refinement around backspin sweet spot",5,-90,44
+1.5,28,1.5,0.4,1,800,34,"Yaw refinement around backspin sweet spot",5,-90,45
+1.5,28,2,5.4,0,0,34,"No-spin fine-tune at moderate mass",5,0,46
+1.5,28,2,5.39,0.5,0,34,"No-spin fine-tune at moderate mass",5,0,47
+1.5,28,2,5.39,-0.5,0,34,"No-spin fine-tune at moderate mass",5,0,48
+1.5,27,2,14.91,0,0,32,"No-spin fine-tune at moderate mass",5,0,49
+1.5,29,2,1.96,0,0,36,"No-spin fine-tune at moderate mass",5,0,50
+1.84,11.49,8.57,0.03,39.1,1647.3,17.59,"VANILLA_BO",6,-47.4,51
+2,35.57,3.73,0.03,-3.75,797.53,58.58,"VANILLA_BO",6,-28.9,52
+1.41,28.41,0.07,0.4,0.04,1671.78,27.4,"VANILLA_BO",6,104.39,53
+1.82,46.63,6.79,0.02,52.96,497.01,-5.78,"VANILLA_BO",6,-95.32,54
+0.69,33.16,2.71,0,57.9,2358.37,53.48,"VANILLA_BO",6,100.22,55
+1.9,48.85,1.04,0,1.02,1315.84,4.3,"VANILLA_BO",6,-135.36,56
+1.8,3.46,5.67,0,-88.5,2823.83,-40.93,"VANILLA_BO",6,151.18,57
+1.37,13.05,1.33,0.01,30.41,2634.67,-36.68,"VANILLA_BO",6,-18.87,58
+0.44,19.28,5.56,0.17,-26.74,1423.68,75.13,"VANILLA_BO",6,71.71,59
+0.78,30.88,9.65,0,7.2,1448.53,86.99,"VANILLA_BO",6,-125.18,60
+1.35,27.6,1.5,67.48,0,750,29.6,"Topspin micro‑tune around current best",7,90,61
+1.35,27.8,1.5,89.26,0,700,29.8,"Topspin micro‑tune around current best",7,90,62
+1.3,27.4,1.5,52.94,0,800,29.4,"Topspin micro‑tune around current best",7,90,63
+1.45,27.6,1.5,93.08,0,650,29.8,"Topspin micro‑tune around current best",7,90,64
+1.4,27.6,1.5,70,0.2,750,29.6,"Topspin micro‑tune around current best",7,90,65
+1,23.8,10,92.33,0,0,31.8,"Heavy no‑spin micro‑tune",7,0,66
+1,24.2,10,79.46,0,0,31.8,"Heavy no‑spin micro‑tune",7,0,67
+1,24,10,89.95,0,0,32.2,"Heavy no‑spin micro‑tune",7,0,68
+0.95,24,10,91.04,0,0,32,"Heavy no‑spin micro‑tune",7,0,69
+1.05,24,10,91.31,0,0,32,"Heavy no‑spin micro‑tune",7,0,70
+2,3.9,4.28,0.01,11.83,703.75,48.48,"VANILLA_BO",8,156.27,71
+0.55,20.98,7.42,0.75,3.79,2580.36,69.65,"VANILLA_BO",8,13.15,72
+0.01,23.5,9.3,78.93,0.11,91.45,34.27,"VANILLA_BO",8,-20.41,73
+1.32,14.2,7.03,0.01,-63.77,2594.72,11.91,"VANILLA_BO",8,24.61,74
+0.76,25.21,9.58,49.99,-1.17,2555.47,58.21,"VANILLA_BO",8,81.61,75
+2,50,0.01,0.01,7.94,736.44,-27.85,"VANILLA_BO",8,114.72,76
+1.51,28.34,1.8,45.64,0.57,598.3,28.4,"VANILLA_BO",8,129.89,77
+0,0,9.22,0,-58.55,522.86,37.88,"VANILLA_BO",8,75.05,78
+0.55,18.38,3.97,0.01,-7.47,1527.2,-36.23,"VANILLA_BO",8,-144.06,79
+0.98,34.43,2.57,0.01,-48.94,1260.31,-24.67,"VANILLA_BO",8,126.96,80
+1.5,27.7,1.5,75.36,0,750,29.6,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,90,81
+1.5,27.8,1.5,80.93,0,740,29.6,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,90,82
+1.55,27.8,1.5,80.51,0,760,29.7,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,90,83
+1.5,27.7,1.5,77.33,0,750,29.8,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,88,84
+1.5,27.9,1.5,83.71,0,750,29.6,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,92,85
+1.45,27.6,1.5,65.1,0,780,29.6,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,90,86
+1.5,27.9,1.6,98.05,0,720,29.8,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,90,87
+1.5,27.8,1.5,72.69,0,780,29.5,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,85,88
+1.48,27.7,1.4,81.85,0,700,29.7,"Topspin ridge micro-tune (axis, spin, v0, pitch, h0)",9,95,89
+1,23.9,10,98.78,0,0,31.9,"Heavy no-spin control (near-vacuum ballistic)",9,0,90
+1.55,2.26,4.37,0.01,11.82,703.74,47.62,"VANILLA_BO",10,156.26,91
+0.55,20.98,7.42,0.75,3.79,2580.36,69.65,"VANILLA_BO",10,13.15,92
+0.96,24.08,0.01,8.86,-2.6,306.69,36.99,"VANILLA_BO",10,-115.49,93
+1.33,14.04,7.03,0.01,-63.76,2594.72,11.93,"VANILLA_BO",10,24.61,94
+0.76,25.21,9.58,49.99,-1.17,2555.47,58.21,"VANILLA_BO",10,81.61,95
+1.59,36.23,5.53,16.52,8.58,736.74,15.28,"VANILLA_BO",10,114.83,96
+0.16,37.84,1.65,0,75.15,326.32,22.91,"VANILLA_BO",10,144.93,97
+2,28.1,3.33,23.46,-0.69,637.07,31.18,"VANILLA_BO",10,68.25,98
+0.55,18.38,3.97,0.01,-7.47,1527.2,-36.23,"VANILLA_BO",10,-144.06,99
+0.98,34.43,2.57,0.01,-48.94,1260.31,-24.67,"VANILLA_BO",10,126.96,100
+1,23.9,10,98.76,0,0,31.88,"Heavy no-spin razor micro-tune",11,0,101
+1,23.9,10,98.67,0,0,31.92,"Heavy no-spin razor micro-tune",11,0,102
+1,23.88,10,97.86,0,0,31.9,"Heavy no-spin razor micro-tune",11,0,103
+1,23.92,10,95.89,0,0,31.9,"Heavy no-spin razor micro-tune",11,0,104
+0.99,23.9,10,98.63,0,0,31.92,"Heavy no-spin razor micro-tune",11,0,105
+1.01,23.9,10,98.88,0,0,31.88,"Heavy no-spin razor micro-tune",11,0,106
+1,23.88,10,97.8,0,0,31.92,"Heavy no-spin razor micro-tune",11,0,107
+1,23.92,10,99.63,0,0,31.88,"Heavy no-spin razor micro-tune",11,0,108
+0.99,23.9,10,98.73,0,0,31.9,"Heavy no-spin razor micro-tune",11,0,109
+1,23.9,10,88.7,0,80,31.88,"Minimal Magnus nudge (hedge)",11,-90,110
+1.35,46.21,6.08,0.04,49.09,2723.63,2.58,"VANILLA_BO",12,168.69,111
+0.71,42.85,6.29,0,64.8,2069.58,-41.52,"VANILLA_BO",12,-11.32,112
+0.22,24.24,0.72,0.01,63.56,193.66,56.09,"VANILLA_BO",12,115.75,113
+1.55,38.14,5.42,0,76.45,1276.9,36.39,"VANILLA_BO",12,-123.14,114
+1.72,38.15,8.43,0.01,-64.35,1099.92,-43.13,"VANILLA_BO",12,118.09,115
+0.2,5.68,0.12,0,44.67,462,-35.32,"VANILLA_BO",12,171.01,116
+1.14,11.74,8.69,0.02,-51.86,1502.69,67.39,"VANILLA_BO",12,76.4,117
+0.63,6.87,4.92,0,-89.44,2401.12,-35.03,"VANILLA_BO",12,82.41,118
+0.95,24.02,1.97,61.66,0.3,244.22,35.14,"VANILLA_BO",12,-85.69,119
+1.86,40.62,1.39,0,-18.67,2418.08,2.09,"VANILLA_BO",12,-159.89,120
+1,23.92,10,99.61,0,0,31.88,"Razor iso‑range micro‑tuning (v0–pitch) at h0≈1.00, no spin",13,0,121
+1,23.92,10,99.65,0,0,31.88,"Razor iso‑range micro‑tuning (v0–pitch) at h0≈1.00, no spin",13,0,122
+1,23.92,10,99.59,0,0,31.88,"Razor iso‑range micro‑tuning (v0–pitch) at h0≈1.00, no spin",13,0,123
+1,23.92,10,99.73,0,0,31.88,"Razor iso‑range micro‑tuning (v0–pitch) at h0≈1.00, no spin",13,0,124
+1,23.92,10,99.64,0,0,31.88,"Razor iso‑range micro‑tuning (v0–pitch) at h0≈1.00, no spin",13,0,125
+1,23.92,10,99.62,0,0,31.88,"Razor iso‑range micro‑tuning (v0–pitch) at h0≈1.00, no spin",13,0,126
+1,23.92,10,99.67,0,0,31.88,"Release height micro‑tuning at the peak",13,0,127
+1,23.92,10,99.59,0,0,31.88,"Release height micro‑tuning at the peak",13,0,128
+1,23.92,10,99.59,0.01,0,31.88,"Yaw micro‑trim to null residual lateral error",13,0,129
+1,23.92,10,99.59,-0.01,0,31.88,"Yaw micro‑trim to null residual lateral error",13,0,130
+1.08,18.52,2.14,0.01,-15.5,2079.3,-9.15,"VANILLA_BO",14,-2.35,131
+0.45,19.53,1.94,2.76,19.74,2006.42,16.19,"VANILLA_BO",14,-76.24,132
+2,32.1,6.62,0.14,-11.98,1903.01,1.65,"VANILLA_BO",14,64.82,133
+0.16,43.19,4.01,0,-6.07,4.55,-39.76,"VANILLA_BO",14,125.79,134
+1.02,13.52,6.68,0.01,5.11,1269.64,-2.41,"VANILLA_BO",14,154.64,135
+2,35.72,8.56,0,59.47,2056.88,28.9,"VANILLA_BO",14,-128.11,136
+0.09,23.46,10,33.26,1.29,10.32,28.96,"VANILLA_BO",14,-2.19,137
+1.76,20.5,0.6,0.01,-28.37,2244.9,-18.22,"VANILLA_BO",14,168.35,138
+0.48,44.26,0.24,0.01,-3.58,1663.72,62.56,"VANILLA_BO",14,-106.93,139
+1.97,23.9,6.28,0.27,36.92,1773.23,30.22,"VANILLA_BO",14,36.38,140
+1,23.92,10,99.66,0,0,31.9,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,141
+1,23.92,10,99.72,0,0,31.89,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,142
+1,23.92,10,99.75,0,0,31.89,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,143
+1,23.92,10,99.67,0,0,31.88,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,144
+1,23.92,10,99.59,0,0,31.87,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,145
+1,23.93,10,99.52,0,0,31.87,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,146
+1,23.92,10,99.58,0,0,31.9,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,147
+1,23.93,10,99.43,0,0,31.86,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,148
+1,23.92,10,99.75,0,0,31.88,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,149
+1,23.92,10,99.65,0,0,31.88,"Iso‑range micro‑tuning on heavy no‑spin ridge",15,0,150

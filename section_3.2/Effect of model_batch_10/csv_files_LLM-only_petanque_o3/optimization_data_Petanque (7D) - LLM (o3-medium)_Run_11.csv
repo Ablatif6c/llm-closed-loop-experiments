@@ -1,0 +1,151 @@
+h0,v0,mass,Score,yaw_deg,spin_rpm,pitch_deg,Hypothesis,Batch Number,spin_axis_deg,Sample Number
+1,25,0.7,64.52,0,0,30,"Drag-only baseline",1,0,1
+1,27.5,0.7,21.53,0,0,32.5,"Drag-only baseline",1,0,2
+1,30,0.7,2.85,0,0,35,"Drag-only baseline",1,0,3
+1,32.5,0.7,0.4,0,0,37.5,"Drag-only baseline",1,0,4
+1,35,0.7,0.06,0,0,40,"Drag-only baseline",1,0,5
+1,22,0.7,4.88,0,1000,25,"Moderate back-spin lift",1,0,6
+1,24,0.7,20.55,0,1000,27.5,"Moderate back-spin lift",1,0,7
+1,26,0.7,61.25,0,1000,30,"Moderate back-spin lift",1,0,8
+1,28,0.7,17.8,0,1000,32.5,"Moderate back-spin lift",1,0,9
+1,30,0.7,3.72,0,1000,35,"Moderate back-spin lift",1,0,10
+1,40,0.7,3.2,0,500,15,"Low pitch, high speed",2,0,11
+1,42.5,0.7,0.19,0,500,17.5,"Low pitch, high speed",2,0,12
+1,37.5,0.7,0.99,0,500,20,"Low pitch, high speed",2,0,13
+1,45,0.7,0,0,500,22.5,"Low pitch, high speed",2,0,14
+1,35,0.7,0.78,0,500,25,"Low pitch, high speed",2,0,15
+1,20,0.7,5.84,0,500,45,"High pitch, moderate speed",2,0,16
+1,22,0.7,17.49,0,500,48,"High pitch, moderate speed",2,0,17
+1,24,0.7,41.71,0,500,50,"High pitch, moderate speed",2,0,18
+1,26,0.7,34.97,0,500,52,"High pitch, moderate speed",2,0,19
+1,28,0.7,16.16,0,500,55,"High pitch, moderate speed",2,0,20
+1,20,0.3,0.7,0,1500,20,"Light mass, high spin",3,0,21
+1,22.5,0.3,2.79,0,1500,22.5,"Light mass, high spin",3,0,22
+1,25,0.3,12.7,0,1500,25,"Light mass, high spin",3,0,23
+1,27.5,0.3,42.1,0,1500,27.5,"Light mass, high spin",3,0,24
+1,30,0.3,20.11,0,1500,30,"Light mass, high spin",3,0,25
+1,30,2,1.13,0,0,35,"Heavy mass, ballistic",3,0,26
+1,32.5,2,0.11,0,0,37.5,"Heavy mass, ballistic",3,0,27
+1,35,2,0.01,0,0,40,"Heavy mass, ballistic",3,0,28
+1,37.5,2,0,0,0,42.5,"Heavy mass, ballistic",3,0,29
+1,40,2,0,0,0,45,"Heavy mass, ballistic",3,0,30
+0.2,26,0.7,51.01,0,1000,28,"Low release height",4,0,31
+0.2,28,0.7,30.38,0,1000,30,"Low release height",4,0,32
+0.2,30,0.7,6.38,0,1000,32,"Low release height",4,0,33
+0.2,24,0.7,10.69,0,1000,25,"Low release height",4,0,34
+0.2,32,0.7,1.17,0,1000,35,"Low release height",4,0,35
+1.8,24,0.7,27.52,0,1000,28,"High release height",4,0,36
+1.8,26,0.7,58.27,0,1000,30,"High release height",4,0,37
+1.8,28,0.7,15.52,0,1000,32,"High release height",4,0,38
+1.8,30,0.7,3.53,0,1000,34,"High release height",4,0,39
+1.8,32,0.7,0.76,0,1000,36,"High release height",4,0,40
+1,27,0.7,43.93,0,700,30,"Sweet-spot refinement",5,0,41
+1,29,0.7,13.35,0,900,30,"Sweet-spot refinement",5,0,42
+1,28,0.7,17.8,0,800,32,"Sweet-spot refinement",5,0,43
+1,27,0.7,26.08,0,800,34,"Sweet-spot refinement",5,0,44
+1,29,0.7,7.43,0,800,34,"Sweet-spot refinement",5,0,45
+1,26,0.7,57.94,0,600,32,"Sweet-spot refinement",5,0,46
+1,26,0.7,71.73,0,600,30,"Sweet-spot refinement",5,0,47
+1,30,0.7,5.37,0,1000,32,"Sweet-spot refinement",5,0,48
+1,30,0.7,4.16,0,1000,34,"Sweet-spot refinement",5,0,49
+1,28,0.7,19.54,0,1200,32,"Sweet-spot refinement",5,0,50
+1,25,0.7,51.07,0,600,29,"Ridge fine-scan",6,0,51
+1,25.5,0.7,73.15,0,550,30,"Ridge fine-scan",6,0,52
+1,26,0.7,72.92,0,650,29.5,"Ridge fine-scan",6,0,53
+1,26,0.7,69.16,0,550,30.5,"Ridge fine-scan",6,0,54
+1,25,0.7,46.24,0,700,28.5,"Ridge fine-scan",6,0,55
+1,26,0.7,74.73,0,600,30,"Secondary knobs",6,5,56
+1,26,0.7,63.79,0,600,30,"Secondary knobs",6,-5,57
+1,26,0.6,72.96,0,600,30,"Secondary knobs",6,0,58
+1,26,0.8,68.97,0,600,30,"Secondary knobs",6,0,59
+1.2,26,0.7,72.54,0,700,29,"Secondary knobs",6,0,60
+1,26,0.7,62.8,-1,600,30,"Yaw correction",7,5,61
+1,26,0.7,52.8,-2,600,30,"Yaw correction",7,5,62
+1,26,0.7,44.41,-3,600,30,"Yaw correction",7,5,63
+1,25.8,0.7,51.81,-2,600,30,"Yaw correction",7,5,64
+1,26.2,0.7,52.88,-2,600,30,"Yaw correction",7,5,65
+1,26,0.7,74.76,0,600,30,"Spin-axis sweep",7,4,66
+1,26,0.7,74.47,0,600,30,"Spin-axis sweep",7,6,67
+1,26,0.7,73.28,0,600,30,"Spin-axis sweep",7,8,68
+1,26,0.7,71.34,0,600,30,"Spin-axis sweep",7,10,69
+1,26,0.7,68.85,0,600,30,"Spin-axis sweep",7,12,70
+1,26,0.7,75.02,0,600,29.8,"Micro-range ridge",8,4,71
+1,26,0.7,74.25,0,600,30.2,"Micro-range ridge",8,4,72
+1,25.8,0.7,73.46,0,600,30,"Micro-range ridge",8,4,73
+1,26.2,0.7,72.59,0,600,30,"Micro-range ridge",8,4,74
+1,26,0.65,74.16,0,600,30,"Micro-range ridge",8,4,75
+1,26,0.7,74.23,0,600,30,"Lift–side balance",8,3,76
+1,26,0.7,74.86,0,600,30,"Lift–side balance",8,4.5,77
+1,26,0.7,76.47,0,550,30,"Lift–side balance",8,4,78
+1,26,0.7,73.08,0,650,30,"Lift–side balance",8,4,79
+1,26,0.75,74.83,0,600,30,"Lift–side balance",8,4,80
+1,26,0.7,77.54,0,520,30,"RPM sweet-spot",9,4,81
+1,26,0.7,76.11,0,560,30,"RPM sweet-spot",9,4,82
+1,26,0.7,75.04,0,590,30,"RPM sweet-spot",9,4,83
+1,26,0.7,76.02,0,550,30,"Spin-axis micro-shift",9,3.5,84
+1,26,0.7,76.51,0,550,30,"Spin-axis micro-shift",9,4.5,85
+1,26,0.7,76.68,0,550,30,"Spin-axis micro-shift",9,5,86
+1,26,0.65,76.11,0,550,30,"Mass tweak",9,4,87
+1,26,0.75,76.54,0,550,30,"Mass tweak",9,4,88
+1,25.8,0.7,74.72,0,550,29.8,"v0–pitch coupling",9,4,89
+1,26.2,0.7,72.17,0,550,30.2,"v0–pitch coupling",9,4,90
+1,26,0.7,78.6,0,480,30,"Lower RPM sweet-spot",10,4,91
+1,26,0.7,77.86,0,500,30,"Lower RPM sweet-spot",10,4,92
+1,26,0.7,77.49,0,510,30,"Lower RPM sweet-spot",10,4,93
+1,25.9,0.7,78.36,0,500,29.9,"Lower RPM sweet-spot",10,4,94
+1,26.1,0.7,76.15,0,500,30.1,"Lower RPM sweet-spot",10,4,95
+1,26,0.7,77.12,0,520,30,"Axis fine-tune",10,3.8,96
+1,26,0.7,77.57,0,520,30,"Axis fine-tune",10,4.2,97
+1,26,0.7,77.49,0,510,30,"Axis fine-tune",10,3.9,98
+1,26,0.68,77.45,0,520,30,"Mass tweak",10,4,99
+1,26,0.72,77.07,0,520,30,"Mass tweak",10,4,100
+1,26,0.7,79.2,0,440,30,"RPM dip exploration",11,4,101
+1,26,0.7,79.72,0,450,30,"RPM dip exploration",11,4,102
+1,26,0.7,79.35,0,460,30,"RPM dip exploration",11,4,103
+1,26,0.7,78.98,0,470,30,"RPM dip exploration",11,4,104
+1,26,0.7,78.6,0,480,30,"Axis micro-tuning",11,3.8,105
+1,26,0.7,78.61,0,480,30,"Axis micro-tuning",11,4.2,106
+1,26,0.7,73.41,-0.4,480,30,"Yaw fine-correction",11,4,107
+1,26,0.7,84.08,0.4,480,30,"Yaw fine-correction",11,4,108
+1,25.8,0.7,77.96,0,480,29.8,"v0-pitch coupled offsets",11,4,109
+1,26.2,0.7,72.75,0,480,30.2,"v0-pitch coupled offsets",11,4,110
+1,26,0.7,81.31,0.2,480,30,"Yaw fine sweep",12,4,111
+1,26,0.7,85.42,0.6,480,30,"Yaw fine sweep",12,4,112
+1,26,0.7,87.87,0.8,480,30,"Yaw fine sweep",12,4,113
+1,26,0.7,90.01,1,480,30,"Yaw fine sweep",12,4,114
+1,26,0.7,83.63,0.4,460,30,"Yaw–RPM coupling",12,4,115
+1,26,0.7,83.31,0.4,500,30,"Yaw–RPM coupling",12,4,116
+1,26,0.7,84.07,0.4,480,30,"Axis micro-tune",12,3.9,117
+1,26,0.7,84.09,0.4,480,30,"Axis micro-tune",12,4.1,118
+1,25.9,0.7,84.98,0.4,480,29.9,"Robustness checks",12,4,119
+1,26,0.68,84.2,0.4,480,30,"Robustness checks",12,4,120
+1,26,0.7,91.52,1.2,480,30,"Yaw overshoot",13,4,121
+1,26,0.7,91.94,1.4,480,30,"Yaw overshoot",13,4,122
+1,26,0.7,91.09,1.6,480,30,"Yaw overshoot",13,4,123
+1,26,0.7,91.69,1.2,470,30,"Yaw–RPM coupling",13,4,124
+1,26,0.7,91.33,1.2,490,30,"Yaw–RPM coupling",13,4,125
+1,26,0.7,91.92,1.4,470,30,"Yaw–RPM coupling",13,4,126
+1,26,0.7,91.93,1.4,490,30,"Yaw–RPM coupling",13,4,127
+1,25.9,0.7,95.99,1.2,480,29.9,"Pitch/v0 micro ridge at higher yaw",13,4,128
+1,26,0.7,90.16,1,475,30,"RPM fine probe at yaw 1.0°",13,4,129
+1,26,0.7,89.86,1,485,30,"RPM fine probe at yaw 1.0°",13,4,130
+1,25.9,0.7,95.41,1.15,480,29.9,"Yaw micro-sweep",14,4,131
+1,25.9,0.7,96.46,1.25,480,29.9,"Yaw micro-sweep",14,4,132
+1,25.9,0.7,96.9,1.35,480,29.9,"Yaw micro-sweep",14,4,133
+1,25.9,0.7,96.39,1.2,470,29.9,"RPM micro-sweep",14,4,134
+1,25.9,0.7,97.03,1.2,490,29.9,"RPM micro-sweep",14,4,135
+1,25.9,0.7,96.12,1.2,480,29.9,"Axis micro-nudge",14,3.9,136
+1,25.9,0.7,97.47,1.2,480,29.9,"Axis micro-nudge",14,4.1,137
+1,25.85,0.7,96.49,1.2,480,29.85,"v0/pitch coupled dip",14,4,138
+1,25.9,0.68,96.69,1.2,480,29.9,"Mass micro-tweak",14,4,139
+1,25.9,0.72,95.49,1.2,480,29.9,"Mass micro-tweak",14,4,140
+1,25.9,0.7,97.16,1.18,480,29.9,"Ultra-fine yaw sweep",15,4.1,141
+1,25.9,0.7,97.32,1.19,480,29.9,"Ultra-fine yaw sweep",15,4.1,142
+1,25.9,0.7,97.63,1.21,480,29.9,"Ultra-fine yaw sweep",15,4.1,143
+1,25.9,0.7,97.78,1.22,480,29.9,"Ultra-fine yaw sweep",15,4.1,144
+1,25.9,0.7,97.46,1.2,480,29.9,"Ultra-fine spin-axis sweep",15,4.07,145
+1,25.9,0.7,97.47,1.2,480,29.9,"Ultra-fine spin-axis sweep",15,4.09,146
+1,25.9,0.7,97.47,1.2,480,29.9,"Ultra-fine spin-axis sweep",15,4.11,147
+1,25.9,0.7,97.48,1.2,480,29.9,"Ultra-fine spin-axis sweep",15,4.13,148
+1,25.9,0.7,95.98,1.2,477,29.9,"RPM micro-tuning",15,4.1,149
+1,25.9,0.7,97.35,1.2,483,29.9,"RPM micro-tuning",15,4.1,150
