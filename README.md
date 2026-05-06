@@ -118,13 +118,18 @@ If you use this data or methodology in your research, please cite:
 
 ```bibtex
 @article{cisse2026closedloopllm,
-author = {Cissé, Abdoulatif and Cooper, Max and Cooper, Andrew I. and Zhu, Mengjia and Evangelopoulos, Xenophon},
-title = {Can We Automate Scientific Reasoning in Closed-Loop Experiments using Large Language Models?},
-year = {2026},
-journal = {Digital Discovery},
-doi = {10.26434/chemrxiv.10001632/v2},
-URL = {https://chemrxiv.org/doi/abs/10.26434/chemrxiv.10001632/v2}
+author ="Cissé, Abdoulatif and Cooper, Max E. and Zhu, Mengjia and Evangelopoulos, Xenophon and Cooper, Andrew I.",
+title  ="Can we automate scientific reasoning in closed-loop experiments using large language models?",
+journal  ="Digital Discovery",
+year  ="2026",
+volume  ="5",
+issue  ="3",
+pages  ="1132-1160",
+publisher  ="RSC",
+doi  ="10.1039/D5DD00520E",
+url  ="http://dx.doi.org/10.1039/D5DD00520E",
 }
+
 ```
 
 Also cite the original BORA framework:
