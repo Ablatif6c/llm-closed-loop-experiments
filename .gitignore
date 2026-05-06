@@ -1,2 +1,4 @@
 /.venv
 analysis/manifest.md
+/analysis/scripts/__pycache__
+analysis/README.md
