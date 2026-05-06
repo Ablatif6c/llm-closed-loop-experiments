@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3.4,0.5,0,0,0,3,0,"High LCysteine, low SDS",0,1,0,0,3.97,1
+3.2,0.25,0,0,0,3.5,0,"High LCysteine, low SDS",0,1,0,0,5.5,2
+3.8,0,0,0,0,4,0,"High LCysteine, low SDS",0,1,0,0,7.12,3
+2.6,1,0,0,0,2.5,0,"High LCysteine, low SDS",0,1,0,0,1.66,4
+4,0,0,1,0,3,0,"High LCysteine, low SDS",0,1,0,0,6.46,5
+3.6,0.25,0,0,0,2,0,"Methylene Blue sensitized + SED",0,1,0.5,0,0.14,6
+4,0.25,0,0,0,1.5,0,"Methylene Blue sensitized + SED",0,1,1,0,0.03,7
+3,0.25,0,0,0,1,0,"Methylene Blue sensitized + SED",0,1,0.25,0,0.95,8
+3.8,0,0,0,0,2,0,"Methylene Blue sensitized + SED",0,1,0.75,0,0.03,9
+3.2,0.25,0,0,0,0.5,0,"Methylene Blue sensitized + SED",0,1,1,0,0.02,10
+3,0.5,0,0,0,1.5,0,"Low SDS + moderate PVP (stabilized)",0,2,0,0,3.92,11
+3.4,1,0,0,0,2,0,"Low SDS + moderate PVP (stabilized)",0,2,0,0,2.88,12
+4,1.5,0,0.5,0,1,0,"Low SDS + moderate PVP (stabilized)",0,2,0,0,2.09,13
+2.8,0.75,0,0,0,2.5,0,"Low SDS + moderate PVP (stabilized)",0,2,0,0,2.58,14
+3.2,1,0,0,0,1,0,"Low SDS + moderate PVP (stabilized)",0,2,0.25,0,0.78,15
+3,0,1,0,0,2,0,"High SDS (expected detrimental)",0,2,0,0,0.2,16
+3.4,0,2,0,0,1.5,0,"High SDS (expected detrimental)",0,2,0,0,0.06,17
+3.8,0,1.5,0,0,2.5,0,"High SDS (expected detrimental)",0,2,0,0,0.02,18
+4,0,1,0,0,3,0,"High SDS (expected detrimental)",0,2,0,0,0.08,19
+3.2,0,2,0,0,1,0,"High SDS (expected detrimental)",0,2,0.25,0,0.02,20
+4.2,0.25,0,0,0,2,0,"High P10 mass (more catalyst)",0,3,0,0,5.01,21
+4.8,0.5,0,0,0,1.5,0,"High P10 mass (more catalyst)",0,3,0,0,5.11,22
+5,0,0,0,0,1,0,"High P10 mass (more catalyst)",0,3,0.25,0,1.03,23
+4.4,0,0,0,0,2.5,0,"High P10 mass (more catalyst)",0,3,0,0,5.69,24
+4.6,0,0,1,0,1,0,"High P10 mass (more catalyst)",0,3,0,0,6.14,25
+3.4,0.25,0,0,0,1.5,0,"Rhodamine B sensitized",0.5,3,0,0,0.1,26
+3.8,0.25,0,0,0,1,0,"Rhodamine B sensitized",1,3,0,0,0.03,27
+3,0,0,0,0,2,0,"Rhodamine B sensitized",0.25,3,0,0,1.29,28
+4,0.5,0,0,0,1.5,0,"Rhodamine B sensitized",0.75,3,0,0,0.05,29
+3.2,0,0,0.25,0,0.5,0,"Rhodamine B sensitized",1,3,0,0,0.03,30
+3.2,0.25,0,0,0.25,2,0,"Mild NaOH (pH tuning)",0,4,0,0,7.45,31
+3.8,0.25,0,0,0.5,1.5,0,"Mild NaOH (pH tuning)",0,4,0,0,9.85,32
+4,0,0,0,1,1,0,"Mild NaOH (pH tuning)",0,4,0,0,10.53,33
+3,0,0,0,0.25,3,0,"Mild NaOH (pH tuning)",0,4,0,0,9.09,34
+3.4,0.25,0,0,0.75,1.5,0,"Mild NaOH (pH tuning)",0,4,0,0,9.76,35
+3.2,0.25,0,0,0,2,0,"Sodium disilicate (low)",0,4,0,0.25,5.32,36
+3.8,0.25,0,0,0,1.5,0,"Sodium disilicate (low)",0,4,0,0.5,6.09,37
+4,0,0,0,0,1,0,"Sodium disilicate (low)",0,4,0,1,8.49,38
+3,0,0,0,0,3,0,"Sodium disilicate (low)",0,4,0,0.25,6.49,39
+3.4,0.25,0,0,0,1.5,0,"Sodium disilicate (low)",0,4,0,0.75,6.45,40
+3,0,0,1,0,2,0,"Moderate NaCl (ionic strength tuning)",0,5,0,0,8.32,41
+3.4,0,0,0.5,0,3,0,"Moderate NaCl (ionic strength tuning)",0,5,0,0,7.46,42
+3.8,0,0,2,0,1,0,"Moderate NaCl (ionic strength tuning)",0,5,0,0,6.07,43
+4,0,0,1.5,0,1.5,0,"Moderate NaCl (ionic strength tuning)",0,5,0,0,7.32,44
+3.2,0.25,0,0.75,0,2,0,"Moderate NaCl (ionic strength tuning)",0,5,0,0,7.08,45
+3,0,0,0,0,1,0,"Minimal-additives baseline (controls)",0,5,0,0,5.36,46
+2.8,0,0,0,0,0.5,0,"Minimal-additives baseline (controls)",0,5,0,0,4.12,47
+3.4,0,0,0,0,0,0,"Minimal-additives baseline (controls)",0,5,0,0,1.93,48
+4,0,0,0,0,1,0,"Minimal-additives baseline (controls)",0,5,0,0,4.23,49
+3.2,0,0,0,0,0.25,0,"Minimal-additives baseline (controls)",0,5,0,0,2.96,50
+4.4,0,0,0,1,1,0,"Increase P10 mass at NaOH≈1.0 mL",0,6,0,0,10.15,51
+4.8,0,0,0,1,1.5,0,"Increase P10 mass at NaOH≈1.0 mL",0,6,0,0,13.11,52
+5,0,0,0,1,0.5,0,"Increase P10 mass at NaOH≈1.0 mL",0,6,0,0,4.84,53
+4.6,0,0,0,1.25,1,0,"Increase P10 mass at NaOH≈1.0 mL",0,6,0,0,8.48,54
+4.2,0,0,0,0.75,2,0,"Increase P10 mass at NaOH≈1.0 mL",0,6,0,0,12.18,55
+4,0.25,0,0,1,2.5,0,"Higher LCysteine with small PVP (dispersion)",0,6,0,0,11.84,56
+3.8,0.25,0,0,0.75,3,0,"Higher LCysteine with small PVP (dispersion)",0,6,0,0,10.61,57
+4.4,0.25,0,0,1.25,2,0,"Higher LCysteine with small PVP (dispersion)",0,6,0,0,12.48,58
+4,0.25,0,0,1,3,0,"Higher LCysteine with small PVP (dispersion)",0,6,0,0,11.66,59
+3.6,0.25,0,0,0.75,2.5,0,"Higher LCysteine with small PVP (dispersion)",0,6,0,0,11.26,60
+4.4,0,0,0,0.75,1.25,0,"Fine-tune P10 vs NaOH (min additives)",0,7,0,0,12.08,61
+4.6,0,0,0,1,1.25,0,"Fine-tune P10 vs NaOH (min additives)",0,7,0,0,11.57,62
+4.8,0,0,0,1.25,1.25,0,"Fine-tune P10 vs NaOH (min additives)",0,7,0,0,10.67,63
+5,0,0,0,1,1.75,0,"Fine-tune P10 vs NaOH (min additives)",0,7,0,0,13.88,64
+4.2,0,0,0,1.25,1.75,0,"Fine-tune P10 vs NaOH (min additives)",0,7,0,0,13.03,65
+4.4,0.25,0,0,1,2.75,0,"Raise LCysteine with small PVP (improve turnover/dispersion)",0,7,0,0,11.7,66
+4.8,0.25,0,0,0.75,2.25,0,"Raise LCysteine with small PVP (improve turnover/dispersion)",0,7,0,0,11.5,67
+4.6,0.25,0,0,1,3,0,"Raise LCysteine with small PVP (improve turnover/dispersion)",0,7,0,0,12.24,68
+3.8,0.25,0,0,1.25,2.75,0,"Raise LCysteine with small PVP (improve turnover/dispersion)",0,7,0,0,11.44,69
+4.2,0.25,0,0,0.75,2.25,0,"Raise LCysteine with small PVP (improve turnover/dispersion)",0,7,0,0,12.25,70
+5,0,0,0,1,1.5,0,"Fine map: high P10 vs NaOH (minimal PVP)",0,8,0,0,13.01,71
+4.8,0,0,0,1,1.25,0,"Fine map: high P10 vs NaOH (minimal PVP)",0,8,0,0,11.43,72
+4.6,0,0,0,0.75,1.75,0,"Fine map: high P10 vs NaOH (minimal PVP)",0,8,0,0,13.32,73
+4.4,0,0,0,1.25,2,0,"Fine map: high P10 vs NaOH (minimal PVP)",0,8,0,0,14.04,74
+5,0,0,0,1.25,1.25,0,"Fine map: high P10 vs NaOH (minimal PVP)",0,8,0,0,10.51,75
+4.8,0.25,0,0,1,2.75,0,"Higher LCysteine + small PVP (improve dispersion/SED)",0,8,0,0,11.59,76
+4.6,0.25,0,0,0.75,3,0,"Higher LCysteine + small PVP (improve dispersion/SED)",0,8,0,0,11.1,77
+4.4,0.25,0,0,1,2.25,0,"Higher LCysteine + small PVP (improve dispersion/SED)",0,8,0,0,12.38,78
+5,0.25,0,0,0.75,2.5,0,"Higher LCysteine + small PVP (improve dispersion/SED)",0,8,0,0,10.27,79
+4.8,0.25,0,0,1.25,3,0,"Higher LCysteine + small PVP (improve dispersion/SED)",0,8,0,0,12.6,80
+5,0,0,0,1.25,2,0,"Minimal additives: High P10 + Optimal NaOH + Moderate-to-high LCysteine",0,9,0,0,14.35,81
+4.8,0,0,0,1.25,2.5,0,"Minimal additives: High P10 + Optimal NaOH + Moderate-to-high LCysteine",0,9,0,0,16.07,82
+4.4,0,0,0,1,2.5,0,"Minimal additives: High P10 + Optimal NaOH + Moderate-to-high LCysteine",0,9,0,0,14.09,83
+4.6,0,0,0,1.25,2.5,0,"Minimal additives: High P10 + Optimal NaOH + Moderate-to-high LCysteine",0,9,0,0,16.01,84
+4.4,0,0,0,0.75,3,0,"Minimal additives: High P10 + Optimal NaOH + Moderate-to-high LCysteine",0,9,0,0,14.96,85
+4.8,0.25,0,0,1,2,0,"Small PVP (0.25 mL) to improve dispersion in the same high‑performance subspace",0,9,0,0,12.71,86
+5,0.25,0,0,1,2.5,0,"Small PVP (0.25 mL) to improve dispersion in the same high‑performance subspace",0,9,0,0,11.26,87
+4.6,0.25,0,0,0.75,2,0,"Small PVP (0.25 mL) to improve dispersion in the same high‑performance subspace",0,9,0,0,12.79,88
+5,0.25,0,0,0.75,1.5,0,"Small PVP (0.25 mL) to improve dispersion in the same high‑performance subspace",0,9,0,0,12.76,89
+4.4,0.25,0,0,1.25,2.75,0,"Small PVP (0.25 mL) to improve dispersion in the same high‑performance subspace",0,9,0,0,12.24,90
+4.8,0,0,0,1.25,2.25,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,15.14,91
+4.8,0,0,0,1.25,2.75,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,16.8,92
+5,0,0,0,1.25,2.5,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,16,93
+4.4,0,0,0,1.25,2.5,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,15.88,94
+4.8,0,0,0,1,2.5,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,13.84,95
+4.8,0,0,0,1.25,2,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,14.34,96
+4.8,0.25,0,0,1.25,2.5,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,12.44,97
+4.8,0,0,0,1.25,3,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,17.66,98
+4.6,0,0,0,1.25,2.25,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,15.11,99
+4.6,0,0,0,1.25,2.75,0,"Refine optimal ridge: NaOH (0.75–1.25 mL) + high P10 (4.2–5.0 mg) + moderate-to-high LCysteine (2.0–3.0 mL)",0,10,0,0,16.75,100
+4.6,0,0,0,1.25,3,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,17.85,101
+4.6,0.25,0,0,1.25,3,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,12.61,102
+4.8,0.25,0,0,1.25,2.75,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,12.46,103
+4.4,0,0,0,1.25,3,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,17.82,104
+4.8,0,0,0,1,3,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,17.08,105
+4.8,0,0,0,0.75,3,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,14.27,106
+4.4,0.25,0,0,1.25,3,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,12.46,107
+4.6,0.25,0,0,1.25,2.75,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,12.4,108
+4.2,0,0,0,1,3,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,17.7,109
+4.4,0,0,0,1.25,2.75,0,"Fine-map ridge: NaOH (0.75–1.25 mL) × P10 (4.2–4.8–5.0 mg) × LCysteine (2.75–3.00 mL); test PVP 0 vs 0.25 mL",0,11,0,0,16.57,110
+5,0,0,0,1.5,3,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,16.53,111
+5,0,0,0.25,1.5,3,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,15.76,112
+5,0.25,0,0,1.5,3,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,12.19,113
+5,0.25,0,0.25,1.5,3,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,11.8,114
+5,0,0,0,1.5,2.75,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,17.03,115
+5,0,0,0.25,1.5,2.75,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,16.56,116
+5,0.25,0,0,1.5,2.75,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,12.76,117
+4.8,0,0,0,1.5,3,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,16.84,118
+5,0.25,0,0.25,1.5,2.75,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,12.59,119
+4.8,0,0,0.25,1.5,3,0,"Probe NaOH upper ridge & P10 extremes; test small PVP/NaCl effects",0,12,0,0,16.04,120
+4.6,0,0,0,1,2.5,0,"Confirm ridge: NaOH=1.0 mL center × P10 4.4–4.8 mg × LC 2.5–3.0 mL",0,13,0,0,14,121
+4.4,0,0,0,1,2.75,0,"Confirm ridge: NaOH=1.0 mL center × P10 4.4–4.8 mg × LC 2.5–3.0 mL",0,13,0,0,15.64,122
+4.8,0,0,0,1,2.75,0,"Confirm ridge: NaOH=1.0 mL center × P10 4.4–4.8 mg × LC 2.5–3.0 mL",0,13,0,0,15.18,123
+4.6,0,0,0,1,3,0,"Confirm ridge: NaOH=1.0 mL center × P10 4.4–4.8 mg × LC 2.5–3.0 mL",0,13,0,0,17.51,124
+4.6,0,0,0,1,2.5,0,"Confirm ridge: NaOH=1.0 mL center × P10 4.4–4.8 mg × LC 2.5–3.0 mL",0,13,0,0,14,125
+4.6,0.25,0,0,1,2.75,0,"Confirm ridge: NaOH=1.0 mL center × P10 4.4–4.8 mg × LC 2.5–3.0 mL",0,13,0,0,11.7,126
+4.6,0,0,0.25,1,2.75,0,"Probe small NaCl (0.25 mL) and small PVP interactions at ridge",0,13,0,0,15,127
+4.4,0,0,0.25,1,2.75,0,"Probe small NaCl (0.25 mL) and small PVP interactions at ridge",0,13,0,0,15.1,128
+4.8,0,0,0.25,1,2.75,0,"Probe small NaCl (0.25 mL) and small PVP interactions at ridge",0,13,0,0,14.8,129
+4.6,0,0,0.25,1,2.5,0,"Probe small NaCl (0.25 mL) and small PVP interactions at ridge",0,13,0,0,14.54,130
+4.2,0,0,0,1.5,3,0,"Upper-NaOH ridge mapping",0,14,0,0,16.22,131
+4.4,0,0,0,1.5,2.75,0,"Upper-NaOH ridge mapping",0,14,0,0,16.37,132
+4.6,0,0,0,1.5,2.5,0,"Upper-NaOH ridge mapping",0,14,0,0,16.61,133
+4.8,0,0,0,1.5,2.5,0,"Upper-NaOH ridge mapping",0,14,0,0,16.93,134
+5,0,0,0,1.5,2.25,0,"Upper-NaOH ridge mapping",0,14,0,0,16.35,135
+4.2,0.25,0,0,1.25,2.75,0,"Small PVP / NaCl perturbations at NaOH=1.25 mL",0,14,0,0,12,136
+4.4,0,0,0.25,1.25,2.5,0,"Small PVP / NaCl perturbations at NaOH=1.25 mL",0,14,0,0,16.2,137
+4.6,0,0,0.25,1.25,2.5,0,"Small PVP / NaCl perturbations at NaOH=1.25 mL",0,14,0,0,16.35,138
+4.8,0,0,0.25,1.25,2.75,0,"Small PVP / NaCl perturbations at NaOH=1.25 mL",0,14,0,0,16.28,139
+5,0.25,0,0,1.25,2.5,0,"Small PVP / NaCl perturbations at NaOH=1.25 mL",0,14,0,0,12.32,140
+4.4,0,0,0,1,3,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,17.72,141
+4.6,0,0,0,1,2.75,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,15.47,142
+4.2,0,0,0,0.75,2.25,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,11.69,143
+4.2,0,0,0,0.75,2.5,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,11.82,144
+4.2,0,0,0,0.75,2.75,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,13.12,145
+4.2,0,0,0,0.75,3,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,14.93,146
+4.2,0,0,0,1,2.25,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,13.58,147
+4.2,0,0,0,1,2.5,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,14.13,148
+4.2,0,0,0,1,2.75,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,15.69,149
+4.2,0,0,0,1.25,2.25,0,"Final fine‑map: P10 × NaOH × LCysteine (minimal additives)",0,15,0,0,14.92,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0,0,0,4,1,0,"High pH via NaOH",0,1,0,1,0.09,1
+2,0,0,0,4,1,0,"High pH via NaOH",0,1,0,1,0.17,2
+3,0,0,0,4,1,0,"High pH via NaOH",0,1,0,1,0.3,3
+4,0,0,0,4,1,0,"High pH via NaOH",0,1,0,1,0.45,4
+5,0,0,0,4,1,0,"High pH via NaOH",0,1,0,1,0.51,5
+1,0,0,0,1,1,0,"High pH via Disilicate",0,1,0,4,1.68,6
+2,0,0,0,1,1,0,"High pH via Disilicate",0,1,0,4,3.09,7
+3,0,0,0,1,1,0,"High pH via Disilicate",0,1,0,4,4.7,8
+4,0,0,0,1,1,0,"High pH via Disilicate",0,1,0,4,5.91,9
+5,0,0,0,1,1,0,"High pH via Disilicate",0,1,0,4,5.6,10
+1,0,0,0,1.5,3,0,"High L-cysteine Scavenger",0,2,0,0.5,11.69,11
+2,0,0,0,1.5,3,0,"High L-cysteine Scavenger",0,2,0,0.5,13.31,12
+3,0,0,0,1.5,3,0,"High L-cysteine Scavenger",0,2,0,0.5,12.47,13
+4,0,0,0,1.5,3,0,"High L-cysteine Scavenger",0,2,0,0.5,14.6,14
+5,0,0,0,1.5,3,0,"High L-cysteine Scavenger",0,2,0,0.5,15.13,15
+1,0,0,0,2,2,0,"Balanced SED Ratio",0,2,0,1,6.85,16
+2,0,0,0,2,2,0,"Balanced SED Ratio",0,2,0,1,11.3,17
+3,0,0,0,2,2,0,"Balanced SED Ratio",0,2,0,1,14.8,18
+4,0,0,0,2,2,0,"Balanced SED Ratio",0,2,0,1,15.31,19
+5,0,0,0,2,2,0,"Balanced SED Ratio",0,2,0,1,13.37,20
+5,0,0,0,2,0.5,0,"High P10 Loading",0,3,0,1.5,2.98,21
+5,0,0,0,2,0.75,0,"High P10 Loading",0,3,0,1.5,5.07,22
+5,0,0,0,2,1,0,"High P10 Loading",0,3,0,1.5,7.8,23
+5,0,0,0,2,1.25,0,"High P10 Loading",0,3,0,1.5,10.22,24
+5,0,0,0,2,1.5,0,"High P10 Loading",0,3,0,1.5,11.12,25
+1,0,0,0,2,0.5,0,"Low P10 Loading",0,3,0,1.5,1.09,26
+1,0,0,0,2,0.75,0,"Low P10 Loading",0,3,0,1.5,1.64,27
+1,0,0,0,2,1,0,"Low P10 Loading",0,3,0,1.5,2.38,28
+1,0,0,0,2,1.25,0,"Low P10 Loading",0,3,0,1.5,3.26,29
+1,0,0,0,2,1.5,0,"Low P10 Loading",0,3,0,1.5,4.09,30
+1,0,0,1,2,1,0,"Ionic Strength Effect",0,4,0,1,2.05,31
+2,0,0,1,2,1,0,"Ionic Strength Effect",0,4,0,1,3.25,32
+3,0,0,1,2,1,0,"Ionic Strength Effect",0,4,0,1,4.06,33
+4,0,0,1,2,1,0,"Ionic Strength Effect",0,4,0,1,4.24,34
+5,0,0,1,2,1,0,"Ionic Strength Effect",0,4,0,1,4.19,35
+1,0,0,0,2,1,0,"No Ionic Strength",0,4,0,1,2.98,36
+2,0,0,0,2,1,0,"No Ionic Strength",0,4,0,1,5.16,37
+3,0,0,0,2,1,0,"No Ionic Strength",0,4,0,1,7.19,38
+4,0,0,0,2,1,0,"No Ionic Strength",0,4,0,1,8.34,39
+5,0,0,0,2,1,0,"No Ionic Strength",0,4,0,1,8.87,40
+1,0,0,0,2,2,0,"Moderate pH and SED",0,5,0,1,6.85,41
+2,0,0,0,2,2,0,"Moderate pH and SED",0,5,0,1,11.3,42
+3,0,0,0,2,2,0,"Moderate pH and SED",0,5,0,1,14.8,43
+4,0,0,0,2,2,0,"Moderate pH and SED",0,5,0,1,15.31,44
+5,0,0,0,2,2,0,"Moderate pH and SED",0,5,0,1,13.37,45
+1,0,0,0,3,1,0,"High pH, Low SED",0,5,0,1,0.83,46
+2,0,0,0,3,1,0,"High pH, Low SED",0,5,0,1,1.26,47
+3,0,0,0,3,1,0,"High pH, Low SED",0,5,0,1,1.9,48
+4,0,0,0,3,1,0,"High pH, Low SED",0,5,0,1,2.7,49
+5,0,0,0,3,1,0,"High pH, Low SED",0,5,0,1,3,50
+3.8,0,0,0,2,2,0,"P10 Local Exploration",0,6,0,1,15.46,51
+4.2,0,0,0,2,2,0,"P10 Local Exploration",0,6,0,1,15.05,52
+4.4,0,0,0,2,2,0,"P10 Local Exploration",0,6,0,1,14.7,53
+4,0,0,0,1.25,3,0,"pH–Cysteine–Silicate Synergy",0,6,0,0.75,17.28,54
+4,0,0,0,3,1.25,0,"pH–Cysteine–Silicate Synergy",0,6,0,0.75,4.99,55
+4,0,0,0,1,2,0,"pH–Cysteine–Silicate Synergy",0,6,0,2,10.4,56
+4,0,0,0,3.5,0.5,0,"pH–Cysteine–Silicate Synergy",0,6,0,1,0.63,57
+4,0,0,0.5,2,2,0,"Ionic Strength Effect",0,6,0,0.5,15.7,58
+4,0,0,1,2,1.5,0,"Ionic Strength Effect",0,6,0,0.5,9.6,59
+4,0,0,1,1.5,2,0,"Ionic Strength Effect",0,6,0,0.5,15.93,60
+4,0,0,0,1.25,2.5,0,"L–cysteine Fine-Tuning",0,7,0,0.75,16.74,61
+4,0,0,0,1.25,2.75,0,"L–cysteine Fine-Tuning",0,7,0,0.75,16.69,62
+4,0,0,0,1.25,3.25,0,"L–cysteine Fine-Tuning",0,7,0,0.5,17.17,63
+4,0,0,0,1,3,0,"pH Source Ratio",0,7,0,1,18.52,64
+4,0,0,0,0.5,3,0,"pH Source Ratio",0,7,0,1.5,12.62,65
+4,0,0,0,1.75,3,0,"pH Source Ratio",0,7,0,0.25,13.89,66
+4,0,0,0.75,0.5,3,0,"Ionic Strength Addition",0,7,0,0.75,14.5,67
+4,0,0,1,0.25,3,0,"Ionic Strength Addition",0,7,0,0.75,11.38,68
+3.6,0,0,0,1.25,3,0,"P10 Mass Variation",0,7,0,0.75,16.14,69
+4.4,0,0,0,1.25,3,0,"P10 Mass Variation",0,7,0,0.75,17.5,70
+4,0,0,0,1.25,3,0,"Increase pH Source Total",0,8,0,1,15.52,71
+4,0,0,0,1,3,0,"Increase pH Source Total",0,8,0,1.25,16.01,72
+4,0,0,0,1.5,3,0,"Increase pH Source Total",0,8,0,1,11.74,73
+4,0,0,0,1.25,3,0,"Increase pH Source Total",0,8,0,1.25,13.32,74
+4,0,0,0,1,2.5,0,"Fine-Tune L-cysteine",0,8,0,1,16.03,75
+4,0,0,0,1,2.75,0,"Fine-Tune L-cysteine",0,8,0,1,17.5,76
+4,0,0,0,1,3.25,0,"Fine-Tune L-cysteine",0,8,0,1,16.74,77
+4,0,0,0,1,3.5,0,"Fine-Tune L-cysteine",0,8,0,1,14.01,78
+3.4,0,0,0,1,3,0,"Reduce P10 Mass",0,8,0,1,16.78,79
+3.8,0,0,0,1,3,0,"Reduce P10 Mass",0,8,0,1,18.08,80
+4,0,0,0,1,2.25,0,"L-cysteine Lower Range",0,9,0,1,15.44,81
+4,0,0,0,1,2,0,"L-cysteine Lower Range",0,9,0,1,15.81,82
+4,0,0,0,1,3,0,"Reduced pH Source Sum",0,9,0,0.5,20.94,83
+4,0,0,0,0.5,3,0,"Reduced pH Source Sum",0,9,0,1,14.98,84
+4,0,0,0.5,1,3,0,"Ionic Strength Moderate",0,9,0,1,16.03,85
+4.6,0,0,0,1,3,0,"P10 Mass Variation High",0,9,0,1,18.07,86
+4.8,0,0,0,1,3,0,"P10 Mass Variation High",0,9,0,1,17.3,87
+4,0,0.25,0,1,3,0,"Surfactant Mild Addition",0,9,0,1,11.09,88
+4,0.25,0,0,1,3,0,"Surfactant Mild Addition",0,9,0,1,13.17,89
+4,0,0,0.5,1,3,0,"Combined pH Reduction & Ionic Strength",0,9,0,0.5,16.86,90
+4,0,0,0,0,3,0,"Silicate-Only pH Source",0,10,0,1.25,8.82,91
+4,0,0,0,0,3,0,"Silicate-Only pH Source",0,10,0,1.5,9.23,92
+4,0,0,0,0,3,0,"Silicate-Only pH Source",0,10,0,1.75,9.47,93
+4,0,0,0,0,3,0,"Silicate-Only pH Source",0,10,0,2,9.25,94
+4,0,0,0,0.25,3,0,"pH-Source Split Fine-Tuning",0,10,0,1.25,11.7,95
+4,0,0,0,0.75,3,0,"pH-Source Split Fine-Tuning",0,10,0,0.75,18.51,96
+4,0,0,0,1,2.75,0,"LCysteine Fine-Tune",0,10,0,0.5,18.4,97
+4,0,0,0,1,3.25,0,"LCysteine Fine-Tune",0,10,0,0.5,18.99,98
+4,0,0,0.25,1,3,0,"Trace Ionic Strength",0,10,0,0.5,19.63,99
+4,0.25,0,0,1,3,0,"Polymer Stabilizer Test",0,10,0,0.5,13.86,100
+3.6,0,0,0,1,3,0,"P10 Mass Fine‐Tuning",0,11,0,0.5,18.85,101
+3.8,0,0,0,1,3,0,"P10 Mass Fine‐Tuning",0,11,0,0.5,19.99,102
+4.2,0,0,0,1,3,0,"P10 Mass Fine‐Tuning",0,11,0,0.5,21.48,103
+4.4,0,0,0,1,3,0,"P10 Mass Fine‐Tuning",0,11,0,0.5,21.46,104
+4,0,0,0,1,3,0.25,"Additive Screening",0,11,0,0.5,8.06,105
+4,0,0,0,1,3,0,"Additive Screening",0,11,0.25,0.5,2.27,106
+4,0,0,0,1,3,0,"Additive Screening",0.25,11,0,0.5,3.19,107
+4,0,0.5,0,1,3,0,"Additive Screening",0,11,0,0.5,3.91,108
+4,0,0,0,1,3,0,"Additive Screening",0,11,0.5,0.5,0.2,109
+4,0,0.25,0.25,1,3,0,"Additive Screening",0,11,0,0.5,11.89,110
+4.2,0,0,0,1,2.75,0,"LCysteine Fine-Tuning",0,12,0,0.5,18.46,111
+4.2,0,0,0,1,3.25,0,"LCysteine Fine-Tuning",0,12,0,0.5,19.81,112
+4.4,0,0,0,1,2.75,0,"LCysteine Fine-Tuning",0,12,0,0.5,18.22,113
+4.4,0,0,0,1,3.25,0,"LCysteine Fine-Tuning",0,12,0,0.5,20.27,114
+4.2,0,0,0,0.75,3,0,"pH-Source Ratio Variation",0,12,0,0.75,18.78,115
+4.2,0,0,0,1.25,3,0,"pH-Source Ratio Variation",0,12,0,0.25,18.53,116
+4.4,0,0,0,0.75,3,0,"pH-Source Ratio Variation",0,12,0,0.75,18.7,117
+4.4,0,0,0,1.25,3,0,"pH-Source Ratio Variation",0,12,0,0.25,18.67,118
+4.2,0,0.25,0,1,3,0,"Trace Ionic Strength Addition",0,12,0,0.5,12.18,119
+4.2,0,0,0.25,1,3,0,"Trace Ionic Strength Addition",0,12,0,0.5,20.08,120
+4.2,0,0,0,1,3,0,"Silicate Ratio Fine-Tuning",0,13,0,0,17.7,121
+4.2,0,0,0,1,3,0,"Silicate Ratio Fine-Tuning",0,13,0,0.25,20.14,122
+4.2,0,0,0,1,3,0,"Silicate Ratio Fine-Tuning",0,13,0,0.75,20.82,123
+4.2,0,0,0,1,3,0,"Silicate Ratio Fine-Tuning",0,13,0,1,18.71,124
+4.4,0,0,0,1,3,0,"Silicate Ratio Fine-Tuning",0,13,0,0,17.72,125
+4.4,0,0,0,1,3,0,"Silicate Ratio Fine-Tuning",0,13,0,0.25,20.16,126
+4.4,0,0,0,1,3,0,"Silicate Ratio Fine-Tuning",0,13,0,0.75,20.73,127
+4.4,0,0,0,1,3,0,"Silicate Ratio Fine-Tuning",0,13,0,1,18.56,128
+4.4,0,0,0.25,1,3,0,"Ionic Strength Effects at Optimum",0,13,0,0.5,20.11,129
+4.2,0,0,0.5,1,3,0,"Ionic Strength Effects at Optimum",0,13,0,0.5,17.14,130
+4.8,0.5,0,0,1,3,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,7.13,131
+4.8,0,0.5,0,1,3,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,3.76,132
+4.8,0,0,0,1,3.5,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,17.96,133
+5,0.5,0,0,1,3,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,6.92,134
+5,0,0.5,0,1,3,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,3.65,135
+5,0,0,0,1,3.5,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,17.41,136
+5,0,0,0,0.5,4,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,17.01,137
+4.8,0,0,0,0.5,4,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,17.64,138
+5,0,0,0.5,1,3,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,15.86,139
+4.8,0,0,0.5,1,3,0,"Max P10 & LCys with dispersion and pH tuning",0,14,0,0.5,16.53,140
+4.2,0.25,0.25,0,1,3,0,"Binary trace additive synergy at optimum",0,15,0,0.5,9.2,141
+4.2,0.25,0,0.25,1,3,0,"Binary trace additive synergy at optimum",0,15,0,0.5,14,142
+4.2,0.25,0,0,1,3,0.25,"Binary trace additive synergy at optimum",0,15,0,0.5,6.43,143
+4.2,0.25,0,0,1,3,0,"Binary trace additive synergy at optimum",0,15,0.25,0.5,2,144
+4.2,0.25,0,0,1,3,0,"Binary trace additive synergy at optimum",0.25,15,0,0.5,2.73,145
+4.2,0,0.25,0.25,1,3,0,"Binary trace additive synergy at optimum",0,15,0,0.5,12.01,146
+4.2,0,0.25,0,1,3,0.25,"Binary trace additive synergy at optimum",0,15,0,0.5,5.56,147
+4.2,0,0.25,0,1,3,0,"Binary trace additive synergy at optimum",0,15,0.25,0.5,1.74,148
+4.2,0,0,0.25,1,3,0.25,"Binary trace additive synergy at optimum",0,15,0,0.5,8.12,149
+4.2,0,0,0.25,1,3,0,"Binary trace additive synergy at optimum",0.25,15,0,0.5,3.27,150

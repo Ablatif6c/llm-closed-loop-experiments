@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0,0,1,3,0,"High P10 + Moderate LCysteine + Mild Alkalinity",0,1,0,0,16.43,1
+4,0,0,0,0.25,1.5,0,"High P10 + Moderate LCysteine + Mild Alkalinity",0,1,0,0,7.97,2
+3,0,0,0,2.5,0.5,0,"High P10 + Moderate LCysteine + Mild Alkalinity",0,1,0,0,1.35,3
+4.2,0,0,0,1,2,0,"High P10 + Moderate LCysteine + Mild Alkalinity",0,1,0,0,13.21,4
+1,0,0,0,2,3,0,"High P10 + Moderate LCysteine + Mild Alkalinity",0,1,0,0,8.77,5
+3,0,0.25,0,0,0.5,0,"Low Dye + SDS for Dispersion (Moderate P10)",0,1,0.25,0,0.59,6
+3.8,0,0.5,0,0,1,0,"Low Dye + SDS for Dispersion (Moderate P10)",0,1,0.25,0,0.46,7
+2,0,0.25,0,0,1.5,0,"Low Dye + SDS for Dispersion (Moderate P10)",0,1,0.5,0,0.08,8
+4,0,0.25,0,0,0.5,0,"Low Dye + SDS for Dispersion (Moderate P10)",0,1,0,0,2.64,9
+1.8,0,0.5,0,0,0,0,"Low Dye + SDS for Dispersion (Moderate P10)",0,1,0.25,0,0.15,10
+1,0,0,0,0.25,0.5,0,"MB Sensitization at Low P10",0,2,1,0,0.02,11
+1.4,0,0,0,1,0.5,0,"MB Sensitization at Low P10",0,2,0.5,0,0.07,12
+2,0,0,0,0.25,0.5,0,"MB Sensitization at Low P10",0,2,0.75,0,0.04,13
+1.2,0,0.25,0,0.25,0,0,"MB Sensitization at Low P10",0,2,0.5,0,0.04,14
+1.8,0,0,0,0,1.5,0,"MB Sensitization at Low P10",0,2,0.5,0,0.08,15
+3,0,0,0,0,0.5,0,"RhB and AcidRed Low-Conc Tests (Possible Quenching)",0.25,2,0,0,0.9,16
+3.6,0,0,0,0,0.5,0.25,"RhB and AcidRed Low-Conc Tests (Possible Quenching)",0,2,0,0,1.73,17
+2.4,0,0,0,0,0.5,0,"RhB and AcidRed Low-Conc Tests (Possible Quenching)",0.5,2,0,0,0.07,18
+4,0,0,0,0,0,0.25,"RhB and AcidRed Low-Conc Tests (Possible Quenching)",0,2,0,0,0.94,19
+2,0,0,0,0,0.5,0.25,"RhB and AcidRed Low-Conc Tests (Possible Quenching)",0.25,2,0,0,0.41,20
+3,0.25,0,0,0,1.5,0,"PVP Low vs High (Dispersion vs Blocking)",0,3,0,0,4.18,21
+3,1,0,0,0,1.5,0,"PVP Low vs High (Dispersion vs Blocking)",0,3,0,0,4.18,22
+2,0.25,0,0,0.25,0.5,0,"PVP Low vs High (Dispersion vs Blocking)",0,3,0,0,4.07,23
+4,1,0,0,0,0,0,"PVP Low vs High (Dispersion vs Blocking)",0,3,0,0,1.33,24
+1,0.25,0,0,0,3,0,"PVP Low vs High (Dispersion vs Blocking)",0,3,0,0,3.39,25
+3,0,0,0.5,0,1,0,"NaCl vs Sodium Disilicate Effects",0,3,0,0,5.83,26
+4,0,0,1,0,0.5,0,"NaCl vs Sodium Disilicate Effects",0,3,0,0,5,27
+2,0,0,0,0,1.5,0,"NaCl vs Sodium Disilicate Effects",0,3,0,0.25,5.02,28
+3,0,0,0,0,0.5,0,"NaCl vs Sodium Disilicate Effects",0,3,0,1,7.07,29
+1,0,0,0.5,0,0.5,0,"NaCl vs Sodium Disilicate Effects",0,3,0,0.5,3.28,30
+3,0,0,0,0.5,3,0,"High LCysteine Sweep (High SED Boost)",0,4,0,0,10.88,31
+4,0,0,0,0.25,2.5,0,"High LCysteine Sweep (High SED Boost)",0,4,0,0,8.4,32
+2,0,0.25,0,0,3,0,"High LCysteine Sweep (High SED Boost)",0,4,0,0,2.9,33
+1,0,0,0,0,4,0,"High LCysteine Sweep (High SED Boost)",0,4,0,0,5.66,34
+3.8,0,0,0,0.25,3.5,0,"High LCysteine Sweep (High SED Boost)",0,4,0,0,8.36,35
+3,0,0,0,1,0.5,0,"NaOH vs Sodium Disilicate pH Control",0,4,0,0,7.13,36
+2,0,0,0,2.5,0.5,0,"NaOH vs Sodium Disilicate pH Control",0,4,0,0,1.01,37
+3,0,0,0,0,0.5,0,"NaOH vs Sodium Disilicate pH Control",0,4,0,1,7.07,38
+4,0,0,0,0.25,1,0,"NaOH vs Sodium Disilicate pH Control",0,4,0,0,7.36,39
+1,0,0,0,0,0.5,0,"NaOH vs Sodium Disilicate pH Control",0,4,0,2.5,4.2,40
+3,0,0.25,0,0,1.5,0,"MB + LCysteine + SDS Synergy (Moderate P10)",0,5,0.25,0,0.81,41
+3.6,0,0.25,0,0,1,0,"MB + LCysteine + SDS Synergy (Moderate P10)",0,5,0.5,0,0.25,42
+2.4,0,0.25,0,0,2.5,0,"MB + LCysteine + SDS Synergy (Moderate P10)",0,5,0.25,0,0.57,43
+4,0,0.25,0,0,1,0,"MB + LCysteine + SDS Synergy (Moderate P10)",0,5,0.25,0,0.81,44
+1,0,0.25,0,0,3,0,"MB + LCysteine + SDS Synergy (Moderate P10)",0,5,0.5,0,0.06,45
+5,0,0,0,0,0,0,"Exploratory Extremes and Controls",0,5,0,0,1.93,46
+5,0,0,0,2.5,2,0,"Exploratory Extremes and Controls",0,5,0,0,17.49,47
+5,0,0.5,0,0,0.5,0,"Exploratory Extremes and Controls",0,5,0.5,0,0.16,48
+1,0,0,0,0,3,0.5,"Exploratory Extremes and Controls",0.5,5,0,0,0.02,49
+4.8,1,0,0,0,1,0,"Exploratory Extremes and Controls",0,5,0,0,4.01,50
+5,0,0,0,2.5,2.25,0,"Local refinement around high-P10/NaOH/LCys",0,6,0,0,16.21,51
+5,0,0,0,2.25,2.5,0,"Local refinement around high-P10/NaOH/LCys",0,6,0,0,17.41,52
+5,0,0,0,2.75,1.75,0,"Local refinement around high-P10/NaOH/LCys",0,6,0,0,15.8,53
+4.8,0,0,0,2.5,2,0,"Local refinement around high-P10/NaOH/LCys",0,6,0,0,18.16,54
+5,0,0,0,2,3,0,"Local refinement around high-P10/NaOH/LCys",0,6,0,0,14.26,55
+5,0,0,0,0,2,0,"Mechanistic probes: alternative base, ionic strength, small PVP",0,6,0,2.75,11.29,56
+5,0,0,0,0,2,0,"Mechanistic probes: alternative base, ionic strength, small PVP",0,6,0,3,10.74,57
+4.6,0,0,0,2.5,2.5,0,"Mechanistic probes: alternative base, ionic strength, small PVP",0,6,0,0,15.94,58
+5,0,0,0.5,2,2,0,"Mechanistic probes: alternative base, ionic strength, small PVP",0,6,0,0,15.21,59
+5,0.25,0,0,2.25,2,0,"Mechanistic probes: alternative base, ionic strength, small PVP",0,6,0,0,12.03,60
+5,0,0,0,2.5,1.5,0,"Local refinement near current best (exploit)",0,7,0,0,15.57,61
+4.6,0,0,0,2.5,2.25,0,"Local refinement near current best (exploit)",0,7,0,0,17.51,62
+4.8,0,0,0,2.25,2.75,0,"Local refinement near current best (exploit)",0,7,0,0,16.28,63
+5,0,0,0,2.25,2,0,"Local refinement near current best (exploit)",0,7,0,0,17.69,64
+4.8,0,0,0,2.25,1.75,0,"Local refinement near current best (exploit)",0,7,0,0,16.97,65
+5,0,0,0.25,2.5,2,0,"Targeted probes: small ionic/surface tweaks (explore)",0,7,0,0,16.49,66
+4.8,0.25,0,0,2.25,2,0,"Targeted probes: small ionic/surface tweaks (explore)",0,7,0,0,11.99,67
+4.6,0,0.25,0,2,2.25,0,"Targeted probes: small ionic/surface tweaks (explore)",0,7,0,0,11.5,68
+5,0,0,0.5,1.75,2.5,0,"Targeted probes: small ionic/surface tweaks (explore)",0,7,0,0,15.52,69
+4.8,0,0,0,0.5,3,0,"Targeted probes: small ionic/surface tweaks (explore)",0,7,0,0.5,13.22,70
+4.8,0,0,0,2.25,2.25,0,"Local exploit — fine sweep near current best",0,8,0,0,18.28,71
+5,0,0,0,2.5,1.75,0,"Local exploit — fine sweep near current best",0,8,0,0,17.76,72
+4.6,0,0,0,2.75,2,0,"Local exploit — fine sweep near current best",0,8,0,0,16.9,73
+4.8,0,0,0,2.75,1.5,0,"Local exploit — fine sweep near current best",0,8,0,0,14.27,74
+5,0,0,0,2,2.5,0,"Local exploit — fine sweep near current best",0,8,0,0,17.89,75
+4.8,0,0,0.5,2,2,0,"Targeted explore — trace ionic/surface tweaks",0,8,0,0,15.46,76
+4.6,0.25,0,0,2.25,2,0,"Targeted explore — trace ionic/surface tweaks",0,8,0,0,11.72,77
+4.8,0,0.25,0,2,2.25,0,"Targeted explore — trace ionic/surface tweaks",0,8,0,0,11.4,78
+5,0,0,0,2,2,0,"Targeted explore — trace ionic/surface tweaks",0,8,0,0.5,16.93,79
+4.6,0.25,0,0.25,1.75,2.5,0,"Targeted explore — trace ionic/surface tweaks",0,8,0,0,13.05,80
+4.8,0,0,0,2,2.5,0,"Exploit high-P10 / NaOH / LCysteine neighborhood",0,9,0,0,18.17,81
+5,0,0,0,2.25,2.25,0,"Exploit high-P10 / NaOH / LCysteine neighborhood",0,9,0,0,17.76,82
+4.4,0,0,0,2.25,2.5,0,"Exploit high-P10 / NaOH / LCysteine neighborhood",0,9,0,0,18.91,83
+4.8,0,0,0,2.75,2,0,"Exploit high-P10 / NaOH / LCysteine neighborhood",0,9,0,0,16.12,84
+4.8,0,0,0,1.75,2.5,0,"Exploit high-P10 / NaOH / LCysteine neighborhood",0,9,0,0,17.03,85
+4.8,0,0,0.25,2.25,2.25,0,"Probe small ionic / surfactant / silicate tweaks",0,9,0,0,17.32,86
+4.8,0.25,0,0,2.25,2.25,0,"Probe small ionic / surfactant / silicate tweaks",0,9,0,0,12.4,87
+5,0,0.25,0,2.25,2,0,"Probe small ionic / surfactant / silicate tweaks",0,9,0,0,10.95,88
+4.6,0,0,0,2.25,2.25,0,"Probe small ionic / surfactant / silicate tweaks",0,9,0,0.25,18.61,89
+5,0,0,0.5,2.25,1.75,0,"Probe small ionic / surfactant / silicate tweaks",0,9,0,0,13.98,90
+4.2,0,0,0,2.25,2.75,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,16.74,91
+4.4,0,0,0,2,2.75,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,17.44,92
+4.8,0,0,0,2.5,2.25,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,16.97,93
+4.6,0,0,0,2.25,2.75,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,16.69,94
+4.4,0,0,0.25,2.25,2.25,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,17.57,95
+4.2,0.25,0,0,2.25,2.5,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,12.6,96
+4.8,0,0,0,1.75,3,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,15.53,97
+4.6,0,0,0,2.25,2.5,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0.25,18.35,98
+4.2,0,0,0,2,3,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,14.31,99
+5,0,0,0,2.25,2.75,0,"Local refinement around high P10 + LCysteine + NaOH with targeted small ionic/surface probes",0,10,0,0,15.61,100
+4.4,0,0,0.25,2.25,2.5,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,17.97,101
+4.6,0,0,0.5,2,2.25,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,15.77,102
+4.2,0,0,0.5,2,2.5,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,15.9,103
+5,0,0,0.25,2,2.5,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,17.26,104
+4.8,0,0,0,2,3,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,14.62,105
+4.6,0.25,0,0,2.25,2.25,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,12.31,106
+4.4,0,0,0,2,3,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,14.62,107
+4,0,0,0,2.25,2.75,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,16.43,108
+4.8,0,0,0,2.25,2.25,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0.25,18.39,109
+4.6,0,0,0.5,1.75,2.75,0,"Refine high-P10 / LCysteine / NaOH neighborhood with small ionic/surface probes",0,11,0,0,14.71,110
+4.6,0,0,0,2.25,2.5,0,"Local exploit: fine sweep in the high-performing neighborhood",0,12,0,0,18.67,111
+4.2,0,0,0,2.25,2.5,0,"Local exploit: fine sweep in the high-performing neighborhood",0,12,0,0,18.88,112
+4.4,0,0,0,2.25,2.25,0,"Local exploit: fine sweep in the high-performing neighborhood",0,12,0,0,18.49,113
+4.4,0,0,0,2,2.5,0,"Local exploit: fine sweep in the high-performing neighborhood",0,12,0,0,17.9,114
+4.4,0,0,0,2.5,2.5,0,"Local exploit: fine sweep in the high-performing neighborhood",0,12,0,0,16.35,115
+4.4,0,0,0,2.25,2.75,0,"Local exploit: fine sweep in the high-performing neighborhood",0,12,0,0,16.84,116
+4.4,0.25,0,0,2.25,2.5,0,"Trace PVP probes (dispersion vs blocking)",0,12,0,0,12.76,117
+4.6,0.25,0,0,2.25,2.5,0,"Trace PVP probes (dispersion vs blocking)",0,12,0,0,12.79,118
+4.4,0,0,0,2.25,2.5,0,"Trace sodium disilicate tuning (surface hydroxylation/passivation)",0,12,0,0.25,18.52,119
+4.6,0,0,0.25,2.25,2.5,0,"Trace ionic tuning (NaCl)",0,12,0,0,17.72,120
+5,0,0,0,2.5,2.5,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0,14.51,121
+5,0,0.25,0,2.5,2.25,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0,9.95,122
+5,0.25,0,0,2.5,2.25,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0,11.24,123
+5,0,0,0,2.5,2.25,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0.25,16.01,124
+5,0,0,0.25,2.5,2.25,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0,15.31,125
+5,0,0.25,0,2.25,2.5,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0,10.48,126
+5,0.25,0,0,2.25,2.5,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0,12.31,127
+5,0,0,0,2.25,2.5,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0.25,17.2,128
+5,0,0,0.25,2.25,2.5,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0,16.53,129
+5,0,0.25,0,2.25,2.25,0,"Exploit top P10 + NaOH + LCysteine neighborhood with trace ionic/surface probes",0,13,0,0,10.93,130
+4,0,0,0,3,2,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0,13.52,131
+4.2,0,0,0,3,1.75,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0,13.6,132
+4.4,0,0,0,3,1.5,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0,10.5,133
+4.6,0,0,0,3,1.25,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0,7.22,134
+4.8,0,0,0,3,1,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0,4.86,135
+5,0,0,0,3,0.75,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0,3.07,136
+4.4,0,0,0.75,3,1,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0,3.27,137
+4.6,0,0,0,3,0.75,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0.25,2.91,138
+4.8,0,0,0.25,3,0.5,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0.25,1.67,139
+5,0.25,0,0,3,0.5,0,"Test NaOH=3.00 mL across the high-P10 band + trace ionic/silicate/PVP probes",0,14,0,0,1.39,140
+4.8,0,0,0,2.5,2.5,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0,15.32,141
+5,0,0,0,2,2.75,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0,17.22,142
+5,0,0,0,2,2.75,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0.25,16.79,143
+5,0,0,0.25,2,2.75,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0,16.45,144
+5,0,0,0,2.5,2,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0.25,17.43,145
+5,0,0,0.25,2.5,2,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0.25,16.44,146
+5,0,0,0.5,2.5,2,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0,14.09,147
+4.8,0,0,0,2.5,2.25,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0.25,16.71,148
+5,0,0,0,2.25,2.25,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0.25,17.86,149
+4.8,0,0,0.25,2.5,2.25,0,"Local refinement in high-performing neighborhood with targeted ionic/silicate probes",0,15,0,0,16.01,150

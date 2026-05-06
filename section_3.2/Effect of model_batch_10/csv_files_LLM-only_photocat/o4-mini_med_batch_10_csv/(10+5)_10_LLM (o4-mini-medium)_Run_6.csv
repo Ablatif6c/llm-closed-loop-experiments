@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0,0,0,0,2,0,"P10 Load Ramp",0,1,0,0,2.82,1
+2,0,0,0,0,2,0,"P10 Load Ramp",0,1,0,0,4.33,2
+3,0,0,0,0,2,0,"P10 Load Ramp",0,1,0,0,5.59,3
+4,0,0,0,0,2,0,"P10 Load Ramp",0,1,0,0,5.69,4
+5,0,0,0,0,2,0,"P10 Load Ramp",0,1,0,0,4.84,5
+3,0,0,0,0,0,0,"L-Cysteine Gradient",0,1,0,0,1.93,6
+3,0,0,0,0,1.25,0,"L-Cysteine Gradient",0,1,0,0,5.17,7
+3,0,0,0,0,2.5,0,"L-Cysteine Gradient",0,1,0,0,5.7,8
+3,0,0,0,0,3.75,0,"L-Cysteine Gradient",0,1,0,0,6.6,9
+3,0,0,0,0,5,0,"L-Cysteine Gradient",0,1,0,0,2.38,10
+3,0,0,0,0,2,0,"Methylene Blue Screening",0,2,0,0,5.59,11
+3,0,0,0,0,2,0,"Methylene Blue Screening",0,2,0.5,0,0.13,12
+3,0,0,0,0,2,0,"Methylene Blue Screening",0,2,1,0,0.02,13
+3,0,0,0,0,2,0,"Methylene Blue Screening",0,2,2,0,0,14
+3,0,0,0,0,2,0,"Methylene Blue Screening",0,2,3,0,0,15
+3,0,0,0,0,2,0.5,"Binary Dye Ratios",0,2,1.5,0,0,16
+3,0,0,0,0,2,1,"Binary Dye Ratios",0,2,1,0,0.01,17
+3,0,0,0,0,2,1.5,"Binary Dye Ratios",0,2,0.5,0,0,18
+3,0,0,0,0,2,2,"Binary Dye Ratios",0,2,0,0,0,19
+3,0,0,0,0,2,0,"Binary Dye Ratios",0,2,2,0,0,20
+3,0,0,0,0,2,0,"SDS Concentration Study",0,3,0,0,5.59,21
+3,0,0.5,0,0,2,0,"SDS Concentration Study",0,3,0,0,1.55,22
+3,0,1,0,0,2,0,"SDS Concentration Study",0,3,0,0,0.2,23
+3,0,2,0,0,2,0,"SDS Concentration Study",0,3,0,0,0.02,24
+3,0,3,0,0,2,0,"SDS Concentration Study",0,3,0,0,0,25
+3,0,0,0,0,2,0,"NaCl Ionic Strength",0,3,0,0,5.59,26
+3,0,0,0.5,0,2,0,"NaCl Ionic Strength",0,3,0,0,7.58,27
+3,0,0,1,0,2,0,"NaCl Ionic Strength",0,3,0,0,8.32,28
+3,0,0,2,0,2,0,"NaCl Ionic Strength",0,3,0,0,6.08,29
+3,0,0,3,0,2,0,"NaCl Ionic Strength",0,3,0,0,2.59,30
+3,0,0,0,0,2,0,"NaOH pH Adjustment",0,4,0,0,5.59,31
+3,0,0,0,0.5,2,0,"NaOH pH Adjustment",0,4,0,0,8.64,32
+3,0,0,0,1,2,0,"NaOH pH Adjustment",0,4,0,0,9.93,33
+3,0,0,0,2,2,0,"NaOH pH Adjustment",0,4,0,0,17.42,34
+3,0,0,0,3,2,0,"NaOH pH Adjustment",0,4,0,0,10.61,35
+3,0,0,0,0,2,0,"Sodium Disilicate Titration",0,4,0,0,5.59,36
+3,0,0,0,0,2,0,"Sodium Disilicate Titration",0,4,0,0.5,7.06,37
+3,0,0,0,0,2,0,"Sodium Disilicate Titration",0,4,0,1,8.26,38
+3,0,0,0,0,2,0,"Sodium Disilicate Titration",0,4,0,2,9.28,39
+3,0,0,0,0,2,0,"Sodium Disilicate Titration",0,4,0,3,9.42,40
+3,0,0.5,0.5,0.5,1,0,"Balanced Multi-Additive Mix",0,5,1,0,0.03,41
+3.6,0,0.5,0.5,0.5,1,0,"Balanced Multi-Additive Mix",0,5,1,0,0.03,42
+4,0,0.5,0.5,0.5,1,0,"Balanced Multi-Additive Mix",0,5,1,0,0.02,43
+4.6,0,0.5,0.5,0.5,1,0,"Balanced Multi-Additive Mix",0,5,1,0,0.02,44
+5,0,0.5,0.5,0.5,1,0,"Balanced Multi-Additive Mix",0,5,1,0,0.02,45
+4,0,0.5,0.5,0,1,1,"High-Dye Focused Mix",0,5,1,0,0.02,46
+4,0,0.5,0.5,0,1,1.5,"High-Dye Focused Mix",0,5,0.5,0,0.01,47
+4,0,0.5,0.5,0,1,0.5,"High-Dye Focused Mix",0,5,1.5,0,0,48
+4,0,0.5,0.5,0,1,2,"High-Dye Focused Mix",0,5,0,0,0,49
+4,0,0.5,0.5,0,1,0,"High-Dye Focused Mix",0,5,2,0,0,50
+3.2,0,0,0,2,2,0,"pH and Salt Synergy",0,6,0,0,16.85,51
+3,0,0,0.25,2,2,0,"pH and Salt Synergy",0,6,0,0,17.61,52
+3,0,0,0.5,2,2,0,"pH and Salt Synergy",0,6,0,0,16.41,53
+3,0,0,0.75,2,2,0,"pH and Salt Synergy",0,6,0,0,14.2,54
+3,0,0,1,2,2,0,"pH and Salt Synergy",0,6,0,0,11.58,55
+3,0,0,0,2,1,0,"pH and L-Cysteine Variation",0,6,0,0,6.55,56
+3,0,0,0,2,1.5,0,"pH and L-Cysteine Variation",0,6,0,0,14.24,57
+3,0,0,0,2,2.5,0,"pH and L-Cysteine Variation",0,6,0,0,16.21,58
+3,0,0,0,2,3,0,"pH and L-Cysteine Variation",0,6,0,0,11.34,59
+2.8,0,0,0,2,2,0,"pH and L-Cysteine Variation",0,6,0,0,17.95,60
+2.4,0,0,0.25,2,2,0,"Fine‐tune P10 Load",0,7,0,0,18.54,61
+2.8,0,0,0.25,2,2,0,"Fine‐tune P10 Load",0,7,0,0,18.17,62
+3.2,0,0,0.25,2,2,0,"Fine‐tune P10 Load",0,7,0,0,17.01,63
+3.6,0,0,0.25,2,2,0,"Fine‐tune P10 Load",0,7,0,0,16.18,64
+4,0,0,0.25,2,2,0,"Fine‐tune P10 Load",0,7,0,0,16.32,65
+2.8,0,0,0.25,1.25,2,0,"Fine‐tune NaOH pH",0,7,0,0,11.51,66
+2.8,0,0,0.25,1.5,2,0,"Fine‐tune NaOH pH",0,7,0,0,14.15,67
+2.8,0,0,0.25,1.75,2,0,"Fine‐tune NaOH pH",0,7,0,0,16.99,68
+2.8,0,0,0.25,2.25,2,0,"Fine‐tune NaOH pH",0,7,0,0,16.94,69
+2.8,0,0,0.25,2.5,2,0,"Fine‐tune NaOH pH",0,7,0,0,14.57,70
+2,0,0,0.25,2,2,0,"Lower P10 Loading",0,8,0,0,17.29,71
+1.6,0,0,0.25,2,2,0,"Lower P10 Loading",0,8,0,0,14.71,72
+1.2,0,0,0.25,2,2,0,"Lower P10 Loading",0,8,0,0,11.85,73
+2.4,0,0,0.25,1.5,2,0,"Mixed Base Buffering",0,8,0,0.5,13.33,74
+2.4,0,0,0.25,1,2,0,"Mixed Base Buffering",0,8,0,1,11.38,75
+2.4,0,0,0.25,0.5,2,0,"Mixed Base Buffering",0,8,0,1.5,10.13,76
+2.4,0,0.25,0.25,2,2,0,"Low SDS Surfactant",0,8,0,0,10.96,77
+2.4,0,0.5,0.25,2,2,0,"Low SDS Surfactant",0,8,0,0,3.53,78
+2,0,0,0.5,2,2,0,"Elevated Ionic Strength",0,8,0,0,15.77,79
+2,0,0,0.75,2,2,0,"Elevated Ionic Strength",0,8,0,0,13.22,80
+2.4,0.25,0,0.25,2,2,0,"PVP Dispersion",0,9,0,0,12.51,81
+2.4,0.5,0,0.25,2,2,0,"PVP Dispersion",0,9,0,0,5.6,82
+2.4,0,0,0.25,2,2,0,"Rhodamine B Sensitization",0.25,9,0,0,2.83,83
+2.4,0,0,0.25,2,2,0,"Rhodamine B Sensitization",0.5,9,0,0,0.1,84
+2.2,0,0,0.25,2,2,0,"Fine-Tune P10 Load",0,9,0,0,18.13,85
+2.6,0,0,0.25,2,2,0,"Fine-Tune P10 Load",0,9,0,0,18.53,86
+2.4,0,0,0.25,2,1.75,0,"Fine-Tune L-Cysteine",0,9,0,0,15.84,87
+2.4,0,0,0.25,2,2.25,0,"Fine-Tune L-Cysteine",0,9,0,0,18.8,88
+2.4,0.25,0,0.25,2,2,0,"PVP + RhB Synergy",0.5,9,0,0,0.09,89
+2.4,0.5,0,0.25,2,2,0,"PVP + RhB Synergy",0.25,9,0,0,1.39,90
+2.4,0,0,0.25,2,2.5,0,"Fine-Tune LCysteine",0,10,0,0,16.6,91
+2.4,0,0,0.25,2,2.75,0,"Fine-Tune LCysteine",0,10,0,0,13.63,92
+2.4,0,0,0.25,1.5,2.25,0,"Fine-Tune NaOH pH",0,10,0,0,16.42,93
+2.4,0,0,0.25,1.75,2.25,0,"Fine-Tune NaOH pH",0,10,0,0,20.15,94
+2.4,0,0,0.25,2.25,2.25,0,"Fine-Tune NaOH pH",0,10,0,0,15.65,95
+2.4,0,0,0.25,2.5,2.25,0,"Fine-Tune NaOH pH",0,10,0,0,13.28,96
+2.4,0,0,0,2,2.25,0,"NaCl Effect",0,10,0,0,17.3,97
+2.4,0,0,0.5,2,2.25,0,"NaCl Effect",0,10,0,0,18.13,98
+2.4,0,0,0.25,2,2.25,0,"Mixed Base Buffering",0,10,0,0.5,15.72,99
+2.4,0,0,0.25,1.75,2.25,0,"Mixed Base Buffering",0,10,0,0.25,18.74,100
+2,0,0,0.25,1.75,2.25,0,"Local refinement around optimum",0,11,0,0,17.52,101
+2.2,0,0,0.25,1.75,2.25,0,"Local refinement around optimum",0,11,0,0,19.07,102
+2.6,0,0,0.25,1.75,2.25,0,"Local refinement around optimum",0,11,0,0,20.63,103
+2.8,0,0,0.25,1.75,2.25,0,"Local refinement around optimum",0,11,0,0,20.51,104
+2.4,0,0,0.25,1.75,2,0,"Local refinement around optimum",0,11,0,0,16.57,105
+2.4,0,0,0.25,1.75,2.5,0,"Local refinement around optimum",0,11,0,0,18.87,106
+2.2,0,0,0.25,2,2.25,0,"P10–NaOH synergy at higher pH",0,11,0,0,18.2,107
+2.6,0,0,0.25,2,2.25,0,"P10–NaOH synergy at higher pH",0,11,0,0,19.05,108
+2.4,0,0,0,1.75,2.25,0,"Zero salt control",0,11,0,0,17.68,109
+2.4,0.25,0,0.25,1.75,2.25,0,"Minimal PVP dispersion",0,11,0,0,13.5,110
+2.4,0,0,0.25,1.5,2.5,0,"Refined Local Ridge Sampling",0,12,0,0,17.59,111
+2.6,0,0,0.25,1.5,2,0,"Refined Local Ridge Sampling",0,12,0,0,13.51,112
+2.6,0,0,0.25,1.5,2.5,0,"Refined Local Ridge Sampling",0,12,0,0,17.89,113
+2.8,0,0,0.25,1.5,2.5,0,"Refined Local Ridge Sampling",0,12,0,0,17.84,114
+2.6,0,0,0.25,2,2.5,0,"Refined Local Ridge Sampling",0,12,0,0,17.05,115
+2.8,0,0,0.25,2,2.5,0,"Refined Local Ridge Sampling",0,12,0,0,17.29,116
+2.6,0,0,0.25,1.5,2.25,0,"Refined Local Ridge Sampling",0,12,0,0,17.21,117
+2.6,0,0,0.25,1.75,2,0,"Refined Local Ridge Sampling",0,12,0,0,16.9,118
+2.6,0,0,0.25,1.75,2.5,0,"Refined Local Ridge Sampling",0,12,0,0,19.17,119
+2.8,0,0,0.25,1.5,2.25,0,"Refined Local Ridge Sampling",0,12,0,0,17.59,120
+2.6,0,0,0,1.75,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0,18.16,121
+2.6,0,0,0.5,1.75,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0,20.13,122
+2.6,0,0,0.75,1.75,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0,17.27,123
+2.6,0,0,1,1.75,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0,13.71,124
+2.6,0,0,0.25,1.75,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0.25,19.31,125
+2.8,0,0,0.25,1.75,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0.25,19.41,126
+2.6,0,0,0.25,1.75,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0.5,16.93,127
+2.6,0,0,0.25,1.5,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0.25,16.77,128
+2.6,0,0,0.25,2,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0.25,18.13,129
+2.8,0,0,0.25,1.75,2.25,0,"Ionic Strength & Mixed-Base Sweep",0,13,0,0.5,17.31,130
+3,0,0,0.25,1.75,2.25,0,"High P10 & LCysteine Synergy",0,14,0,0,19.94,131
+3,0,0,0.5,1.75,2.25,0,"High P10 & LCysteine Synergy",0,14,0,0,19.59,132
+3,0,0,0.25,1.75,2,0,"High P10 & LCysteine Synergy",0,14,0,0,16.96,133
+3,0,0,0.5,1.75,2,0,"High P10 & LCysteine Synergy",0,14,0,0,16.54,134
+2.8,0,0,0.5,1.75,2.25,0,"High P10 & LCysteine Synergy",0,14,0,0,20.06,135
+2.8,0,0,0,1.75,2,0,"LCysteine Reduction & Ionic Strength",0,14,0,0,16.12,136
+2.8,0,0,0.5,1.75,2,0,"LCysteine Reduction & Ionic Strength",0,14,0,0,16.55,137
+2.6,0,0,0.75,1.75,2,0,"LCysteine Reduction & Ionic Strength",0,14,0,0,14.61,138
+2.6,0,0,0.5,1.75,2,0,"LCysteine Reduction & Ionic Strength",0,14,0,0,16.42,139
+2.6,0,0,0,1.75,2,0,"LCysteine Reduction & Ionic Strength",0,14,0,0,15.95,140
+2.6,0,0,0.25,1.5,2.25,0,"Buffer Base Composition Sweep",0,15,0,0.5,15.74,141
+2.6,0,0,0.25,1,2.25,0,"Buffer Base Composition Sweep",0,15,0,1,12.96,142
+2.6,0,0,0.25,0.5,2.25,0,"Buffer Base Composition Sweep",0,15,0,1.5,11.13,143
+2.6,0,0,0.25,0,2.25,0,"Buffer Base Composition Sweep",0,15,0,2,9.23,144
+2.6,0,0,0.5,1.5,2.25,0,"Buffer Base Composition Sweep",0,15,0,0.5,15.48,145
+2.6,0,0,0.5,1,2.25,0,"Buffer Base Composition Sweep",0,15,0,1,12.59,146
+2.6,0,0,0.5,0.5,2.25,0,"Buffer Base Composition Sweep",0,15,0,1.5,11.21,147
+2.6,0,0,0.5,0,2.25,0,"Buffer Base Composition Sweep",0,15,0,2,8.94,148
+2.6,0,0,0,1,2.25,0,"Buffer Base Composition Sweep",0,15,0,1,12.65,149
+2.6,0,0,0,0.5,2.25,0,"Buffer Base Composition Sweep",0,15,0,1.5,10.38,150

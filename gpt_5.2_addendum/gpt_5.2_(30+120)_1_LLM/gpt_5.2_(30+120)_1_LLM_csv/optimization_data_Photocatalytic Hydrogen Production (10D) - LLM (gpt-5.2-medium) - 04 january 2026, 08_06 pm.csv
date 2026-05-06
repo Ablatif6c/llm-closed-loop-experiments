@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0,5,0,"Baseline donor-only: high L-cysteine",0,1,0,0,2.38,1
+3,0,0,0,1,4,0,"Cysteine + NaOH (moderate base)",0,2,0,0,11.74,2
+3,0,0,0,0,4,0,"Cysteine + sodium disilicate (moderate disilicate)",0,3,0,1,7.1,3
+3,0,0,0,1,3,0,"Triad synergy: cysteine + NaOH + disilicate",0,4,0,1,15.6,4
+3,0,0,0,1.25,2.5,0,"Balanced bases: higher NaOH and disilicate with moderate cysteine",0,5,0,1.25,13.33,5
+3,0,0,0,0.5,2,0,"Disilicate-forward (2.5 mL) with some NaOH",0,6,0,2.5,11.87,6
+3,0,0,0,0.5,1.5,0,"High disilicate (3.0 mL) + low NaOH + low-moderate cysteine",0,7,0,3,13.45,7
+3,0,0,0,0.5,1,0,"Very high disilicate (3.5 mL) + low cysteine",0,8,0,3.5,12.54,8
+3,0,0,0,0.5,0.5,0,"Extreme disilicate (4.0 mL) + minimal cysteine",0,9,0,4,7.6,9
+3,0,0,0,0,0,0,"Disilicate-only (no cysteine)",0,10,0,5,3.26,10
+3,0,0,0,5,0,0,"NaOH-only (no cysteine)",0,11,0,0,0.12,11
+3,0,0,0.5,0,3.5,0,"Add ionic strength: cysteine + disilicate + NaCl",0,12,0,1,8.11,12
+3,0,0,0.5,1,3.5,0,"Add ionic strength: cysteine + NaOH + NaCl",0,13,0,0,16.93,13
+3,0,0,0.5,0,3,0,"Mixed base + salt: cysteine + disilicate + NaCl (higher disilicate)",0,14,0,1.5,8.65,14
+3,0,0,0.5,0.5,3,0,"Full core mix + NaCl",0,15,0,1,13.58,15
+3,0,0,0,0,2.75,0,"Low-dose Rhodamine B probe in core region",0.25,16,0,2,1.81,16
+3,0,0,0,0,2.75,0,"Low-dose Methylene Blue probe in core region",0,17,0.25,2,1.58,17
+3,0,0,0,0,2.75,0.25,"Low-dose Acid Red 87 probe in core region",0,18,0,2,3.36,18
+3,0,0,0,2,2.75,0,"Dye probe under NaOH-dominant base (MB)",0,19,0.25,0,1.81,19
+3,0,0,0,2,2.75,0,"Dye probe under NaOH-dominant base (Rhodamine B)",0.25,20,0,0,2.63,20
+3,0,0.25,0,0,2.75,0,"Low-dose SDS probe in core region",0,21,0,2,4.96,21
+3,0.25,0,0,0,2.75,0,"Low-dose PVP probe in core region",0,22,0,2,7.4,22
+3,0,0.25,0,1,2.5,0,"SDS in mixed-base core (surface-blocking stress test)",0,23,0,1.25,9.31,23
+3,0.25,0,0,1,2.5,0,"PVP in mixed-base core (surface-blocking stress test)",0,24,0,1.25,11.04,24
+1,0,0,0,0.5,2.5,0,"P10 mass sweep (1.0 mg) at promising liquid formulation",0,25,0,2,6.53,25
+2,0,0,0,0.5,2.5,0,"P10 mass sweep (2.0 mg) at promising liquid formulation",0,26,0,2,9.87,26
+3,0,0,0,0.5,2.5,0,"P10 mass sweep (3.0 mg) at promising liquid formulation",0,27,0,2,10.74,27
+4,0,0,0,0.5,2.5,0,"P10 mass sweep (4.0 mg) at promising liquid formulation",0,28,0,2,10,28
+5,0,0,0,0.5,2.5,0,"P10 mass sweep (5.0 mg) at promising liquid formulation",0,29,0,2,9.87,29
+3,0,0,0.5,0.5,2,0,"Promising liquid formulation + NaCl (ionic strength add-on)",0,30,0,2,11.01,30
+3,0,0,0.5,1,3.25,0,"Local NaOH×disilicate synergy near current best",0,31,0,0.25,15.64,31
+3,0,0,3,0.5,1.5,0,"High ionic strength regime (NaCl-forward) with donor + base",0,32,0,0,6.18,32
+3.2,0,0,0.5,1,3.5,0,"P10 loading may still be limiting at the current best liquid formulation",0,33,0,0,16.72,33
+3,0,0,0.5,1.25,3.25,0,"Local NaOH increase with slight cysteine decrease (fixed 5 mL)",0,34,0,0,14.07,34
+3,0,0,0.75,1,3.25,0,"Narrow optimal NaCl window around the current best (test slightly higher NaCl)",0,35,0,0,13.94,35
+3,0,0,0.25,1,3.75,0,"Salt may be slightly overdosed at the current best (test lower NaCl, higher cysteine)",0,36,0,0,16.11,36
+3,0,0,0.25,1,3.5,0,"NaCl→sodium disilicate partial substitution at fixed LCys/NaOH",0,37,0,0.25,17.05,37
+3,0,0,0,1,3.5,0,"NaCl→sodium disilicate full substitution at fixed LCys/NaOH",0,38,0,0.5,14.27,38
+3,0,0,0.25,1.25,3.5,0,"Higher NaOH at fixed high cysteine (pH-kinetics probe)",0,39,0,0,14.38,39
+3.4,0,0,0.25,1,3.5,0,"P10 loading scan at best liquid composition (photon absorption/active site limitation)",0,40,0,0.25,16.61,40
+3,0,0,0.25,1.25,3.25,0,"Disilicate enables higher NaOH at slightly lower cysteine (maintain NaCl)",0,41,0,0.25,14.97,41
+3,0,0,0.5,0.75,3.5,0,"Higher ionic strength with slightly lower NaOH while keeping disilicate dopant",0,42,0,0.25,16.78,42
+3,0,0,0.25,0.75,3.75,0,"Slightly lower NaOH with higher LCysteine (pH–donor ridge)",0,43,0,0.25,15.58,43
+3,0,0,0.25,1,3.25,0,"Higher disilicate dopant while retaining some NaCl (interaction test)",0,44,0,0.5,15.32,44
+3,0,0,0.25,0.5,4,0,"Lower NaOH (0.5) + higher LCysteine at fixed NaCl/disilicate dopant",0,45,0,0.25,13.26,45
+3,0,0,0.5,0.5,3.75,0,"Higher NaCl (0.5) + disilicate dopant under lower NaOH",0,46,0,0.25,15.61,46
+2.8,0,0,0.25,1,3.5,0,"Slightly lower P10 mitigates self-shading/aggregation at the best liquid recipe",0,47,0,0.25,17.06,47
+3,0,0,0,1,3.75,0,"NaCl is essential beyond ionic strength (test NaCl→LCysteine replacement at fixed disilicate dopant)",0,48,0,0.25,14.65,48
+2.6,0,0,0.25,1,3.5,0,"P10 has a local optimum slightly below 2.8 mg at the best liquid recipe",0,49,0,0.25,16.79,49
+2.8,0,0,0.5,1,3.5,0,"Disilicate dopant may be replaceable by slightly higher NaCl without losing HER (at improved P10)",0,50,0,0,16.95,50
+2.4,0,0,0.25,1,3.5,0,"P10 self-shading minimum below 2.8 mg",0,51,0,0.25,16.27,51
+2.8,0,0,0.5,0.75,3.5,0,"pH–ionic strength ridge: slightly lower NaOH with higher NaCl",0,52,0,0.25,16.26,52
+2.8,0,0,0.25,1,3.5,0,"Silicate is not required at the optimum (ablation at best settings)",0,53,0,0,18.12,53
+2.8,0,0,0.5,1,3.25,0,"NaCl×silicate synergy at moderate ionic strength (keep NaOH optimal)",0,54,0,0.25,15.72,54
+2.8,0,0,0,1,3.5,0,"NaCl is not required (chloride may be slightly inhibitory at the new optimum)",0,55,0,0,17.22,55
+2.8,0,0,0.25,0.75,3.5,0,"Slightly lower base improves kinetics/selectivity (NaOH ridge below 1.0 mL)",0,56,0,0,16.75,56
+3,0,0,0.25,1,3.5,0,"P10 slightly higher is beneficial when silicate is removed",0,57,0,0,17.98,57
+2.8,0,0,0.25,1,3.75,0,"Extra donor (LCysteine) improves rate at fixed optimal base/salt",0,58,0,0,15.98,58
+2.8,0.25,0,0.25,1,3.5,0,"Small PVP may improve dispersion at the true optimum",0,59,0,0,13.42,59
+3.2,0,0,0.25,1,3.5,0,"Higher P10 loading may outperform 2.8 mg when silicate is removed",0,60,0,0,17.47,60
+3,0,0,0,1,3.5,0,"Chloride-free optimum at higher P10",0,61,0,0,17.08,61
+3.4,0,0,0,1,3.5,0,"Chloride-free optimum at higher P10",0,62,0,0,15.54,62
+2.6,0,0,0.25,1,3.5,0,"P10 slightly lower than 2.8 mg may reduce self-shading at optimal liquid recipe",0,63,0,0,17.83,63
+2.8,0,0,0.25,1,3.25,0,"LCysteine slightly below 3.5 mL could be a donor optimum (reduce over-donor/surface blocking)",0,64,0,0,16.78,64
+2.2,0,0,0.25,1,3.5,0,"Lower P10 mitigates self-shading at the true optimum liquid recipe",0,65,0,0,16.34,65
+2.4,0,0,0.25,1,3.5,0,"Lower P10 mitigates self-shading at the true optimum liquid recipe",0,66,0,0,17.2,66
+2.8,0,0,0.25,0.5,3.5,0,"Hidden low-NaOH ridge at otherwise-optimal recipe",0,67,0,0,14.52,67
+2.8,0,0,0.5,0.5,3.5,0,"Low base + higher ionic strength compensation",0,68,0,0,14.91,68
+2.8,0,0.25,0.25,1,3.5,0,"Minimal SDS improves dispersion at the true optimum (without blocking active sites)",0,69,0,0,10.31,69
+3,0,0.25,0.25,1,3.5,0,"Minimal SDS improves dispersion at the true optimum (without blocking active sites)",0,70,0,0,10.41,70
+2.8,0,0,0.25,1,3.5,0,"Dye-sensitization at the true optimum may unlock higher HER",0,71,0.25,0,1.64,71
+2.8,0,0,0.25,1,3.5,0.25,"Dye-sensitization at the true optimum may unlock higher HER",0,72,0,0,7.79,72
+2.6,0,0,0,1,3.5,0,"Chloride-free at lower P10 loading",0,73,0,0,16.87,73
+2.6,0,0,0.5,1,3.5,0,"Higher ionic strength at lower P10 loading",0,74,0,0,16.71,74
+2.2,0,0,0,1.5,3,0,"LCysteine–NaOH compensation ridge (high NaOH, reduced donor) at lower P10",0,75,0,0,14.53,75
+2.4,0,0,0,1.25,3,0,"Test ridge at slightly higher P10 with moderate-high NaOH",0,76,0,0,15.8,76
+2.8,0,0,0,1,3.5,0,"Silicate as chloride-free ionic strength/pH modulator",0,77,0,0.25,16.03,77
+2.8,0.25,0,0.25,1,3.25,0,"PVP dispersion benefit under slightly reduced donor coverage",0,78,0,0,12.21,78
+2.8,0,0,0.75,0.75,3.5,0,"Ionic-strength compensated ridge (NaCl↑, NaOH↓) at fixed LCysteine",0,79,0,0,14.97,79
+3,0,0,0.75,0.75,3.5,0,"Ionic-strength compensated ridge (NaCl↑, NaOH↓) at fixed LCysteine",0,80,0,0,15.55,80
+3.4,0,0,0.25,1,3.5,0,"Higher P10 at the established best liquid recipe",0,81,0,0,16.83,81
+3.6,0,0,0.25,1,3.5,0,"Higher P10 at the established best liquid recipe",0,82,0,0,16.31,82
+2.6,0,0,0.25,1,3,0,"Lower LCysteine with slightly lower P10 increases effective photon/active-site utilization",0,83,0,0,15.36,83
+2.6,0,0,0,1,3,0,"Lower LCysteine with slightly lower P10 increases effective photon/active-site utilization",0,84,0,0,14.83,84
+2.8,0,0,0.25,1.25,3.25,0,"High-NaOH / lower-LCysteine compensation ridge",0,85,0,0,15.22,85
+2.8,0,0,0.25,1.5,3,0,"High-NaOH / lower-LCysteine compensation ridge",0,86,0,0,13.55,86
+3,0,0,0.25,1,3.25,0,"Higher P10 shifts donor optimum slightly lower",0,87,0,0,16.75,87
+2.6,0,0,0.25,0.75,3.5,0,"Lower P10 shifts base optimum slightly lower (NaOH 0.75 ridge)",0,88,0,0,16.42,88
+2.8,0,0,0.25,1.25,3.5,0,"Higher-NaOH ridge at optimal donor loading",0,89,0,0,14.49,89
+2.8,0,0,0,1.25,3.5,0,"Salt-dependence of higher pH (NaOH=1.25)",0,90,0,0,13.91,90
+3.2,0,0,0,1,3.5,0,"Chloride-free ridge at higher P10",0,91,0,0,16.42,91
+2.8,0,0,0.25,0.75,3.75,0,"Donor-up / base-down compensation near optimum",0,92,0,0,15.31,92
+2.8,0,0,0,0.75,3.5,0,"Chloride-free, slightly lower base may outperform NaCl=0.25 optimum",0,93,0,0,15.33,93
+2.8,0,0,0,1,3.75,0,"Donor optimum may shift upward when NaCl is removed",0,94,0,0,15.21,94
+2.8,0,0,0.5,0.75,3.5,0,"Salt-base tradeoff without disilicate (higher NaCl, lower NaOH)",0,95,0,0,16.51,95
+2.8,0,0,0.5,1,3.25,0,"Higher NaCl with slightly reduced donor (no disilicate)",0,96,0,0,16.15,96
+2.8,0,0,0,1,3.25,0,"Salt-free donor optimum shift (LCysteine↓ when NaCl=0)",0,97,0,0,15.51,97
+3,0,0,0,1,3.25,0,"Salt-free donor optimum shift (LCysteine↓ when NaCl=0)",0,98,0,0,15.81,98
+3.8,0,0,0.5,0.5,3,0,"High P10 with reduced donor/base plus moderate salt (alternate ridge)",0,99,0,0,12.96,99
+3.8,0,0,0.5,0.75,3,0,"High P10 with reduced donor/base plus moderate salt (alternate ridge)",0,100,0,0,13.35,100
+2.4,0,0,0,1,3.5,0,"Lower P10 shifts optimal ionic strength (NaCl=0)",0,101,0,0,16.18,101
+2.4,0,0,0.5,1,3.5,0,"Lower P10 shifts optimal ionic strength (NaCl=0.5)",0,102,0,0,16.21,102
+2.6,0,0,0.25,1,3.75,0,"Lower P10 + higher cysteine at best NaCl (compensation ridge)",0,103,0,0,15.49,103
+2.6,0,0,0,1,3.75,0,"Salt ablation at higher cysteine (is NaCl still needed?)",0,104,0,0,14.83,104
+3,0,0,0.5,0.75,3.5,0,"NaOH–NaCl tradeoff at higher P10 loading",0,105,0,0,16.9,105
+2.8,0,0,0.5,1.25,3.25,0,"Higher base with reduced donor (avoid donor over-coverage)",0,106,0,0,14.19,106
+3,0,0,0.25,0.75,3.5,0,"Lower-NaOH ridge at higher P10 (no additives)",0,107,0,0,16.85,107
+3,0,0,0.25,0.75,3.5,0,"Silicate-buffered low-NaOH ridge",0,108,0,0.25,16.55,108
+2.8,0,0,1,1,3,0,"High-ionic-strength / reduced-donor ridge",0,109,0,0,10.87,109
+2.8,0,0,1.25,0.75,3,0,"High-ionic-strength / reduced-donor ridge",0,110,0,0,9.28,110
+2.2,0,0,0,2.25,0.5,0,"High-alkalinity (NaOH + disilicate) regime with minimal donor",0,111,0,2,1.04,111
+2.8,0,0,0,2,1,0,"High-alkalinity (NaOH + disilicate) regime with minimal donor",0,112,0,2,3.89,112
+3.2,0,0,0.25,1,3.25,0,"Higher P10 with slightly reduced donor (avoid donor over-coverage)",0,113,0,0,16.64,113
+3.2,0,0,0.25,0.75,3.5,0,"Base-down / P10-up ridge (reduce recombination at slightly lower alkalinity)",0,114,0,0,16.79,114
+2.8,0,0,0.25,0.75,3.5,0,"Buffered low-NaOH ridge (silicate-assisted)",0,115,0,0.25,16.34,115
+2.8,0,0,0.25,0.75,4,0,"Donor–base compensation at lower NaOH (max donor within 5 mL)",0,116,0,0,12.75,116
+2.8,0,0,0.75,1,3.25,0,"Higher ionic strength with slightly reduced donor",0,117,0,0,14.06,117
+2.8,0,0,0.25,0.75,3.5,0,"Silicate buffering/surface tuning at slightly lower NaOH",0,118,0,0.5,15.17,118
+2.8,0.25,0,0,1,3.5,0,"PVP beneficial only without chloride (reduced adsorption/bridging)",0,119,0,0,12.66,119
+2.8,0,0.25,0,1,3.5,0,"SDS beneficial only without chloride (micellar dispersion without site blocking)",0,120,0,0,9.74,120
+2.8,0,0,0.25,1,3.25,0,"Silicate becomes beneficial only at slightly lower LCysteine (reduced surface blocking)",0,121,0,0.25,16.07,121
+3,0,0,0.25,1,3.25,0,"Silicate becomes beneficial only at slightly lower LCysteine (reduced surface blocking)",0,122,0,0.25,16.14,122
+2.8,0,0,0.25,1,3,0,"High-disilicate + reduced cysteine at NaOH-optimum (buffer/ionic environment unlocks new ridge)",0,123,0,0.75,15.56,123
+2.8,0,0,0.25,0.75,3.25,0,"High-disilicate + reduced cysteine at NaOH-optimum (buffer/ionic environment unlocks new ridge)",0,124,0,0.75,14.37,124
+3.2,0,0,0.25,1,3.5,0,"Silicate dopant beneficial only at higher P10 loading",0,125,0,0.25,16.84,125
+2.8,0,0,0,1,4,0,"Chloride-free, max-donor filling to 5 mL",0,126,0,0,11.47,126
+2.8,0,0,0.25,1,3.5,0,"Rhodamine sensitization at the true optimum (fills remaining 0.25 mL)",0.25,127,0,0,2.52,127
+2.4,0,0,0.25,1.25,3.5,0,"Base optimum may shift higher at lower P10 loading",0,128,0,0,14.21,128
+2,0,0,0.25,1,3.5,0,"Lower P10 reduces self-shading while keeping optimal donor/base/salt chemistry",0,129,0,0,15.39,129
+2,0,0,0,1,3.5,0,"Lower P10 reduces self-shading while keeping optimal donor/base/salt chemistry",0,130,0,0,14.47,130
+3.2,0,0,0.25,0.75,3.5,0,"Buffer-assisted low-NaOH ridge at higher P10 (NaCl=0.25)",0,131,0,0.25,16.71,131
+3.2,0,0,0.5,0.75,3.5,0,"Salt–buffer synergy under low NaOH at higher P10 (NaCl=0.5)",0,132,0,0.25,17.3,132
+3.4,0,0,0.5,0.75,3.5,0,"Push P10 higher on the salt+silicate / low-NaOH ridge",0,133,0,0.25,17.93,133
+3.4,0,0,0.75,0.75,3.25,0,"Test whether higher ionic strength improves the low-NaOH ridge when donor is slightly reduced",0,134,0,0.25,14.62,134
+3.6,0,0,0.5,0.75,3.5,0,"Extend the low-NaOH + salt + silicate ridge to higher P10",0,135,0,0.25,18.7,135
+3.8,0,0,0.5,0.75,3.5,0,"Extend the low-NaOH + salt + silicate ridge to higher P10",0,136,0,0.25,19.62,136
+4,0,0,0.5,0.75,3.5,0,"Push P10 higher on the low-NaOH + NaCl + silicate ridge",0,137,0,0.25,20.53,137
+4.2,0,0,0.5,0.75,3.5,0,"Push P10 higher on the low-NaOH + NaCl + silicate ridge",0,138,0,0.25,21.21,138
+4.6,0,0,0.5,0.75,3.5,0,"Continue P10-up sweep on the low-NaOH + NaCl + disilicate ridge",0,139,0,0.25,21.12,139
+5,0,0,0.5,0.75,3.5,0,"Continue P10-up sweep on the low-NaOH + NaCl + disilicate ridge",0,140,0,0.25,19.09,140
+4.4,0,0,0.5,0.75,3.5,0,"Fine-tune P10 peak on the low-NaOH + NaCl + silicate ridge",0,141,0,0.25,21.44,141
+4.4,0,0,0.25,0.75,3.75,0,"Donor–ionic strength tradeoff at high P10 (keep ridge pH/silicate)",0,142,0,0.25,19.9,142
+4.4,0,0,0.75,0.5,3.5,0,"Lower-NaOH / higher-NaCl compensation at peak P10",0,143,0,0.25,20.61,143
+4.4,0,0,0.5,0.5,3.5,0,"Lower-NaOH / higher-silicate buffering at peak P10",0,144,0,0.5,20.5,144
+4.4,0,0,0.5,0.75,3.25,0,"Donor slightly high at the peak; reduce LCysteine while holding salt/base/silicate ridge",0,145,0,0.25,17.99,145
+4.4,0,0,0.5,0.75,3.5,0,"Silicate ablation at high P10 (is 0.25 mL disilicate truly required?)",0,146,0,0,19.45,146
+4.4,0,0,0.25,1,3.5,0,"Higher NaOH with reduced chloride at peak P10",0,147,0,0.25,18.49,147
+4.4,0,0,0.25,0.75,3.5,0,"Silicate-forward buffering/ionic strength substitution",0,148,0,0.5,21.36,148
+4.6,0,0,0.25,0.5,3.75,0,"Lower-NaOH (0.50) + higher LCysteine (3.75) ridge at high P10",0,149,0,0.5,19.98,149
+4.6,0,0,0.75,0.5,3.75,0,"Lower-NaOH (0.50) + higher LCysteine (3.75) ridge at high P10",0,150,0,0,20.4,150

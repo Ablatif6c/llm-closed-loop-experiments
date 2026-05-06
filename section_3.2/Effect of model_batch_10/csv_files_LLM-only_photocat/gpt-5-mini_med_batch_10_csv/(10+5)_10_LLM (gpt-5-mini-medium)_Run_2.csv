@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0,0,0,0,0.5,0,"P10 loading improves HER up to optimum",0,1,0,0,2.32,1
+2,0,0,0,0,1,0,"P10 loading improves HER up to optimum",0,1,0,0,4.8,2
+3,0,0,0,0,1.5,0,"P10 loading improves HER up to optimum",0,1,0,0,5.05,3
+4,0,0,0,0,2,0,"P10 loading improves HER up to optimum",0,1,0,0,5.69,4
+5,0,0,0,0,2.5,0,"P10 loading improves HER up to optimum",0,1,0,0,4.83,5
+1,0,0,0,0,3,0,"Low P10 but saturating SED effects",0,1,0,0,3.83,6
+1,0,0,0,0,4,0,"Low P10 but saturating SED effects",0,1,0,0,5.66,7
+1,0,0,0,0,5,0,"Low P10 but saturating SED effects",0,1,0,0,1.19,8
+1,0,0,0.5,0,2.5,0,"Low P10 but saturating SED effects",0,1,0,0,3.49,9
+1,0,0,0,0.5,3.5,0,"Low P10 but saturating SED effects",0,1,0,0,9.54,10
+3,0,0.5,0,0,1,0,"Dyes as beneficial photosensitizers (low conc)",0,2,1,0,0.02,11
+3,0,0.5,0,0,1,0,"Dyes as beneficial photosensitizers (low conc)",1,2,0,0,0.04,12
+3,0,0.5,0,0,1,1,"Dyes as beneficial photosensitizers (low conc)",0,2,0,0,0.28,13
+3,0,0.5,0,0,1.5,0,"Dyes as beneficial photosensitizers (low conc)",0,2,0.5,0,0.09,14
+3,0,0.25,0,0,2,0,"Dyes as beneficial photosensitizers (low conc)",0,2,0.5,0,0.1,15
+3,0,0.5,0,0,0,0,"Dyes as sacrificial substrates at high conc",0,2,3,0,0,16
+3,0,0.5,0,0,0,0,"Dyes as sacrificial substrates at high conc",3,2,0,0,0,17
+3,0,0.5,0,0,0,3,"Dyes as sacrificial substrates at high conc",0,2,0,0,0,18
+3,0,0,0,0,0,0,"Dyes as sacrificial substrates at high conc",0,2,4,0,0,19
+3,0,0,0,0,0,0,"Dyes as sacrificial substrates at high conc",2,2,2.5,0,0,20
+3,0.5,1,0,0,1.5,0,"Moderate surfactant/PVP improves dispersion",0,3,0,0,0.42,21
+3,1,0.5,0,0,1.5,0,"Moderate surfactant/PVP improves dispersion",0,3,0,0,1.57,22
+3,0,1.5,0,0,1,0,"Moderate surfactant/PVP improves dispersion",0,3,0.5,0,0.03,23
+3,1.5,0,0,0,1,0,"Moderate surfactant/PVP improves dispersion",0.5,3,0,0,0.11,24
+3,0.5,0.5,0,0,2,0,"Moderate surfactant/PVP improves dispersion",0,3,0,0,1.41,25
+3,0,3,0,0,0,0,"High surfactant/PVP passivates sites (negative)",0,3,0,0,0.01,26
+3,3,0,0,0,0,0,"High surfactant/PVP passivates sites (negative)",0,3,0,0,0.14,27
+3,1,2.5,0,0,0,0,"High surfactant/PVP passivates sites (negative)",0,3,0,0,0.01,28
+3,2,2,0,0,0,0,"High surfactant/PVP passivates sites (negative)",0,3,0,0,0,29
+3,2.5,1.5,0,0,0,0,"High surfactant/PVP passivates sites (negative)",0,3,0,0,0,30
+3,0,0,0,1,1.5,0,"Mild basic pH improves HER with SED",0,4,0,0,9.4,31
+3,0,0,0,0,1.5,0,"Mild basic pH improves HER with SED",0,4,0,1,9.02,32
+2,0,0,0.5,1,2,0,"Mild basic pH improves HER with SED",0,4,0,0,7.22,33
+4,0,0,0,0,1,0,"Mild basic pH improves HER with SED",0,4,0,1.5,9.81,34
+3,0,0,0.5,0.5,2.5,0,"Mild basic pH improves HER with SED",0,4,0,0,11.67,35
+3,0,0,0,3,0,0,"Strong basic/silicate conditions harm HER",0,4,0,0,0.29,36
+3,0,0,0,0,0,0,"Strong basic/silicate conditions harm HER",0,4,0,3,4.15,37
+3,0,0,1,2.5,0,0,"Strong basic/silicate conditions harm HER",0,4,0,0,0.38,38
+3,0,0,1.5,0,0,0,"Strong basic/silicate conditions harm HER",0,4,0,2,2.65,39
+3,0,0,0,4,0,0,"Strong basic/silicate conditions harm HER",0,4,0,0,0.21,40
+3,0,0,0,0,0,0,"Controls and replicates (baseline)",0,5,0,0,1.93,41
+3,0,0,0,0,2,0,"Controls and replicates (baseline)",0,5,0,0,5.59,42
+3,0,0,0,0,2,0,"Controls and replicates (baseline)",0,5,0,0,5.59,43
+3,0,0.5,0,0,1,0,"Controls and replicates (baseline)",0,5,1,0,0.02,44
+3,1,1,0,0,1,0,"Controls and replicates (baseline)",0,5,0,0,0.43,45
+5,0,0,0,0,2,0,"Promising high-yield combinations",0,5,0.5,0,0.15,46
+4,0.5,0.5,0,0,2,0,"Promising high-yield combinations",0,5,0,0,1.54,47
+4,0,0,0,0.5,1.5,0,"Promising high-yield combinations",0,5,0.5,0,0.23,48
+5,0,0,0,0,1,0,"Promising high-yield combinations",1,5,0,0,0.02,49
+4,0,0,0,0.5,2.5,0,"Promising high-yield combinations",0,5,0,0.5,11.57,50
+3,0,0,0.5,0.5,2.25,0,"Refine around P10≈3 mg with mild NaOH and moderate LCysteine",0,6,0,0,11.91,51
+2.8,0,0,0,0.5,2.5,0,"Refine around P10≈3 mg with mild NaOH and moderate LCysteine",0,6,0,0,9.21,52
+3.2,0,0,0.25,0.75,2,0,"Refine around P10≈3 mg with mild NaOH and moderate LCysteine",0,6,0,0,11.26,53
+3,0,0,0,0.25,2.75,0,"Refine around P10≈3 mg with mild NaOH and moderate LCysteine",0,6,0,0,8.06,54
+3.4,0,0,0,0.5,3,0,"Refine around P10≈3 mg with mild NaOH and moderate LCysteine",0,6,0,0,11.74,55
+3,0,0,0.5,0,2.5,0,"Refine around P10≈3 mg using sodium disilicate (silicate) as pH/surface modifier",0,6,0,0.5,8.46,56
+2.8,0,0,0.25,0,2.25,0,"Refine around P10≈3 mg using sodium disilicate (silicate) as pH/surface modifier",0,6,0,0.75,8.04,57
+3.2,0,0,0,0,2,0,"Refine around P10≈3 mg using sodium disilicate (silicate) as pH/surface modifier",0,6,0,1,8.52,58
+3,0,0,0,0,2.75,0,"Refine around P10≈3 mg using sodium disilicate (silicate) as pH/surface modifier",0,6,0,0.5,6.64,59
+3.4,0,0,0,0,3,0,"Refine around P10≈3 mg using sodium disilicate (silicate) as pH/surface modifier",0,6,0,1.5,9.21,60
+2.6,0,0,0.5,0.5,2.25,0,"NaOH tuning around P10≈3 mg and LCysteine 2.0–3.0 mL",0,7,0,0,10.76,61
+2.6,0,0,0.25,0.75,2.75,0,"NaOH tuning around P10≈3 mg and LCysteine 2.0–3.0 mL",0,7,0,0,12.27,62
+3.8,0,0,0,0.5,2.5,0,"NaOH tuning around P10≈3 mg and LCysteine 2.0–3.0 mL",0,7,0,0,10.09,63
+3.2,0,0,0.25,1,2.25,0,"NaOH tuning around P10≈3 mg and LCysteine 2.0–3.0 mL",0,7,0,0,13.05,64
+3,0,0,0.5,0.25,2,0,"NaOH tuning around P10≈3 mg and LCysteine 2.0–3.0 mL",0,7,0,0,10.31,65
+2.4,0,0,0.25,0,2.5,0,"Sodium disilicate as alternative pH/surface modifier",0,7,0,1.25,8.33,66
+3.6,0,0,0.5,0,2.25,0,"Sodium disilicate as alternative pH/surface modifier",0,7,0,0.75,9.67,67
+3,0,0,0.25,0,2,0,"Sodium disilicate as alternative pH/surface modifier",0,7,0,1.5,9.92,68
+2.8,0,0,0.5,0,3,0,"Sodium disilicate as alternative pH/surface modifier",0,7,0,0.5,7.27,69
+3.4,0,0,0,0,2.75,0,"Sodium disilicate as alternative pH/surface modifier",0,7,0,1,8.05,70
+3,0,0,0.25,1.25,2.25,0,"NaOH micro-tuning near current best",0,8,0,0,14.45,71
+3.4,0,0,0.25,0.75,2.25,0,"NaOH micro-tuning near current best",0,8,0,0,12.19,72
+2.8,0,0,0.25,0.5,2.75,0,"NaOH micro-tuning near current best",0,8,0,0,10.44,73
+3.6,0,0,0.25,0.75,2,0,"NaOH micro-tuning near current best",0,8,0,0,12.64,74
+2.8,0,0,0,0.5,3,0,"NaOH micro-tuning near current best",0,8,0,0,10.54,75
+3.2,0,0,0.25,0,2.5,0,"Low–moderate sodium disilicate instead of NaOH",0,8,0,0.5,7.99,76
+3,0,0,0.5,0,2.25,0,"Low–moderate sodium disilicate instead of NaOH",0,8,0,1,9.2,77
+3.4,0,0,0.25,0,2,0,"Low–moderate sodium disilicate instead of NaOH",0,8,0,1.25,10.19,78
+2.6,0,0,0.25,0,2.75,0,"Low–moderate sodium disilicate instead of NaOH",0,8,0,0.75,7.4,79
+3.8,0,0,0.25,0,2.25,0,"Low–moderate sodium disilicate instead of NaOH",0,8,0,0.5,8.49,80
+3,0,0,0.25,1.5,2.25,0,"NaOH micro-tuning near the best region",0,9,0,0,17.64,81
+3.2,0,0,0.25,1.25,2.25,0,"NaOH micro-tuning near the best region",0,9,0,0,14.92,82
+3.4,0,0,0.25,1,2.5,0,"NaOH micro-tuning near the best region",0,9,0,0,14,83
+2.8,0,0,0.25,1.25,2.5,0,"NaOH micro-tuning near the best region",0,9,0,0,15.21,84
+3.6,0,0,0.25,1,2.25,0,"NaOH micro-tuning near the best region",0,9,0,0,14.07,85
+3,0,0,0.25,0,2.25,0,"Low sodium-disilicate parallel arm",0,9,0,1.5,9.33,86
+3.2,0,0,0.25,0,2.5,0,"Low sodium-disilicate parallel arm",0,9,0,1,8.67,87
+3.4,0,0,0.25,0,2.25,0,"Low sodium-disilicate parallel arm",0,9,0,0.75,8.76,88
+2.8,0,0,0.25,0,2.75,0,"Low sodium-disilicate parallel arm",0,9,0,1.25,9.01,89
+3.6,0,0,0.25,0,2,0,"Low sodium-disilicate parallel arm",0,9,0,0.5,8.61,90
+3,0,0,0.5,1.5,2.5,0,"NaOH micro‑tuning near 1.0–1.75 mL with LCysteine 2.25–3.00 mL and P10 2.6–3.6 mg",0,10,0,0,16.98,91
+3.2,0,0,0,1.25,2.75,0,"NaOH micro‑tuning near 1.0–1.75 mL with LCysteine 2.25–3.00 mL and P10 2.6–3.6 mg",0,10,0,0,15.17,92
+2.8,0,0,0.25,1.75,2.25,0,"NaOH micro‑tuning near 1.0–1.75 mL with LCysteine 2.25–3.00 mL and P10 2.6–3.6 mg",0,10,0,0,20.51,93
+3.4,0,0,0.25,1.5,2,0,"NaOH micro‑tuning near 1.0–1.75 mL with LCysteine 2.25–3.00 mL and P10 2.6–3.6 mg",0,10,0,0,15.53,94
+2.6,0,0,0.25,1.25,3,0,"NaOH micro‑tuning near 1.0–1.75 mL with LCysteine 2.25–3.00 mL and P10 2.6–3.6 mg",0,10,0,0,15.2,95
+3.6,0,0,0.5,1,2.5,0,"NaOH micro‑tuning near 1.0–1.75 mL with LCysteine 2.25–3.00 mL and P10 2.6–3.6 mg",0,10,0,0,14.02,96
+3,0,0,0.25,0,3,0,"Low-dose sodium disilicate parallel arm (pH vs surface)",0,10,0,1,8.4,97
+3.2,0,0,0.25,0,2.75,0,"Low-dose sodium disilicate parallel arm (pH vs surface)",0,10,0,0.75,8.21,98
+3,0,0,0,1.25,3,0,"Probe P10 dependence at fixed strong LCysteine and mild base",0,10,0,0,15.4,99
+2.4,0,0,0.25,1.25,2.5,0,"Probe P10 dependence at fixed strong LCysteine and mild base",0,10,0,0,14.61,100
+2.6,0,0,0.25,1.75,2.25,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,20.63,101
+3,0,0,0.25,1.75,2.25,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,19.94,102
+2.8,0,0,0.25,1.75,2,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,16.99,103
+2.8,0,0,0.25,1.75,2.5,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,19.04,104
+2.8,0,0,0.25,1.5,2.25,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,17.59,105
+2.8,0,0,0.25,2,2.25,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,18.94,106
+2.8,0,0,0.5,1.75,2.25,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,20.06,107
+3.2,0,0,0.25,1.75,2.75,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,15,108
+2.8,0.25,0,0.25,1.75,2.25,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,13.78,109
+2.8,0,0.25,0.25,1.75,2.25,0,"Local refinement around best region (P10 2.6–3.2 mg; LCys 2.0–2.75 mL; NaOH 1.5–2.0 mL); test small NaCl and trace surfactants",0,11,0,0,11.81,110
+2.6,0,0,0.25,1.75,2.5,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,19.17,111
+2.4,0,0,0.25,1.75,2.25,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,20.15,112
+2.8,0,0,0.5,1.5,2.25,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,17.36,113
+2.6,0,0,0.25,0,2.25,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,1.75,9.12,114
+2.6,0,0,0.25,1.5,3,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,13.81,115
+2.8,0,0,0.5,1.25,2.5,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,14.49,116
+2.6,0,0.25,0.25,1.75,2.25,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,11.64,117
+2.6,0,0,0.25,2,2.5,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,17.05,118
+2.2,0,0,0.25,1.75,2.5,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,18.12,119
+2.6,0,0,0,1.75,2.25,0,"Local exploitation + NaOH vs silicate + trace surfactant check",0,12,0,0,18.16,120
+2.6,0,0,0.25,1.75,2,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,16.9,121
+2.6,0,0,0.25,1.5,2.25,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,17.21,122
+2.6,0,0,0.5,1.75,2.25,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,20.13,123
+2.6,0,0,0.25,2,2.25,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,19.05,124
+2.8,0,0,0,1.75,2.25,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,18.18,125
+2.2,0,0,0.25,1.75,2.25,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,19.07,126
+2.6,0,0,0.25,1.5,2,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,13.51,127
+2.6,0,0,0,1.75,2,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,15.95,128
+2.6,0,0,0.5,1.75,2,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,16.42,129
+2.6,0,0,0.25,2,2,0,"Local exploitation + NaOH vs low-dose silicate; surfactant check",0,13,0,0,18.53,130
+2.6,0,0,0.25,1.25,2.25,0,"Fine micro-exploitation near the current best (confirm & nudge P10/NaOH/LCys)",0,14,0,0,13.07,131
+2.6,0,0,0,1.5,2.25,0,"Fine micro-exploitation near the current best (confirm & nudge P10/NaOH/LCys)",0,14,0,0,15.64,132
+2.6,0,0,0.5,1.5,2.25,0,"Fine micro-exploitation near the current best (confirm & nudge P10/NaOH/LCys)",0,14,0,0,16.95,133
+2.6,0,0,0,2,2.25,0,"Fine micro-exploitation near the current best (confirm & nudge P10/NaOH/LCys)",0,14,0,0,17.58,134
+2.6,0,0,0.5,2,2.25,0,"Fine micro-exploitation near the current best (confirm & nudge P10/NaOH/LCys)",0,14,0,0,18.35,135
+2.6,0,0,0.25,1.5,2.5,0,"Fine micro-exploitation near the current best (confirm & nudge P10/NaOH/LCys)",0,14,0,0,17.89,136
+2.6,0,0,0,1.75,2.5,0,"Fine micro-exploitation near the current best (confirm & nudge P10/NaOH/LCys)",0,14,0,0,17.2,137
+2.6,0,0,0.5,1.75,2.5,0,"Validation and boundary probe (confirm LC/NaOH sensitivity & slight P10 shift)",0,14,0,0,18.77,138
+2.6,0,0,0.25,1.75,2.75,0,"Validation and boundary probe (confirm LC/NaOH sensitivity & slight P10 shift)",0,14,0,0,15.48,139
+2.4,0,0,0.25,1.75,2,0,"Validation and boundary probe (confirm LC/NaOH sensitivity & slight P10 shift)",0,14,0,0,16.57,140
+2.4,0,0,0.25,1.5,2.25,0,"Fine LCysteine–NaOH micro‑tuning near best",0,15,0,0,16.42,141
+2.4,0,0,0,1.75,2.25,0,"Fine LCysteine–NaOH micro‑tuning near best",0,15,0,0,17.68,142
+2.4,0,0,0.5,1.75,2.25,0,"Fine LCysteine–NaOH micro‑tuning near best",0,15,0,0,19.69,143
+2.4,0,0,0.25,2,2.25,0,"Fine LCysteine–NaOH micro‑tuning near best",0,15,0,0,18.8,144
+2.4,0,0,0.25,1.75,2.5,0,"Fine LCysteine–NaOH micro‑tuning near best",0,15,0,0,18.87,145
+2.8,0,0,0.25,1.5,2,0,"P10 boundary and ionic‑strength probes",0,15,0,0,14.15,146
+2.8,0,0,0,1.75,2,0,"P10 boundary and ionic‑strength probes",0,15,0,0,16.12,147
+2.8,0,0,0.5,1.75,2,0,"P10 boundary and ionic‑strength probes",0,15,0,0,16.55,148
+2.8,0,0,0.25,2,2,0,"P10 boundary and ionic‑strength probes",0,15,0,0,18.17,149
+2.8,0,0,0,1.5,2.25,0,"Cross‑checks: slight NaOH reduction and lower NaCl",0,15,0,0,16.03,150

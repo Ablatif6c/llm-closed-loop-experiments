@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0,0,0,"Baseline P10-only (mid loading)",0,1,0,0,1.93,1
+5,0,0,0,0,0,0,"High catalyst loading dominates",0,2,0,0,1.93,2
+1,0,0,0,0,0,0,"Low catalyst loading (light-limited check)",0,3,0,0,1.18,3
+3,0,0,0,1,0,0,"Moderate alkalinity via NaOH (1 mL)",0,4,0,0,2.5,4
+3,0,0,0,2,0,0,"Higher alkalinity via NaOH (2 mL)",0,5,0,0,0.62,5
+3,0,0,0,0,0,0,"Moderate alkalinity via sodium disilicate (1 mL)",0,6,0,1,3.5,6
+3,0,0,0,0,0,0,"Higher sodium disilicate (2 mL)",0,7,0,2,3.61,7
+3,0,0,0,1,0,0,"Split-base buffering (NaOH + silicate)",0,8,0,1,3.5,8
+3,0,0,0,1,0,0.5,"Low Eosin Y (AcidRed87) + NaOH sensitization",0,9,0,0,0.3,9
+3,0,0,0,1,0,1,"Mid Eosin Y + NaOH (check inner-filter onset)",0,10,0,0,0.05,10
+3,0,0,0,0,0,0.5,"Eosin Y without base",0,11,0,0,0.18,11
+3,0,0,0,1,0,0,"Rhodamine B low + NaOH",0.5,12,0,0,0.07,12
+3,0,0,0,1,0,0,"Methylene Blue low + NaOH",0,13,0.5,0,0.12,13
+3,0,0,0,1,0,0.25,"Dual-dye microdose + NaOH",0.25,14,0,0,0.41,14
+3,0.5,0,0,1,0,0,"PVP dispersant low + NaOH",0,15,0,0,2.67,15
+3,1,0,0,1,0,0,"PVP dispersant mid + NaOH",0,16,0,0,1.77,16
+3,0,0.25,0,1,0,0,"SDS very low + NaOH (dispersion rescue)",0,17,0,0,1.82,17
+3,0,0.25,0,0,0,0,"SDS very low without base",0,18,0,0,1.43,18
+3,0,0,0.5,1,0,0,"Low NaCl + NaOH (ionic strength tuning)",0,19,0,0,2.77,19
+3,0,0,1,1,0,0,"Mid NaCl + NaOH (aggregation risk check)",0,20,0,0,3.27,20
+3,0,0,0,1,0.5,0,"L-cysteine low + NaOH (hole scavenger)",0,21,0,0,7.13,21
+3,0,0,0,1,1,0,"L-cysteine mid + NaOH (poisoning check)",0,22,0,0,10.1,22
+3,0,0,0,1,0.5,0.5,"Cysteine + Eosin Y + NaOH synergy",0,23,0,0,0.55,23
+3,0.5,0,0,1,0,0.5,"PVP + Eosin Y + NaOH (stabilized sensitization)",0,24,0,0,0.39,24
+3,0.5,0,0.5,1,0,0,"PVP + NaCl + NaOH (dispersion + ionic strength)",0,25,0,0,3.22,25
+3,0,0,0,0,0,0.5,"Silicate + Eosin Y (base–dye speciation)",0,26,0,1,0.29,26
+3,0.5,0,0,0,0,0,"Silicate + PVP (silicate aggregation mitigation)",0,27,0,1,2.02,27
+5,0,0,0,2,0,0,"High P10 + higher NaOH (push rate)",0,28,0,0,0.62,28
+4,0.5,0.25,0.5,1,0.5,0.5,"Broad multi-additive cocktail (interactions)",0.25,29,0.25,0.5,0.15,29
+4,0,0,0,1,0,0.25,"Dual-base + microdose Eosin (alkaline sweet spot)",0,30,0,1,1.66,30
+4,0,0,0,1,1,0,"Increase P10 loading under best chemistry (mass-limited regime)",0,31,0,0,10.53,31
+3,0,0,0,1,1.5,0,"Probe LCysteine optimum above 1.0 mL (scavenging vs poisoning)",0,32,0,0,9.4,32
+5,0,0,0,1,1,0,"Increase P10 to near-maximum under best chemistry",0,33,0,0,9.14,33
+4,0,0,0,1,1.25,0,"Refine LCysteine optimum between 1.0 and 1.5",0,34,0,0,11.43,34
+4.2,0,0,0,1,1.25,0,"Fine-scan P10 near 4 mg under best liquid chemistry",0,35,0,0,11.56,35
+4,0,0,0,1.25,1.25,0,"Test slightly higher alkalinity at LCysteine optimum (pH/speciation tuning)",0,36,0,0,10.56,36
+4.4,0,0,0,1,1.25,0,"Fine-scan P10 above 4.2 mg under best liquid chemistry",0,37,0,0,11.61,37
+4.2,0,0,0.25,1,1.25,0,"Test low NaCl perturbation at current best recipe",0,38,0,0,13.83,38
+4.2,0,0,0.5,1,1.25,0,"NaCl ionic-strength sweet spot near 0.25–0.5 mL",0,39,0,0,16.35,39
+4.4,0,0,0.25,1,1.25,0,"Synergy between NaCl sweet spot and slightly higher P10 loading",0,40,0,0,13.9,40
+4.2,0,0,0.75,1,1.25,0,"NaCl ionic-strength optimum extends beyond 0.5 mL",0,41,0,0,18.82,41
+4.2,0,0,1,1,1.25,0,"NaCl ionic-strength optimum extends beyond 0.5 mL",0,42,0,0,20.76,42
+4.2,0,0,1.25,1,1.25,0,"NaCl continues to enhance HER beyond 1.0 mL (ionic-strength sweet spot not yet reached)",0,43,0,0,21.79,43
+4.2,0,0,1.5,1,1.25,0,"NaCl continues to enhance HER beyond 1.0 mL (ionic-strength sweet spot not yet reached)",0,44,0,0,21.76,44
+4.2,0,0,1.75,1,1.25,0,"NaCl optimum slightly above 1.5 mL (ionic-strength peak)",0,45,0,0,20.75,45
+4.2,0,0,2,1,1.25,0,"NaCl optimum slightly above 1.5 mL (ionic-strength peak)",0,46,0,0,18.99,46
+4.4,0,0,1.25,1,1.25,0,"Higher P10 loading synergizes with NaCl-optimized ionic strength",0,47,0,0,21.77,47
+4.2,0,0,1.25,1,1.5,0,"NaCl mitigates LCysteine overdosing (shifted optimum to higher LCys)",0,48,0,0,22.34,48
+4.6,0,0,1.25,1,1.5,0,"P10 slightly above 4.2 mg improves rate at the salt–cysteine optimum",0,49,0,0,22.76,49
+4.2,0,0,1.5,1,1.5,0,"NaCl optimum shifts upward when LCysteine is set to 1.5 mL",0,50,0,0,22,50
+4.8,0,0,1.25,1,1.75,0,"Salt-shifted LCysteine optimum extends to ~1.75 mL at NaCl=1.25",0,51,0,0,22.3,51
+4.6,0,0,1.25,1.25,1.5,0,"Higher alkalinity may help only in high-salt/high-cysteine regime",0,52,0,0,20.65,52
+5,0,0,1.25,1,1.5,0,"Maximize P10 at current chemical optimum",0,53,0,0,21.62,53
+4.6,0,0,1.5,1,1.5,0,"Shift NaCl upward at best P10/LCys",0,54,0,0,22.03,54
+4.4,0,0,1.25,1,1.5,0,"Confirm P10 peak near 4.6 mg at NaCl=1.25, LCys=1.5",0,55,0,0,22.74,55
+4.6,0,0,1.25,1,1.75,0,"Check if LCysteine optimum is slightly above 1.5 mL in high-salt regime",0,56,0,0,22.53,56
+4.6,0,0,1.25,0.75,1.5,0,"Lower-than-1.0 mL NaOH may further improve HER at the salt–cysteine optimum",0,57,0,0,21.34,57
+4.6,0,0,1.25,0.5,1.5,0,"Lower-than-1.0 mL NaOH may further improve HER at the salt–cysteine optimum",0,58,0,0,16.93,58
+4.6,0,0,1,1,1.5,0,"NaCl optimum shifts when LCysteine=1.5 mL (bracket low side)",0,59,0,0,22.27,59
+4.6,0,0,1.75,1,1.5,0,"NaCl optimum shifts when LCysteine=1.5 mL (bracket high side)",0,60,0,0,20.13,60
+4.8,0,0,1.25,1,1.5,0,"Untested P10=4.8 mg at the established salt–base–cysteine optimum may exceed current best",0,61,0,0,22.39,61
+4.6,0,0,1.25,1,1.5,0,"Micro-dose sodium disilicate may beneficially buffer/modify the high-performing alkaline-salt mixture",0,62,0,0.25,23.54,62
+4.6,0,0,1.25,1,1.5,0,"Sodium disilicate has a positive optimum above 0.25 mL in the best NaCl–NaOH–LCys recipe",0,63,0,0.5,22.92,63
+4.6,0,0,1.25,1,1.5,0,"Sodium disilicate has a positive optimum above 0.25 mL in the best NaCl–NaOH–LCys recipe",0,64,0,0.75,21.19,64
+4.8,0,0,1.25,1,1.5,0,"Silicate enables higher P10 loading",0,65,0,0.25,23.14,65
+4.6,0,0,1.25,0.75,1.5,0,"With silicate present, slightly lower NaOH may be optimal",0,66,0,0.25,22.37,66
+4.6,0.25,0,1.25,1,1.5,0,"Micro-PVP improves dispersion in high-salt, silicate-buffered optimum",0,67,0,0.25,19.11,67
+4.6,0,0,1.25,1,1.75,0,"Silicate micro-addition shifts LCysteine optimum upward",0,68,0,0.25,23.07,68
+4.6,0,0,1.5,1,1.5,0,"Silicate (0.25 mL) shifts the NaCl optimum away from 1.25 mL",0,69,0,0.25,22.57,69
+4.6,0,0,1.25,1,1.25,0,"At silicate=0.25, LCysteine may be slightly overdosed; 1.25 mL could outperform 1.5 mL",0,70,0,0.25,22.88,70
+4.6,0,0,1.25,1.25,1.5,0,"Slightly higher NaOH is beneficial when silicate=0.25 (buffering/speciation synergy)",0,71,0,0.25,20.82,71
+4.6,0,0,1,1,1.5,0,"With silicate present, NaCl optimum may broaden/shift slightly lower",0,72,0,0.25,23.27,72
+4.6,0,0,0.75,1,1.5,0,"Silicate broadens/lowers NaCl optimum",0,73,0,0.25,21.92,73
+4.8,0,0,1,1,1.5,0,"At lower NaCl, slightly higher P10 may outperform 4.6 mg",0,74,0,0.25,23.03,74
+4.6,0,0,1,1,1.75,0,"Lower-NaCl pocket tolerates higher LCysteine (reduced poisoning / improved scavenging)",0,75,0,0.25,23.48,75
+4.4,0,0,1,1,1.5,0,"At NaCl=1.0 + silicate=0.25, P10 optimum may shift slightly below 4.6 mg",0,76,0,0.25,23.13,76
+4.8,0,0,1,1,1.75,0,"Higher P10 may be tolerated in the NaCl=1.0 + LCys=1.75 + silicate microbuffer pocket",0,77,0,0.25,23.49,77
+5,0,0,1,1,1.75,0,"Higher P10 may be tolerated in the NaCl=1.0 + LCys=1.75 + silicate microbuffer pocket",0,78,0,0.25,23.09,78
+4.8,0,0,1,0.75,1.75,0,"Lower NaOH improves the NaCl=1.0/LCys=1.75 pocket",0,79,0,0.25,22.54,79
+4.6,0,0,1,1.25,1.75,0,"Slightly higher NaOH synergizes with high LCysteine at NaCl=1.0",0,80,0,0.25,21.07,80
+4.8,0,0,1,1,2,0,"Higher LCysteine becomes beneficial in the NaCl=1.0 + silicate=0.25 pocket",0,81,0,0.25,21.46,81
+4.6,0,0,1,1,2.25,0,"Higher LCysteine becomes beneficial in the NaCl=1.0 + silicate=0.25 pocket",0,82,0,0.25,17.97,82
+4.8,0,0,1,1,1.75,0,"Silicate optimum may shift upward (0.5 mL) in the NaCl=1.0 / LCys=1.75 high-HER pocket",0,83,0,0.5,23.24,83
+4.8,0,0,1.25,1,1.75,0,"Combine higher salt (1.25 mL) with higher LCys (1.75 mL) at slightly higher P10",0,84,0,0.25,22.88,84
+4.6,0,0.25,1.25,1,1.5,0,"Micro-SDS improves dispersion in the global-best recipe",0,85,0,0.25,15.17,85
+4.8,0,0,1,1,1.75,0,"Silicate may be unnecessary (or slightly inhibitory) in the NaCl=1.0/LCys=1.75 pocket",0,86,0,0,22.59,86
+4.4,0,0,1.25,1,1.25,0,"Lower LCysteine optimum when NaCl=1.25 with silicate buffering",0,87,0,0.25,23.37,87
+4.8,0,0,1,1,1.25,0,"Lower LCysteine optimum when NaCl=1.25 with silicate buffering",0,88,0,0.25,21.4,88
+4.4,0,0,1.25,1,1.5,0,"Slightly lower P10 improves global-best mixture (reduced light shielding/aggregation)",0,89,0,0.25,23.54,89
+4.4,0,0,1,1,1.75,0,"Lower P10 improves the NaCl=1.0 / LCys=1.75 high-HER pocket",0,90,0,0.25,23.08,90
+4.4,0,0,1.25,1,1.75,0,"LCysteine slightly above 1.5 mL improves the current best recipe",0,91,0,0.25,22.88,91
+4.2,0,0,1.25,1,1.5,0,"P10 optimum may be slightly below 4.4 mg at fixed best liquid composition",0,92,0,0.25,23.18,92
+4.4,0,0,1.25,1,1.5,0,"Pocket-dependent optimum for sodium disilicate (0.5 mL may beat 0.25 mL)",0,93,0,0.5,22.96,93
+4.6,0,0,1,1,1.75,0,"Pocket-dependent optimum for sodium disilicate (0.5 mL may beat 0.25 mL)",0,94,0,0.5,23.16,94
+5,0,0,1.25,1,1.5,0,"Silicate may rescue higher P10 loading (5.0 mg) at the global-best liquid composition",0,95,0,0.25,22.36,95
+4.4,0,0,1,1,1.75,0,"In the NaCl=1.0/LCys=1.75 pocket, higher silicate with lower P10 may improve charge separation without over-basing",0,96,0,0.5,22.73,96
+4.6,0,0,1,1,1.5,0,"Silicate=0.5 mL boosts the NaCl=1.0/LCys=1.5 high-HER pocket",0,97,0,0.5,22.95,97
+4.4,0,0,1,1,1.5,0,"Silicate=0.5 mL boosts the NaCl=1.0/LCys=1.5 high-HER pocket",0,98,0,0.5,22.86,98
+4,0,0,1.25,1,1.5,0,"Lower P10 reduces light attenuation in the current best liquid chemistry",0,99,0,0.25,22.48,99
+4.4,0,0,1.25,0.75,1.5,0,"Split-base (lower NaOH, higher silicate) improves charge separation without over-basing",0,100,0,0.5,22.29,100
+4.4,0,0,1.5,1,1.75,0,"Shift to higher NaCl by pairing with higher LCysteine (salt screens cysteine/boosts ionic strength)",0,101,0,0.25,21.7,101
+4.6,0,0,1.5,1,1.75,0,"Shift to higher NaCl by pairing with higher LCysteine (salt screens cysteine/boosts ionic strength)",0,102,0,0.5,20.67,102
+4.2,0,0,1.25,1,1.25,0,"Lower LCysteine + higher silicate synergy at fixed NaCl/NaOH",0,103,0,0.5,23.9,103
+4.4,0,0,1.25,1,1.25,0,"Lower LCysteine + higher silicate synergy at fixed NaCl/NaOH",0,104,0,0.5,23.64,104
+4,0,0,1.25,1,1.25,0,"New optimum is a (P10≈4.0–4.2 mg) peak within the LCys=1.25 / silicate=0.5 pocket",0,105,0,0.5,23.77,105
+4.2,0,0,1.25,1,1.25,0,"Silicate optimum may lie above 0.5 mL when LCysteine is lowered",0,106,0,0.75,22.73,106
+4.2,0,0,1.25,1,1.25,0,"Silicate optimum shifts downward at low LCysteine (0.25 vs 0.5 mL)",0,107,0,0.25,23.5,107
+4.2,0,0,1,1,1.25,0,"NaCl optimum may be lower (1.0 mL) in the low-LCys/high-silicate pocket",0,108,0,0.5,23.25,108
+3.8,0,0,1.25,1,1.25,0,"Lower P10 improves the new LCys=1.25 / silicate=0.5 pocket",0,109,0,0.5,23.25,109
+3.6,0,0,1.25,1,1.25,0,"Lower P10 improves the new LCys=1.25 / silicate=0.5 pocket",0,110,0,0.5,22.38,110
+4.2,0,0,1.5,1,1.25,0,"NaCl optimum shifts upward in the silicate=0.5 / LCys=1.25 pocket",0,111,0,0.5,23.04,111
+4.2,0,0,1.25,1,1,0,"Lower LCysteine reduces surface poisoning while silicate maintains alkalinity/buffering",0,112,0,0.5,24.42,112
+4.2,0,0,1,1,1,0,"NaCl slightly lower improves the new LCys=1.0 / silicate=0.5 optimum",0,113,0,0.5,23.71,113
+4.2,0,0,1.25,1,0.75,0,"NaCl slightly lower improves the new LCys=1.0 / silicate=0.5 optimum",0,114,0,0.5,21.2,114
+4.4,0,0,1.25,1,1,0,"Fine-tune P10 at the LCys=1.0 / silicate=0.5 optimum",0,115,0,0.5,23.63,115
+4.2,0,0,1.5,1,1,0,"Test higher ionic strength specifically at LCys=1.0",0,116,0,0.5,23.4,116
+4,0,0,1.25,1,1,0,"Lower P10 peak within the silicate=0.5 / LCys=1.0 pocket",0,117,0,0.5,24.74,117
+4.2,0,0,1.25,0.75,1,0,"Slightly lower NaOH may be optimal when silicate is already 0.5 mL",0,118,0,0.5,26.99,118
+4.2,0,0,1.25,0.5,1,0,"Lower-alkalinity optimum (NaOH below 0.75 mL) with silicate=0.5 mL",0,119,0,0.5,20.72,119
+4,0,0,1.25,0.75,1,0,"Catalyst-loading fine-tune in the new high-HER pocket",0,120,0,0.5,27.34,120
+4,0,0,1.5,0.75,1,0,"NaCl optimum shifts under lower NaOH (0.75 mL) in the high-HER silicate pocket",0,121,0,0.5,25.3,121
+4,0,0,1,0.75,1,0,"NaCl optimum shifts under lower NaOH (0.75 mL) in the high-HER silicate pocket",0,122,0,0.5,27.41,122
+4,0,0,0.75,0.75,1,0,"NaCl optimum slightly below 1.0 mL at NaOH=0.75 + silicate=0.5",0,123,0,0.5,25.11,123
+4.2,0,0,1,0.75,1,0,"Slightly higher P10 improves activity at the new best ionic-strength/base balance",0,124,0,0.5,26.91,124
+4,0,0,1,0.75,1,0,"Silicate optimum may be <0.5 mL at NaOH=0.75 / NaCl=1.0",0,125,0,0.25,24.32,125
+3.8,0,0,1,0.75,1,0,"Slightly lower P10 may reduce light attenuation in the best pocket",0,126,0,0.5,27.3,126
+4,0,0,1,0.75,1.25,0,"LCysteine slightly above 1.0 mL boosts the best NaOH=0.75/silicate=0.5 pocket",0,127,0,0.5,24.13,127
+4,0,0,1.25,0.75,1.25,0,"LCysteine slightly above 1.0 mL boosts the best NaOH=0.75/silicate=0.5 pocket",0,128,0,0.5,24.27,128
+4,0,0,1,0.75,0.75,0,"Slightly lower LCysteine reduces surface poisoning at the optimum base/salt balance",0,129,0,0.5,25.05,129
+4,0,0,1,0.5,1,0,"Same total basicity but more buffering (shift NaOH→silicate) improves HER",0,130,0,0.75,21.44,130
+4,0,0,1,0.75,1,0,"Silicate-upscan at fixed NaOH=0.75 (buffering/ionic-strength boost)",0,131,0,0.75,28.37,131
+4,0,0,1,0.75,1,0,"Silicate-upscan at fixed NaOH=0.75 (buffering/ionic-strength boost)",0,132,0,1,26.32,132
+4,0,0,1.25,0.75,1,0,"Higher ionic strength at silicate=0.75 boosts charge transport",0,133,0,0.75,27.94,133
+4,0,0,1,1,1,0,"Slightly higher NaOH with silicate buffering increases effective alkalinity without overshooting",0,134,0,0.75,23.67,134
+3.8,0,0,1.25,0.75,1,0,"P10 optimum shifts lower at higher ionic strength (NaCl=1.25)",0,135,0,0.75,27.72,135
+4.2,0,0,1,0.75,1,0,"P10 optimum shifts higher when silicate is 0.75 (at NaCl=1.0)",0,136,0,0.75,27.73,136
+3.8,0,0,1,0.75,1,0,"Lower P10 reduces light screening at the current best liquid composition",0,137,0,0.75,28.3,137
+4.2,0,0,1.25,0.75,1,0,"Slightly higher NaCl improves charge transport at optimal NaOH/silicate buffering",0,138,0,0.75,27.53,138
+3.8,0,0,1.5,0.75,1,0,"Higher ionic strength may further enhance the split-base optimum",0,139,0,0.75,24.96,139
+3.6,0,0,1,0.75,1,0,"Slightly lower P10 may reduce light screening at the current best liquid composition",0,140,0,0.75,27.52,140
+4,0,0,0.75,0.75,1,0,"NaCl optimum may lie slightly below 1.0 mL at NaOH=0.75 + silicate=0.75",0,141,0,0.75,25.98,141
+4,0,0,1,0.75,0.75,0,"Slightly lower LCysteine reduces poisoning at the current best base/salt balance",0,142,0,0.75,26.07,142
+4,0,0,1.25,0.75,1,0,"Higher NaCl may tolerate/benefit from higher silicate (buffering + ionic strength synergy)",0,143,0,1,25.9,143
+4,0,0,1,0.75,1.25,0,"LCysteine slightly above 1.0 mL may further improve hole scavenging in the high-silicate optimum",0,144,0,0.75,24.22,144
+4.4,0,0,1,0.75,1,0,"Higher P10 loading improves HER in the best salt/split-base pocket",0,145,0,0.75,26.53,145
+4.6,0,0,1,0.75,1,0,"Higher P10 loading improves HER in the best salt/split-base pocket",0,146,0,0.75,24.99,146
+4,0,0,1.25,0.75,0.75,0,"Lower LCysteine may be optimal at higher NaCl (reduced thiol poisoning)",0,147,0,0.75,25.82,147
+3.6,0,0,1.25,0.75,1,0,"Slightly lower P10 may better match the higher-ionic-strength pocket",0,148,0,0.75,26.86,148
+4,0,0.25,1,0.75,1,0,"Micro-SDS dispersion boost at global-best pocket",0,149,0,0.75,15.72,149
+4,0,0,1,0.75,1,0,"Micro-methylene blue co-sensitization/charge shuttle at global-best pocket",0,150,0.25,0.75,2.83,150

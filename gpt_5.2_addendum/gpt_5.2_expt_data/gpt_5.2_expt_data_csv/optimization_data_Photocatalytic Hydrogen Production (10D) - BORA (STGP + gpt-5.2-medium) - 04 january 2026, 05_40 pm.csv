@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,1,0.75,1,0,"Near-best balanced base+cysteine (low/moderate total volume)",0,1,0,0.75,28.37,1
+4.2,0,0,0.75,0.75,1.25,0,"Near-best balanced base+cysteine (low/moderate total volume)",0,1,0,0.75,22.82,2
+4.4,0,0,1,1,1,0,"Near-best balanced base+cysteine (low/moderate total volume)",0,1,0,0.5,22.83,3
+4.6,0,0,0.75,1,0.75,0,"Near-best balanced base+cysteine (low/moderate total volume)",0,1,0,0.75,15.71,4
+4.8,0,0,0.5,1,1.25,0,"Near-best balanced base+cysteine (low/moderate total volume)",0,1,0,0.5,17.61,5
+5,0,0,0.5,1.25,1.5,0,"Higher base/P10 push (still dye/surfactant-free)",0,1,0,0.5,17.45,6
+4.8,0,0,0.75,1.25,1.75,0,"Higher base/P10 push (still dye/surfactant-free)",0,1,0,0.25,20.65,7
+4.6,0,0,0.25,1.5,1.5,0,"Higher base/P10 push (still dye/surfactant-free)",0,1,0,0.5,15.59,8
+4.4,0,0,0.25,1.5,1.25,0,"Higher base/P10 push (still dye/surfactant-free)",0,1,0,0.75,11.34,9
+4.2,0,0,0.25,1.5,1.75,0,"Higher base/P10 push (still dye/surfactant-free)",0,1,0,0.25,16.83,10
+4.6,0,0,0.25,2,2,0,"High-NaOH (high pH) regime with minimal silicate",0,2,0,0.25,17.7,11
+4.8,0,0,0,2.25,2.25,0,"High-NaOH (high pH) regime with minimal silicate",0,2,0,0.25,18.39,12
+5,0,0,0.25,2.5,2,0,"High-NaOH (high pH) regime with minimal silicate",0,2,0,0,16.49,13
+4.4,0,0,0.25,2.5,1.75,0,"High-NaOH (high pH) regime with minimal silicate",0,2,0,0.25,17.78,14
+4.2,0,0,0.25,2.25,2.5,0,"High-NaOH (high pH) regime with minimal silicate",0,2,0,0,18.01,15
+4.6,0,0,0.25,1.75,2,0,"NaOH + silicate synergy at high pH (moderate silicate)",0,2,0,0.75,17.42,16
+4.8,0,0,0,2,2.25,0,"NaOH + silicate synergy at high pH (moderate silicate)",0,2,0,0.75,15.59,17
+5,0,0,0,2.25,2,0,"NaOH + silicate synergy at high pH (moderate silicate)",0,2,0,0.75,14.87,18
+4.4,0,0,0,2,2.25,0,"NaOH + silicate synergy at high pH (moderate silicate)",0,2,0,0.75,15.79,19
+4.2,0,0,0.25,2.25,1.75,0,"NaOH + silicate synergy at high pH (moderate silicate)",0,2,0,0.75,15.67,20
+4.6,0,0,0.25,1,3,0,"High-cysteine, moderate base (probe plateau/decline)",0,3,0,0.25,18.55,21
+4.8,0,0,0.5,1,3.25,0,"High-cysteine, moderate base (probe plateau/decline)",0,3,0,0,14.98,22
+5,0,0,0.25,0.75,3.5,0,"High-cysteine, moderate base (probe plateau/decline)",0,3,0,0.25,19.43,23
+4.4,0,0,0.25,0.75,3.75,0,"High-cysteine, moderate base (probe plateau/decline)",0,3,0,0,17.26,24
+4.2,0,0,0.25,0.5,4,0,"High-cysteine, moderate base (probe plateau/decline)",0,3,0,0.25,18.94,25
+4.6,0,0,0.25,1.75,2.75,0,"High-cysteine + higher NaOH (keep silicate low)",0,3,0,0.25,16.09,26
+4.8,0,0,0,1.75,2.75,0,"High-cysteine + higher NaOH (keep silicate low)",0,3,0,0.25,16.58,27
+5,0,0,0.25,1.5,3,0,"High-cysteine + higher NaOH (keep silicate low)",0,3,0,0.25,15.64,28
+4.4,0,0,0,2,2.5,0,"High-cysteine + higher NaOH (keep silicate low)",0,3,0,0.25,17.94,29
+4.2,0,0,0,2,2.75,0,"High-cysteine + higher NaOH (keep silicate low)",0,3,0,0.25,16.44,30
+4.6,0,0,1,1.25,2,0,"Higher NaCl ionic-strength boost (paired vs NaCl=0)",0,4,0,0.5,19.7,31
+4.8,0,0,0.75,1.25,2.25,0,"Higher NaCl ionic-strength boost (paired vs NaCl=0)",0,4,0,0.5,18.8,32
+5,0,0,1,1.5,1.75,0,"Higher NaCl ionic-strength boost (paired vs NaCl=0)",0,4,0,0.5,16.32,33
+4.4,0,0,1.25,1.5,2,0,"Higher NaCl ionic-strength boost (paired vs NaCl=0)",0,4,0,0.25,15.12,34
+4.2,0,0,1.25,1.75,1.5,0,"Higher NaCl ionic-strength boost (paired vs NaCl=0)",0,4,0,0.25,11.04,35
+4.6,0,0,0,1.25,2,0,"NaCl removed control (matched compositions)",0,4,0,0.5,15.67,36
+4.8,0,0,0,1.25,2.25,0,"NaCl removed control (matched compositions)",0,4,0,0.5,16.97,37
+5,0,0,0,1.5,1.75,0,"NaCl removed control (matched compositions)",0,4,0,0.5,16.91,38
+4.4,0,0,0,1.5,2,0,"NaCl removed control (matched compositions)",0,4,0,0.25,16.84,39
+4.2,0,0,0,1.75,1.5,0,"NaCl removed control (matched compositions)",0,4,0,0.25,15.46,40
+4.6,0.25,0,0.25,1.75,2,0,"Tiny PVP dispersion test (0.25 mL)",0,5,0,0.75,13.17,41
+4.8,0.25,0,0.25,1.5,2.25,0,"Tiny PVP dispersion test (0.25 mL)",0,5,0,0.75,13.6,42
+5,0.25,0,0.25,2,1.75,0,"Tiny PVP dispersion test (0.25 mL)",0,5,0,0.75,11.24,43
+4.4,0.25,0,0.25,1.5,2.5,0,"Tiny PVP dispersion test (0.25 mL)",0,5,0,0.5,13.18,44
+4.2,0.25,0,0.25,2,2,0,"Tiny PVP dispersion test (0.25 mL)",0,5,0,0.5,12.13,45
+4.6,0,0.25,0.25,1.75,2,0,"Tiny SDS surfactant test (0.25 mL)",0,5,0,0.75,11.58,46
+4.8,0,0.25,0.25,1.5,2.25,0,"Tiny SDS surfactant test (0.25 mL)",0,5,0,0.75,12,47
+5,0,0.25,0.25,2,1.75,0,"Tiny SDS surfactant test (0.25 mL)",0,5,0,0.75,9.88,48
+4.4,0,0.25,0.25,1.5,2.5,0,"Tiny SDS surfactant test (0.25 mL)",0,5,0,0.5,11.53,49
+4.2,0,0.25,0.25,2,2,0,"Tiny SDS surfactant test (0.25 mL)",0,5,0,0.5,11.47,50
+2.4,0.25,0.75,1.25,0.5,0.25,0.5,"VANILLA_BO",0,6,0.5,2.5,0.01,51
+2.8,0.75,0.25,0.75,0.75,0.5,1,"VANILLA_BO",0,6,0,2.25,0.03,52
+2.4,1,0.5,0,0.25,0.75,1.5,"VANILLA_BO",0.25,6,0,2.75,0,53
+3,0.25,0.25,0,0.75,1,1,"VANILLA_BO",0.25,6,0.5,2.25,0.01,54
+2.8,0.25,0,0.5,1,0.25,0.25,"VANILLA_BO",0.75,6,1,2.25,0,55
+3.4,1.25,0,0,1.5,0.5,0.5,"VANILLA_BO",0.75,6,0.25,2,0,56
+2.6,1,0,0.5,0.25,0.5,0,"VANILLA_BO",1,6,1.5,2,0,57
+3.4,0.5,0.25,1.25,0,0,0.75,"VANILLA_BO",1.25,6,1,2.75,0,58
+4.2,0,0,0,0,1,1.25,"VANILLA_BO",2.25,6,0,3.5,0,59
+4.6,0.25,0,0.5,0,0.5,1.5,"VANILLA_BO",1.75,6,0.25,3.75,0,60
+3.8,0,0,1,0.75,1,0,"Trust-region micro-perturbations around current best",0,7,0,1,26.27,61
+3.8,0,0,1,0.5,1,0,"Trust-region micro-perturbations around current best",0,7,0,1.25,19.24,62
+3.6,0,0,1,0.75,1,0,"Trust-region micro-perturbations around current best",0,7,0,0.75,27.52,63
+4.2,0,0,1.25,0.75,0.75,0,"Trust-region micro-perturbations around current best",0,7,0,0.75,25.28,64
+4,0,0,0.75,0.5,1.25,0,"Trust-region micro-perturbations around current best",0,7,0,1,17.9,65
+5,0,0,0.25,1,1.75,0,"Higher-disilicate / moderate-NaOH regime (historical top-row analogs)",0,7,0,1.25,21.41,66
+4.8,0,0,0.25,1,2,0,"Higher-disilicate / moderate-NaOH regime (historical top-row analogs)",0,7,0,1.25,22.43,67
+4.6,0,0,0.5,1,1.75,0,"Higher-disilicate / moderate-NaOH regime (historical top-row analogs)",0,7,0,1.25,19.99,68
+4.4,0,0,0.25,0.75,2,0,"Higher-disilicate / moderate-NaOH regime (historical top-row analogs)",0,7,0,1.25,17.07,69
+4.2,0,0,0,1,2.25,0,"Higher-disilicate / moderate-NaOH regime (historical top-row analogs)",0,7,0,1.25,15.34,70
+3.8,0,0,1,0.75,1,0,"VANILLA_BO",1,8,0,0.75,0.04,71
+3.8,0,0,1.25,0.5,1,0,"VANILLA_BO",0,8,1,0.75,0.03,72
+1,1.75,0.25,2.25,0,0,0,"VANILLA_BO",0.25,8,0.5,2.5,0,73
+3.8,0,0,1.25,0.5,1.25,0,"VANILLA_BO",1,8,0,0.75,0.04,74
+3.8,0,0,1,0.75,1,0.25,"VANILLA_BO",0.5,8,1,0.75,0.01,75
+4.8,0,0.25,0.75,1.5,0.5,0,"VANILLA_BO",0.75,8,1,0.75,0.01,76
+3.8,0,0.25,1.25,0.75,1,0,"VANILLA_BO",0,8,0,0.75,15.73,77
+3.8,0,0,1,0.75,1,0.75,"VANILLA_BO",0,8,0,0.75,0.15,78
+3.8,0,0,1.25,0.5,1.25,0,"VANILLA_BO",0,8,0,0.75,18.05,79
+2.4,0.25,1,0.25,0.5,0,0.75,"VANILLA_BO",0.5,8,0.75,0.25,0,80
+3.4,0,0,1,0.5,1,0,"Low-NaOH ridge near the optimum (scan P10)",0,9,0,0.75,21.2,81
+3.6,0,0,1,0.5,1,0,"Low-NaOH ridge near the optimum (scan P10)",0,9,0,0.75,21.64,82
+3.8,0,0,1,0.5,1,0,"Low-NaOH ridge near the optimum (scan P10)",0,9,0,0.75,21.66,83
+4,0,0,1,0.5,1,0,"Low-NaOH ridge near the optimum (scan P10)",0,9,0,0.75,21.44,84
+4.2,0,0,1,0.5,1,0,"Low-NaOH ridge near the optimum (scan P10)",0,9,0,0.75,21.08,85
+4,0,0,1.5,0.75,1.5,0,"Near-optimal base ratio but higher total volume (salt + cysteine filling)",0,9,0,0.75,19.65,86
+4,0,0,1.5,0.75,1.75,0,"Near-optimal base ratio but higher total volume (salt + cysteine filling)",0,9,0,0.75,17.97,87
+4,0,0,1.5,0.75,2,0,"Near-optimal base ratio but higher total volume (salt + cysteine filling)",0,9,0,0.75,16.7,88
+3.8,0,0,1.75,0.75,1.75,0,"Near-optimal base ratio but higher total volume (salt + cysteine filling)",0,9,0,0.75,16.24,89
+4.2,0,0,1.75,0.75,1.75,0,"Near-optimal base ratio but higher total volume (salt + cysteine filling)",0,9,0,0.75,16.71,90
+2,0.25,0.25,0.25,0.5,1.25,0.5,"VANILLA_BO",1.25,10,0.5,1.75,0,91
+2.6,1,0,1.25,0.25,0,0.25,"VANILLA_BO",1,10,0.25,1.25,0.01,92
+3,0,0,1.25,0.5,1,0,"VANILLA_BO",0,10,0.25,3,0.98,93
+2.2,0.25,1,1.5,0.5,0.25,0.75,"VANILLA_BO",0,10,0.75,3.25,0,94
+5,0,0,1,1,1,0,"VANILLA_BO",0,10,0,1.25,12.96,95
+3.6,0,0,1,0.75,1,0,"VANILLA_BO",0,10,0,0,19.68,96
+4,0.75,0.75,0.75,0,0.25,1,"VANILLA_BO",0,10,0,4.75,0,97
+4.6,1,0,0.25,0,1.25,1,"VANILLA_BO",0.25,10,1.25,4.25,0,98
+3.8,0,0,1,0.75,1,0,"VANILLA_BO",0,10,0.25,0,2.44,99
+4.2,0.75,1.5,0,1,0.75,0.25,"VANILLA_BO",0.5,10,0.25,2.5,0,100
+4,0.25,0.5,1.75,0.25,0.5,0,"VANILLA_BO",0.5,11,1.25,3.5,0,101
+4.4,0.75,0.5,1.5,0,0,0.5,"VANILLA_BO",1.25,11,0.5,4.75,0,102
+4.8,0.25,0.5,0.25,0.5,0.25,0.5,"VANILLA_BO",1.75,11,0.25,4.75,0,103
+3.8,0.5,0.5,0.5,0.25,0.25,0.75,"VANILLA_BO",0.75,11,1,3.75,0,104
+4.4,0.5,0.25,0.75,0.75,0.75,0,"VANILLA_BO",0,11,0,1,10.29,105
+3.4,0.25,0,1,0.75,0.75,0,"VANILLA_BO",0,11,0,0.75,18.84,106
+3.2,0,0,1,1,0.25,0,"VANILLA_BO",0,11,0,1,7.99,107
+3.4,0,0,1,0.75,0.75,0,"VANILLA_BO",0,11,0,0.75,24.61,108
+3.2,0,0.5,0.5,0.75,0,0.5,"VANILLA_BO",0.25,11,2,0.5,0,109
+2.4,0,0.5,0.25,1.25,0,0.25,"VANILLA_BO",0.5,11,2,1.25,0,110
+3.8,0,0,1,0.75,1,0,"Trust-region perturbations around the best clean formulation (all additives off)",0,12,0,0.75,28.3,111
+4.2,0,0,1,0.75,1,0,"Trust-region perturbations around the best clean formulation (all additives off)",0,12,0,0.75,27.73,112
+4,0,0,0.75,0.75,1,0,"Trust-region perturbations around the best clean formulation (all additives off)",0,12,0,0.75,25.98,113
+4,0,0,1,0.75,0.75,0,"Trust-region perturbations around the best clean formulation (all additives off)",0,12,0,0.75,26.07,114
+4,0,0,1,0.75,1,0,"Trust-region perturbations around the best clean formulation (all additives off)",0,12,0,0.5,27.41,115
+4,0,0,1,0.75,1,0,"Trust-region perturbations around the best clean formulation (all additives off)",0,12,0,1,26.32,116
+4.2,0,0,0.25,0.75,3.5,0,"Untested historical high-HER clean bins (higher cysteine/base)",0,12,0,0.25,20.65,117
+4.2,0,0,0,1,3,0,"Untested historical high-HER clean bins (higher cysteine/base)",0,12,0,0.5,21.48,118
+2.6,0,0,0.25,1.75,2.25,0,"Untested historical high-HER clean bins (higher cysteine/base)",0,12,0,0,20.63,119
+4.2,0,0,0.75,0.25,3.75,0,"Untested historical high-HER clean bins (higher cysteine/base)",0,12,0,0,19.92,120
+1.6,2,1,0.25,0.25,0,1,"VANILLA_BO",0,13,0.25,1.25,0,121
+2.2,0,0,0,1.5,3,0,"VANILLA_BO",0,13,0,0,14.53,122
+2.8,0,0,0,1.5,2.75,0.25,"VANILLA_BO",0,13,0,0,6.77,123
+2.8,0.25,0.5,0,1.5,0,0.5,"VANILLA_BO",0.75,13,1.5,0.25,0,124
+3.4,0.25,0,0,2,0.5,0,"VANILLA_BO",0.75,13,0.5,1,0,125
+3.2,0.5,0.5,0,1.75,0.25,1,"VANILLA_BO",0.25,13,0.25,1,0.02,126
+3.8,0.5,0.5,0,1.75,0,1,"VANILLA_BO",0.75,13,0.25,1,0,127
+4.2,0,0.75,0,1.5,1,0.5,"VANILLA_BO",0.5,13,0.25,0.25,0.01,128
+4,0,0.5,1,1.5,0.5,0.25,"VANILLA_BO",0,13,0.75,0,0.01,129
+4.4,0,0,1.25,0.75,0.75,0,"VANILLA_BO",0,13,0,0.5,23.77,130
+4.6,1.5,0,0,0,0,0,"VANILLA_BO",2.5,14,1,4,0,131
+5,0,0,0.5,1,2.25,0.25,"VANILLA_BO",0,14,0,1.75,6.51,132
+4.2,0,0,0.25,0.5,1,0.5,"VANILLA_BO",1,14,0.25,3.75,0,133
+4.4,0.25,0.5,0,1,0.25,0.5,"VANILLA_BO",2,14,0,4.25,0,134
+4.6,0,0,0.25,0.25,0.5,1.75,"VANILLA_BO",1.75,14,0.25,3.75,0,135
+5,0.5,0.25,1,0.5,0.25,1.25,"VANILLA_BO",1,14,0,4,0,136
+4.6,0,0.25,1.25,0.25,0,1.25,"VANILLA_BO",1,14,0,2,0,137
+4.4,0,0,1.5,2,0,0.5,"VANILLA_BO",0.25,14,0.25,2.5,0.01,138
+4.4,0,0,1.5,2.25,0.25,0.25,"VANILLA_BO",0,14,0.5,2.5,0,139
+4.4,0.25,0.5,0.5,2,0.5,0,"VANILLA_BO",0.25,14,0.5,2.75,0,140
+4,0,0,0,0.75,1,0,"NaCl ionic-strength sweep at fixed base/cysteine ratio (clean trust region)",0,15,0,0.75,15.66,141
+4,0,0,0.5,0.75,1,0,"NaCl ionic-strength sweep at fixed base/cysteine ratio (clean trust region)",0,15,0,0.75,22.35,142
+4,0,0,1.25,0.75,1,0,"NaCl ionic-strength sweep at fixed base/cysteine ratio (clean trust region)",0,15,0,0.75,27.94,143
+4,0,0,1.75,0.75,1,0,"NaCl ionic-strength sweep at fixed base/cysteine ratio (clean trust region)",0,15,0,0.75,21.75,144
+4,0,0,2,0.75,1,0,"NaCl ionic-strength sweep at fixed base/cysteine ratio (clean trust region)",0,15,0,0.75,18.17,145
+4,0,0,1,1,1,0,"Single-step ratio shifts in base/donor/silicate and P10 (adjacent-bin search)",0,15,0,0.75,23.67,146
+4,0,0,1,0.75,1.25,0,"Single-step ratio shifts in base/donor/silicate and P10 (adjacent-bin search)",0,15,0,0.75,24.22,147
+4,0,0,1,0.75,1,0,"Single-step ratio shifts in base/donor/silicate and P10 (adjacent-bin search)",0,15,0,0.25,24.32,148
+4.4,0,0,1,0.75,1,0,"Single-step ratio shifts in base/donor/silicate and P10 (adjacent-bin search)",0,15,0,0.75,26.53,149
+4.4,0,0,0.5,0.75,1,0,"Single-step ratio shifts in base/donor/silicate and P10 (adjacent-bin search)",0,15,0,0.75,20.96,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0,0,0,1,0,"High P10 mass drives HER",0,1,0.25,0,1.03,1
+5,0,0,0,0,3,0,"High P10 mass drives HER",0,1,0.5,0,0.28,2
+4.6,0,0,0,0,0,0,"High P10 mass drives HER",0,1,0,0,1.94,3
+4.2,0,0.25,0,0.25,0.5,0,"High P10 mass drives HER",0,1,0,0,3.69,4
+3.8,0,0,0.5,0,2,0,"High P10 mass drives HER",0,1,0,0,7.88,5
+3,0,0,0,0,1,0,"No surfactant / low PVP & SDS",0,1,0.25,0,0.97,6
+3,0,0,0,0,0,0,"No surfactant / low PVP & SDS",0,1,0,0,1.93,7
+3,0,0,0,0.25,3,0,"No surfactant / low PVP & SDS",0,1,0,0,9.09,8
+2.8,0,0,0,0,1.5,0,"No surfactant / low PVP & SDS",0,1,0.5,0,0.14,9
+1,0,0,0,0,2.5,0,"No surfactant / low PVP & SDS",0,1,0,0,3.18,10
+4,0,0,0,0,0,0,"Low Methylene Blue sensitization helps visible absorption",0,2,0.25,0,0.48,11
+3.6,0,0,0,0,0.5,0,"Low Methylene Blue sensitization helps visible absorption",0,2,0.25,0,0.82,12
+3.2,0,0,0,0,1,0,"Low Methylene Blue sensitization helps visible absorption",0,2,0.5,0,0.28,13
+3.8,0,0,0.25,0,0,0,"Low Methylene Blue sensitization helps visible absorption",0,2,0.5,0,0.34,14
+3,0,0,0.25,0,0,0,"Low Methylene Blue sensitization helps visible absorption",0,2,0.25,0,0.46,15
+3,0,0,0,0,1,0,"Dye-free, high L-cysteine (SED)",0,2,0,0,5.36,16
+3,0,0,0,0,3,0,"Dye-free, high L-cysteine (SED)",0,2,0,0,6.06,17
+1,0,0,0,0,5,0,"Dye-free, high L-cysteine (SED)",0,2,0,0,1.19,18
+4,0,0,0,0,2.5,0,"Dye-free, high L-cysteine (SED)",0,2,0,0,6.01,19
+4.4,0,0,0,0,0.25,0,"Dye-free, high L-cysteine (SED)",0,2,0,0,2.83,20
+3,0,0,0,0.25,1,0,"Mild base improves activity",0,3,0,0,8.09,21
+3.2,0,0,0,0,1,0,"Mild base improves activity",0,3,0,0.5,7.19,22
+4,0,0,0,0.5,0.5,0,"Mild base improves activity",0,3,0,0,6.71,23
+3.6,0,0,0,0.25,0.5,0,"Mild base improves activity",0,3,0.25,0,1.08,24
+2,0,0,0,0,3,0,"Mild base improves activity",0,3,0,0.5,5.61,25
+3,0,0,0,1,1,0,"Strong base harms HER",0,3,0,0,10.1,26
+4,0,0,0,2,0,0,"Strong base harms HER",0,3,0,0,0.65,27
+1,0,0,0,1.5,0.5,0,"Strong base harms HER",0,3,0,0,2.18,28
+3,0,0,0,0,0,0,"Strong base harms HER",0,3,0,2,3.61,29
+1,0,0,0,3,0,0,"Strong base harms HER",0,3,0,0,0.15,30
+3,0,0,0.5,0,1,0,"Moderate ionic strength beneficial",0,4,0,0,5.83,31
+4,0,0,1,0,0.5,0,"Moderate ionic strength beneficial",0,4,0,0,5,32
+4.6,0,0,0.5,0,0.5,0,"Moderate ionic strength beneficial",0,4,0.25,0,0.96,33
+2,0,0,1,0,2,0,"Moderate ionic strength beneficial",0,4,0,0,5.73,34
+5,0,0,0.5,0,0,0,"Moderate ionic strength beneficial",0,4,0,0,2.08,35
+3,0,0,2,0,1,0,"High salt reduces HER",0,4,0,0,5.16,36
+3,0,0,3,0,0,0,"High salt reduces HER",0,4,0,0,0.91,37
+1,0,0,2.5,0,0.5,0,"High salt reduces HER",0,4,0,0,0.9,38
+1,0,0,4,0,0,0,"High salt reduces HER",0,4,0,0,0.11,39
+1,0,0,2,0,0,0,"High salt reduces HER",0,4,0,0,0.65,40
+3,0,0,0,0,1,0,"Minimal PVP improves interfacial transfer",0,5,0,0,5.36,41
+3.2,0.25,0,0,0,0.5,0,"Minimal PVP improves interfacial transfer",0,5,0,0,3.91,42
+4,0,0,0,0,0,0,"Minimal PVP improves interfacial transfer",0,5,0.25,0,0.48,43
+2,0,0,0,0,3,0,"Minimal PVP improves interfacial transfer",0,5,0,0,4.84,44
+5,0,0,0,0,0,0,"Minimal PVP improves interfacial transfer",0,5,0,0,1.93,45
+3,2,0,0,0,1,0,"High PVP or SDS reduces HER",0,5,0,0,0.5,46
+3,0,2,0,0,1,0,"High PVP or SDS reduces HER",0,5,0,0,0.07,47
+1,3,0,0,0,0,0,"High PVP or SDS reduces HER",0,5,0,0,0.09,48
+2,0,1.5,0,0,0.5,0,"High PVP or SDS reduces HER",0,5,0,0,0.08,49
+3,1,1,0,0,0,0,"High PVP or SDS reduces HER",0,5,0,0,0.33,50
+3.2,0,0,0,1,1,0,"Local refinement around current optimum",0,6,0,0,10.37,51
+2.8,0,0,0,1,1.25,0,"Local refinement around current optimum",0,6,0,0,9.37,52
+3.4,0,0,0,0.75,1,0,"Local refinement around current optimum",0,6,0,0,11.17,53
+2.6,0,0,0,1.25,0.75,0,"Local refinement around current optimum",0,6,0,0,7.75,54
+3,0,0,0,0.75,1.25,0,"Local refinement around current optimum",0,6,0,0,10.31,55
+3,0,0,0,0,1,0,"Base identity & ionic-strength exploration",0,6,0,1,8.35,56
+3.4,0,0,0,0,1.5,0,"Base identity & ionic-strength exploration",0,6,0,0.5,7.35,57
+3.8,0,0,0.5,0.5,1,0,"Base identity & ionic-strength exploration",0,6,0,0,13.72,58
+2.8,0,0,0,0,3,0,"Base identity & ionic-strength exploration",0,6,0,1,7.76,59
+3.6,0,0,0.5,0,1.25,0,"Base identity & ionic-strength exploration",0,6,0,0.5,7.45,60
+3.6,0,0,0.5,0.5,1,0,"Local refinement around current optimum",0,7,0,0,13.64,61
+4,0,0,0.25,0.5,1,0,"Local refinement around current optimum",0,7,0,0,11.96,62
+3.8,0,0,0.25,0.5,1.25,0,"Local refinement around current optimum",0,7,0,0,12.29,63
+4.2,0,0,0.5,0.5,0.75,0,"Local refinement around current optimum",0,7,0,0,11.97,64
+3.4,0,0,0.5,0.75,1,0,"Local refinement around current optimum",0,7,0,0,15.42,65
+3.8,0,0,0.5,0,1,0,"Base identity & P10 scale-up",0,7,0,0.5,7.59,66
+4.6,0,0,0.25,0,1,0,"Base identity & P10 scale-up",0,7,0,0.75,7.6,67
+5,0,0,0,0,1,0,"Base identity & P10 scale-up",0,7,0,1,7.67,68
+4.6,0,0,0.5,0,1.25,0,"Base identity & P10 scale-up",0,7,0,0.5,7.13,69
+4.2,0,0,0.25,0,1.5,0,"Base identity & P10 scale-up",0,7,0,0.5,7.62,70
+3.6,0,0,0.5,0.75,1,0,"Local refinement around current family",0,8,0,0,15.88,71
+3.2,0,0,0.25,0.75,1.25,0,"Local refinement around current family",0,8,0,0,12.48,72
+3.8,0,0,0.25,0.75,1,0,"Local refinement around current family",0,8,0,0,13.69,73
+3,0,0,0.5,0.75,1.25,0,"Local refinement around current family",0,8,0,0,13.27,74
+3.4,0,0,0.25,0.75,0.75,0,"Local refinement around current family",0,8,0,0,11.78,75
+4,0,0,0.5,0,1,0,"Base identity (sodium disilicate) and modest P10 scale-up",0,8,0,0.75,8.37,76
+4.6,0,0,0.25,0,1.25,0,"Base identity (sodium disilicate) and modest P10 scale-up",0,8,0,0.5,6.66,77
+4.2,0,0,0,0,1.5,0,"Base identity (sodium disilicate) and modest P10 scale-up",0,8,0,1,9.34,78
+5,0,0,0.25,0,1,0,"Base identity (sodium disilicate) and modest P10 scale-up",0,8,0,1,8.3,79
+4.2,0,0,0.5,0.5,1,0,"Base identity (sodium disilicate) and modest P10 scale-up",0,8,0,0,13.47,80
+3.2,0,0,0.25,0.5,1,0,"Local refinement around current optimum family",0,9,0,0,11.7,81
+3.6,0,0,0.25,0.5,0.75,0,"Local refinement around current optimum family",0,9,0,0,10.81,82
+3.8,0,0,0.75,0.5,1.25,0,"Local refinement around current optimum family",0,9,0,0,14.71,83
+3,0,0,0.5,0.5,0.75,0,"Local refinement around current optimum family",0,9,0,0,11.59,84
+3.4,0,0,0.25,0.5,1.5,0,"Local refinement around current optimum family",0,9,0,0,11.39,85
+4,0,0,0.5,0.5,1,0,"P10 scale-up under the best-additive regime",0,9,0,0,13.66,86
+4.4,0,0,0.25,0.75,1.25,0,"P10 scale-up under the best-additive regime",0,9,0,0,14.45,87
+4.6,0,0,0.25,0.5,1,0,"P10 scale-up under the best-additive regime",0,9,0,0,11.08,88
+5,0,0,0.5,0.5,1.25,0,"P10 scale-up under the best-additive regime",0,9,0,0,13.15,89
+4.2,0,0,0.5,0.75,0.75,0,"P10 scale-up under the best-additive regime",0,9,0,0,13.6,90
+3.6,0,0,0.5,0,1,0,"Local refinement + base-identity check",0,10,0,0.75,8.47,91
+3.8,0,0,0.5,0.75,1,0,"Local refinement + base-identity check",0,10,0,0,16.15,92
+3.8,0,0,0.5,0,1,0,"Local refinement + base-identity check",0,10,0,0.75,8.45,93
+3.6,0,0,0.5,0.75,0.75,0,"Local refinement + base-identity check",0,10,0,0,13.98,94
+3.6,0,0,0.5,0,0.75,0,"Local refinement + base-identity check",0,10,0,0.75,8.41,95
+3.6,0,0,0.25,0.75,1,0,"Local refinement + base-identity check",0,10,0,0,13.55,96
+3.6,0,0,0.25,0,1,0,"Local refinement + base-identity check",0,10,0,0.75,8.32,97
+3.6,0,0,0.5,0,1,0,"Local refinement + base-identity check",0,10,0,0.5,7.7,98
+3.6,0,0,0.75,0.75,1,0,"Local refinement + base-identity check",0,10,0,0,18.07,99
+3.6,0,0,0.75,0,1,0,"Local refinement + base-identity check",0,10,0,0.75,8.4,100
+3.6,0,0,1,1,1,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,18.77,101
+3.8,0,0,1,0.75,1.25,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,19.55,102
+4,0,0,1.25,0.75,1,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,21.25,103
+3.4,0,0,1,1,1.25,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,17.88,104
+4.2,0,0,0.75,1,1,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,17.44,105
+3.2,0,0,1.25,0.75,1,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,18.38,106
+4.4,0,0,0.75,1,1.25,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,18.89,107
+3.6,0,0,1.5,0.75,1,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,20.28,108
+3.8,0,0,1.25,1,1,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,20.39,109
+4,0,0,0.75,1,1.25,0,"Local refinement: increase NaOH / NaCl / P10 around best family",0,11,0,0,18.5,110
+4.2,0,0,1.25,1,1,0,"Local refinement of high‑performance family",0,12,0,0,20.57,111
+4.4,0,0,1.25,0.75,1,0,"Local refinement of high‑performance family",0,12,0,0,20.74,112
+3.8,0,0,1,0.75,1,0,"Local refinement of high‑performance family",0,12,0,0,20.21,113
+4.6,0,0,1.25,0.75,1,0,"Local refinement of high‑performance family",0,12,0,0,20.02,114
+3.6,0,0,1,1,1.25,0,"Local refinement of high‑performance family",0,12,0,0,18.93,115
+4,0,0,1.5,1,1.25,0,"Local refinement of high‑performance family",0,12,0,0,21.56,116
+4.2,0,0,1.5,0.75,1,0,"Local refinement of high‑performance family",0,12,0,0,20.96,117
+4,0,0,0.75,1,1,0,"Local refinement of high‑performance family",0,12,0,0,17.56,118
+4,0,0,1.25,0,1,0,"Base‑identity controls (NaOH → sodium disilicate)",0,12,0,1,8.24,119
+3.8,0,0,1,0,1.25,0,"Base‑identity controls (NaOH → sodium disilicate)",0,12,0,1,8,120
+4,0,0,1.5,1.25,1.25,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,18.48,121
+4.4,0,0,1.5,1.25,1.25,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,18.72,122
+4.6,0,0,1.5,1.25,1,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,15.68,123
+4.2,0,0,1.75,1,1.25,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,20.75,124
+3.8,0,0,1.5,1,1.25,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,21.06,125
+4,0,0,1.25,1.25,1.25,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,18.15,126
+4.4,0,0,1.25,1.5,1,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,10.72,127
+4.2,0,0,1.5,0.75,1.5,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,20.54,128
+3.8,0,0,1.25,1.25,1.25,0,"Refine high‑performance family: raise NaOH/NaCl and scale P10",0,13,0,0,17.57,129
+4,0,0,1.5,0,1.25,0,"Base‑identity control: replace NaOH with sodium disilicate",0,13,0,1.25,6.97,130
+3.8,0,0,1.75,1.25,1.25,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,17.52,131
+4.4,0,0,1.75,1,1.25,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,20.44,132
+4.6,0,0,1.75,1,1.25,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,19.82,133
+4,0,0,1.25,0.5,1.25,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,16.57,134
+4.2,0,0,1.25,1.25,1.5,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,20.19,135
+3.8,0,0,1.25,1.25,1,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,15.84,136
+4.2,0,0,1.5,0,1.25,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,1,7.58,137
+4.2,0,0.25,1.5,1,1.25,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,14.05,138
+4.4,0,0,1.5,1,1.5,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,22.19,139
+4.6,0,0,1.5,0.75,1.25,0,"Local refinement of high‑performance family + base & surfactant controls",0,14,0,0,20.2,140
+4.8,0,0,1.5,1,1.5,0,"Refine high‑performance family (P10/NaCl/NaOH neighborhood)",0,15,0,0,21.49,141
+4.4,0,0,1.5,0.75,1.5,0,"Refine high‑performance family (P10/NaCl/NaOH neighborhood)",0,15,0,0,20.58,142
+4.6,0,0,1.25,1,1.5,0,"Refine high‑performance family (P10/NaCl/NaOH neighborhood)",0,15,0,0,22.76,143
+4.2,0,0,1.25,0.75,1.25,0,"Refine high‑performance family (P10/NaCl/NaOH neighborhood)",0,15,0,0,21.1,144
+3.8,0,0,1.5,1,1.5,0,"Refine high‑performance family (P10/NaCl/NaOH neighborhood)",0,15,0,0,20.69,145
+3,0,0,1.5,1,1.5,0,"Refine high‑performance family (P10/NaCl/NaOH neighborhood)",0,15,0,0,16.04,146
+4.4,0,0,1.5,0,1.5,0,"Base‑identity controls (NaOH → sodium disilicate)",0,15,0,1,7.51,147
+4.6,0,0,1.25,0,1.5,0,"Base‑identity controls (NaOH → sodium disilicate)",0,15,0,1,8.14,148
+4.4,0,0.25,1.5,1,1.5,0,"Low SDS sensitivity check",0,15,0,0,14.27,149
+4.4,0,0.5,1.5,1,1.5,0,"Low SDS sensitivity check",0,15,0,0,5.41,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0,0,0,0,0,0,"Baseline: High P10 only",0,1,0,0,1.18,1
+2,0,0,0,0,0,0,"Baseline: High P10 only",0,1,0,0,1.73,2
+3,0,0,0,0,0,0,"Baseline: High P10 only",0,1,0,0,1.93,3
+4,0,0,0,0,0,0,"Baseline: High P10 only",0,1,0,0,1.92,4
+5,0,0,0,0,0,0,"Baseline: High P10 only",0,1,0,0,1.93,5
+1,0,0,0,0,0.5,0,"P10 with LCysteine SED titration",0,1,0,0,2.32,6
+2,0,0,0,0,0.5,0,"P10 with LCysteine SED titration",0,1,0,0,3.65,7
+3,0,0,0,0,1,0,"P10 with LCysteine SED titration",0,1,0,0,5.36,8
+4,0,0,0,0,1.5,0,"P10 with LCysteine SED titration",0,1,0,0,4.62,9
+5,0,0,0,0,2,0,"P10 with LCysteine SED titration",0,1,0,0,4.84,10
+3,0,0,0,0.5,0,0,"NaOH pH titration (polymer-stable base)",0,2,0,0,2.81,11
+3,0,0,0,1,0,0,"NaOH pH titration (polymer-stable base)",0,2,0,0,2.5,12
+3,0,0,0,1.5,0,0,"NaOH pH titration (polymer-stable base)",0,2,0,0,1.55,13
+3,0,0,0,2,0,0,"NaOH pH titration (polymer-stable base)",0,2,0,0,0.62,14
+3,0,0,0,2.5,0,0,"NaOH pH titration (polymer-stable base)",0,2,0,0,0.39,15
+3,0,0,0,0,0,0,"Sodium disilicate pH titration (silicate effects)",0,2,0,0.5,2.82,16
+3,0,0,0,0,0,0,"Sodium disilicate pH titration (silicate effects)",0,2,0,1,3.5,17
+3,0,0,0,0,0,0,"Sodium disilicate pH titration (silicate effects)",0,2,0,1.5,3.69,18
+3,0,0,0,0,0,0,"Sodium disilicate pH titration (silicate effects)",0,2,0,2,3.61,19
+3,0,0,0,0,0,0,"Sodium disilicate pH titration (silicate effects)",0,2,0,2.5,3.72,20
+3,0.25,0,0,0,0,0,"PVP dispersion series",0,3,0,0,1.95,21
+3,0.5,0,0,0,0,0,"PVP dispersion series",0,3,0,0,1.78,22
+3,1,0,0,0,0,0,"PVP dispersion series",0,3,0,0,1.04,23
+3,2,0,0,0,0,0,"PVP dispersion series",0,3,0,0,0.17,24
+3,3,0,0,0,0,0,"PVP dispersion series",0,3,0,0,0.14,25
+3,0,0.25,0,0,0,0,"SDS surfactant series",0,3,0,0,1.43,26
+3,0,0.5,0,0,0,0,"SDS surfactant series",0,3,0,0,0.82,27
+3,0,1,0,0,0,0,"SDS surfactant series",0,3,0,0,0.33,28
+3,0,2,0,0,0,0,"SDS surfactant series",0,3,0,0,0.03,29
+3,0,3,0,0,0,0,"SDS surfactant series",0,3,0,0,0.01,30
+3,0,0,0,0,0,0,"Methylene Blue photosensitizer sweep",0,4,0.25,0,0.44,31
+3,0,0,0,0,0,0,"Methylene Blue photosensitizer sweep",0,4,0.5,0,0.21,32
+3,0,0,0,0,0,0,"Methylene Blue photosensitizer sweep",0,4,1,0,0.02,33
+3,0,0,0,0,0,0,"Methylene Blue photosensitizer sweep",0,4,1.5,0,0,34
+3,0,0,0,0,0,0,"Methylene Blue photosensitizer sweep",0,4,2,0,0,35
+3,0,0,0,0,0,0,"Rhodamine B photosensitizer sweep",0.25,4,0,0,0.49,36
+3,0,0,0,0,0,0,"Rhodamine B photosensitizer sweep",0.5,4,0,0,0.05,37
+3,0,0,0,0,0,0,"Rhodamine B photosensitizer sweep",1,4,0,0,0.02,38
+3,0,0,0,0,0,0,"Rhodamine B photosensitizer sweep",1.5,4,0,0,0,39
+3,0,0,0,0,0,0,"Rhodamine B photosensitizer sweep",2,4,0,0,0.03,40
+3,0.25,0,0,0,0.25,0,"Low LCysteine + small PVP (avoid Pd poisoning)",0,5,0,0,2.89,41
+3,0.25,0,0,0,0.5,0,"Low LCysteine + small PVP (avoid Pd poisoning)",0,5,0,0,3.81,42
+3,0.25,0,0,0,0.75,0,"Low LCysteine + small PVP (avoid Pd poisoning)",0,5,0,0,4.43,43
+4,0.25,0,0,0,1,0,"Low LCysteine + small PVP (avoid Pd poisoning)",0,5,0,0,4.61,44
+5,0.25,0,0,0,1.25,0,"Low LCysteine + small PVP (avoid Pd poisoning)",0,5,0,0,4.63,45
+3,0,0.25,0,0.5,0.5,0,"Combined SED + pH + low SDS trade-offs",0,5,0,0,4.6,46
+3,0,0.5,0,0.5,0.5,0,"Combined SED + pH + low SDS trade-offs",0,5,0,0,2.23,47
+3.6,0,1,0,0.5,0.5,0,"Combined SED + pH + low SDS trade-offs",0,5,0,0,0.77,48
+4,0,1.5,0,0.5,0.5,0,"Combined SED + pH + low SDS trade-offs",0,5,0,0,0.11,49
+5,0,2,0,0.5,0.5,0,"Combined SED + pH + low SDS trade-offs",0,5,0,0,0.03,50
+2.8,0,0,0,0,0.75,0,"Local refinement: LCysteine + silicate",0,6,0,0.5,6.88,51
+3,0,0,0,0,1,0,"Local refinement: LCysteine + silicate",0,6,0,0.5,7.24,52
+3.2,0,0,0,0,1.25,0,"Local refinement: LCysteine + silicate",0,6,0,0.25,6.13,53
+3,0,0,0,0,0.5,0,"Local refinement: LCysteine + silicate",0,6,0,1,7.07,54
+3.4,0,0,0,0,1,0,"Local refinement: LCysteine + silicate",0,6,0,1,8.53,55
+2.8,0.25,0,0.25,0,1,0,"Ionic-strength & dispersion synergy",0,6,0,0,4.74,56
+3,0.25,0,0.5,0,1,0,"Ionic-strength & dispersion synergy",0,6,0,0,5.07,57
+3.2,0.25,0,0,0.25,0.75,0,"Ionic-strength & dispersion synergy",0,6,0,0,6.81,58
+3,0.25,0,0,0.5,1.25,0,"Ionic-strength & dispersion synergy",0,6,0,0,8.22,59
+3.4,0.25,0,0.25,0.25,0.5,0,"Ionic-strength & dispersion synergy",0,6,0,0,6.59,60
+3.4,0,0,0,0,1,0,"Refine around current optimum (P10 / LCysteine / silicate)",0,7,0,1.25,8.96,61
+3.6,0,0,0,0,1,0,"Refine around current optimum (P10 / LCysteine / silicate)",0,7,0,1,8.56,62
+3.2,0,0,0,0,0.75,0,"Refine around current optimum (P10 / LCysteine / silicate)",0,7,0,0.5,6.84,63
+3.8,0,0,0,0,1.25,0,"Refine around current optimum (P10 / LCysteine / silicate)",0,7,0,0.75,8.05,64
+4,0,0,0,0,1,0,"Refine around current optimum (P10 / LCysteine / silicate)",0,7,0,0.5,6.46,65
+3.4,0.25,0,0.25,0,1,0,"Ionic-strength & dispersion synergy (NaCl + PVP ± tiny NaOH)",0,7,0,0.25,5.76,66
+3.6,0.25,0,0.5,0,1,0,"Ionic-strength & dispersion synergy (NaCl + PVP ± tiny NaOH)",0,7,0,0,5.55,67
+3.8,0.5,0,0.25,0.25,0.75,0,"Ionic-strength & dispersion synergy (NaCl + PVP ± tiny NaOH)",0,7,0,0,8.79,68
+4,0.25,0,0.25,0,1.25,0,"Ionic-strength & dispersion synergy (NaCl + PVP ± tiny NaOH)",0,7,0,0,5.03,69
+3.4,0.5,0,0,0,1,0,"Ionic-strength & dispersion synergy (NaCl + PVP ± tiny NaOH)",0,7,0,0.5,5.28,70
+3.2,0,0,0,0,1,0,"Local refinement around current best (P10 / LCysteine / silicate)",0,8,0,1.25,8.81,71
+3.4,0,0,0,0,1,0,"Local refinement around current best (P10 / LCysteine / silicate)",0,8,0,1.5,9.22,72
+3.6,0,0,0,0,0.75,0,"Local refinement around current best (P10 / LCysteine / silicate)",0,8,0,1.25,8.41,73
+3.8,0,0,0,0,1.25,0,"Local refinement around current best (P10 / LCysteine / silicate)",0,8,0,1,9.04,74
+3.4,0,0,0,0,0.5,0,"Local refinement around current best (P10 / LCysteine / silicate)",0,8,0,1.25,7.23,75
+3.6,0.5,0,0.25,0.25,0.75,0,"Ionic-strength + dispersion + mild pH trade-offs (NaCl / PVP / NaOH)",0,8,0,0,8.28,76
+3.4,0.25,0,0.75,0,1,0,"Ionic-strength + dispersion + mild pH trade-offs (NaCl / PVP / NaOH)",0,8,0,0,5.71,77
+3.8,0.25,0,0.5,0.25,1,0,"Ionic-strength + dispersion + mild pH trade-offs (NaCl / PVP / NaOH)",0,8,0,0,9.41,78
+4.2,0.25,0,0.25,0,1.25,0,"Ionic-strength + dispersion + mild pH trade-offs (NaCl / PVP / NaOH)",0,8,0,0,5.08,79
+3.2,0.5,0,0.25,0,0.5,0,"Ionic-strength + dispersion + mild pH trade-offs (NaCl / PVP / NaOH)",0,8,0,0.5,4.23,80
+4,0.25,0,0.75,0.25,1,0,"P10 vs ionic-strength local sweep",0,9,0,0,10.44,81
+3.6,0.25,0,0.75,0.25,1,0,"P10 vs ionic-strength local sweep",0,9,0,0,9.78,82
+3.8,0.25,0,0.5,0,1,0,"NaOH → sodium disilicate swap",0,9,0,1,7.19,83
+4,0.25,0,0.25,0,1,0,"NaOH → sodium disilicate swap",0,9,0,1.25,7.59,84
+3.8,0,0,0.25,0.25,1,0,"PVP necessity test (0 vs 0.5 mL)",0,9,0,0,8.64,85
+3.8,0.5,0,0.25,0.25,1,0,"PVP necessity test (0 vs 0.5 mL)",0,9,0,0,9.18,86
+3.8,0.25,0,0.5,0,1.25,0,"LCysteine slight increase (1.25 mL) probe",0,9,0,0,5.49,87
+3.8,0.25,0,0.25,0,1.25,0,"LCysteine slight increase (1.25 mL) probe",0,9,0,0.5,6.51,88
+3.8,0.25,0,0.25,0,1,0,"Low-dose Methylene Blue sensitization check",0,9,0.25,0,1.18,89
+3.8,0.25,0,0.25,0,0.5,0,"Low-dose Methylene Blue sensitization check",0,9,0.25,0,0.97,90
+4.2,0.25,0,1,0.25,1,0,"Ionic-strength & P10 synergy",0,10,0,0,11.36,91
+3.6,0.25,0,0.75,0.25,1.25,0,"Ionic-strength & P10 synergy",0,10,0,0,9.31,92
+4.4,0.25,0,1,0,1,0,"Ionic-strength & P10 synergy",0,10,0,0,7.01,93
+3.8,0.25,0,0.75,0.25,0.75,0,"Ionic-strength & P10 synergy",0,10,0,0,10.01,94
+4,0.25,0,0.75,0,1,0,"pH trade-off: remove NaOH / test sodium disilicate",0,10,0,0.5,7.48,95
+3.8,0.25,0,0.5,0,1.25,0,"pH trade-off: remove NaOH / test sodium disilicate",0,10,0,0.5,6.77,96
+3.8,0.25,0,0,0.25,1,0,"pH trade-off: remove NaOH / test sodium disilicate",0,10,0,0.5,9.62,97
+4,0,0,0.75,0.25,1,0,"PVP / dispersion necessity and mild increase",0,10,0,0,10.2,98
+3.8,0.5,0,0.5,0.25,1,0,"PVP / dispersion necessity and mild increase",0,10,0,0,10.07,99
+3.6,0.25,0,0.5,0,1,0,"PVP / dispersion necessity and mild increase",0,10,0,1,6.73,100
+4.2,0.25,0,1.25,0.25,1,0,"High P10 + Optimal LCysteine + Elevated NaCl",0,11,0,0,11.77,101
+4.4,0.25,0,0.75,0.25,1.25,0,"High P10 + Optimal LCysteine + Elevated NaCl",0,11,0,0,10.55,102
+4.6,0.25,0,1,0,1,0,"High P10 + Optimal LCysteine + Elevated NaCl",0,11,0,0,7.06,103
+5,0.25,0,0.75,0.25,1,0,"High P10 + Optimal LCysteine + Elevated NaCl",0,11,0,0,10.52,104
+4,0.25,0,1,0,1,0,"NaOH → Sodium disilicate swap (pH/surface probe)",0,11,0,0.5,7.73,105
+4.2,0.25,0,0.75,0,1.25,0,"NaOH → Sodium disilicate swap (pH/surface probe)",0,11,0,0.5,7.45,106
+3.8,0.25,0,1.25,0,1,0,"NaOH → Sodium disilicate swap (pH/surface probe)",0,11,0,0.5,7.53,107
+4.4,0.25,0,1,0,0.75,0,"NaOH → Sodium disilicate swap (pH/surface probe)",0,11,0,0.5,8.31,108
+4.2,0,0,1,0.25,1,0,"Controls: PVP necessity & low-dose Methylene Blue",0,11,0,0,10.84,109
+4.2,0,0,1,0.25,1,0,"Controls: PVP necessity & low-dose Methylene Blue",0,11,0.25,0,1.73,110
+4.2,0,0,1.5,0.25,1,0,"Ionic-strength & P10 exploitation",0,12,0,0,11.62,111
+4.6,0.25,0,1.75,0,1,0,"Ionic-strength & P10 exploitation",0,12,0,0,7.02,112
+3.8,0,0,1.75,0.25,1.25,0,"Ionic-strength & P10 exploitation",0,12,0,0,11.37,113
+4.4,0.25,0,1.5,0.25,1,0,"Ionic-strength & P10 exploitation",0,12,0,0,11.89,114
+4.2,0.25,0,1.5,0,1,0,"NaOH → sodium-disilicate swap (pH/surface probe)",0,12,0,0.5,8.03,115
+4,0,0,1.25,0,1.25,0,"NaOH → sodium-disilicate swap (pH/surface probe)",0,12,0,0.5,7.61,116
+4.2,0,0,1.75,0,1,0,"NaOH → sodium-disilicate swap (pH/surface probe)",0,12,0,1,7.26,117
+4.2,0.25,0,1.25,0,1.25,0,"PVP necessity + dye control + LCysteine increment",0,12,0,0,6.74,118
+4.2,0,0,1.25,0.25,1,0,"PVP necessity + dye control + LCysteine increment",0,12,0.25,0,1.67,119
+4.4,0,0,1.5,0.25,1.25,0,"PVP necessity + dye control + LCysteine increment",0,12,0,0,11.4,120
+4.6,0,0,1.5,0,1,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,6.75,121
+4.8,0.5,0,1.5,0,1,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,7.32,122
+5,0,0,1.25,0,1,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,6.27,123
+4.2,0,0,1.75,0,1,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,6.71,124
+4.4,0,0,1.5,0,1.25,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,6.88,125
+4,0,0,1.75,0,1.25,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,6.82,126
+4.4,0.25,0,1.25,0,0.75,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0.5,8.66,127
+4.6,0.5,0,1.25,0,1.25,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,7.02,128
+4.8,0,0,1.75,0,0.75,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,6.29,129
+5,0.25,0,1.5,0,1,0,"Exploit high-P10 + elevated-NaCl neighborhood",0,13,0,0,7.14,130
+4.2,0,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,7.29,131
+4.4,0,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,7.27,132
+4.2,0.25,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,6.8,133
+4.6,0,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,7.2,134
+4.4,0.25,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,6.89,135
+4.8,0,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,7.07,136
+4.6,0.25,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,6.92,137
+5,0,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,6.88,138
+4.8,0.25,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,6.87,139
+5,0.25,0,1.75,0,1.25,0,"High LCysteine + high NaCl + small sodium-disilicate → maximize HER; probe P10/PVP dependence",0,14,0,0.5,6.75,140
+4.6,0.25,0,1.5,0.25,1.25,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0,10.52,141
+4.2,0,0,1.5,0,1.5,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0.25,7.6,142
+4.4,0,0,1.75,0,1.25,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0,6.66,143
+4,0.25,0,1.75,0,1,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0,6.78,144
+4.6,0,0,1.25,0,1.25,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0.25,7.25,145
+4.4,0.25,0,1.25,0,1.5,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0,6.69,146
+4.4,0.5,0,1.5,0,1,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0,7.21,147
+4.2,0.25,0,1.75,0,1.5,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0,5.93,148
+4.8,0,0,1.5,0,1.25,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0,6.57,149
+4.6,0,0,1.75,0,1.25,0,"Tight exploitation + PVP and pH/surface controls",0,15,0,0.25,6.95,150

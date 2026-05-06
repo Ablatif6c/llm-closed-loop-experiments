@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0,0,2,0.5,0,0,"Ionic Strength Optimization",0,1,0,0,1.11,1
+2,0,0,2.5,0.5,0,0,"Ionic Strength Optimization",0,1,0,0,1.44,2
+3,0,0,3,0.5,0,0,"Ionic Strength Optimization",0,1,0,0,1.18,3
+4,0,0,3.5,0.5,0,0,"Ionic Strength Optimization",0,1,0,0,1.03,4
+5,0,0,3,0.5,0,0,"Ionic Strength Optimization",0,1,0,0,1.92,5
+1,0,0,0.5,0,1,0,"Visible-Light Sensitization",0,1,1,0,0.03,6
+2,0,0,0.5,0,1,0,"Visible-Light Sensitization",0,1,1,0,0.04,7
+3,0,0,0.5,0,1,0,"Visible-Light Sensitization",0,1,1,0,0.04,8
+4,0,0,0.5,0,1,0,"Visible-Light Sensitization",0,1,1,0,0.04,9
+5,0,0,0.5,0,1,0,"Visible-Light Sensitization",0,1,1,0,0.02,10
+1,0,0,1,0.5,0,0,"pH Tuning via NaOH",0,2,0,0,1.61,11
+2,0,0,1,1,0,0,"pH Tuning via NaOH",0,2,0,0,2.55,12
+3,0,0,1,1.5,0,0,"pH Tuning via NaOH",0,2,0,0,1.83,13
+4,0,0,1,2,0,0,"pH Tuning via NaOH",0,2,0,0,0.69,14
+5,0,0,1,2.5,0,0,"pH Tuning via NaOH",0,2,0,0,0.38,15
+1,0,0,1,0,0,0,"pH Tuning via Sodium disilicate",0,2,0,0.5,1.47,16
+2,0,0,1,0,0,0,"pH Tuning via Sodium disilicate",0,2,0,1,2.8,17
+3,0,0,1,0,0,0,"pH Tuning via Sodium disilicate",0,2,0,1.5,3.38,18
+4,0,0,1,0,0,0,"pH Tuning via Sodium disilicate",0,2,0,2,2.88,19
+5,0,0,1,0,0,0,"pH Tuning via Sodium disilicate",0,2,0,2.5,2,20
+1,0,0.5,1,0.5,0,0,"SDS-Assisted Dispersion",0,3,0,0,0.66,21
+2,0,1,1,0.5,0,0,"SDS-Assisted Dispersion",0,3,0,0,0.37,22
+3,0,1.5,1,0.5,0,0,"SDS-Assisted Dispersion",0,3,0,0,0.07,23
+4,0,2,1,0.5,0,0,"SDS-Assisted Dispersion",0,3,0,0,0.02,24
+5,0,2.5,1,0.5,0,0,"SDS-Assisted Dispersion",0,3,0,0,0.01,25
+1,0.5,0,1,0.5,0,0,"PVP Structure Direction",0,3,0,0,1.08,26
+2,1,0,1,0.5,0,0,"PVP Structure Direction",0,3,0,0,1.56,27
+3,1.5,0,1,0.5,0,0,"PVP Structure Direction",0,3,0,0,0.86,28
+4,2,0,1,1,0,0,"PVP Structure Direction",0,3,0,0,0.13,29
+5,2.5,0,1,0.5,0,0,"PVP Structure Direction",0,3,0,0,0.05,30
+1,0,0,0.5,0.5,0,0,"Dye Synergy (MB+Rhodamine B)",0.5,4,0.5,0,0.01,31
+2,0,0,0.5,0.5,0,0,"Dye Synergy (MB+Rhodamine B)",0.75,4,0.75,0,0,32
+3,0,0,0.5,0.5,0,0,"Dye Synergy (MB+Rhodamine B)",1,4,1,0,0,33
+4,0,0,1,1,0,0,"Dye Synergy (MB+Rhodamine B)",1,4,0.5,0,0,34
+5,0,0,1,0.5,0,0,"Dye Synergy (MB+Rhodamine B)",0.5,4,1,0,0.01,35
+1,0,0,1,0,1,0,"High Scavenger (L-Cysteine Only)",0,4,0,0,2.61,36
+2,0,0,1,0,1.5,0,"High Scavenger (L-Cysteine Only)",0,4,0,0,4.73,37
+3,0,0,1,0,2,0,"High Scavenger (L-Cysteine Only)",0,4,0,0,8.32,38
+4,0,0,1,0,2.5,0,"High Scavenger (L-Cysteine Only)",0,4,0,0,7.92,39
+5,0,0,1,0,3,0,"High Scavenger (L-Cysteine Only)",0,4,0,0,5.63,40
+1,0,0,1,0.5,0,0,"Minimal Additives Baseline",0,5,0,0,1.61,41
+2,0,0,1,0.5,0,0,"Minimal Additives Baseline",0,5,0,0,2.76,42
+3,0,0,1,0.5,0,0,"Minimal Additives Baseline",0,5,0,0,3.8,43
+4,0,0,1,0.5,0,0,"Minimal Additives Baseline",0,5,0,0,4.29,44
+5,0,0,1,0.5,0,0,"Minimal Additives Baseline",0,5,0,0,3.99,45
+1,0,1,1,1,1,0,"Maximally Loaded System",0,5,1,0,0,46
+1.2,0,1,1,1,1,0,"Maximally Loaded System",0,5,1,0,0,47
+1.4,0,1,1,1,1,0,"Maximally Loaded System",0,5,1,0,0,48
+1.6,0,1,1,1,1,0,"Maximally Loaded System",0,5,1,0,0,49
+1.8,0,1,1,1,1,0,"Maximally Loaded System",0,5,1,0,0,50
+2.8,0,0,0,0,1.75,0,"LCysteine–P10 Fine Grid",0,6,0,0,5.12,51
+3.2,0,0,0,0,1.75,0,"LCysteine–P10 Fine Grid",0,6,0,0,5.34,52
+2.8,0,0,0,0,2.25,0,"LCysteine–P10 Fine Grid",0,6,0,0,5.56,53
+3.2,0,0,0,0,2.25,0,"LCysteine–P10 Fine Grid",0,6,0,0,5.92,54
+3,0,0,0,0,2,0,"LCysteine–P10 Fine Grid",0,6,0,0,5.59,55
+3,0,0,0,0.25,2,0,"pH Modulation at Optimum",0,6,0,0,7.57,56
+3,0,0,0,0.5,2,0,"pH Modulation at Optimum",0,6,0,0,8.64,57
+3,0,0,0,0.75,2,0,"pH Modulation at Optimum",0,6,0,0,9.17,58
+3,0,0,0,1,2,0,"pH Modulation at Optimum",0,6,0,0,9.93,59
+3,0,0,0,1.25,2,0,"pH Modulation at Optimum",0,6,0,0,11.31,60
+2.4,0,0,0,1.25,2,0,"P10 Fine Tuning at Optimum Conditions",0,7,0,0,8.91,61
+2.6,0,0,0,1.25,2,0,"P10 Fine Tuning at Optimum Conditions",0,7,0,0,9.8,62
+3.4,0,0,0,1.25,2,0,"P10 Fine Tuning at Optimum Conditions",0,7,0,0,12.45,63
+3.6,0,0,0,1.25,2,0,"P10 Fine Tuning at Optimum Conditions",0,7,0,0,12.89,64
+3.8,0,0,0,1.25,2,0,"P10 Fine Tuning at Optimum Conditions",0,7,0,0,13.25,65
+3,0,0,0.25,1.25,2,0,"Ionic Strength at Optimum pH & Scavenger",0,7,0,0,12.35,66
+3,0,0,0.5,1.25,2,0,"Ionic Strength at Optimum pH & Scavenger",0,7,0,0,13.01,67
+3,0,0,0.75,1.25,2,0,"Ionic Strength at Optimum pH & Scavenger",0,7,0,0,13.27,68
+3,0,0,1,1.25,2,0,"Ionic Strength at Optimum pH & Scavenger",0,7,0,0,13.17,69
+3,0,0,1.25,1.25,2,0,"Ionic Strength at Optimum pH & Scavenger",0,7,0,0,12.78,70
+4,0,0,0.75,1.25,2,0,"Combined P10–Ionic Strength Synergy",0,8,0,0,17.55,71
+4.2,0,0,0.75,1.25,2,0,"Combined P10–Ionic Strength Synergy",0,8,0,0,18.16,72
+4.4,0,0,0.75,1.25,2,0,"Combined P10–Ionic Strength Synergy",0,8,0,0,18.61,73
+4.6,0,0,0.75,1.25,2,0,"Combined P10–Ionic Strength Synergy",0,8,0,0,18.87,74
+4.8,0,0,0.75,1.25,2,0,"Combined P10–Ionic Strength Synergy",0,8,0,0,18.89,75
+5,0,0,0.75,1.25,2,0,"Combined P10–Ionic Strength Synergy",0,8,0,0,18.66,76
+3,0,0,0.75,1.5,2,0,"pH Modulation at Optimum Background",0,8,0,0,14.2,77
+3,0,0,0.75,1.75,2,0,"pH Modulation at Optimum Background",0,8,0,0,14.97,78
+3,0,0,0.75,2,2,0,"pH Modulation at Optimum Background",0,8,0,0,14.2,79
+3,0,0,0.75,2.25,2,0,"pH Modulation at Optimum Background",0,8,0,0,12.45,80
+4.8,0,0,0.75,0.75,2,0,"pH Modulation at High P10",0,9,0,0,18.91,81
+4.8,0,0,0.75,1,2,0,"pH Modulation at High P10",0,9,0,0,20.13,82
+4.8,0,0,0.75,1.5,2,0,"pH Modulation at High P10",0,9,0,0,17.03,83
+4.8,0,0,0.75,1.75,2,0,"pH Modulation at High P10",0,9,0,0,15.15,84
+4.8,0,0,0.75,2,2,0,"pH Modulation at High P10",0,9,0,0,13.17,85
+4.8,0,0,0.75,1.25,1.75,0,"LCysteine Fine-Tuning",0,9,0,0,19.7,86
+4.8,0,0,0.75,1.25,2.25,0,"LCysteine Fine-Tuning",0,9,0,0,16.8,87
+4.8,0,0,0.75,0,2,0,"Sodium Disilicate pH Modifier",0,9,0,1,8.89,88
+4.8,0,0,0.75,0,2,0,"Sodium Disilicate pH Modifier",0,9,0,1.5,8.85,89
+4.8,0,0,0.75,0,2,0,"Sodium Disilicate pH Modifier",0,9,0,2,8.82,90
+4.8,0,0,0.75,1,1.5,0,"LCysteine–Ionic Fine-Tuning",0,10,0,0,20.64,91
+4.8,0,0,0.75,1,1.75,0,"LCysteine–Ionic Fine-Tuning",0,10,0,0,21.72,92
+4.8,0,0,0.75,1,2.25,0,"LCysteine–Ionic Fine-Tuning",0,10,0,0,16.98,93
+4.8,0,0,1,1,1.5,0,"LCysteine–Ionic Fine-Tuning",0,10,0,0,22.06,94
+4.8,0,0,1,1,2,0,"LCysteine–Ionic Fine-Tuning",0,10,0,0,20.42,95
+5,0,0,0.75,1,2,0,"LCysteine–Ionic Fine-Tuning",0,10,0,0,19.88,96
+4.8,0,0.25,0.75,1,2,0,"Interfacial Additive Probing",0,10,0,0,13.15,97
+4.8,0.25,0,0.75,1,2,0,"Interfacial Additive Probing",0,10,0,0,17.54,98
+5,0,0.25,0.75,1,2,0,"Interfacial Additive Probing",0,10,0,0,12.95,99
+5,0.25,0,0.75,1,2,0,"Interfacial Additive Probing",0,10,0,0,17.15,100
+4.6,0,0,1,1,1.25,0,"Focused Local Optimization Around Current Peak",0,11,0,0,20.54,101
+4.6,0,0,1,1,1.75,0,"Focused Local Optimization Around Current Peak",0,11,0,0,22.62,102
+5,0,0,1,1,1.25,0,"Focused Local Optimization Around Current Peak",0,11,0,0,19.12,103
+5,0,0,1,1,1.75,0,"Focused Local Optimization Around Current Peak",0,11,0,0,22.13,104
+4.8,0,0,1.25,1,1.5,0,"Focused Local Optimization Around Current Peak",0,11,0,0,22.39,105
+4.8,0,0,0.75,1.25,1.5,0,"Focused Local Optimization Around Current Peak",0,11,0,0,18.32,106
+4.8,0,0,1.25,1.25,1.5,0,"Focused Local Optimization Around Current Peak",0,11,0,0,20.3,107
+4.8,0,0,0.75,1,1.25,0,"Focused Local Optimization Around Current Peak",0,11,0,0,18.27,108
+4.8,0,0,1.25,1,1.75,0,"Focused Local Optimization Around Current Peak",0,11,0,0,22.3,109
+4.8,0.5,0,1,1,1.5,0,"Focused Local Optimization Around Current Peak",0,11,0,0,12.87,110
+4.4,0,0,1,1,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,22.27,111
+4.4,0,0,1,1.25,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,20.22,112
+4.4,0,0,1.25,1,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,22.37,113
+4.4,0,0,0.75,1,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,21.13,114
+4.6,0,0,1,0.75,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,21.76,115
+4.6,0,0,1,1.25,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,20.47,116
+4.6,0,0,1.25,1,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,22.53,117
+4.6,0,0,0.75,1,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,21.61,118
+4.8,0,0,1,0.75,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,21.71,119
+4.8,0,0,1,1.25,1.75,0,"Fine Local Grid around Current Optimum",0,12,0,0,20.39,120
+4.6,0,0,0,1,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,13.75,121
+4.6,0,0,0.5,1,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,19.55,122
+4.6,0,0,1.5,1,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,21.35,123
+4.6,0,0,1,0,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,7.41,124
+4.6,0,0,1,0.5,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,17.51,125
+4.6,0,0,1,1.5,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,16.84,126
+4.4,0,0,0,1,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,13.47,127
+4.4,0,0,1,0,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,7.64,128
+4.8,0,0,0,1,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,13.9,129
+4.8,0,0,1,0,1.75,0,"Boundary Probing of Ionic Strength & pH",0,13,0,0,7.14,130
+4.6,0,0.25,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0,14,0,0,14.53,131
+4.6,0,0.5,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0,14,0,0,5.5,132
+4.6,0.25,0,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0,14,0,0,18.83,133
+4.6,0.5,0,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0,14,0,0,13,134
+4.6,0,0,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0,14,0.25,0,3.21,135
+4.6,0,0,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0,14,0,0.25,23.48,136
+4.6,0,0,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0,14,0,0.5,23.16,137
+4.6,0,0,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0.25,14,0,0,3.84,138
+4.6,0,0,1,1,1.75,0.25,"Interfacial Additive Probing at Optimum Conditions",0,14,0,0,9.19,139
+4.6,0.25,0.25,1,1,1.75,0,"Interfacial Additive Probing at Optimum Conditions",0,14,0,0,12.64,140
+4.6,0,0,0.75,0.75,1.75,0,"Fine Ionic Strength–pH Grid at SS=0.25 mL",0,15,0,0.25,22.01,141
+4.6,0,0,0.75,1,1.75,0,"Fine Ionic Strength–pH Grid at SS=0.25 mL",0,15,0,0.25,22.81,142
+4.6,0,0,0.75,1.25,1.75,0,"Fine Ionic Strength–pH Grid at SS=0.25 mL",0,15,0,0.25,20.55,143
+4.6,0,0,1,0.75,1.75,0,"Fine Ionic Strength–pH Grid at SS=0.25 mL",0,15,0,0.25,22.55,144
+4.6,0,0,1,1.25,1.75,0,"Fine Ionic Strength–pH Grid at SS=0.25 mL",0,15,0,0.25,21.07,145
+4.6,0,0,1.25,0.75,1.75,0,"Fine Ionic Strength–pH Grid at SS=0.25 mL",0,15,0,0.25,21.97,146
+4.6,0,0,1.25,1,1.75,0,"Fine Ionic Strength–pH Grid at SS=0.25 mL",0,15,0,0.25,23.07,147
+4.6,0,0,1.25,1.25,1.75,0,"Fine Ionic Strength–pH Grid at SS=0.25 mL",0,15,0,0.25,20.82,148
+4.6,0,0,1,1,1.5,0,"L-Cysteine Variation at Baseline",0,15,0,0.25,23.27,149
+4.6,0,0,1,1,2,0,"L-Cysteine Variation at Baseline",0,15,0,0.25,21.45,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0,0.5,0.25,3,0,"High P10 + High LCysteine (no/low dye)",0,1,0,0,8.99,1
+5,0,0,0,0,4,0,"High P10 + High LCysteine (no/low dye)",0,1,0,0,7.21,2
+5,0,0,2,0,2.5,0,"High P10 + High LCysteine (no/low dye)",0,1,0,0,3.4,3
+5,0,0,0,0.25,1.5,0.5,"High P10 + High LCysteine (no/low dye)",0,1,0,0,0.66,4
+4,0.25,0,0,0,3.5,0,"High P10 + High LCysteine (no/low dye)",0,1,0,0,4.35,5
+3,0,0,0.5,0.25,1,0,"Dye-sensitized (Methylene Blue) + moderate P10",0,1,1.5,0,0.01,6
+3,0.25,0,0,0.25,0.5,0,"Dye-sensitized (Methylene Blue) + moderate P10",0,1,2,0,0,7
+3,0,0,0,0,1.5,0,"Dye-sensitized (Methylene Blue) + moderate P10",0.5,1,1.5,0,0,8
+4,0,0,0,0,1,0,"Dye-sensitized (Methylene Blue) + moderate P10",0,1,3,0,0,9
+3,0,0,1,0,2,0,"Dye-sensitized (Methylene Blue) + moderate P10",0,1,1,0,0.02,10
+1,0,0,0,0,5,0,"High LCysteine as primary SED",0,2,0,0,1.19,11
+3,0.25,0,0.75,0,4,0,"High LCysteine as primary SED",0,2,0,0,6.89,12
+5,0,0,0,1,3,0,"High LCysteine as primary SED",0,2,0,0,16.43,13
+4,0,0,1,0,2.5,0,"High LCysteine as primary SED",0,2,0.5,0,0.18,14
+2,0.25,0,0,0,4.5,0,"High LCysteine as primary SED",0,2,0,0,3.53,15
+3,0,0,0,0,0,0,"No/low surfactant (preserve active sites)",0,2,0,0,1.93,16
+3,0,0,0,0,2,0,"No/low surfactant (preserve active sites)",0,2,0.5,0,0.13,17
+4,0,0,0,0,1.5,0,"No/low surfactant (preserve active sites)",1.5,2,0,0,0.05,18
+2,0,0,0,0,3,1,"No/low surfactant (preserve active sites)",0,2,0,1,0.01,19
+5,0,0,1,0,0.5,0,"No/low surfactant (preserve active sites)",0,2,1.5,0,0,20
+3,0,0,0,1,2,0,"pH optimization (NaOH / sodium disilicate)",0,3,0,0,9.93,21
+4,0,0,0.25,0,2,0,"pH optimization (NaOH / sodium disilicate)",0,3,0,1.5,10.3,22
+2,0,0,0,0.5,3,0,"pH optimization (NaOH / sodium disilicate)",0,3,0,1,12.18,23
+5,0.25,0,0,0.25,3,0,"pH optimization (NaOH / sodium disilicate)",0,3,0,0,6.19,24
+3,0,0,0,0,1,0,"pH optimization (NaOH / sodium disilicate)",0,3,0.5,2,0.07,25
+5,0,0,2,0,2,0,"Ionic-strength tuning (NaCl)",0,3,0,0,4.89,26
+3,0,0,0.5,0,3,0,"Ionic-strength tuning (NaCl)",0,3,1,0,0,27
+2,0,0,3,0,1.5,0,"Ionic-strength tuning (NaCl)",0,3,0,0,2.13,28
+4,0,0,1,0,1.5,0,"Ionic-strength tuning (NaCl)",0,3,0,0.5,7.97,29
+1,0,0,2,0,1,0,"Ionic-strength tuning (NaCl)",0,3,1.5,0,0,30
+5,0,0,0,0,2,0,"Dye enrichment (Rhodamine / AcidRed) with high P10",1.5,4,0,0,0.04,31
+4,0,0,0.5,0,2,1.5,"Dye enrichment (Rhodamine / AcidRed) with high P10",0,4,0,0,0,32
+3,0,0,0,0,1.5,0,"Dye enrichment (Rhodamine / AcidRed) with high P10",1.5,4,0.5,0,0,33
+2,0,0,0,0,2,0.5,"Dye enrichment (Rhodamine / AcidRed) with high P10",0,4,1.5,0,0,34
+1,0,0,0,0,3,1.5,"Dye enrichment (Rhodamine / AcidRed) with high P10",0.5,4,0,0,0.01,35
+5,0.25,0,0,0,3,0,"Low dye, low surfactant; test dispersion benefit of small surfactant load",0,4,0,0,4.08,36
+4,0.25,0,1,0,2.5,0,"Low dye, low surfactant; test dispersion benefit of small surfactant load",0,4,0.5,0,0.15,37
+3,0,0.25,1,0,2.5,0,"Low dye, low surfactant; test dispersion benefit of small surfactant load",0,4,0,0,4.82,38
+2,0.25,0,0,0,1.5,0,"Low dye, low surfactant; test dispersion benefit of small surfactant load",1,4,1,0,0,39
+1,0,0.25,0,0.25,0.5,0,"Low dye, low surfactant; test dispersion benefit of small surfactant load",0,4,1.5,0,0,40
+4,0,0,0.5,0,2.5,0,"Moderate dye + SED + mid-high P10 synergy",0,5,1,0,0.01,41
+5,0,0,0,0,3,0,"Moderate dye + SED + mid-high P10 synergy",0,5,1.5,0,0,42
+3,0,0,0,0.25,2,0,"Moderate dye + SED + mid-high P10 synergy",1.5,5,0,0,0.03,43
+2,0,0,0,0,3,1,"Moderate dye + SED + mid-high P10 synergy",0,5,0,0.5,0.01,44
+1,0.25,0,0.25,0,2.5,0,"Moderate dye + SED + mid-high P10 synergy",0,5,0.5,0,0.06,45
+5,0,0,1,1,0,0,"No SED (test base/ionic effects alone)",0,5,0,0,2.9,46
+3,0,0,1,0,0,0,"No SED (test base/ionic effects alone)",0,5,0,2,3.24,47
+4,0,0,0,0.5,0,0,"No SED (test base/ionic effects alone)",0,5,1.5,0,0,48
+2,0,0,2,0,0,0,"No SED (test base/ionic effects alone)",0,5,0,1.5,1.42,49
+1,0,0,0.5,0.25,0,0,"No SED (test base/ionic effects alone)",0,5,1.5,0,0,50
+4.8,0,0,0,1,3.25,0,"Local refinement: high P10 + LCysteine + NaOH (avoid exact prior duplicate)",0,6,0,0,17.28,51
+5,0,0,0,1,2.75,0,"Local refinement: high P10 + LCysteine + NaOH (avoid exact prior duplicate)",0,6,0,0,14.77,52
+4.8,0,0,0,0,3.25,0,"Base identity: sodium disilicate vs NaOH",0,6,0,0.75,8.22,53
+5,0,0,0,0,3,0,"Base identity: sodium disilicate vs NaOH",0,6,0,0.5,6.79,54
+5,0,0,0,0.75,2,0,"Lower LCysteine to probe SED optimum",0,6,0,0,12.52,55
+4.8,0,0,0,0.5,2.5,0,"Lower LCysteine to probe SED optimum",0,6,0,0,9.32,56
+4.8,0,0,0,0.5,3,0,"Very low Methylene Blue co-sensitization",0,6,0.25,0,1.38,57
+5,0,0,0,0.25,3.25,0,"Very low Methylene Blue co-sensitization",0,6,0.25,0,0.78,58
+5,0,0.25,0,0.5,3,0,"Minimal SDS for dispersion benefit check",0,6,0,0,6.7,59
+4.6,0,0.25,0,0.5,3.5,0,"Minimal SDS for dispersion benefit check",0,6,0,0,7.52,60
+5,0,0,0,1.25,3.25,0,"Raise NaOH around best (test if more base increases HER)",0,7,0,0,16.46,61
+4.8,0,0,0,1.5,3.5,0,"Raise NaOH around best (test if more base increases HER)",0,7,0,0,12.74,62
+4.8,0,0,0,0.5,3.25,0,"Small sodium disilicate with NaOH (anion / surface effect)",0,7,0,0.75,13.73,63
+5,0,0,0,0.75,3,0,"Small sodium disilicate with NaOH (anion / surface effect)",0,7,0,0.5,16.39,64
+5,0,0.25,0,1,3,0,"Minimal SDS for dispersion benefit",0,7,0,0,10.18,65
+4.8,0,0.25,0,0.75,3.5,0,"Minimal SDS for dispersion benefit",0,7,0,0,9.41,66
+5,0,0,0,1.5,2,0,"Lower LCysteine with stronger base (probe SED–pH trade-off)",0,7,0,0,16.1,67
+4.8,0,0,0,1.25,2.5,0,"Lower LCysteine with stronger base (probe SED–pH trade-off)",0,7,0,0,16.07,68
+4,0,0,0,1,3.5,0,"Catalyst-mass check (slightly lower P10) & replicate high-P10 condition",0,7,0,0,14.73,69
+5,0,0,0,1,3.25,0,"Catalyst-mass check (slightly lower P10) & replicate high-P10 condition",0,7,0,0,16.77,70
+4.6,0,0,0,1.25,3.25,0,"Local refinement around best P10–LCys–NaOH",0,8,0,0,17.43,71
+5,0,0,0,1,3.5,0,"Local refinement around best P10–LCys–NaOH",0,8,0,0,15.75,72
+5,0,0,0,1.75,1.75,0,"Stronger base with reduced LCysteine (SED–pH trade-off)",0,8,0,0,17.2,73
+4.8,0,0,0,1.75,1.5,0,"Stronger base with reduced LCysteine (SED–pH trade-off)",0,8,0,0,15.06,74
+4.8,0,0,0,0,3.25,0,"Silicate anion effects (small sodium disilicate)",0,8,0,1,9.18,75
+5,0,0,0,0.25,3,0,"Silicate anion effects (small sodium disilicate)",0,8,0,0.75,10.68,76
+4.6,0,0.25,0,1.25,3,0,"Minimal SDS for dispersion benefit (0.25 mL)",0,8,0,0,11.05,77
+5,0,0.25,0,1.25,2.5,0,"Minimal SDS for dispersion benefit (0.25 mL)",0,8,0,0,10.4,78
+5,0,0,0.5,1,3.25,0,"Modest ionic-strength (NaCl 0.5 mL) with high P10",0,8,0,0,14.51,79
+4.8,0,0,0.5,1.25,2.75,0,"Modest ionic-strength (NaCl 0.5 mL) with high P10",0,8,0,0,14.66,80
+4.6,0,0,0,1.5,3.25,0,"Refine around best P10–LCys–NaOH",0,9,0,0,16.05,81
+4.8,0,0,0,1.25,3,0,"Refine around best P10–LCys–NaOH",0,9,0,0,17.66,82
+5,0,0,0,1.25,3.5,0,"Refine around best P10–LCys–NaOH",0,9,0,0,14.17,83
+4.6,0,0,0,1.5,3.5,0,"Refine around best P10–LCys–NaOH",0,9,0,0,13.08,84
+5,0,0,0,1.5,2.5,0,"Refine around best P10–LCys–NaOH",0,9,0,0,17.04,85
+4.6,0,0,0,1.75,1.75,0,"Lower LCys with stronger base (SED–pH trade-off)",0,9,0,0,17.98,86
+5,0,0,0,1.75,1.5,0,"Lower LCys with stronger base (SED–pH trade-off)",0,9,0,0,14.66,87
+4.8,0,0,0,1.5,2,0,"Lower LCys with stronger base (SED–pH trade-off)",0,9,0,0,16.2,88
+5,0,0,0,1.25,2.25,0,"Lower LCys with stronger base (SED–pH trade-off)",0,9,0,0,15.07,89
+4.6,0,0,0,1.75,2,0,"Lower LCys with stronger base (SED–pH trade-off)",0,9,0,0,18.27,90
+4.6,0,0,0,2,2,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,17.76,91
+5,0,0,0,2,1.5,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,14.04,92
+4.8,0,0,0,2.25,2,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,17.98,93
+4.6,0,0,0,2.5,1.75,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,18.84,94
+5,0,0.25,0,1.75,1.5,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,9.32,95
+4.8,0,0,0.25,2,2,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,17.24,96
+4.6,0,0,0,1.25,2,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0.75,16.4,97
+5,0,0,0,2,2.5,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,17.89,98
+4.8,0,0.25,0,2.25,1.75,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,10.73,99
+4.8,0,0,0,2.5,1,0,"Raise NaOH (2.0–2.5 mL) with moderate LCys and high P10; test small SDS/NaCl and partial silicate substitution",0,10,0,0,7,100
+4.6,0,0,0,2.75,1.75,0,"Raise NaOH above 2.5 mL with high P10 and moderate LCysteine",0,11,0,0,17.56,101
+4.6,0,0.25,0,3,1.25,0,"Raise NaOH above 2.5 mL with high P10 and moderate LCysteine",0,11,0,0,4.65,102
+4.6,0,0,0.5,3,1,0,"Raise NaOH above 2.5 mL with high P10 and moderate LCysteine",0,11,0,0,4.07,103
+5,0,0,0,2.75,1.5,0,"Raise NaOH above 2.5 mL with high P10 and moderate LCysteine",0,11,0,0,13.62,104
+5,0,0,0,2.5,2,0,"High-edge P10 (4.8–5.0 mg) with moderate-high NaOH (2.0–2.5 mL)",0,11,0,0,17.49,105
+4.8,0,0,0,2.25,2.25,0,"High-edge P10 (4.8–5.0 mg) with moderate-high NaOH (2.0–2.5 mL)",0,11,0,0,18.28,106
+5,0,0.25,0,2,2.5,0,"High-edge P10 (4.8–5.0 mg) with moderate-high NaOH (2.0–2.5 mL)",0,11,0,0,11.01,107
+4.8,0,0.25,0,2.75,1.5,0,"Minimal SDS dispersion check & small silicate substitution in strong-base region",0,11,0,0,8.32,108
+4.6,0,0,0,2.5,1.75,0,"Minimal SDS dispersion check & small silicate substitution in strong-base region",0,11,0,0.5,17.32,109
+4.6,0,0,0,2.25,1.5,0,"Minimal SDS dispersion check & small silicate substitution in strong-base region",0,11,0,0.25,15.51,110
+4.2,0,0,0,2.5,1.5,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0,16.06,111
+4.4,0,0.25,0,2.25,2,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0,11.43,112
+4.6,0,0.25,0,2.5,2.25,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0,10.68,113
+4.8,0,0,0.25,2.25,1.25,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0,10.96,114
+5,0,0,0,2.5,2.5,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0,14.51,115
+4.2,0,0,0,2.25,2.5,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0.25,18.42,116
+4.4,0,0.25,0.25,2,1.5,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0.25,9.85,117
+4.6,0,0,0.5,2.25,1,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0,6.48,118
+4.8,0,0.25,0,2.5,1.25,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0,7.04,119
+5,0,0,0,2.25,1.75,0,"Refine high-NaOH/high-P10 region; test minimal dispersion/ionic perturbations",0,12,0,0.25,17.04,120
+4.8,0,0,0,2.5,1.25,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0,11.48,121
+4.6,0,0.25,0,2.25,1.25,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0,7.39,122
+5,0,0,0,2.25,1,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0,7.18,123
+4.4,0,0,0,2.5,1.75,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0,18.92,124
+4.6,0,0,0,2.75,1.25,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0,9.96,125
+4.8,0,0,0,2.25,1.75,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0.25,17.41,126
+4.2,0,0,0,2,2.5,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0,17.51,127
+4.6,0,0,0.25,2,2.5,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0,17.7,128
+5,0,0.25,0,2,1.25,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0,7.18,129
+4.2,0,0,0,2.75,1.25,0,"Local refinement in high-P10 / elevated-NaOH region with small additive probes",0,13,0,0.25,9.23,130
+4.6,0,0,0,2.5,2,0,"Fine local refinement (no additives)",0,14,0,0,18.54,131
+4.4,0,0,0,2.75,1.25,0,"Fine local refinement (no additives)",0,14,0,0,9.82,132
+4.2,0,0.25,0,2.5,1.75,0,"Small dispersion probes (SDS)",0,14,0,0,11.17,133
+4.8,0,0.25,0,2.25,1.25,0,"Small dispersion probes (SDS)",0,14,0,0,7.28,134
+4.8,0,0.25,0,2.5,2.25,0,"Small dispersion probes (SDS)",0,14,0,0,10.37,135
+4.4,0,0,0.25,2.25,2.25,0,"Ionic-strength probes (NaCl)",0,14,0,0,17.57,136
+4.6,0,0,0.25,2.25,1.5,0,"Ionic-strength probes (NaCl)",0,14,0,0,14.51,137
+5,0,0,0.25,2.25,1.75,0,"Ionic-strength probes (NaCl)",0,14,0,0,15.96,138
+5,0,0,0,2.25,1.25,0,"Silicate-substitution probes (sodium disilicate)",0,14,0,0.25,11.31,139
+4.2,0,0,0,2.25,1.25,0,"Silicate-substitution probes (sodium disilicate)",0,14,0,0.5,11.63,140
+4.4,0,0,0,2.5,2.25,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0,17.83,141
+4.6,0,0,0,2.25,2.25,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0,18.51,142
+5,0,0,0.25,2.5,1.75,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0,16.79,143
+4.8,0,0,0.5,2.25,2,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0,14.76,144
+4.2,0,0,0,2.5,2.25,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0.25,17.5,145
+5,0,0.25,0,2.25,1.25,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0,7.09,146
+4.6,0,0,0.25,2.75,1.5,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0,13.93,147
+4.8,0,0,0,2.5,1.5,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0.5,14.62,148
+4.4,0,0,0.25,2.25,1.25,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0,11.05,149
+4.2,0,0,0.5,2.25,1.25,0,"Refine high-P10 / elevated-NaOH subspace; probe minimal dispersion/anion additives",0,15,0,0,9.78,150

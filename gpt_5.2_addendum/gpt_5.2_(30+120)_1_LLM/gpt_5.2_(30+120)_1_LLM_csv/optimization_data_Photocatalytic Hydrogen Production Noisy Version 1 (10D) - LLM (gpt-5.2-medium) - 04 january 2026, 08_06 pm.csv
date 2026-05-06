@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,0,1,3,0,"High cysteine + moderate NaOH, high P10",0,1,0,0,17.5,1
+4,0,0,0,0,3,0,"High cysteine + sodium disilicate, high P10",0,2,0,1,8.51,2
+4,0,0,0,0.5,3.5,0,"Very high cysteine + low NaOH, high P10",0,3,0,0,10.51,3
+4,0,0,0,2,2,0,"Moderate cysteine + higher NaOH, high P10",0,4,0,0,16.6,4
+4,0,0,0,0,2,0,"Moderate cysteine + higher silicate, high P10",0,5,0,2,10.23,5
+4,0,0,0,1.5,1,0,"Low cysteine + moderate NaOH, high P10",0,6,0,0,8.07,6
+4,0,0,0,0,4,0,"Cysteine-only sacrificial donor, high P10",0,7,0,0,7.17,7
+4,0,0,0,2,0,0,"NaOH-only alkaline condition, high P10",0,8,0,0,0.65,8
+4,0,0,0.5,0,3,0,"Cysteine + low NaCl (ionic strength), high P10",0,9,0,0,7.89,9
+4,0,0,0.5,1,2.5,0,"Cysteine + NaOH + low NaCl, high P10",0,10,0,0,14.34,10
+4,0,0,0.5,0,2.5,0,"Cysteine + silicate + low NaCl, high P10",0,11,0,1,9.59,11
+4,0,0.25,0,1,3,0,"Trace SDS with cysteine+NaOH, high P10",0,12,0,0,10.78,12
+4,0.25,0,0,1,3,0,"Trace PVP with cysteine+NaOH, high P10",0,13,0,0,11.66,13
+4,0,0.5,0,1,2,0,"Higher SDS with cysteine+NaOH, high P10",0,14,0,0,3.87,14
+4,0.5,0,0,1,2,0,"Higher PVP with cysteine+NaOH, high P10",0,15,0,0,10.48,15
+4,0,0,0,1,3,0,"Rhodamine as sensitizer (low dose) with cysteine+NaOH",0.25,16,0,0,2.96,16
+4,0,0,0,1,3,0,"Methylene blue as sensitizer/probe (low dose) with cysteine+NaOH",0,17,0.25,0,1.99,17
+4,0,0,0,1,3,0.25,"Acid Red 87 as sensitizer/probe (low dose) with cysteine+NaOH",0,18,0,0,7.39,18
+4,0,0,0,1,0,0,"Rhodamine + base without cysteine",0.5,19,0,0,0.07,19
+4,0,0,0,1.5,0,0,"NaOH + silicate dual-base, high P10",0,20,0,1.5,1.37,20
+4,0,0,0.5,1.5,0,0,"Dual-base + NaCl, high P10",0,21,0,1.5,1.13,21
+4,0,0,0,0.5,1.5,0,"Balanced low donor + low bases, high P10",0,22,0,0.5,14.36,22
+4,0,0,0,2,3,0,"Max volume: high cysteine + high NaOH, high P10",0,23,0,0,13.87,23
+4,0,0,0,0,3,0,"Max volume: high cysteine + high silicate, high P10",0,24,0,2,9.25,24
+4,0,0,0,1,2.5,0,"Cysteine + mixed bases (moderate), high P10",0,25,0,1,16.03,25
+2,0,0,0,1,3,0,"Lower P10 mass (2.0 mg) under strong donor+base",0,26,0,0,16.61,26
+3,0,0,0,1,3,0,"Intermediate P10 mass (3.0 mg) under strong donor+base",0,27,0,0,15.27,27
+5,0,0,0,1,3,0,"Max P10 mass (5.0 mg) under strong donor+base",0,28,0,0,16.43,28
+4.6,0,0,1,1,2.5,0,"High P10 with higher NaCl + donor+base",0,29,0,0,13.56,29
+4.6,0.25,0,0.5,1,2.5,0,"High P10 with NaCl + trace PVP",0,30,0,0,13.11,30
+4,0,0,0,1,3,0,"Replicate current best to quantify noise",0,31,0,0,17.5,31
+4,0,0,0,1.25,2.75,0,"Local exploitation: slightly higher base, slightly lower cysteine",0,32,0,0,16.01,32
+4,0,0,0,0.75,3,0,"Bracket NaOH below 1.0 at fixed high cysteine",0,33,0,0,14.68,33
+4,0,0,0,1.25,3,0,"Bracket NaOH above 1.0 at fixed high cysteine",0,34,0,0,17.21,34
+4,0,0,0,1.5,2.5,0,"Shift toward slightly lower cysteine + higher NaOH (ridge search)",0,35,0,0,15.5,35
+4,0,0,0,1.5,2.75,0,"Same ridge search, slightly higher cysteine for robustness check",0,36,0,0,15.34,36
+4,0,0,0,1,3,0,"Replicate current best to confirm low-noise/drift",0,37,0,0,17.5,37
+4.2,0,0,0,1,3,0,"Slightly higher P10 at same best chemistry",0,38,0,0,17.7,38
+4.2,0,0,0,1,3,0,"Confirm new best is real (low-noise check)",0,39,0,0,17.7,39
+4.6,0,0,0,1,3,0,"Local exploitation: slightly higher P10 with same optimal chemistry",0,40,0,0,17.51,40
+4.4,0,0,0,1,3,0,"Fine-tune P10 mass near the apparent optimum (4.2 mg)",0,41,0,0,17.72,41
+4.2,0,0,0,1.25,3,0,"Refine NaOH at best P10 (test slight increase to 1.25 mL)",0,42,0,0,17.58,42
+4.4,0,0,0,1,3,0,"Robust optimum is sparse LCysteine + NaOH; P10 around 4.2–4.4 mg",0,43,0,0,17.72,43
+4.4,0,0,0,1.25,3,0,"Robust optimum is sparse LCysteine + NaOH; P10 around 4.2–4.4 mg",0,44,0,0,17.82,44
+4.4,0,0,0,1.25,3,0,"Replicate the current best to confirm robustness (low-noise check)",0,45,0,0,17.82,45
+4.4,0,0,0,1.25,3.25,0,"Slightly higher LCysteine at the best NaOH to test donor-limited regime",0,46,0,0,17.52,46
+4.6,0,0,0,1.25,3,0,"Catalyst-loading headroom at the best liquid recipe",0,47,0,0,17.85,47
+4.4,0,0,0,1.5,3,0,"Bracket NaOH above the current best at fixed donor and P10",0,48,0,0,16.66,48
+4.6,0,0,0,1.25,3,0,"Confirm best point (robustness/replicate)",0,49,0,0,17.85,49
+4.8,0,0,0,1.25,3,0,"Push P10 slightly higher at the best liquid recipe",0,50,0,0,17.66,50
+4.6,0,0,0,1.25,2.5,0,"Check donor-limited regime at best base+catalyst loading",0,51,0,0,16.01,51
+5,0,0,0,1.25,3,0,"Test catalyst-loading headroom at the best liquid recipe",0,52,0,0,17.23,52
+4.6,0,0,0,1.25,3.25,0,"Slightly higher LCysteine may further enhance hole-scavenging at optimal base",0,53,0,0,17.43,53
+4.6,0,0,0,1.5,3.25,0,"LCysteine–NaOH interaction: higher donor may allow slightly higher base without loss",0,54,0,0,16.05,54
+4.6,0,0,0.25,1.25,3,0,"Micro-ionic-strength boost at best recipe",0,55,0,0,16.8,55
+4.6,0,0,0,1,3.25,0,"Trade higher donor for lower base at best P10",0,56,0,0,17.47,56
+4.6,0,0,0,1.25,2.75,0,"Fine-tune LCysteine near the optimum (reduce donor slightly)",0,57,0,0,16.75,57
+4.8,0,0,0,1,3,0,"Probe P10–NaOH interaction (higher P10 may prefer slightly lower base)",0,58,0,0,17.08,58
+4.6,0,0,0,1.25,3,0,"Trace sodium disilicate may synergize with NaOH+LCysteine at the optimum",0,59,0,0.25,18.54,59
+4.4,0,0,0,1.25,3,0,"Trace sodium disilicate may synergize with NaOH+LCysteine at the optimum",0,60,0,0.5,18.59,60
+4.4,0,0,0,1.25,3,0,"Confirm silicate-synergy optimum (replicate)",0,61,0,0.5,18.59,61
+4.6,0,0,0,1.25,3,0,"Test P10–silicate interaction at best silicate dose",0,62,0,0.5,18.31,62
+4.4,0,0,0,1.25,3,0,"Silicate optimum may lie above 0.50 mL at P10=4.4 mg",0,63,0,0.75,17.5,63
+4.4,0,0,0,1.25,3,0,"Silicate optimum may lie below 0.50 mL at P10=4.4 mg",0,64,0,0.25,18.67,64
+4.4,0,0,0,1.25,3,0,"Confirm sharp low-dose silicate optimum (replicate current best)",0,65,0,0.25,18.67,65
+4.2,0,0,0,1.25,3,0,"Probe catalyst-loading interaction at the silicate optimum",0,66,0,0.25,18.53,66
+4.4,0,0,0,1,3,0,"Silicate co-base may reduce required NaOH (left-shift in alkalinity optimum)",0,67,0,0.25,20.16,67
+4.4,0,0,0,1.5,3,0,"Silicate co-base may allow slightly higher NaOH without performance loss (right-shoulder improvement)",0,68,0,0.25,16.44,68
+4.4,0,0,0,1,3,0,"Confirm new global best (silicate-shifted alkalinity optimum)",0,69,0,0.25,20.16,69
+4.4,0,0,0,1,3,0,"Test whether higher silicate further improves at the new NaOH optimum",0,70,0,0.5,21.46,70
+4.4,0,0,0,1,3,0,"Replicate new global best (silicate-boosted, low-noise confirmation)",0,71,0,0.5,21.46,71
+4.4,0,0,0,0.75,3,0,"Test further left-shift in NaOH optimum at fixed silicate=0.5",0,72,0,0.5,18.63,72
+4.4,0,0,0,1,3,0,"Silicate dose optimum may lie above 0.50 mL at NaOH=1.0",0,73,0,0.75,20.73,73
+4.6,0,0,0,1,3,0,"P10 loading may have headroom under silicate-boosted chemistry",0,74,0,0.5,20.87,74
+4.4,0,0,0,1,3,0,"Max-feasible sodium disilicate at the current optimum may further boost HER",0,75,0,1,18.56,75
+4.4,0,0,0,1,3.25,0,"Slightly higher LCysteine may improve the silicate-boosted optimum (better hole scavenging)",0,76,0,0.5,20.27,76
+4.4,0,0,0,0.75,3,0,"NaOH–silicate ratio ridge at constant total base",0,77,0,0.75,18.7,77
+4.4,0,0,0.25,1,3,0,"Trace ionic-strength boost at the current best chemistry",0,78,0,0.5,20.11,78
+4.2,0,0,0,1,3,0,"Catalyst-loading optimum near 4.4 mg at fixed best liquid recipe",0,79,0,0.5,21.48,79
+4.8,0,0,0,1,3,0,"Catalyst-loading optimum near 4.4 mg at fixed best liquid recipe",0,80,0,0.5,19.88,80
+4.2,0,0,0,1,3,0,"Replicate current optimum (drift/noise check at best region)",0,81,0,0.5,21.48,81
+4.2,0,0,0,1,2.75,0,"Slightly lower LCysteine at fixed best base+silicate and P10",0,82,0,0.5,18.46,82
+4.2,0,0,0,1,3.25,0,"Donor-limited at the optimum: slightly higher LCysteine boosts HER",0,83,0,0.5,19.81,83
+4,0,0,0,1,3,0,"Catalyst-loading optimum may be slightly below 4.2 mg under silicate-boosted chemistry",0,84,0,0.5,20.94,84
+4.2,0,0,0,1,3,0,"Silicate optimum may shift upward at P10=4.2 mg",0,85,0,0.75,20.82,85
+4.2,0,0,0,1.25,3,0,"Alkalinity optimum may be slightly higher when silicate=0.5 (NaOH–silicate interaction)",0,86,0,0.5,18.55,86
+4.2,0,0,0,1,3,0,"Silicate dose optimum may shift lower at P10=4.2 (0.25 vs 0.5)",0,87,0,0.25,20.14,87
+4.2,0,0,0,1,3.5,0,"More LCysteine at fixed best base+silicate may further boost HER",0,88,0,0.5,17.09,88
+4.2,0,0.25,0,1,3,0,"Trace SDS improves photocatalyst dispersion at the silicate-boosted optimum",0,89,0,0.5,12.18,89
+4.2,0,0,0.5,1,3,0,"Higher ionic strength may enhance charge separation or interfacial kinetics at the optimum",0,90,0,0.5,17.14,90
+4.2,0,0,0,0.75,3,0,"NaOH–silicate balance: slightly lower NaOH may reduce over-alkalinity while retaining silicate benefit",0,91,0,0.5,18.61,91
+4.2,0,0,0,0.75,3,0,"Constant total base (NaOH+silicate) ridge: trade NaOH for additional silicate",0,92,0,0.75,18.78,92
+4.2,0.25,0,0,1,3,0,"Trace PVP dispersion boost at the silicate optimum",0,93,0,0.5,14.2,93
+3.8,0,0,0,1,3,0,"Slightly lower P10 mass to reduce self-shading under optimal base/silicate",0,94,0,0.5,19.99,94
+4.2,0,0,0,1,3,0,"Drift-check replicate of the sparse global optimum",0,95,0,0.5,21.48,95
+4.2,0,0,0,1,3,0.25,"Test trace dye photosensitization on top of the proven best base+donor+silicate recipe",0,96,0,0.5,8.1,96
+4.2,0,0,0,1,3,0,"Drift/noise check at the established global optimum",0,97,0,0.5,21.48,97
+4.2,0,0,0.25,1,3,0,"Micro ionic-strength boost at the optimum (NaCl=0.25 mL)",0,98,0,0.5,20.08,98
+4.2,0,0,0,0.5,3,0,"Trade NaOH for sodium disilicate at fixed donor/catalyst",0,99,0,1,14.97,99
+4.2,0,0,0.25,1,3,0,"Ionic-strength rescue at higher silicate dose (edge-volume test)",0,100,0,0.75,19.82,100
+4.2,0,0,0,1,2.75,0,"LCysteine optimum shifts at higher silicate (0.75 mL)",0,101,0,0.75,18.48,101
+4.2,0,0,0,1,3.25,0,"LCysteine optimum shifts at higher silicate (0.75 mL)",0,102,0,0.75,19.11,102
+4.2,0,0,0,1.25,3,0,"NaOH–silicate interaction: optimum may occur at higher NaOH when silicate is lower",0,103,0,0.25,18.53,103
+4.2,0,0,0,1.25,3,0,"Total-alkalinity stress test: higher combined base might further boost HER (or reveal over-alkalinity penalty)",0,104,0,0.75,17.53,104
+4.2,0,0,0,1,2.5,0,"LCysteine slightly overdosed at 3.0 mL (reduce to 2.5 mL)",0,105,0,0.5,16.11,105
+4.2,0,0,0,0.75,2.5,0,"Donor–alkalinity ridge at lower LCysteine (shift NaOH down)",0,106,0,0.5,13.66,106
+4.2,0,0,0,1,3,0,"Deterministic optimum at (LCys=3, NaOH=1, silicate=0.5) with P10≈4.2 mg",0,107,0,0.5,21.48,107
+5,0,0,0,1,3,0,"Catalyst-loading might have a second maximum near the upper bound (P10=5.0 mg) at the same solution chemistry",0,108,0,0.5,18.65,108
+4.2,0,0,0,1,3,0,"Anchor replicate of established global optimum (drift check)",0,109,0,0.5,21.48,109
+4.2,0,0,0.25,1,3,0,"Moderate ionic strength with reduced silicate (NaCl–silicate tradeoff)",0,110,0,0.25,18.75,110
+4.2,0,0,0,0.75,3.25,0,"LCysteine–NaOH compensation ridge (higher donor, lower NaOH) at fixed silicate",0,111,0,0.5,18.69,111
+4.2,0,0,0,1.25,2.75,0,"LCysteine–NaOH compensation ridge (lower donor, higher NaOH) at fixed silicate",0,112,0,0.5,17.29,112
+4.6,0,0,0,1,3,0,"P10–silicate interaction may shift optimum at higher catalyst loading (lower silicate)",0,113,0,0.25,19.77,113
+4.6,0,0,0,1,3,0,"P10–silicate interaction may shift optimum at higher catalyst loading (higher silicate)",0,114,0,0.75,20.15,114
+4.2,0,0,0,1,3.25,0,"Silicate-shoulder + higher donor at volume limit",0,115,0,0.75,19.11,115
+4,0,0,0,1,3,0,"Silicate-shoulder with reduced catalyst loading",0,116,0,0.75,20.41,116
+4.2,0,0,0,1,3,0,"Anchor replicate of the established global optimum (drift check)",0,117,0,0.5,21.48,117
+4,0,0,0,1,3,0,"P10–silicate interaction: lower P10 may prefer lower silicate dose",0,118,0,0.25,19.71,118
+4,0,0,0,1,3.25,0,"Donor–catalyst interaction near the optimum (slightly lower P10 may tolerate higher LCysteine)",0,119,0,0.5,18.99,119
+3.6,0,0,0,1,3,0,"Photon-transport-limited regime (P10 below 4.2 mg)",0,120,0,0.5,18.85,120
+4.2,0,0,0,0.75,3,0,"NaOH–silicate ratio ridge at lower total base (seek same pH with different buffering)",0,121,0,0.25,17.13,121
+4.2,0,0,0,0.5,3,0,"Constant-total-base tradeoff (test ionic/speciation effects at NaOH+silicate=1.25)",0,122,0,0.75,15.29,122
+4.2,0,0,0,0.75,3,0,"High-silicate boundary may improve buffering/speciation at fixed donor (NaOH reduced)",0,123,0,1,17.71,123
+4.2,0,0,0,1,3,0,"Test whether silicate=1.0 is beneficial or detrimental at the proven NaOH optimum",0,124,0,1,18.71,124
+4.2,0,0,0,1,3,0,"Anchor replicate of sparse global optimum (deterministic check)",0,125,0,0.5,21.48,125
+4.2,0,0,0.25,1,3.25,0,"Test synergistic micro-ionic strength + slightly higher donor at volume limit",0,126,0,0.5,19.36,126
+4.2,0,0,0,0.5,3,0,"Total-alkalinity dependence at fixed silicate (low NaOH edge)",0,127,0,0.5,14.94,127
+4.2,0,0,0,1.5,3,0,"Total-alkalinity dependence at fixed silicate (high NaOH edge)",0,128,0,0.5,15.06,128
+4.2,0,0,0,1,2.75,0,"High-silicate buffered regime (reduce LCys to fit volume)",0,129,0,1.25,15.81,129
+4.2,0,0,0,0.75,3,0,"High-silicate buffered regime (trade NaOH for silicate)",0,130,0,1.25,15.84,130
+4.2,0,0,0,1,3,0,"Anchor replicate: confirm deterministic optimum / no drift",0,131,0,0.5,21.48,131
+4.2,0,0,0,1,3,0.25,"Trace AcidRed871 as potential photosensitizer on optimal base/donor scaffold",0,132,0,0.5,8.1,132
+4.2,0,0,0,1,3,0,"Anchor replicate: confirm deterministic global optimum remains stable",0,133,0,0.5,21.48,133
+4.2,0,0,0.25,0.75,3,0,"Ionic-strength compensation at slightly lower NaOH",0,134,0,0.5,18.13,134
+4.2,0,0,0.25,1,2.75,0,"Ionic-strength compensation with slightly reduced donor",0,135,0,0.5,17.94,135
+4.2,0,0,0,0.75,3.25,0,"More silicate-buffered regime with higher donor",0,136,0,1,17.08,136
+4.2,0,0,0,1,3,0,"Test low-dose Methylene Blue at the proven optimum scaffold",0,137,0.25,0.5,2.31,137
+4.2,0,0,0,1,3,0,"Test low-dose Rhodamine B at the proven optimum scaffold",0.25,138,0,0.5,3.19,138
+4.2,0,0,0,1,3,0,"Replicate deterministic global optimum (drift sentinel)",0,139,0,0.5,21.48,139
+4.2,0,0,0,0.75,3.25,0,"LCysteine–NaOH compensation at fixed silicate (local ridge search)",0,140,0,0.5,18.69,140
+4.2,0,0,0,1,3,0,"Drift-sentinel replicate of deterministic global optimum",0,141,0,0.5,21.48,141
+4.2,0,0,0,1,3.75,0,"Donor-rich compensation at lower silicate (new ridge test)",0,142,0,0.25,14.53,142
+4.2,0,0,0,1,3,0,"Deterministic optimum sentinel (replicate)",0,143,0,0.5,21.48,143
+4,0,0,0.25,1,3,0,"Micro-ionic-strength test at slightly lower catalyst loading",0,144,0,0.5,19.63,144
+4,0,0,0,1.25,3,0,"P10-dependent alkalinity optimum (lower P10 tolerates higher NaOH)",0,145,0,0.5,18.21,145
+4.6,0,0,0,0.75,3,0,"Higher P10 prefers slightly lower NaOH at fixed silicate buffering",0,146,0,0.5,18.23,146
+4.2,0,0,0,1,3,0,"Drift-sentinel replicate of established global optimum",0,147,0,0.5,21.48,147
+4.6,0,0,0,1,3.25,0,"Higher P10 may require slightly higher LCysteine at fixed optimal alkalinity/buffering",0,148,0,0.5,20.26,148
+4.2,0,0,0,1,3,0,"End-of-campaign drift check at established global optimum",0,149,0,0.5,21.48,149
+4.4,0,0,0,1,3,0,"Verify P10 loading optimum vs nearest competitor",0,150,0,0.5,21.46,150

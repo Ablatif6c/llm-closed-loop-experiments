@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3.6,0,0,0,0.5,1,0,"High P10, Basic Cysteine",0,1,0,0,10.4,1
+3.8,0,0,0,0.75,1,0,"High P10, Basic Cysteine",0,1,0,0,11.37,2
+4,0,0,0.25,0.5,0.75,0,"High P10, Basic Cysteine",0,1,0,0,10.54,3
+4.2,0,0,0,0.25,1.25,0,"High P10, Basic Cysteine",0,1,0,0,7.37,4
+4.4,0,0,0.25,0.25,1,0,"High P10, Basic Cysteine",0,1,0,0,7.82,5
+3,0,0.25,0,0.25,0.5,0,"Medium P10 + MB Sensitiser",0,1,0.5,0,0.25,6
+3.2,0,0,0,0.25,0.5,0,"Medium P10 + MB Sensitiser",0,1,0.75,0,0.06,7
+3,0,0,0,0.5,0.75,0,"Medium P10 + MB Sensitiser",0,1,0.5,0,0.32,8
+2.8,0.25,0,0,0.25,0.5,0,"Medium P10 + MB Sensitiser",0,1,0.5,0,0.36,9
+3.4,0,0.25,0.25,0.25,0.25,0,"Medium P10 + MB Sensitiser",0,1,0.5,0,0.28,10
+3.8,0,0,0.5,0.25,1,0,"High Ionic Strength NaCl",0,2,0,0,9.52,11
+4,0,0,1,0.25,1,0,"High Ionic Strength NaCl",0,2,0,0,10.93,12
+3.6,0,0,1.5,0.25,1,0,"High Ionic Strength NaCl",0,2,0,0,11.25,13
+3.8,0,0,2,0.25,1,0,"High Ionic Strength NaCl",0,2,0,0,10.05,14
+3.8,0,0,0.25,0.5,1,0,"High Ionic Strength NaCl",0,2,0,0,12.07,15
+3,0,0,0,0.25,0.5,0,"Dual Dye (MB + RhB) Sensitisation",0.25,2,0.25,0,0.34,16
+3.2,0,0,0,0.25,0.5,0,"Dual Dye (MB + RhB) Sensitisation",0.25,2,0.5,0,0.12,17
+3,0,0,0,0.25,0.5,0,"Dual Dye (MB + RhB) Sensitisation",0.5,2,0.25,0,0.04,18
+3,0,0,0,0.25,0.5,0,"Dual Dye (MB + RhB) Sensitisation",0.5,2,0.5,0,0.02,19
+3.4,0,0,0,0.25,0.5,0,"Dual Dye (MB + RhB) Sensitisation",0.25,2,0.75,0,0.04,20
+3.6,0,0,0,0,1,0,"Strongly Basic (Sodium Disilicate)",0,3,0,0.5,6.92,21
+3.6,0,0,0,0,1,0,"Strongly Basic (Sodium Disilicate)",0,3,0,1,8.56,22
+3.6,0,0,0,0,1,0,"Strongly Basic (Sodium Disilicate)",0,3,0,1.5,9.43,23
+3.6,0,0,0,0,1,0,"Strongly Basic (Sodium Disilicate)",0,3,0,2,9.82,24
+3.6,0,0,0,0,1,0,"Strongly Basic (Sodium Disilicate)",0,3,0,2.5,10.52,25
+2,0,0,0,0.25,0.5,0.25,"Low P10, Multi-Dye Cocktail",0.25,3,0.25,0,0.23,26
+2.2,0,0,0,0.25,0.5,0.25,"Low P10, Multi-Dye Cocktail",0.25,3,0.25,0,0.25,27
+2.4,0,0,0,0.25,0.5,0.25,"Low P10, Multi-Dye Cocktail",0.25,3,0.25,0,0.26,28
+2,0,0,0,0.25,0.5,0.25,"Low P10, Multi-Dye Cocktail",0.25,3,0.5,0,0.06,29
+2.2,0,0,0,0.25,0.75,0.25,"Low P10, Multi-Dye Cocktail",0.25,3,0.25,0,0.28,30
+3.8,0,0,0.25,0.5,1,0,"Surfactant-Free Baseline",0,4,0,0,12.07,31
+4,0,0,0.5,0.5,1,0,"Surfactant-Free Baseline",0,4,0,0,13.66,32
+3.8,0,0,0.25,0.25,1,0,"Surfactant-Free Baseline",0,4,0.25,0,1.57,33
+3.8,0,0,0.5,0.25,1,0,"Surfactant-Free Baseline",0,4,0.25,0,1.66,34
+4,0,0,0,0.75,1,0,"Surfactant-Free Baseline",0,4,0,0,11.31,35
+3.8,0,1,0.25,0.5,1,0,"High SDS Dispersion",0,4,0,0,0.84,36
+4,0,1,0.5,0.5,1,0,"High SDS Dispersion",0,4,0,0,0.92,37
+3.8,0,1,0.25,0.25,1,0,"High SDS Dispersion",0,4,0.25,0,0.18,38
+3.8,0,1,0.5,0.25,1,0,"High SDS Dispersion",0,4,0.25,0,0.19,39
+4,0,1,0,0.75,1,0,"High SDS Dispersion",0,4,0,0,0.68,40
+3,0,0,0.25,0.25,0.5,0.25,"Acid Red Sensitisation",0,5,0,0,2.76,41
+3.2,0,0,0.25,0.25,0.5,0.5,"Acid Red Sensitisation",0,5,0,0,0.44,42
+3.4,0,0,0.25,0.25,0.5,0.75,"Acid Red Sensitisation",0,5,0,0,0.11,43
+3,0,0,0.25,0.25,0.75,0.25,"Acid Red Sensitisation",0,5,0,0,3.32,44
+3.2,0,0,0.25,0.25,0.75,0.5,"Acid Red Sensitisation",0,5,0,0,0.49,45
+3,0.25,0,0.25,0.25,0.5,0,"PVP Stabiliser Effect",0,5,0,0,6.07,46
+3.2,0.5,0,0.25,0.25,0.5,0,"PVP Stabiliser Effect",0,5,0,0,6.15,47
+3.4,0.75,0,0.25,0.25,0.5,0,"PVP Stabiliser Effect",0,5,0,0,6.21,48
+3,0.25,0,0.25,0.25,0.75,0,"PVP Stabiliser Effect",0,5,0,0,7.22,49
+3.2,0.5,0,0.25,0.25,0.75,0,"PVP Stabiliser Effect",0,5,0,0,7.12,50
+4,0,0,0.5,0.25,1,0,"NaOH + Disilicate Synergy",0,6,0,0.5,12.44,51
+4,0,0,0.5,0.5,1,0,"NaOH + Disilicate Synergy",0,6,0,0.5,18.1,52
+4,0,0,0.5,0.25,1,0,"NaOH + Disilicate Synergy",0,6,0,0.75,13.5,53
+4,0,0,0.5,0,1,0,"NaOH + Disilicate Synergy",0,6,0,0.75,8.37,54
+4,0,0,1,0.5,1,0,"Higher NaCl Window",0,6,0,0,16.38,55
+4,0,0,1.25,0.5,1,0,"Higher NaCl Window",0,6,0,0,17.08,56
+4,0,0,1.5,0.5,1,0,"Higher NaCl Window",0,6,0,0,17.07,57
+4,0,0,0.5,0.5,1.25,0,"Enhanced Hole Scavenging",0,6,0,0,13.85,58
+4,0,0,0.5,0.75,1.25,0,"Enhanced Hole Scavenging",0,6,0,0,16.57,59
+4,0,0,0.25,0.5,1.25,0,"Enhanced Hole Scavenging",0,6,0,0,12.4,60
+4,0,0,1,0.5,1,0,"Triple-base Ionic Ridge",0,7,0,0.5,20.7,61
+4,0,0,1.25,0.5,1,0,"Triple-base Ionic Ridge",0,7,0,0.5,20.89,62
+4,0,0,1.25,0.5,1,0,"Triple-base Ionic Ridge",0,7,0,0.75,21.4,63
+4,0,0,1,0.75,1,0,"Triple-base Ionic Ridge",0,7,0,0.5,27.41,64
+4,0,0,1.25,0.5,1.25,0,"Enhanced Hole Scavenging",0,7,0,0.5,18.37,65
+4,0,0,1.25,0.5,1.5,0,"Enhanced Hole Scavenging",0,7,0,0.5,17.25,66
+4,0,0,1,0.5,1.25,0,"Enhanced Hole Scavenging",0,7,0,0.5,18.07,67
+4.2,0,0,1.25,0.5,1,0,"Higher Catalyst Loading",0,7,0,0.5,20.72,68
+4.4,0,0,1.25,0.5,1,0,"Higher Catalyst Loading",0,7,0,0.5,20.34,69
+4.2,0,0,1,0.5,1,0,"Higher Catalyst Loading",0,7,0,0.5,20.37,70
+4,0,0,1,1,1,0,"Higher NaOH with Disilicate",0,8,0,0.5,24.15,71
+4,0,0,1,1.25,1,0,"Higher NaOH with Disilicate",0,8,0,0.5,15.45,72
+4,0,0,1.25,1,1,0,"Higher NaOH with Disilicate",0,8,0,0.5,24.74,73
+4,0,0,1,1,1,0,"Single Base High NaOH",0,8,0,0,19.53,74
+4,0,0,1,1.25,1,0,"Single Base High NaOH",0,8,0,0,14.87,75
+4,0,0,1.25,1,1,0,"Single Base High NaOH",0,8,0,0,20.66,76
+4,0,0,1.5,0.75,1,0,"High NaCl Window + High Base",0,8,0,0.5,25.3,77
+4,0,0,1.5,0.75,1,0,"High NaCl Window + High Base",0,8,0,0.75,25.27,78
+3.8,0,0,1,1,1,0,"P10 Mass Fine-tuning",0,8,0,0.5,24.07,79
+4.2,0,0,1,1,1,0,"P10 Mass Fine-tuning",0,8,0,0.5,23.71,80
+4,0,0,1,1,1,0,"Base Ratio Tuning",0,9,0,0.75,23.67,81
+4,0,0,1,0.75,1,0,"Base Ratio Tuning",0,9,0,1,26.32,82
+4,0,0,1.75,0.75,1,0,"Ionic Strength Boost",0,9,0,0.5,22.4,83
+4,0,0,1.75,0.75,1,0,"Ionic Strength Boost",0,9,0,0.75,21.75,84
+4,0,0,2,0.75,1,0,"Ionic Strength Boost",0,9,0,0.5,19.3,85
+4.4,0,0,1,0.75,1,0,"Higher Catalyst Loading",0,9,0,0.5,25.88,86
+4.6,0,0,1,0.75,1,0,"Higher Catalyst Loading",0,9,0,0.5,24.49,87
+4.8,0,0,1,0.75,1,0,"Higher Catalyst Loading",0,9,0,0.5,22.88,88
+4,0,0,1,0.75,0.75,0,"LCysteine Fine-Tune",0,9,0,0.5,25.05,89
+4,0,0,1,0.75,1.25,0,"LCysteine Fine-Tune",0,9,0,0.5,24.13,90
+4,0,0,1.5,1,1,0,"High NaCl & NaOH synergy",0,10,0,0.5,23.64,91
+4,0,0,1.5,1,1,0,"High NaCl + high base + extra disilicate",0,10,0,0.75,22.73,92
+4,0,0,1.25,1,1,0,"Max disilicate at moderate salt",0,10,0,1,21.48,93
+4,0,0,1,1,1,0,"High disilicate with baseline salt",0,10,0,1,20.83,94
+4,0,0,1,1.25,1,0,"Higher NaOH only",0,10,0,0.75,13.64,95
+4,0,0,1.25,0.75,1,0,"Salt-silicate balance",0,10,0,1,25.9,96
+4.4,0,0,1.5,0.75,1,0,"Higher P10 load",0,10,0,0.5,24.48,97
+3.8,0,0,1.5,0.75,1,0,"Lower P10 load",0,10,0,0.5,25.02,98
+4,0,0,1,0.75,0.75,0,"Lower LCys with high silicate",0,10,0,1,24.37,99
+4,0,0,1.5,1,0.75,0,"Lower LCys with high everything",0,10,0,0.75,20.24,100
+4,0,0,1.25,0.75,1,0,"Low Silicate Ridge",0,11,0,0.25,24.75,101
+4,0,0,1.5,0.75,1,0,"Low Silicate Ridge",0,11,0,0.25,23.7,102
+4.2,0,0,1.25,0.75,1,0,"Low Silicate Ridge",0,11,0,0.25,24.54,103
+3.8,0,0,1.25,0.75,1,0,"Low Silicate Ridge",0,11,0,0.25,24.5,104
+4,0.25,0,1.25,0.75,1,0,"PVP-aided Colloids",0,11,0,0.25,20.73,105
+4,0.25,0,1.5,0.75,1,0,"PVP-aided Colloids",0,11,0,0.25,20.15,106
+4,0.25,0,1.25,1,1,0,"PVP-aided Colloids",0,11,0,0.25,19.01,107
+4,0,0.25,1.25,0.75,1,0,"Trace SDS Wetting",0,11,0,0.25,15.14,108
+4,0,0.25,1.5,0.75,1,0,"Trace SDS Wetting",0,11,0,0.25,14.81,109
+4,0.25,0.25,1.25,0.75,1,0,"Dual Additive Synergy",0,11,0,0.25,13.58,110
+4,0,0,1,0.75,1,0,"Silicate Sweep at optimum base",0,12,0,0,20.43,111
+4,0,0,1,0.75,1,0,"Silicate Sweep at optimum base",0,12,0,0.25,24.32,112
+4,0,0,1,0.75,1,0,"Silicate Sweep at optimum base",0,12,0,1.25,22.39,113
+4,0,0,0.75,0.75,1,0,"Salt–Silicate Balance",0,12,0,0.25,22.28,114
+4,0,0,0.75,0.75,1,0,"Salt–Silicate Balance",0,12,0,0.75,25.98,115
+4,0,0,1.25,0.75,1,0,"Salt–Silicate Balance",0,12,0,0,21.25,116
+4.2,0,0,1,0.75,1,0,"Catalyst Mass Fine-Tune",0,12,0,0.25,24.03,117
+3.8,0,0,1,0.75,1,0,"Catalyst Mass Fine-Tune",0,12,0,0.75,28.3,118
+4,0,0,1,0.75,1.25,0,"LCysteine Stoichiometry",0,12,0,0.25,22.58,119
+4,0,0,1,0.75,0.75,0,"LCysteine Stoichiometry",0,12,0,0.25,21.95,120
+3.8,0,0,1.25,0.75,1,0,"Salt Boost 1.25 mL",0,13,0,0.75,27.72,121
+3.8,0,0,1,0.75,1,0,"Higher Disilicate 1.0 mL",0,13,0,1,26.27,122
+3.8,0,0,1,1,1,0,"Higher NaOH 1.0 mL",0,13,0,0.75,23.72,123
+3.8,0.25,0,1,0.75,1,0,"PVP Dispersion Aid",0,13,0,0.75,21.58,124
+4,0.25,0,1,0.75,1,0,"PVP Dispersion Aid",0,13,0,0.75,22.12,125
+3.6,0,0,1,0.75,1,0,"P10 Mass Sweep",0,13,0,0.75,27.52,126
+4,0,0,1,0.75,1,0,"P10 Mass Sweep",0,13,0,0.75,28.37,127
+3.8,0,0,1,0.75,0.75,0,"LCysteine Stoichiometry",0,13,0,0.75,26.19,128
+3.8,0,0,1,0.75,1.25,0,"LCysteine Stoichiometry",0,13,0,0.75,23.82,129
+3.8,0,0,1,0.75,1,0,"Disilicate Lower Bound",0,13,0,0.5,27.3,130
+4.2,0,0,1,0.75,1,0,"Higher P10 loading",0,14,0,0.75,27.73,131
+4.4,0,0,1,0.75,1,0,"Higher P10 loading",0,14,0,0.75,26.53,132
+4.6,0,0,1,0.75,1,0,"Higher P10 loading",0,14,0,0.75,24.99,133
+4.2,0,0,1.25,0.75,1,0,"Salt & silicate fine-tune",0,14,0,0.75,27.53,134
+4.2,0,0,1,0.75,1,0,"Salt & silicate fine-tune",0,14,0,1,25.78,135
+4,0,0,0.75,0.75,1,0,"Salt & silicate fine-tune",0,14,0,1,24.34,136
+4.2,0,0,1.5,0.75,1,0,"Ridge boundary scan",0,14,0,0.75,25.1,137
+3.8,0,0,1.25,0.75,1,0,"Ridge boundary scan",0,14,0,0.5,27.11,138
+4,0,0,1,0.75,0.75,0,"Ridge boundary scan",0,14,0,0.75,26.07,139
+4.2,0,0,0.75,0.75,1,0,"Ridge boundary scan",0,14,0,0.75,25.34,140
+3.6,0,0,0.75,0.75,1,0,"P10 3.6 at NaCl 0.75",0,15,0,0.75,25.57,141
+3.8,0,0,0.75,0.75,1,0,"P10 3.8 at NaCl 0.75",0,15,0,0.75,26.07,142
+3.4,0,0,1,0.75,1,0,"Lower P10 3.4 baseline",0,15,0,0.75,26.17,143
+3.4,0,0,0.75,0.75,1,0,"P10 3.4 with NaCl 0.75",0,15,0,0.75,24.54,144
+3.6,0,0,1.25,0.75,1,0,"P10 3.6 with NaCl 1.25",0,15,0,0.75,26.86,145
+3.6,0,0,0.75,0.75,0.75,0,"P10 3.6 with LCys 0.75",0,15,0,0.75,23.85,146
+3.8,0,0,0.75,0.75,0.75,0,"P10 3.8 with LCys 0.75",0,15,0,0.75,24.15,147
+3.6,0,0,1,0.75,1.25,0,"P10 3.6 with LCys 1.25",0,15,0,0.75,23.05,148
+3.4,0,0,1.25,0.75,1,0,"P10 3.4 with NaCl 1.25",0,15,0,0.75,25.48,149
+3.6,0,0,1,0.75,1,0,"P10 3.6 with Disilicate 1.0",0,15,0,1,25.61,150

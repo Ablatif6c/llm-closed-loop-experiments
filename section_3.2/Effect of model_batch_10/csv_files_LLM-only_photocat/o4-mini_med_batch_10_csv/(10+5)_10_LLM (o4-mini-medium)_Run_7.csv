@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0,1,0,"High L-Cysteine SED",0,1,0,0,5.36,1
+3,0,0,0,0,2,0,"High L-Cysteine SED",0,1,0,0,5.59,2
+3,0,0,0,0,3,0,"High L-Cysteine SED",0,1,0,0,6.06,3
+3,0,0,0,0,4,0,"High L-Cysteine SED",0,1,0,0,7.26,4
+3,0,0,0,0,5,0,"High L-Cysteine SED",0,1,0,0,2.38,5
+3,0,0,1,0,0,0,"High Ionic Strength (NaCl)",0,1,0,0,2.13,6
+3,0,0,2,0,0,0,"High Ionic Strength (NaCl)",0,1,0,0,1.96,7
+3,0,0,3,0,0,0,"High Ionic Strength (NaCl)",0,1,0,0,0.91,8
+3,0,0,4,0,0,0,"High Ionic Strength (NaCl)",0,1,0,0,0.56,9
+3,0,0,5,0,0,0,"High Ionic Strength (NaCl)",0,1,0,0,0.26,10
+3,0,0,0,0,0,0,"Methylene Blue Sensitization",0,2,0.5,0,0.21,11
+3,0,0,0,0,0,0,"Methylene Blue Sensitization",0,2,1,0,0.02,12
+3,0,0,0,0,0,0,"Methylene Blue Sensitization",0,2,2,0,0,13
+3,0,0,0,0,0,0,"Methylene Blue Sensitization",0,2,3,0,0,14
+3,0,0,0,0,0,0,"Methylene Blue Sensitization",0,2,4,0,0,15
+3,0,0,0,0,0,0,"Rhodamine B Blocking",0.5,2,0,0,0.05,16
+3,0,0,0,0,0,0,"Rhodamine B Blocking",1,2,0,0,0.02,17
+3,0,0,0,0,0,0,"Rhodamine B Blocking",2,2,0,0,0.03,18
+3,0,0,0,0,0,0,"Rhodamine B Blocking",3,2,0,0,0,19
+3,0,0,0,0,0,0,"Rhodamine B Blocking",4,2,0,0,0,20
+3,0,0,0,0.5,0,0,"pH Control via NaOH",0,3,0,0,2.81,21
+3,0,0,0,1,0,0,"pH Control via NaOH",0,3,0,0,2.5,22
+3,0,0,0,2,0,0,"pH Control via NaOH",0,3,0,0,0.62,23
+3,0,0,0,3,0,0,"pH Control via NaOH",0,3,0,0,0.29,24
+3,0,0,0,4,0,0,"pH Control via NaOH",0,3,0,0,0.21,25
+3,0,0,0,0,0,0,"pH Control via Silicate",0,3,0,0.5,2.82,26
+3,0,0,0,0,0,0,"pH Control via Silicate",0,3,0,1,3.5,27
+3,0,0,0,0,0,0,"pH Control via Silicate",0,3,0,2,3.61,28
+3,0,0,0,0,0,0,"pH Control via Silicate",0,3,0,3,4.15,29
+3,0,0,0,0,0,0,"pH Control via Silicate",0,3,0,4,4.63,30
+3,0.5,0,0,0,0,0,"PVP Dispersion Enhancement",0,4,0,0,1.78,31
+3,1,0,0,0,0,0,"PVP Dispersion Enhancement",0,4,0,0,1.04,32
+3,2,0,0,0,0,0,"PVP Dispersion Enhancement",0,4,0,0,0.17,33
+3,3,0,0,0,0,0,"PVP Dispersion Enhancement",0,4,0,0,0.14,34
+3,4,0,0,0,0,0,"PVP Dispersion Enhancement",0,4,0,0,0.58,35
+3,0,0.5,0,0,0,0,"SDS Dispersion Enhancement",0,4,0,0,0.82,36
+3,0,1,0,0,0,0,"SDS Dispersion Enhancement",0,4,0,0,0.33,37
+3,0,2,0,0,0,0,"SDS Dispersion Enhancement",0,4,0,0,0.03,38
+3,0,3,0,0,0,0,"SDS Dispersion Enhancement",0,4,0,0,0.01,39
+3,0,4,0,0,0,0,"SDS Dispersion Enhancement",0,4,0,0,0,40
+5,0,0,0,0,2,0,"High P10 with L-Cysteine and MB",0,5,1,0,0.02,41
+5,0,0,0,0,3,0,"High P10 with L-Cysteine and MB",0,5,1,0,0,42
+5,0,0,0,0,2,0,"High P10 with L-Cysteine and MB",0,5,2,0,0,43
+5,0,0,0,0,3,0,"High P10 with L-Cysteine and MB",0,5,2,0,0,44
+5,0,0,0,0,4,0,"High P10 with L-Cysteine and MB",0,5,1,0,0,45
+4,1,0,1,0,0,0,"Moderate P10 with Ionic Strength and PVP Synergy",0,5,0,0,1.62,46
+4,1,0,2,0,0,0,"Moderate P10 with Ionic Strength and PVP Synergy",0,5,0,0,1.28,47
+4,1,0,3,0,0,0,"Moderate P10 with Ionic Strength and PVP Synergy",0,5,0,0,0.46,48
+4,1,0,4,0,0,0,"Moderate P10 with Ionic Strength and PVP Synergy",0,5,0,0,0.13,49
+4,2,0,2,0,0,0,"Moderate P10 with Ionic Strength and PVP Synergy",0,5,0,0,0.11,50
+3,0,0,0,0,3.5,0,"LCysteine–pH Synergy",0,6,0,1.5,7.17,51
+3,0,0,0,0,4,0,"LCysteine–pH Synergy",0,6,0,1,7.1,52
+3,0,0,0,0,4.5,0,"LCysteine–pH Synergy",0,6,0,0.5,5.57,53
+3,0,0,0,0.5,4,0,"LCysteine–pH Synergy",0,6,0,0,10.6,54
+3,0,0,0,0,3,0,"LCysteine–pH Synergy",0,6,0,2,8.79,55
+3.2,0,0,0,0,4,0,"Higher P10 Loading with Optimal Cysteine",0,6,0,0,7.19,56
+3.6,0,0,0,0,4,0,"Higher P10 Loading with Optimal Cysteine",0,6,0,0,7.11,57
+4,0,0,0,0,4,0,"Higher P10 Loading with Optimal Cysteine",0,6,0,0,7.17,58
+4.4,0,0,0,0,4,0,"Higher P10 Loading with Optimal Cysteine",0,6,0,0,7.31,59
+4.8,0,0,0,0,4,0,"Higher P10 Loading with Optimal Cysteine",0,6,0,0,7.33,60
+3,0,0,0,0.25,4,0,"Fine‐Tune Base Type/Amount",0,7,0,0,10.32,61
+3,0,0,0,0.75,4,0,"Fine‐Tune Base Type/Amount",0,7,0,0,11.71,62
+3,0,0,0,0,4,0,"Fine‐Tune Base Type/Amount",0,7,0,0.25,7.38,63
+3,0,0,0,0,4,0,"Fine‐Tune Base Type/Amount",0,7,0,0.5,7.41,64
+3,0,0,0,0.25,4,0,"Fine‐Tune Base Type/Amount",0,7,0,0.25,10.48,65
+3,0.25,0,0,0.5,4,0,"Minor Additive Synergy",0,7,0,0,11.87,66
+3,0,0.25,0,0.5,4,0,"Minor Additive Synergy",0,7,0,0,7.37,67
+3,0,0,0.25,0.5,4,0,"Minor Additive Synergy",0,7,0,0,12.91,68
+3,0,0,0,0.5,4,0,"Minor Additive Synergy",0,7,0.25,0,1.2,69
+3,0,0,0,0.5,4,0,"Minor Additive Synergy",0,7,0,0.25,11.11,70
+2.6,0,0,0.25,0.5,4,0,"P10 Loading Optimization",0,8,0,0,11.75,71
+2.8,0,0,0.25,0.5,4,0,"P10 Loading Optimization",0,8,0,0,12.28,72
+3.2,0,0,0.25,0.5,4,0,"P10 Loading Optimization",0,8,0,0,13.65,73
+3.4,0,0,0.25,0.5,4,0,"P10 Loading Optimization",0,8,0,0,14.4,74
+3.6,0,0,0.25,0.5,4,0,"P10 Loading Optimization",0,8,0,0,15.09,75
+3,0,0,0.25,0.5,3,0,"L-Cysteine Fine-Tuning",0,8,0,0,11.53,76
+3,0,0,0.25,0.5,3.25,0,"L-Cysteine Fine-Tuning",0,8,0,0,13.73,77
+3,0,0,0.25,0.5,3.5,0,"L-Cysteine Fine-Tuning",0,8,0,0,14.9,78
+3,0,0,0.25,0.5,3.75,0,"L-Cysteine Fine-Tuning",0,8,0,0,13.43,79
+3,0,0,0.25,0.5,4.25,0,"L-Cysteine Fine-Tuning",0,8,0,0,13.35,80
+3.8,0,0,0.25,0.5,4,0,"High P10 Loading",0,9,0,0,15.65,81
+4,0,0,0.25,0.5,4,0,"High P10 Loading",0,9,0,0,16.1,82
+4.2,0,0,0.25,0.5,4,0,"High P10 Loading",0,9,0,0,16.47,83
+4.6,0,0,0.25,0.5,4,0,"High P10 Loading",0,9,0,0,16.87,84
+5,0,0,0.25,0.5,4,0,"High P10 Loading",0,9,0,0,16.37,85
+3.6,0,0,0.25,0.5,3,0,"Additives at Lower SED",0,9,1.25,0,0.01,86
+3.6,0,1.25,0.25,0.5,3,0,"Additives at Lower SED",0,9,0,0,0.03,87
+3.6,1.25,0,0.25,0.5,3,0,"Additives at Lower SED",0,9,0,0,1.08,88
+3.6,0,0,0.25,0.5,3,0,"Additives at Lower SED",0,9,0,1.25,14.46,89
+3.6,0,0,0.25,0.5,3,0,"Additives at Lower SED",1.25,9,0,0,0.04,90
+4.4,0,0,0.25,0.5,4,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,16.74,91
+4.8,0,0,0.25,0.5,4,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,16.77,92
+4.6,0,0,0.25,0.5,3.75,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,15.47,93
+4.6,0,0,0.25,0.5,4.25,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,16.68,94
+4.6,0,0,0.25,0.25,4,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,15.01,95
+4.6,0,0,0.25,0.75,4,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,15.62,96
+4.4,0,0,0.25,0.5,4.25,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,16.88,97
+4.8,0,0,0.25,0.5,3.75,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,15.58,98
+4.4,0,0,0.25,0.5,3.75,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,15.14,99
+4.6,0,0,0,0.5,4,0,"Fine-Tune P10–LCys–pH around Local Optimum",0,10,0,0,13.6,100
+4.6,0,0,0.5,0.5,4,0,"High Salt Dependence",0,11,0,0,18.77,101
+4.6,0.25,0,0.25,0.5,4,0,"Dispersion Additives",0,11,0,0,14.63,102
+4.6,0,0.25,0.25,0.5,4,0,"Dispersion Additives",0,11,0,0,10.27,103
+4.6,0,0,0.25,0.5,4,0,"Dispersion Additives",0,11,0,0.25,19.41,104
+4.2,0,0,0.5,0.5,4,0,"P10 Loading under High Salt",0,11,0,0,19.02,105
+4.8,0,0,0.5,0.5,4,0,"P10 Loading under High Salt",0,11,0,0,18.21,106
+4.6,0,0,0.5,0.25,4,0,"pH Tuning at High Salt",0,11,0,0,16.98,107
+4.6,0,0,0.25,0.5,4,0.25,"Microdose Dye Sensitization",0,11,0,0,7.77,108
+4.6,0,0,0.25,0.5,4,0,"Microdose Dye Sensitization",0,11,0.25,0,1.53,109
+4.6,0,0,0.25,0.5,4,0,"Microdose Dye Sensitization",0.25,11,0,0,2.43,110
+5,0,0,0.25,0.5,4,0,"Max P10 + Varied Silicate",0,12,0,0.25,18.38,111
+5,0,0,0.25,0.5,3.75,0,"Max P10 + Varied Silicate",0,12,0,0.5,18.52,112
+5,0,0,0.25,0.5,3.5,0,"Max P10 + Varied Silicate",0,12,0,0.75,15.42,113
+5,0,0,0.25,0.5,3.25,0,"Max P10 + Varied Silicate",0,12,0,1,14.36,114
+5,0,0,0.25,0.5,3,0,"Max P10 + Varied Silicate",0,12,0,1.25,13.18,115
+5,0,0,0,0.5,3.25,0,"Max P10 + Varied Silicate",0,12,0,1.25,12.95,116
+5,0,0,0,0.5,3.5,0,"Max P10 + Varied Silicate",0,12,0,1,13.19,117
+5,0,0,0.25,0.25,4,0,"Max P10 + Varied Silicate",0,12,0,0.5,16.02,118
+5,0,0,0.25,0.75,4,0,"Max P10 + Varied Silicate",0,12,0,0.25,16.53,119
+5,0,0,0,0.75,4,0,"Max P10 + Varied Silicate",0,12,0,0.25,14.88,120
+3.8,0,0,0.25,0.5,4,0,"P10–Silicate Fine‐Tuning",0,13,0,0.25,17.25,121
+4.2,0,0,0.25,0.5,4,0,"P10–Silicate Fine‐Tuning",0,13,0,0.25,18.94,122
+4.4,0,0,0.25,0.5,4,0,"P10–Silicate Fine‐Tuning",0,13,0,0.25,19.36,123
+4.8,0,0,0.25,0.5,4,0,"P10–Silicate Fine‐Tuning",0,13,0,0.25,19.07,124
+4.6,0,0,0.25,0.5,3.75,0,"LCysteine Sub‐Optima",0,13,0,0.25,18.62,125
+4.6,0,0,0.25,0.5,3.5,0,"LCysteine Sub‐Optima",0,13,0,0.25,17.06,126
+4.6,0,0,0.25,0.5,3.25,0,"LCysteine Sub‐Optima",0,13,0,0.25,15.67,127
+4.6,0,0,0,0.5,4,0,"Salt & pH Effects",0,13,0,0.25,16.61,128
+4.6,0,0,0.25,0.25,4,0,"Salt & pH Effects",0,13,0,0.25,16.78,129
+4.6,0,0,0.5,0.5,4,0,"Salt & pH Effects",0,13,0,0.25,20.42,130
+4.6,0,0,0.5,0.5,3.5,0,"Disilicate Enhancement",0,14,0,0.5,19.82,131
+4.6,0,0,0.5,0.5,3.25,0,"Disilicate Enhancement",0,14,0,0.75,16.69,132
+4.6,0,0,0.5,0.5,3,0,"Disilicate Enhancement",0,14,0,1,14.69,133
+4.6,0,0,0.5,0.5,3.75,0,"LCysteine Fine-Tuning",0,14,0,0.25,21.49,134
+4.6,0,0,0.5,0.5,3.5,0,"LCysteine Fine-Tuning",0,14,0,0.25,19.92,135
+4.6,0,0,0.5,0.5,3.25,0,"LCysteine Fine-Tuning",0,14,0,0.25,16.62,136
+4.6,0,0,0.5,0.25,4,0,"pH Fine-Tuning",0,14,0,0.25,18.1,137
+4.6,0,0,0.5,0.75,3.5,0,"pH Fine-Tuning",0,14,0,0.25,21.12,138
+4.6,0,0,0.5,1,3.25,0,"pH Fine-Tuning",0,14,0,0.25,16.85,139
+4.6,0,0,0.5,0.25,3.75,0,"Silicate–pH Interaction",0,14,0,0.5,17.64,140
+5,0,0.25,0.5,0.5,3.5,0,"P10 Load & Dispersion Tuning",0,15,0,0.25,10.53,141
+4.8,0,0.25,0.5,0.5,3.75,0,"P10 Load & Dispersion Tuning",0,15,0,0,11.04,142
+5,0.25,0,0.5,0.5,3.5,0,"P10 Load & Dispersion Tuning",0,15,0,0.25,13.82,143
+4.8,0.25,0,0.5,0.5,3.75,0,"P10 Load & Dispersion Tuning",0,15,0,0,15.18,144
+5,0,0,0.5,0.5,3.25,0,"P10 Load & Dispersion Tuning",0,15,0,0.75,14.83,145
+4.8,0,0.25,0.5,0.5,3.25,0,"P10 Load & Dispersion Tuning",0,15,0,0.5,10.16,146
+5,0,0,0.5,0.5,4,0,"P10 Load & Dispersion Tuning",0,15,0,0,17.36,147
+4.6,0,0.25,0.75,0.5,3.25,0,"P10 Load & Dispersion Tuning",0,15,0,0.25,10,148
+5,0.25,0,0.75,0.5,3.25,0,"P10 Load & Dispersion Tuning",0,15,0,0.25,11.42,149
+4.8,0,0.25,0.5,0.75,3.25,0,"P10 Load & Dispersion Tuning",0,15,0,0.25,10.81,150
