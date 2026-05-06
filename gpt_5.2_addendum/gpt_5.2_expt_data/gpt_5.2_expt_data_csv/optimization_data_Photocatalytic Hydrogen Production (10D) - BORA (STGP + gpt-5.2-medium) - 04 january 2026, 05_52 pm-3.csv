@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,1,0.75,1,0,"Balanced alkalinity + moderate NaCl (best-like region)",0,1,0,0.75,28.37,1
+3.8,0,0,1.25,0.5,1,0,"Balanced alkalinity + moderate NaCl (best-like region)",0,1,0,0.75,21.36,2
+4.2,0,0,1,0.75,1.25,0,"Balanced alkalinity + moderate NaCl (best-like region)",0,1,0,0.5,24.26,3
+4.4,0,0,0.75,1,1,0,"Balanced alkalinity + moderate NaCl (best-like region)",0,1,0,0.75,19.51,4
+3.6,0,0,0.75,0.75,1.5,0,"Balanced alkalinity + moderate NaCl (best-like region)",0,1,0,0.75,18.72,5
+4.6,0,0,0.25,1.5,2,0,"High NaOH, low/zero disilicate (pH-dominant)",0,1,0,0.25,18.28,6
+4.2,0,0,0.25,1.75,2.5,0,"High NaOH, low/zero disilicate (pH-dominant)",0,1,0,0,16.35,7
+4,0,0,0,2,2,0,"High NaOH, low/zero disilicate (pH-dominant)",0,1,0,0,16.6,8
+5,0,0,0.25,1.75,1.5,0,"High NaOH, low/zero disilicate (pH-dominant)",0,1,0,0.25,15.03,9
+3.8,0,0,0,1.25,3,0,"High NaOH, low/zero disilicate (pH-dominant)",0,1,0,0.25,17.58,10
+4,0,0,0.25,1.5,2,0,"NaOH–disilicate tradeoff (NaOH-dominant at fixed total base)",0,2,0,0,16.65,11
+4.2,0,0,0.25,1.25,2,0,"NaOH–disilicate tradeoff (NaOH-dominant at fixed total base)",0,2,0,0.25,16.94,12
+4.4,0,0,0.25,1,2,0,"NaOH–disilicate tradeoff (NaOH-dominant at fixed total base)",0,2,0,0.5,18.53,13
+4,0,0,0.25,0.75,2,0,"NaOH–disilicate tradeoff (NaOH-dominant at fixed total base)",0,2,0,0.75,16.26,14
+3.8,0,0,0.25,1.25,2.25,0,"NaOH–disilicate tradeoff (NaOH-dominant at fixed total base)",0,2,0,0.25,16.96,15
+4,0,0,0.25,0,2,0,"NaOH–disilicate tradeoff (disilicate-dominant at fixed total base)",0,2,0,1.5,10.3,16
+4.2,0,0,0.25,0.25,2,0,"NaOH–disilicate tradeoff (disilicate-dominant at fixed total base)",0,2,0,1.25,11.42,17
+4.4,0,0,0.25,0.5,2,0,"NaOH–disilicate tradeoff (disilicate-dominant at fixed total base)",0,2,0,1,14.49,18
+4,0,0,0,0.25,2.5,0,"NaOH–disilicate tradeoff (disilicate-dominant at fixed total base)",0,2,0,1.25,10.07,19
+3.6,0,0,0.75,0.25,1.5,0,"NaOH–disilicate tradeoff (disilicate-dominant at fixed total base)",0,2,0,1.25,12.58,20
+4,0,0,0.75,0.75,1.5,0,"NaCl tuning at fixed base (moderate-to-high salt)",0,3,0,0.5,20.76,21
+4.2,0,0,1,0.75,1.5,0,"NaCl tuning at fixed base (moderate-to-high salt)",0,3,0,0.5,22.11,22
+4.4,0,0,1.25,0.75,1.5,0,"NaCl tuning at fixed base (moderate-to-high salt)",0,3,0,0.5,22.29,23
+3.8,0,0,1.5,0.75,1.5,0,"NaCl tuning at fixed base (moderate-to-high salt)",0,3,0,0.5,20.23,24
+4,0,0,2,0.75,1.5,0,"NaCl tuning at fixed base (moderate-to-high salt)",0,3,0,0.5,17.19,25
+4,0,0,0,1,3,0,"NaCl-free (reallocate volume to LCys/base)",0,3,0,0.5,20.94,26
+4.2,0,0,0,0.75,3.5,0,"NaCl-free (reallocate volume to LCys/base)",0,3,0,0.25,17.02,27
+3.8,0,0,0,1.75,2.5,0,"NaCl-free (reallocate volume to LCys/base)",0,3,0,0.25,15.11,28
+4.4,0,0,0,2.25,2,0,"NaCl-free (reallocate volume to LCys/base)",0,3,0,0,17.55,29
+4,0,0,0,0.75,4,0,"NaCl-free (reallocate volume to LCys/base)",0,3,0,0,12.61,30
+2,0,0,0.25,1.25,2,0,"P10 loading scan (low-to-mid P10)",0,4,0,0.25,7.74,31
+2.6,0,0,0.25,1.25,2,0,"P10 loading scan (low-to-mid P10)",0,4,0,0.25,11.32,32
+3,0,0,0.25,1.25,2,0,"P10 loading scan (low-to-mid P10)",0,4,0,0.25,13.29,33
+3.4,0,0,0.25,1.25,2,0,"P10 loading scan (low-to-mid P10)",0,4,0,0.25,14.88,34
+3.8,0,0,0.25,1.25,2,0,"P10 loading scan (low-to-mid P10)",0,4,0,0.25,16.09,35
+4.2,0,0,0.25,1.25,2,0,"P10 loading scan (high P10)",0,4,0,0.25,16.94,36
+4.4,0,0,0.25,1.25,2,0,"P10 loading scan (high P10)",0,4,0,0.25,17.25,37
+4.6,0,0,0.25,1.25,2,0,"P10 loading scan (high P10)",0,4,0,0.25,17.49,38
+4.8,0,0,0.25,1.25,2,0,"P10 loading scan (high P10)",0,4,0,0.25,17.65,39
+5,0,0,0.25,1.25,2,0,"P10 loading scan (high P10)",0,4,0,0.25,17.69,40
+4.2,0.25,0,0.5,0.75,2,0,"Low PVP as dispersion aid (controlled test)",0,5,0,0.75,16.14,41
+4.2,0.5,0,0.5,0.75,2,0,"Low PVP as dispersion aid (controlled test)",0,5,0,0.75,13.77,42
+4.2,0.75,0,0.5,0.75,2,0,"Low PVP as dispersion aid (controlled test)",0,5,0,0.75,10.36,43
+4.4,0.25,0,0.5,1,2,0,"Low PVP as dispersion aid (controlled test)",0,5,0,0.5,17.6,44
+4,0.5,0,0,0.75,2,0,"Low PVP as dispersion aid (controlled test)",0,5,0,0.75,10.61,45
+4.2,0,0.25,0.5,0.75,2,0,"Low SDS as wetting/micelle modifier (controlled test)",0,5,0,0.75,12.6,46
+4.2,0,0.5,0.5,0.75,2,0,"Low SDS as wetting/micelle modifier (controlled test)",0,5,0,0.75,5.16,47
+4.2,0,0.75,0.5,0.75,2,0,"Low SDS as wetting/micelle modifier (controlled test)",0,5,0,0.75,1.65,48
+4.4,0,0.25,0.5,1.25,2,0,"Low SDS as wetting/micelle modifier (controlled test)",0,5,0,0.25,12.91,49
+4,0,0.5,0,0.75,2,0,"Low SDS as wetting/micelle modifier (controlled test)",0,5,0,0.75,4.22,50
+1.4,0,0.5,0,0.25,0.5,0.75,"VANILLA_BO",1,6,0.5,4.25,0,51
+2.2,0.25,1.5,0,0,0,0.5,"VANILLA_BO",0.25,6,0.5,3.5,0,52
+2.8,0,1.5,0,0.25,0.75,0.75,"VANILLA_BO",0.75,6,0,1.25,0,53
+4,0,0,1,0.25,0.75,0,"VANILLA_BO",0,6,0,0.75,14.9,54
+3.4,0,0,1,1,0.75,0,"VANILLA_BO",0,6,0,0.75,20.08,55
+4.6,0,0,1,1.25,1,0,"VANILLA_BO",0,6,0,0.75,12.01,56
+4.4,0,0.75,0.5,0.5,0.5,1.25,"VANILLA_BO",0.25,6,1.25,3.5,0,57
+4.8,0.5,0.75,0.5,0.25,0.5,2,"VANILLA_BO",0.25,6,0.25,2.75,0,58
+5,0.25,1,0,0.5,0.25,2.25,"VANILLA_BO",0.5,6,0.25,2.75,0,59
+4.8,0.25,0.5,0.25,0.5,0.75,1,"VANILLA_BO",1,6,0.25,2.5,0,60
+5,0,0,0.25,1,2,0,"Exploit untested historical optimum basin (NaCl-low, higher disilicate)",0,7,0,1.25,23.38,61
+5,0,0,0.25,1,1.75,0,"Exploit untested historical optimum basin (NaCl-low, higher disilicate)",0,7,0,1.25,21.41,62
+5,0,0,0.25,1,2.25,0,"Exploit untested historical optimum basin (NaCl-low, higher disilicate)",0,7,0,1.25,20.07,63
+4.8,0,0,0.25,1.25,2,0,"Exploit untested historical optimum basin (NaCl-low, higher disilicate)",0,7,0,1,20.03,64
+4.8,0,0,0.25,0.75,2,0,"Exploit untested historical optimum basin (NaCl-low, higher disilicate)",0,7,0,1.5,17.19,65
+4.4,0,0,1,0.75,1,0,"Refine the current best ridge (NaCl~1, balanced NaOH/disilicate, higher P10)",0,7,0,1,24.77,66
+4.6,0,0,1,1,1,0,"Refine the current best ridge (NaCl~1, balanced NaOH/disilicate, higher P10)",0,7,0,0.75,20.78,67
+4.4,0,0,1.25,0.75,0.75,0,"Refine the current best ridge (NaCl~1, balanced NaOH/disilicate, higher P10)",0,7,0,0.75,24.25,68
+4.2,0,0,0.75,0.75,1.25,0,"Refine the current best ridge (NaCl~1, balanced NaOH/disilicate, higher P10)",0,7,0,1,21.41,69
+4,0,0,1,0.5,1.25,0,"Refine the current best ridge (NaCl~1, balanced NaOH/disilicate, higher P10)",0,7,0,1.25,16.97,70
+4.6,1.25,1.75,0,0.25,0.25,0.5,"VANILLA_BO",0.5,8,0,1,0,71
+4,0,0,1.25,0.75,0.75,0,"VANILLA_BO",1,8,0,0.75,0.05,72
+3.4,1,0.5,0,0.5,1.75,0,"VANILLA_BO",0.5,8,0.75,0.75,0,73
+3.6,0,0,1,0.75,0.75,1,"VANILLA_BO",0,8,0,0,0.04,74
+3.6,0.25,0,0.25,0.75,2.75,0,"VANILLA_BO",0.5,8,0.5,0,0,75
+3.6,0,0,1,0.75,0.75,0,"VANILLA_BO",0.75,8,0.25,0,0.04,76
+4.6,0,0.75,0.75,0.75,1,0,"VANILLA_BO",0.25,8,1.25,0,0.01,77
+3.8,0.25,0,0,1,1,1.5,"VANILLA_BO",0,8,1,1.5,0,78
+4.8,0.25,0,0.5,0.5,1,0,"VANILLA_BO",0,8,1.75,0.25,0.01,79
+3.6,0,0,1,0.75,0.75,0,"VANILLA_BO",0,8,1,0,0.03,80
+4.2,0,0,1,0.75,1,0,"Disilicate-boost on best ridge (NaOH 0.75, NaCl ~1)",0,9,0,1.25,22.07,81
+4.4,0,0,1,0.75,1,0,"Disilicate-boost on best ridge (NaOH 0.75, NaCl ~1)",0,9,0,1.5,17.7,82
+4.6,0,0,1,0.75,1,0,"Disilicate-boost on best ridge (NaOH 0.75, NaCl ~1)",0,9,0,1.75,14.11,83
+4.4,0,0,1,0.75,0.75,0,"Disilicate-boost on best ridge (NaOH 0.75, NaCl ~1)",0,9,0,1.5,16.06,84
+4.2,0,0,1,0.75,1.25,0,"Disilicate-boost on best ridge (NaOH 0.75, NaCl ~1)",0,9,0,1.25,19.84,85
+4.2,0,0,1,1,1,0,"Higher NaOH with salt present (test NaOH-limited hypothesis)",0,9,0,0.75,23.1,86
+4.4,0,0,1,1.25,0.75,0,"Higher NaOH with salt present (test NaOH-limited hypothesis)",0,9,0,0.75,10.48,87
+4.2,0,0,1.25,1,1,0,"Higher NaOH with salt present (test NaOH-limited hypothesis)",0,9,0,0.5,24.42,88
+4,0,0,1.25,1,0.75,0,"Higher NaOH with salt present (test NaOH-limited hypothesis)",0,9,0,0.75,21.35,89
+4.4,0,0,1,1.5,1,0,"Higher NaOH with salt present (test NaOH-limited hypothesis)",0,9,0,0.5,8.86,90
+4.8,0,0,2,1,0,0,"VANILLA_BO",1.5,10,0.25,3,0,91
+4.2,0.25,1,0.5,0.5,1,0.25,"VANILLA_BO",0,10,0.25,1,0.16,92
+3.8,0.25,0,1,0.75,1,0,"VANILLA_BO",0,10,0,0.75,21.58,93
+4.2,0.5,0.5,0.5,0.5,0.75,0.25,"VANILLA_BO",0,10,0,1,2.81,94
+2.8,0,0.25,0.5,0.75,1,0,"VANILLA_BO",0,10,0,0.5,10.79,95
+3.6,0.25,0.5,1,0.75,1,0,"VANILLA_BO",0,10,0,0.75,5.6,96
+4,1,1.25,0.5,0,0.25,0.5,"VANILLA_BO",0.75,10,0.5,4.75,0,97
+3.8,1.25,0,0.5,0.5,1.5,0.25,"VANILLA_BO",0.75,10,0.25,5,0,98
+3.6,0,0,0.75,1,1,0,"VANILLA_BO",0.5,10,0.25,4,0.01,99
+3.2,0.25,0.5,1,0,2,0,"VANILLA_BO",0.25,10,0.5,2.75,0.01,100
+3.2,1,0.5,0.5,0.5,0.75,0.25,"VANILLA_BO",0.75,11,0,3.25,0.01,101
+3.2,1,0.5,0.25,0.5,0.75,0.25,"VANILLA_BO",0.25,11,0.75,3,0,102
+3.2,0.75,1,0,0.5,0,1.25,"VANILLA_BO",1.5,11,0,3,0,103
+4.8,0,0,0,2,2,0,"VANILLA_BO",0,11,0.5,0,0.05,104
+5,0,0,0.75,2,2,0,"VANILLA_BO",0.25,11,0,0,2.62,105
+5,0,0,0.5,2,2,0,"VANILLA_BO",0.25,11,0.25,0,0.64,106
+1.8,0.5,0,0.25,2.25,0.5,0.25,"VANILLA_BO",0.25,11,1,3,0,107
+2.4,0.5,0.75,0.25,2,0.25,0,"VANILLA_BO",0.75,11,0.25,2.75,0,108
+3.6,1.25,0.5,0.25,1.25,0,0.75,"VANILLA_BO",0.5,11,0,2.25,0,109
+3.4,0.75,0.25,0.5,0,1,1,"VANILLA_BO",0.75,11,0,2.25,0,110
+4.2,0,0,1,0.75,1,0,"P10 sweep at best electrolyte recipe (test if loading drives >28)",0,12,0,0.75,27.73,111
+4.4,0,0,1,0.75,1,0,"P10 sweep at best electrolyte recipe (test if loading drives >28)",0,12,0,0.75,26.53,112
+4.6,0,0,1,0.75,1,0,"P10 sweep at best electrolyte recipe (test if loading drives >28)",0,12,0,0.75,24.99,113
+4.8,0,0,1,0.75,1,0,"P10 sweep at best electrolyte recipe (test if loading drives >28)",0,12,0,0.75,23.26,114
+5,0,0,1,0.75,1,0,"P10 sweep at best electrolyte recipe (test if loading drives >28)",0,12,0,0.75,21.46,115
+4.6,0,0,1.25,0.75,1,0,"Electrolyte rebalance around high P10 (salt/silicate/LCys/NaOH fine-tuning)",0,12,0,0.5,24.86,116
+4.6,0,0,0.75,0.75,1,0,"Electrolyte rebalance around high P10 (salt/silicate/LCys/NaOH fine-tuning)",0,12,0,1,21.53,117
+4.6,0,0,1,0.75,0.75,0,"Electrolyte rebalance around high P10 (salt/silicate/LCys/NaOH fine-tuning)",0,12,0,1,21.21,118
+4.6,0,0,1,0.5,1,0,"Electrolyte rebalance around high P10 (salt/silicate/LCys/NaOH fine-tuning)",0,12,0,1,19.83,119
+4.6,0,0,1.5,0.75,1,0,"Electrolyte rebalance around high P10 (salt/silicate/LCys/NaOH fine-tuning)",0,12,0,0.75,23.51,120
+1.8,0.25,0.25,0.25,0.25,0.75,1,"VANILLA_BO",1.5,13,0.5,1,0,121
+2.8,0,1.75,0,0.75,2.25,0,"VANILLA_BO",0,13,0,1,0.01,122
+3,0.25,0,0.5,0.75,1.75,0.25,"VANILLA_BO",1,13,0,0,0.02,123
+4.4,0,1.75,0.25,0.75,2.25,0,"VANILLA_BO",0,13,0,0.75,0.01,124
+2.8,1.25,0.25,1,0.5,0.75,0,"VANILLA_BO",0.75,13,0,0.75,0.08,125
+2,0,0.25,0.5,0.75,1,0.25,"VANILLA_BO",0.5,13,0.25,1.5,0.05,126
+2.4,0.5,0.5,0.5,0.25,1.25,0.5,"VANILLA_BO",0,13,0.75,2.25,0.01,127
+1.8,1.5,0.25,0.25,0,0,0.5,"VANILLA_BO",0.25,13,1.25,2,0,128
+1.6,1.5,0,0,0.25,0.25,0.5,"VANILLA_BO",0.5,13,1.5,1.25,0,129
+2.8,0.25,1,0.25,0.25,0,0.25,"VANILLA_BO",0.5,13,2.25,1.5,0,130
+4.8,0.25,0.25,0.25,0.75,0.25,0.25,"VANILLA_BO",0.5,14,0.25,2,0.03,131
+3.8,0,1,0,0.25,1.5,0,"VANILLA_BO",2,14,0,1.75,0,132
+3.8,0.5,0.5,0.25,0.75,1,0.75,"VANILLA_BO",0,14,0,1.5,0.33,133
+4.6,0,0,0.5,1,2.25,0.25,"VANILLA_BO",0,14,0,1.5,7.25,134
+4,0.5,0.5,0.25,0.75,1,1,"VANILLA_BO",0,14,0,1.75,0.09,135
+4.2,0.25,0,0,0.25,2.75,0.25,"VANILLA_BO",1,14,0.25,0.25,0.02,136
+5,0,0,1,1,1.75,0.5,"VANILLA_BO",0,14,0,1,1.35,137
+3,0.25,0.5,0.25,0,2.5,0.75,"VANILLA_BO",0.25,14,0.25,0.25,0.01,138
+2.8,0.5,0.75,0,0.5,2,0.25,"VANILLA_BO",0.25,14,0.5,1,0.01,139
+3.4,0.25,0.5,1,0.25,0.75,0.5,"VANILLA_BO",0.25,14,0.75,0.75,0.03,140
+4.2,0,0,1,0.75,1,0,"Lower-disilicate micro-optimization on best ridge (NaOH 0.75, LCys 1.0)",0,15,0,0.5,26.91,141
+4.2,0,0,1,0.75,1,0,"Lower-disilicate micro-optimization on best ridge (NaOH 0.75, LCys 1.0)",0,15,0,0.25,24.03,142
+4.2,0,0,1.25,0.75,1,0,"Lower-disilicate micro-optimization on best ridge (NaOH 0.75, LCys 1.0)",0,15,0,0.5,26.99,143
+4.4,0,0,1,0.75,1,0,"Lower-disilicate micro-optimization on best ridge (NaOH 0.75, LCys 1.0)",0,15,0,0.5,25.88,144
+4.4,0,0,1.25,0.75,1,0,"Lower-disilicate micro-optimization on best ridge (NaOH 0.75, LCys 1.0)",0,15,0,0.25,23.9,145
+4,0,0,1.25,0.75,1,0,"Salt-tuning near the global-best-like recipe (NaCl > 1.0)",0,15,0,0.75,27.94,146
+4.2,0,0,1.5,0.75,1,0,"Salt-tuning near the global-best-like recipe (NaCl > 1.0)",0,15,0,0.75,25.1,147
+4.2,0,0,1.25,0.75,0.75,0,"Salt-tuning near the global-best-like recipe (NaCl > 1.0)",0,15,0,0.75,25.28,148
+4.2,0,0,1.25,0.75,1.25,0,"Salt-tuning near the global-best-like recipe (NaCl > 1.0)",0,15,0,0.75,24.26,149
+4.4,0,0,1.75,0.75,1,0,"Salt-tuning near the global-best-like recipe (NaCl > 1.0)",0,15,0,0.75,21.29,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0.25,0,0,0.25,2,0,"Sodium-disilicate + L-cysteine synergy",0,1,0,0.5,4.57,1
+2,0.25,0,0,0.25,2,0,"Sodium-disilicate + L-cysteine synergy",0,1,0,0.5,6.3,2
+3,0.25,0,0,0.25,2,0,"Sodium-disilicate + L-cysteine synergy",0,1,0,0.5,7.66,3
+4,0.25,0,0,0.25,2,0,"Sodium-disilicate + L-cysteine synergy",0,1,0,0.5,9.07,4
+5,0.25,0,0,0.25,2,0,"Sodium-disilicate + L-cysteine synergy",0,1,0,0.5,8.91,5
+1,0.25,0,0,0.25,0.5,0,"Methylene blue sensitization + LCysteine",0,1,1,0.25,0.02,6
+2,0.25,0,0,0.25,0.5,0,"Methylene blue sensitization + LCysteine",0,1,1,0.25,0.02,7
+3,0.25,0,0,0.25,0.5,0,"Methylene blue sensitization + LCysteine",0,1,1,0.25,0.03,8
+4,0.25,0,0,0.25,0.5,0,"Methylene blue sensitization + LCysteine",0,1,1,0.25,0.03,9
+5,0.25,0,0,0.25,0.5,0,"Methylene blue sensitization + LCysteine",0,1,1,0.25,0.02,10
+1,0.25,0,0,0,0.5,0,"High P10 loading (absolute yield)",0,2,0,0,1.86,11
+2,0.25,0,0,0,0.5,0,"High P10 loading (absolute yield)",0,2,0,0,2.99,12
+3,0.25,0,0,0,0.5,0,"High P10 loading (absolute yield)",0,2,0,0,3.81,13
+4,0.25,0,0,0,0.5,0,"High P10 loading (absolute yield)",0,2,0,0,4.11,14
+5,0.25,0,0,0,0.5,0,"High P10 loading (absolute yield)",0,2,0,0,3.96,15
+1,0.25,0,0,0,2,0.5,"Low P10 with dyes & high sacrificial donor (per-mass efficiency)",0,2,1,0.25,0,16
+1.2,0.25,0,0,0,2,0.5,"Low P10 with dyes & high sacrificial donor (per-mass efficiency)",0,2,1,0.25,0,17
+1.4,0.25,0,0,0,2,0.5,"Low P10 with dyes & high sacrificial donor (per-mass efficiency)",0,2,1,0.25,0,18
+1.6,0.25,0,0,0,2,0.5,"Low P10 with dyes & high sacrificial donor (per-mass efficiency)",0,2,1,0.25,0,19
+1.8,0.25,0,0,0,2,0.5,"Low P10 with dyes & high sacrificial donor (per-mass efficiency)",0,2,1,0.25,0,20
+1,1,0,0,0,0.5,0,"Low-volume PVP improves dispersion",0,3,0.5,0,0.03,21
+2,1,0,0,0,0.5,0,"Low-volume PVP improves dispersion",0,3,0.5,0,0.05,22
+3,1,0,0,0,0.5,0,"Low-volume PVP improves dispersion",0,3,0.5,0,0.09,23
+4,1,0,0,0,0.5,0,"Low-volume PVP improves dispersion",0,3,0.5,0,0.13,24
+5,1,0,0,0,0.5,0,"Low-volume PVP improves dispersion",0,3,0.5,0,0.15,25
+1,0,0.25,0,0,1,0,"SDS present (expected inhibition)",0,3,0.5,0.25,0.05,26
+2,0,0.25,0,0,1,0,"SDS present (expected inhibition)",0,3,0.5,0.25,0.1,27
+3,0,0.25,0,0,1,0,"SDS present (expected inhibition)",0,3,0.5,0.25,0.18,28
+4,0,0.25,0,0,1,0,"SDS present (expected inhibition)",0,3,0.5,0.25,0.28,29
+5,0,0.25,0,0,1,0,"SDS present (expected inhibition)",0,3,0.5,0.25,0.32,30
+1,0.25,0,0.5,0,1,0,"Moderate NaCl ionic strength",0,4,0,0.25,2.64,31
+2,0.25,0,0.5,0,1,0,"Moderate NaCl ionic strength",0,4,0,0.25,4.2,32
+3,0.25,0,0.5,0,1,0,"Moderate NaCl ionic strength",0,4,0,0.25,5.6,33
+4,0.25,0,0.5,0,1,0,"Moderate NaCl ionic strength",0,4,0,0.25,6.54,34
+5,0.25,0,0.5,0,1,0,"Moderate NaCl ionic strength",0,4,0,0.25,6.77,35
+1,0.25,0,0,0.25,1,0,"NaOH + sodium disilicate (pH/proton modulator)",0,4,0,0.5,3.69,36
+2,0.25,0,0,0.25,1,0,"NaOH + sodium disilicate (pH/proton modulator)",0,4,0,0.5,6.06,37
+3,0.25,0,0,0.25,1,0,"NaOH + sodium disilicate (pH/proton modulator)",0,4,0,0.5,8.24,38
+4,0.25,0,0,0.25,1,0,"NaOH + sodium disilicate (pH/proton modulator)",0,4,0,0.5,9.87,39
+5,0.25,0,0,0.25,1,0,"NaOH + sodium disilicate (pH/proton modulator)",0,4,0,0.5,9.91,40
+1,0.25,0,0,0,1,0,"Rhodamine B1 sensitizer (alternative dye)",0.5,5,0,0.25,0.08,41
+2,0.25,0,0,0,1,0,"Rhodamine B1 sensitizer (alternative dye)",0.5,5,0,0.25,0.1,42
+3,0.25,0,0,0,1,0,"Rhodamine B1 sensitizer (alternative dye)",0.5,5,0,0.25,0.11,43
+4,0.25,0,0,0,1,0,"Rhodamine B1 sensitizer (alternative dye)",0.5,5,0,0.25,0.11,44
+5,0.25,0,0,0,1,0,"Rhodamine B1 sensitizer (alternative dye)",0.5,5,0,0.25,0.09,45
+1,0,0,0,0,0,0,"Baseline replicates (P10 only in water)",0,5,0,0,1.18,46
+3,0,0,0,0,0,0,"Baseline replicates (P10 only in water)",0,5,0,0,1.93,47
+5,0,0,0,0,0,0,"Baseline replicates (P10 only in water)",0,5,0,0,1.93,48
+3,0,0,0,0,0,0,"Baseline replicates (P10 only in water)",0,5,0,0,1.93,49
+3,0,0,0,0,0,0,"Baseline replicates (P10 only in water)",0,5,0,0,1.93,50
+4.8,0.25,0,0,0.25,0.75,0,"Fine-tune LCysteine & P10 micro-tuning",0,6,0,0.5,9.16,51
+5,0.25,0,0,0.25,1.25,0,"Fine-tune LCysteine & P10 micro-tuning",0,6,0,0.5,10.29,52
+4.4,0.25,0,0,0.25,1.5,0,"Fine-tune LCysteine & P10 micro-tuning",0,6,0,0.5,10.18,53
+4,0.25,0,0,0.25,1.75,0,"Fine-tune LCysteine & P10 micro-tuning",0,6,0,0.5,9.23,54
+3.8,0.25,0,0,0.25,0.5,0,"Fine-tune LCysteine & P10 micro-tuning",0,6,0,0.5,7.68,55
+5,0.25,0,0,0,1,0,"pH / silicate / ionic-strength sweep",0,6,0,0.25,5.36,56
+4.6,0.25,0,0,0.5,1,0,"pH / silicate / ionic-strength sweep",0,6,0,0.5,13.63,57
+4.2,0.25,0,0,0.5,1,0,"pH / silicate / ionic-strength sweep",0,6,0,0.25,11.98,58
+5,0.25,0,0,0.25,1,0,"pH / silicate / ionic-strength sweep",0,6,0,0.75,10.79,59
+4.8,0.25,0,0.5,0.25,1,0,"pH / silicate / ionic-strength sweep",0,6,0,0.5,12.2,60
+4.6,0.25,0,0,0.75,1,0,"Exploit higher NaOH (pH modulation)",0,7,0,0.5,14.33,61
+4.6,0.25,0,0,1,1,0,"Exploit higher NaOH (pH modulation)",0,7,0,0.5,11.73,62
+5,0.25,0,0,0.75,1,0,"Exploit higher NaOH (pH modulation)",0,7,0,0.25,12.39,63
+4.4,0.25,0,0,1,1,0,"Exploit higher NaOH (pH modulation)",0,7,0,0.75,12.08,64
+4.8,0.25,0,0,0.5,0.75,0,"Micro-tune LCysteine + small P10 adjustments",0,7,0,0.5,11.92,65
+4.8,0.25,0,0,0.5,1.25,0,"Micro-tune LCysteine + small P10 adjustments",0,7,0,0.5,14.06,66
+4.4,0.25,0,0,0.5,1.5,0,"Micro-tune LCysteine + small P10 adjustments",0,7,0,0.5,13.65,67
+5,0.25,0,0,0.5,0.5,0,"Micro-tune LCysteine + small P10 adjustments",0,7,0,0.5,8.96,68
+4.6,0.25,0,0.5,0.5,1,0,"Test modest ionic strength with NaCl",0,7,0,0.5,16.82,69
+4.6,0.25,0,0.5,0.75,1,0,"Test modest ionic strength with NaCl",0,7,0,0.5,18.28,70
+4.4,0.25,0,0.25,0.75,1,0,"Low NaCl micro-P10 sweep",0,8,0,0.5,16.29,71
+4.8,0.25,0,0.25,0.75,1,0,"Low NaCl micro-P10 sweep",0,8,0,0.5,16.07,72
+4.6,0.25,0,0.75,0.75,1,0,"High NaCl exploration",0,8,0,0.5,20.17,73
+4.4,0.25,0,0.75,0.75,1,0,"High NaCl exploration",0,8,0,0.5,20.53,74
+4.6,0.25,0,0.5,1,1.25,0,"High-NaOH sensitivity with LCysteine increase",0,8,0,0.5,16.05,75
+4.8,0.25,0,0.5,1,1.25,0,"High-NaOH sensitivity with LCysteine increase",0,8,0,0.5,16.05,76
+4.6,0.25,0,0.25,0.75,0.75,0,"LCysteine fine-tuning at low NaCl",0,8,0,0.5,14.53,77
+4.6,0.25,0,0.25,0.75,1.25,0,"LCysteine fine-tuning at low NaCl",0,8,0,0.5,16.86,78
+4.6,0,0,0.5,0.75,1,0,"PVP stabilizer effect (0.0 vs 0.5 mL)",0,8,0,0.5,19.41,79
+4.6,0.5,0,0.5,0.75,1,0,"PVP stabilizer effect (0.0 vs 0.5 mL)",0,8,0,0.5,17.97,80
+4.2,0.25,0,1,0.75,1,0,"Ionic-strength continuation (NaCl micro-scan)",0,9,0,0.5,22.12,81
+4.4,0.25,0,1.25,0.75,1,0,"Ionic-strength continuation (NaCl micro-scan)",0,9,0,0.5,22.21,82
+4.6,0.25,0,1.5,0.75,1,0,"Ionic-strength continuation (NaCl micro-scan)",0,9,0,0.5,20.74,83
+4.8,0.25,0,1.75,0.75,1,0,"Ionic-strength continuation (NaCl micro-scan)",0,9,0,0.5,18.1,84
+5,0.25,0,2,0.75,1,0,"Ionic-strength continuation (NaCl micro-scan)",0,9,0,0.5,14.78,85
+4.4,0.25,0,0.5,0.5,0.75,0,"pH and hole-scavenger micro-tune (NaOH & LCysteine)",0,9,0,0.5,15.92,86
+4.6,0.25,0,0.5,0.75,1.25,0,"pH and hole-scavenger micro-tune (NaOH & LCysteine)",0,9,0,0.5,18.45,87
+4.8,0.25,0,0.5,1,0.75,0,"pH and hole-scavenger micro-tune (NaOH & LCysteine)",0,9,0,0.5,12.67,88
+5,0,0,0.5,1,1.25,0,"pH and hole-scavenger micro-tune (NaOH & LCysteine)",0,9,0,0.5,17,89
+4.2,0.25,0,0.5,0.5,1.25,0,"pH and hole-scavenger micro-tune (NaOH & LCysteine)",0,9,0,0.5,16.03,90
+4.4,0.25,0,1.25,1,1,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,19.59,91
+4.6,0.25,0,1.25,1,1,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,19.04,92
+4.8,0.25,0,1.25,1,1,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,18.24,93
+4.6,0.25,0,1.25,0.75,1.25,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,20.3,94
+4.8,0.25,0,1.25,1,1.25,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,18.6,95
+4.6,0,0,1.25,0.75,1,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,24.86,96
+4.6,0.5,0,1.25,0.75,1,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,17.68,97
+4.6,0.25,0,1,1,1,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,18.43,98
+4.2,0.25,0,1.5,1,1,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,19.32,99
+4.4,0.25,0,1.75,1,1.25,0,"Micro-scan NaCl (1.00–1.75) with NaOH and LCysteine micro-tuning; PVP effect check",0,10,0,0.5,17.03,100
+4.8,0,0,1.25,0.75,1,0,"Ionic-strength / pH / LCysteine sweet spot with silicate tuning",0,11,0,0.25,21.64,101
+4.8,0,0,1.25,1,1,0,"Ionic-strength / pH / LCysteine sweet spot with silicate tuning",0,11,0,0.25,20.32,102
+4.6,0,0,1.5,0.75,1,0,"Ionic-strength / pH / LCysteine sweet spot with silicate tuning",0,11,0,0.25,22.11,103
+4.4,0,0,1.25,1,1.25,0,"Ionic-strength / pH / LCysteine sweet spot with silicate tuning",0,11,0,0.25,23.37,104
+4.6,0,0,1,1,1.25,0,"Ionic-strength / pH / LCysteine sweet spot with silicate tuning",0,11,0,0.25,22.13,105
+4.8,0,0,1.5,1,1,0,"P10 micro-tuning and PVP control; test increased silicate",0,11,0,0.25,20.02,106
+4.4,0,0,1,0.75,1,0,"P10 micro-tuning and PVP control; test increased silicate",0,11,0,0.25,23.33,107
+4.6,0.25,0,1.25,0.75,1,0,"P10 micro-tuning and PVP control; test increased silicate",0,11,0,0.25,20.51,108
+4.6,0,0,1.25,1,1,0,"P10 micro-tuning and PVP control; test increased silicate",0,11,0,0.75,21.7,109
+4.6,0,0,1.25,0.75,1.25,0,"P10 micro-tuning and PVP control; test increased silicate",0,11,0,0.75,23.48,110
+4.2,0,0,1,0.75,1,0,"Silicate micro-exploration at LC=1.00",0,12,0,0.25,24.03,111
+4.2,0.25,0,1,0.75,1,0,"Silicate micro-exploration at LC=1.00",0,12,0,0.25,20.5,112
+4.2,0,0,1,0.75,1,0,"Silicate micro-exploration at LC=1.00",0,12,0,0.5,26.91,113
+4.2,0,0,1,0.75,1,0,"Silicate micro-exploration at LC=1.00",0,12,0,0.75,27.73,114
+4.2,0.25,0,1,0.75,1,0,"Silicate micro-exploration at LC=1.00",0,12,0,0.75,22.28,115
+4.2,0,0,1,0.75,1.25,0,"LCysteine ramp to 1.25 at varied silicate/PVP",0,12,0,0.25,22.83,116
+4.2,0.25,0,1,0.75,1.25,0,"LCysteine ramp to 1.25 at varied silicate/PVP",0,12,0,0.25,19.33,117
+4.2,0,0,1,0.75,1.25,0,"LCysteine ramp to 1.25 at varied silicate/PVP",0,12,0,0.5,24.26,118
+4.2,0.25,0,1,0.75,1.25,0,"LCysteine ramp to 1.25 at varied silicate/PVP",0,12,0,0.5,20.34,119
+4.2,0,0,1,0.75,1.25,0,"LCysteine ramp to 1.25 at varied silicate/PVP",0,12,0,0.75,24.24,120
+4,0,0,1,0.75,1,0,"Silicate–NaOH–NaCl sweet spot (micro-exploration)",0,13,0,0.75,28.37,121
+4.4,0,0,1,0.75,1.25,0,"Silicate–NaOH–NaCl sweet spot (micro-exploration)",0,13,0,0.75,23.92,122
+4.2,0,0,1.25,0.75,1,0,"Silicate–NaOH–NaCl sweet spot (micro-exploration)",0,13,0,0.5,26.99,123
+4.2,0,0,1,1,1.25,0,"Silicate–NaOH–NaCl sweet spot (micro-exploration)",0,13,0,0.5,23.25,124
+4.6,0,0,1,0.75,1.25,0,"Silicate–NaOH–NaCl sweet spot (micro-exploration)",0,13,0,0.5,23.48,125
+4.2,0,0,0.75,0.75,1.25,0,"Silicate–NaOH–NaCl sweet spot (micro-exploration)",0,13,0,0.5,22.76,126
+4.4,0,0,1,0.5,1.25,0,"Silicate–NaOH–NaCl sweet spot (micro-exploration)",0,13,0,0.75,18.46,127
+4.2,0,0,1,0.75,0.75,0,"Silicate–NaOH–NaCl sweet spot (micro-exploration)",0,13,0,0.75,25.33,128
+4,0.25,0,1,0.75,1,0,"PVP dispersion check",0,13,0,0.75,22.12,129
+4.6,0.25,0,1,0.75,1,0,"PVP dispersion check",0,13,0,0.75,21.55,130
+4.2,0,0,1.25,0.75,1,0,"Micro-tune P10 at silicate=0.75 / NaOH=0.75 / NaCl=1.25",0,14,0,0.75,27.53,131
+4.4,0,0,1.25,0.75,1,0,"Micro-tune P10 at silicate=0.75 / NaOH=0.75 / NaCl=1.25",0,14,0,0.75,26.58,132
+4.6,0,0,1.25,0.75,1,0,"Micro-tune P10 at silicate=0.75 / NaOH=0.75 / NaCl=1.25",0,14,0,0.75,25.24,133
+4.8,0,0,1.25,0.75,1,0,"Micro-tune P10 at silicate=0.75 / NaOH=0.75 / NaCl=1.25",0,14,0,0.75,23.65,134
+4.8,0,0,1.25,1,1,0,"Increase ionic strength and pH; check PVP in high-salt context",0,14,0,0.75,20.26,135
+4.6,0.25,0,1.5,1,1.25,0,"Increase ionic strength and pH; check PVP in high-salt context",0,14,0,0.75,17.35,136
+4.4,0,0,1.25,1,1.25,0,"Increase ionic strength and pH; check PVP in high-salt context",0,14,0,0.75,22.39,137
+4.2,0,0,1.25,0.75,1.25,0,"Silicate robustness checks (reduce to 0.5 mL)",0,14,0,0.5,24.43,138
+4.6,0,0,1.25,1,1.25,0,"Silicate robustness checks (reduce to 0.5 mL)",0,14,0,0.5,23.03,139
+4.8,0,0,1,1,1.25,0,"Silicate robustness checks (reduce to 0.5 mL)",0,14,0,0.5,21.55,140
+4,0,0,1.25,0.75,1,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,1,25.9,141
+4.2,0,0,1.5,0.75,1,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,1,23.29,142
+4.4,0,0,1.25,1,1,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,1,20.32,143
+4.6,0,0,1.5,1,1,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,1,18.61,144
+3.8,0,0,1.25,0.75,1,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,0.75,27.72,145
+4,0,0,1.5,1,0.75,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,0.75,20.24,146
+4.2,0,0,1.25,0.75,1.25,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,1,22.61,147
+4.4,0,0,1,1,1.25,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,1,19.11,148
+4,0,0,1.25,1,0.75,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,1,19.15,149
+4.2,0.25,0,1.25,0.75,1,0,"Final micro-exploration: silicate=1.00 mL + NaCl/NaOH/P10 micro-tuning",0,15,0,1,20.7,150

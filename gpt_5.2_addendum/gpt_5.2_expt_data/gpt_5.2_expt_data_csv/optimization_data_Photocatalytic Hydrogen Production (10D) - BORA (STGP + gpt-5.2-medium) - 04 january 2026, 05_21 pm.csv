@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,1,0.75,1,0,"Champion neighborhood",0,1,0,0.75,28.37,1
+4.2,0,0,1.25,0.5,1,0,"Champion neighborhood",0,1,0,0.75,21.25,2
+4.4,0,0,1,0.75,0.75,0,"Champion neighborhood",0,1,0,0.5,23.31,3
+4.6,0,0,0.75,1,1.25,0,"Champion neighborhood",0,1,0,0.75,19.34,4
+4.8,0,0,1.25,0.75,1.25,0,"Champion neighborhood",0,1,0,1,21.4,5
+4,0,0,0.75,0.5,0.75,0,"NaCl/silicate tradeoff",0,1,0,0.75,20.88,6
+4.2,0,0,0.75,0.75,1,0,"NaCl/silicate tradeoff",0,1,0,1,23.75,7
+4.4,0,0,1,0.5,1.25,0,"NaCl/silicate tradeoff",0,1,0,0.5,18.3,8
+4.6,0,0,1.25,1,0.75,0,"NaCl/silicate tradeoff",0,1,0,0.75,18.76,9
+5,0,0,1.5,0.75,1,0,"NaCl/silicate tradeoff",0,1,0,0.5,20.71,10
+4.2,0,0,0.25,0.75,3.5,0,"High Cys @ moderate NaOH (low silicate)",0,2,0,0.25,20.65,11
+4.4,0,0,0,0.75,3,0,"High Cys @ moderate NaOH (low silicate)",0,2,0,0.5,18.63,12
+4.6,0,0,0.25,1,3.25,0,"High Cys @ moderate NaOH (low silicate)",0,2,0,0.25,18.99,13
+4.8,0,0,0.5,0.5,3.5,0,"High Cys @ moderate NaOH (low silicate)",0,2,0,0.25,18.77,14
+5,0,0,0.25,1,2.75,0,"High Cys @ moderate NaOH (low silicate)",0,2,0,0.5,16.5,15
+4.2,0,0,0,0.75,2.75,0,"High Cys with silicate scan",0,2,0,0,13.12,16
+4.4,0,0,0,1,3.75,0,"High Cys with silicate scan",0,2,0,0.25,14.87,17
+4.6,0,0,0.25,0.5,3,0,"High Cys with silicate scan",0,2,0,0.75,15.35,18
+4.8,0,0,0.25,1.25,3,0,"High Cys with silicate scan",0,2,0,0.5,17.13,19
+5,0,0,0,0.75,3.5,0,"High Cys with silicate scan",0,2,0,0.5,17.92,20
+4.2,0,0,0.25,1.5,2,0,"High NaOH + Cys (with some NaCl)",0,3,0,0.25,17.94,21
+4.4,0,0,0.25,1.75,2.25,0,"High NaOH + Cys (with some NaCl)",0,3,0,0.25,18.18,22
+4.6,0,0,0,2,2,0,"High NaOH + Cys (with some NaCl)",0,3,0,0.25,18.21,23
+4.8,0,0,0.25,2.25,2,0,"High NaOH + Cys (with some NaCl)",0,3,0,0,16.99,24
+5,0,0,0.5,1.25,2.25,0,"High NaOH + Cys (with some NaCl)",0,3,0,0.25,18.39,25
+4.2,0,0,0,1.5,2,0,"High NaOH + Cys (no NaCl)",0,3,0,0.5,17.6,26
+4.4,0,0,0,1.75,2.25,0,"High NaOH + Cys (no NaCl)",0,3,0,0.5,17.61,27
+4.6,0,0,0,2,2.5,0,"High NaOH + Cys (no NaCl)",0,3,0,0.25,18.22,28
+4.8,0,0,0,2.25,2.25,0,"High NaOH + Cys (no NaCl)",0,3,0,0.25,18.39,29
+5,0,0,0,1.25,2,0,"High NaOH + Cys (no NaCl)",0,3,0,0.5,15.84,30
+4.2,0,0,1,0.75,1,0,"Silicate 0→1.0 @ champion NaOH/Cys",0,4,0,0,20.32,31
+4.4,0,0,1,0.75,1,0,"Silicate 0→1.0 @ champion NaOH/Cys",0,4,0,0.25,23.33,32
+4.6,0,0,1,0.75,1,0,"Silicate 0→1.0 @ champion NaOH/Cys",0,4,0,0.5,24.49,33
+4.8,0,0,1,0.75,1,0,"Silicate 0→1.0 @ champion NaOH/Cys",0,4,0,0.75,23.26,34
+5,0,0,1,0.75,1,0,"Silicate 0→1.0 @ champion NaOH/Cys",0,4,0,1,20.38,35
+4.2,0,0,0.25,1.5,1.5,0,"High silicate passivation stress-test",0,4,0,1,15.22,36
+4.4,0,0,0.25,1.5,1.5,0,"High silicate passivation stress-test",0,4,0,1.25,14.18,37
+4.6,0,0,0.25,1.5,1.5,0,"High silicate passivation stress-test",0,4,0,1.5,12.56,38
+4.8,0,0,0.25,1.5,1.5,0,"High silicate passivation stress-test",0,4,0,1.75,10.76,39
+5,0,0,0.25,1.25,1.5,0,"High silicate passivation stress-test",0,4,0,2,10.28,40
+4.4,0.25,0,1,0.75,1,0,"Trace dispersants (PVP/SDS)",0,5,0,0.75,22.08,41
+4.4,0,0.25,1,0.75,1,0,"Trace dispersants (PVP/SDS)",0,5,0,0.75,15.08,42
+4.4,0.25,0.25,1,0.75,1,0,"Trace dispersants (PVP/SDS)",0,5,0,0.75,13.72,43
+4.4,0.5,0,1,0.75,1,0,"Trace dispersants (PVP/SDS)",0,5,0,0.75,18.02,44
+4.4,0,0.5,1,0.75,1,0,"Trace dispersants (PVP/SDS)",0,5,0,0.75,5.79,45
+4.4,0,0,1,0.75,1,0,"Trace dyes (sensitization vs filter)",0,5,0.25,0.75,2.83,46
+4.4,0,0,1,0.75,1,0,"Trace dyes (sensitization vs filter)",0.25,5,0,0.75,3.86,47
+4.4,0,0,1,0.75,1,0.25,"Trace dyes (sensitization vs filter)",0,5,0,0.75,9.73,48
+4.4,0,0,1,0.75,1,0,"Trace dyes (sensitization vs filter)",0.25,5,0.25,0.75,0.83,49
+4.4,0,0,1,0.75,1,0.25,"Trace dyes (sensitization vs filter)",0,5,0.25,0.75,1.51,50
+2.8,0.25,1.25,1,0,0,0.5,"VANILLA_BO",0.25,6,1,0.25,0,51
+2.2,0.5,2,0.25,0,0.75,0.75,"VANILLA_BO",0.25,6,0.25,1.75,0,52
+1.6,0.75,1,0.5,0.5,0.25,0,"VANILLA_BO",0.5,6,1,1.5,0,53
+2.2,0.25,1,0.25,0.25,0.75,0.25,"VANILLA_BO",0.75,6,1.25,1.25,0,54
+2.2,0,1.25,0,0.5,1,0.75,"VANILLA_BO",0.5,6,1,0.25,0,55
+2.8,0.75,0.25,2.25,0.5,0.25,0.5,"VANILLA_BO",0.25,6,0.25,0.25,0.05,56
+3.6,1.5,0.5,1.25,0,0.5,0.25,"VANILLA_BO",0.5,6,0,0.25,0.04,57
+5,0.25,0,0.5,0.75,0,0,"VANILLA_BO",0,6,0,1,4.57,58
+3,0.5,0,2.25,0.5,0.5,0.25,"VANILLA_BO",0.25,6,0.75,0.5,0.02,59
+3.4,0.25,0,1.25,0.25,0.25,0.75,"VANILLA_BO",1,6,0.25,0.25,0.01,60
+5,0,0,0.25,1,2,0,"NaOH=1.0 / Cys≈2.0 / higher silicate basin (historical ~30 µmol/h)",0,7,0,1.25,23.38,61
+5,0,0,0.25,1,1.75,0,"NaOH=1.0 / Cys≈2.0 / higher silicate basin (historical ~30 µmol/h)",0,7,0,1.25,21.41,62
+5,0,0,0.25,1,2.25,0,"NaOH=1.0 / Cys≈2.0 / higher silicate basin (historical ~30 µmol/h)",0,7,0,1.25,20.07,63
+4.8,0,0,0,1,2,0,"NaOH=1.0 / Cys≈2.0 / higher silicate basin (historical ~30 µmol/h)",0,7,0,1.25,19.26,64
+5,0,0,0.5,1,2,0,"NaOH=1.0 / Cys≈2.0 / higher silicate basin (historical ~30 µmol/h)",0,7,0,1,24.32,65
+3.6,0,0,1,0.5,1,0,"Low-NaOH (0.5 mL) near-champion ionic recipe with lower P10 (historical ~28 µmol/h)",0,7,0,0.75,21.64,66
+3.8,0,0,1,0.5,1,0,"Low-NaOH (0.5 mL) near-champion ionic recipe with lower P10 (historical ~28 µmol/h)",0,7,0,0.75,21.66,67
+3.6,0,0,1,0.5,0.75,0,"Low-NaOH (0.5 mL) near-champion ionic recipe with lower P10 (historical ~28 µmol/h)",0,7,0,0.75,22.32,68
+3.8,0,0,1,0.5,1.25,0,"Low-NaOH (0.5 mL) near-champion ionic recipe with lower P10 (historical ~28 µmol/h)",0,7,0,0.75,18.05,69
+4,0,0,0.75,0.5,1,0,"Low-NaOH (0.5 mL) near-champion ionic recipe with lower P10 (historical ~28 µmol/h)",0,7,0,0.75,20.7,70
+1.4,2.75,0.25,0,0.25,0,0.25,"VANILLA_BO",0,8,0.5,0.25,0,71
+1.4,2.5,0.5,0.25,0.25,0.25,0.25,"VANILLA_BO",0,8,0.5,0.5,0,72
+1.6,2.5,0.5,0.25,0.5,0.25,0.25,"VANILLA_BO",0,8,0.5,0.5,0,73
+1,2.25,0.25,0.25,0.25,0.75,0,"VANILLA_BO",0.25,8,0.5,1,0,74
+1.2,3.25,0.75,0,0,0,0.25,"VANILLA_BO",0,8,0.5,0.25,0,75
+1.8,1,0.5,0.25,0.25,0,0.75,"VANILLA_BO",0.25,8,0.25,1,0.02,76
+3,0.25,0.5,0.75,0.25,0.25,0.25,"VANILLA_BO",0.25,8,0.25,1.5,0.12,77
+4.2,1.25,0.75,0.5,0.25,0.5,1,"VANILLA_BO",0,8,0.25,0.75,0.02,78
+4,1,1,0,1.25,0.25,0.75,"VANILLA_BO",0.25,8,0,0.75,0.02,79
+4,0.75,0.75,0.5,0.5,0.25,0.25,"VANILLA_BO",1,8,1,0.25,0,80
+3.2,0,0,1,0.75,1,0,"Re-optimize within champion basin via P10 sweep (discrete-grid surrogate for off-grid global max)",0,9,0,0.75,24.4,81
+3.4,0,0,1,0.75,1,0,"Re-optimize within champion basin via P10 sweep (discrete-grid surrogate for off-grid global max)",0,9,0,0.75,26.17,82
+3.6,0,0,1,0.75,1,0,"Re-optimize within champion basin via P10 sweep (discrete-grid surrogate for off-grid global max)",0,9,0,0.75,27.52,83
+3.8,0,0,1,0.75,1,0,"Re-optimize within champion basin via P10 sweep (discrete-grid surrogate for off-grid global max)",0,9,0,0.75,28.3,84
+4.2,0,0,1,0.75,1,0,"Re-optimize within champion basin via P10 sweep (discrete-grid surrogate for off-grid global max)",0,9,0,0.75,27.73,85
+4,0,0,1,0.75,1.5,0,"Intermediate LCysteine manifold near productive regime (avoid dye/surfactant distractions)",0,9,0,0.75,20.74,86
+4,0,0,1,0.75,2,0,"Intermediate LCysteine manifold near productive regime (avoid dye/surfactant distractions)",0,9,0,0.75,18.09,87
+4.2,0,0,0.75,0.75,1.75,0,"Intermediate LCysteine manifold near productive regime (avoid dye/surfactant distractions)",0,9,0,0.75,20.16,88
+4.2,0,0,0.25,1,1.75,0,"Intermediate LCysteine manifold near productive regime (avoid dye/surfactant distractions)",0,9,0,0.75,19.19,89
+4.4,0,0,0.5,0.75,2.25,0,"Intermediate LCysteine manifold near productive regime (avoid dye/surfactant distractions)",0,9,0,0.75,17.19,90
+1.2,0.5,0.5,0.25,0.75,0.25,0.25,"VANILLA_BO",1.75,10,0.5,0.25,0,91
+1.2,0.5,0.5,0.25,0,0.75,0.25,"VANILLA_BO",1.5,10,0.5,0.25,0,92
+1.4,0.5,0.75,0.25,0.5,0,1,"VANILLA_BO",0.5,10,0.75,1,0,93
+2,0,0,0,1.25,0.5,1.5,"VANILLA_BO",0.75,10,0,1.25,0,94
+1.8,1,1,1,0.25,0,0,"VANILLA_BO",1,10,0.25,0.5,0,95
+1.4,0.25,0.5,0.75,0.25,0.5,0,"VANILLA_BO",0.25,10,0.75,0.5,0.02,96
+1.8,1.25,0.25,0,0.25,0.5,0.25,"VANILLA_BO",1.75,10,0.5,1,0,97
+2.6,1.5,0,0.5,1,0.5,0,"VANILLA_BO",0,10,1,1,0,98
+2,1.25,0,0.5,1.25,0.5,0.25,"VANILLA_BO",0.25,10,0.5,0.75,0.02,99
+2.2,1.5,0.75,0.25,0.75,0,0.25,"VANILLA_BO",0.25,10,0.5,0.5,0,100
+4,0,0,0.75,0.75,1,0,"VANILLA_BO",0,11,0,1,24.34,101
+4.8,0.25,0.25,1,1.25,0.25,0,"VANILLA_BO",1,11,0.25,2,0,102
+4.8,0.25,0.5,0.25,1,0.25,0,"VANILLA_BO",0.75,11,0,1.25,0.08,103
+4.2,0.5,0.75,0.5,1.5,0.25,0,"VANILLA_BO",0.5,11,0.25,1.5,0.01,104
+4.2,1.25,0.25,0.5,0.25,0,0.25,"VANILLA_BO",0.25,11,0.5,0.25,0.02,105
+4.2,0.5,0,0,0,0.5,0.75,"VANILLA_BO",0.75,11,0,0.75,0.03,106
+4.2,0.75,0,0.5,0.75,0.75,0.5,"VANILLA_BO",1.5,11,0,1.75,0,107
+4.4,1,0.25,0.75,0.75,0.25,0.25,"VANILLA_BO",1,11,0.5,2,0,108
+3.8,0.25,0.25,0.5,0.5,0,0.75,"VANILLA_BO",0.5,11,1.25,0.75,0,109
+3.4,0.25,0.25,0,0.75,0,1.25,"VANILLA_BO",0.25,11,1.75,1.5,0,110
+3.8,0,0,1.25,0.75,1,0,"NaCl/Cys micro-perturbation around champion at P10=3.8 mg",0,12,0,0.75,27.72,111
+3.8,0,0,0.75,0.75,1,0,"NaCl/Cys micro-perturbation around champion at P10=3.8 mg",0,12,0,0.75,26.07,112
+3.8,0,0,1,0.75,0.75,0,"NaCl/Cys micro-perturbation around champion at P10=3.8 mg",0,12,0,0.75,26.19,113
+3.8,0,0,1,0.75,1.25,0,"NaCl/Cys micro-perturbation around champion at P10=3.8 mg",0,12,0,0.75,23.82,114
+4,0,0,1.25,0.75,1,0,"NaCl/Cys micro-perturbation around champion at P10=3.8 mg",0,12,0,0.75,27.94,115
+3.8,0,0,1,1,1,0,"Slightly higher NaOH (1.0 mL) with near-champion ions",0,12,0,0.75,23.72,116
+3.8,0,0,1.25,1,1,0,"Slightly higher NaOH (1.0 mL) with near-champion ions",0,12,0,0.75,24.07,117
+3.8,0,0,1,1,1.25,0,"Slightly higher NaOH (1.0 mL) with near-champion ions",0,12,0,0.75,21.91,118
+4,0,0,1,1,1,0,"Slightly higher NaOH (1.0 mL) with near-champion ions",0,12,0,1,20.83,119
+3.6,0,0,1,1,1,0,"Slightly higher NaOH (1.0 mL) with near-champion ions",0,12,0,0.75,23.23,120
+2,0.5,2,0.25,0,0,1.25,"VANILLA_BO",0.5,13,0.5,3.75,0,121
+2.4,0.5,1.25,0.75,0,0.5,0.5,"VANILLA_BO",0.75,13,0,3.75,0,122
+2.8,0.25,1.5,1,0.25,0.25,0.5,"VANILLA_BO",0.75,13,0,4.5,0,123
+2.8,0.25,1,1.25,0.5,0.75,0.25,"VANILLA_BO",0.75,13,0,4,0,124
+2.8,0,0,1.25,1,0.5,1,"VANILLA_BO",0.5,13,0.5,3.25,0,125
+3,0,0,1.5,1,0.25,1,"VANILLA_BO",0.75,13,0.5,4.5,0,126
+2.6,0.25,1.5,1.25,0.25,0.25,0.5,"VANILLA_BO",0.75,13,0,4.75,0,127
+2.6,0,1.75,1.75,0,0.75,0,"VANILLA_BO",0,13,0.75,4,0,128
+2.6,0.75,1,0.25,1,0,0.5,"VANILLA_BO",0.5,13,0.5,3.75,0,129
+2.2,0.5,0.5,0.5,0,1,0.25,"VANILLA_BO",0.5,13,0.25,3.25,0.01,130
+5,0.25,0.75,0.25,0,2.25,0,"VANILLA_BO",1.25,14,0,1.5,0,131
+4,0.25,0.25,0.25,0.75,0.5,0.5,"VANILLA_BO",0,14,1.25,3,0,132
+4,0.75,0.5,0.75,0.5,0.5,0.5,"VANILLA_BO",0,14,1.25,4,0,133
+4.8,0.75,0.75,0.25,1,0.5,1,"VANILLA_BO",0,14,0,4.25,0,134
+4,0.25,0.5,0.5,1.75,1.25,0,"VANILLA_BO",0.5,14,0,4,0.01,135
+3.4,0.25,1.25,0.5,0.75,1.5,0.25,"VANILLA_BO",0.25,14,0,4.5,0,136
+3.8,0.75,1.5,0.25,0.25,1.25,0.25,"VANILLA_BO",0,14,0.25,5,0,137
+3.4,0.5,0.5,0.75,0.5,0.75,0.75,"VANILLA_BO",0,14,1.25,4.5,0,138
+3.6,0.5,0.75,0.5,0.25,0.75,0,"VANILLA_BO",0.75,14,0.5,3,0,139
+4.4,0.25,1,0.5,1,0,0.75,"VANILLA_BO",0.25,14,0.25,3.75,0,140
+4,0,0,1,0.5,1,0,"Single-step jitter around champion (replicate-like)",0,15,0,0.75,21.44,141
+4,0,0,1,0.75,0.75,0,"Single-step jitter around champion (replicate-like)",0,15,0,0.75,26.07,142
+4,0,0,0.75,0.75,1,0,"Single-step jitter around champion (replicate-like)",0,15,0,0.75,25.98,143
+4,0,0,1,0.75,1,0,"Single-step jitter around champion (replicate-like)",0,15,0,1,26.32,144
+4.4,0,0,1,0.75,1,0,"Single-step jitter around champion (replicate-like)",0,15,0,0.75,26.53,145
+5,0,0,0.25,0.75,2,0,"Second basin shot: higher Cys + higher silicate at moderate NaOH (additive-free)",0,15,0,1.25,20.05,146
+5,0,0,0,1,2,0,"Second basin shot: higher Cys + higher silicate at moderate NaOH (additive-free)",0,15,0,1.25,20.06,147
+5,0,0,0.25,1,2,0,"Second basin shot: higher Cys + higher silicate at moderate NaOH (additive-free)",0,15,0,1,23.31,148
+5,0,0,0.25,1.25,2,0,"Second basin shot: higher Cys + higher silicate at moderate NaOH (additive-free)",0,15,0,1.25,19.86,149
+4.8,0,0,0.25,1,2,0,"Second basin shot: higher Cys + higher silicate at moderate NaOH (additive-free)",0,15,0,1.25,22.43,150

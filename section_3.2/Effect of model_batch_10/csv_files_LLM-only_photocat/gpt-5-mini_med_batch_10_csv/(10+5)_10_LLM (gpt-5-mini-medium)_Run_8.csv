@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0,2,0,"High L-cysteine (SED) enhances HER",0,1,0,0,5.59,1
+4,0,0,0,0,1,0,"High L-cysteine (SED) enhances HER",0,1,0,0,4.23,2
+3.2,0,0,0,0,0.5,0,"Methylene blue sensitization + small SED",0,1,1,0,0.02,3
+4,0,0,0,0,0.5,0,"Methylene blue sensitization + small SED",0,1,0.5,0,0.59,4
+3,0.5,1,0,0,0.5,0,"SDS improves dispersion (better accessible surface)",0,1,0,0,0.88,5
+3.6,1,0.5,0,0,0.5,0,"SDS improves dispersion (better accessible surface)",0,1,0,0,1.6,6
+3,0,0,0,1,0.5,0,"Moderate NaOH boosts HER via pH",0,1,0,0,7.13,7
+3.8,0,0,0,2,0.5,0,"Moderate NaOH boosts HER via pH",0,1,0,0,2.26,8
+3,0,0,1,0,0.5,0,"Ionic strength (NaCl) modulation",0,1,0,0,4.66,9
+4.2,0,0,2,0,0.5,0,"Ionic strength (NaCl) modulation",0,1,0,0,5.31,10
+4.8,0,0,0,0,0,0,"High P10 mass increases HER",0,2,0,0,1.94,11
+5,0,0,0,0,0,0,"High P10 mass increases HER",0,2,0,0,1.93,12
+3.2,0,0,0,0,0.5,0.5,"Dye cocktail (sensitizers + SED)",0.5,2,0.5,0,0.03,13
+3.8,0,0,0,0,0.5,0.5,"Dye cocktail (sensitizers + SED)",0.5,2,1,0,0.01,14
+3,1,0,0,0,0.5,0,"PVP as stabilizer (testing blocking vs stabilization)",0,2,0,0,2.23,15
+3.6,2,0,0,0,0.5,0,"PVP as stabilizer (testing blocking vs stabilization)",0,2,0,0,0.34,16
+3.2,0,0,0,0,0.5,0,"Sodium disilicate (alkaline modifier) effect",0,2,0,1,7.01,17
+3.8,0,0,0,0,0.5,0,"Sodium disilicate (alkaline modifier) effect",0,2,0,2,7.82,18
+1,0,0,0,0,0,0,"P10-only controls (baseline)",0,2,0,0,1.18,19
+2.4,0,0,0,0,0,0,"P10-only controls (baseline)",0,2,0,0,1.86,20
+3.6,0,0.5,0,0,0.5,0,"MB + SDS combined improves activity",0,3,0.5,0,0.13,21
+4,0,0.5,0,0,0.5,0,"MB + SDS combined improves activity",0,3,1,0,0.02,22
+3,0,0,0,0,0.5,0,"Rhodamine B sensitization",1,3,0,0,0.03,23
+3.8,0,0,0,0,1,0,"Rhodamine B sensitization",0.5,3,0,0,0.09,24
+3.6,0,0,1,1,0.5,0,"High ionic + high pH combined",0,3,0,0,11.23,25
+4,0,0,2,0,0.5,0,"High ionic + high pH combined",0,3,0,1,5.29,26
+3,0,0,0,0,3,0,"High L-cysteine extremes",0,3,0,0,6.06,27
+4,0,0,0,0,2,0,"High L-cysteine extremes",0,3,0,0,5.69,28
+3,2,0,0,0,0.5,0,"High PVP (possible blocking)",0,3,0,0,0.34,29
+3.8,1.5,0,0,0,0.5,0,"High PVP (possible blocking)",0,3,0,0,1.33,30
+2.4,1,1,1,0,1.5,0,"Near-max total additives (stress test)",0,4,0.5,0,0.01,31
+3.6,1,1,1,0,1,0,"Near-max total additives (stress test)",0,4,0.5,0,0.01,32
+5,0,0,0,0,0,0,"Minimal liquids, maximal P10",0,4,0,0,1.93,33
+4.6,0,0,0,0,0,0,"Minimal liquids, maximal P10",0,4,0,0,1.94,34
+3,0,0,0,3,0.5,0,"High NaOH alone",0,4,0,0,0.86,35
+4,0,0,0,2,0.5,0,"High NaOH alone",0,4,0,0,2.33,36
+3,0,0,0,0,0,0,"Dye-only (no SED) to check sacrificial dye oxidation",1,4,1,0,0,37
+3.8,0,0,0,0,0,1,"Dye-only (no SED) to check sacrificial dye oxidation",0,4,0.5,0,0.04,38
+1,0,0,2,0,0.5,0,"High NaCl with low P10",0,4,0,0,1.26,39
+1.8,0,0,1.5,0,0.5,0,"High NaCl with low P10",0,4,0,0,2.69,40
+3.2,0,0.5,0,0,1,0,"Moderate LCys + MB + SDS (exploitation)",0,5,0.5,0,0.11,41
+4,0,0.5,0,0,1,0,"Moderate LCys + MB + SDS (exploitation)",0,5,0.5,0,0.13,42
+3.6,0,0,0,1,2,0,"High LCys + moderate NaOH",0,5,0,0,11.84,43
+4.2,0,0,0,1,2,0,"High LCys + moderate NaOH",0,5,0,0,13.21,44
+3,0.5,0,0,0,0.5,0,"MB + low PVP (mild stabilization)",0,5,0.5,0,0.3,45
+3.8,0.5,0,0,0,0.5,0,"MB + low PVP (mild stabilization)",0,5,1,0,0.02,46
+3.6,0,0,0,0,1,0,"Sodium disilicate + LCys (alternative base)",0,5,0,1,8.56,47
+4.2,0,0,0,0,1,0,"Sodium disilicate + LCys (alternative base)",0,5,0,1,8.4,48
+2.4,0,0,0,0,0,0,"P10-only mid replicates (baseline)",0,5,0,0,1.86,49
+2.4,0,0,0,0,0,0,"P10-only mid replicates (baseline)",0,5,0,0,1.86,50
+4.4,0,0,0,1,2,0,"Fine-tune near current optimum",0,6,0,0,13.5,51
+4,0,0,0,1,2.25,0,"Fine-tune near current optimum",0,6,0,0,13.42,52
+4.2,0,0,0,0,2,0,"Sodium disilicate substitution for NaOH",0,6,0,1,8.54,53
+3.8,0,0,0,0,2.25,0,"Sodium disilicate substitution for NaOH",0,6,0,1,8.02,54
+4.2,0,0,0,0.5,2,0,"Test milder NaOH (0.5 mL)",0,6,0,0,10.42,55
+3.8,0,0,0,0.5,1.5,0,"Test milder NaOH (0.5 mL)",0,6,0,0,10.73,56
+4.2,0,0,0.5,1,2,0,"Small NaCl ionic-strength perturbation",0,6,0,0,17.64,57
+4,0,0,1,1,2,0,"Small NaCl ionic-strength perturbation",0,6,0,0,19.02,58
+4.2,0,0,0,0,2,0,"No-NaOH controls (is base necessary?)",0,6,0,0,5.56,59
+3.6,0,0,0,0,2,0,"No-NaOH controls (is base necessary?)",0,6,0,0,5.81,60
+4.2,0,0,1,1,2,0,"Fine local exploitation (perturb P10 & NaCl)",0,7,0,0,19.75,61
+3.8,0,0,0.5,1,2,0,"Fine local exploitation (perturb P10 & NaCl)",0,7,0,0,16.07,62
+4,0,0,1,1,2.25,0,"Fine local exploitation (perturb P10 & NaCl)",0,7,0,0,16.42,63
+4.4,0,0,0.5,1,2,0,"Fine local exploitation (perturb P10 & NaCl)",0,7,0,0,18.23,64
+4,0,0,1,0.5,2,0,"Milder NaOH (0.5–0.75 mL)",0,7,0,0,16.35,65
+4.2,0,0,0.5,0.75,2.25,0,"Milder NaOH (0.5–0.75 mL)",0,7,0,0,14.67,66
+4,0,0,1,0,2,0,"Sodium disilicate substitution (mechanistic test)",0,7,0,1,9.39,67
+4.2,0,0,0.5,0,2.25,0,"Sodium disilicate substitution (mechanistic test)",0,7,0,1,9.59,68
+4,0,0,0.5,1,2.5,0,"LCysteine saturation (increase to 2.25–2.5 mL)",0,7,0,0,14.34,69
+3.8,0,0,0.5,0.75,2.5,0,"LCysteine saturation (increase to 2.25–2.5 mL)",0,7,0,0,13.2,70
+4.4,0,0,1,1,2,0,"Local exploitation around current best",0,8,0,0,20.25,71
+4,0,0,0.5,1,2,0,"Local exploitation around current best",0,8,0,0,16.91,72
+4.6,0,0,1,1,2,0,"Higher P10 mass exploration",0,8,0,0,20.49,73
+5,0,0,0.5,1,2,0,"Higher P10 mass exploration",0,8,0,0,18.65,74
+4.2,0,0,1,0.5,2,0,"Reduced NaOH (0.5 mL) to test stability/tradeoff",0,8,0,0,16.48,75
+4,0,0,0.5,0.5,2,0,"Reduced NaOH (0.5 mL) to test stability/tradeoff",0,8,0,0,13.69,76
+4.2,0,0,1,0,2,0,"Sodium disilicate substitution (mechanistic)",0,8,0,1,9.26,77
+4,0,0,0.5,0,2.25,0,"Sodium disilicate substitution (mechanistic)",0,8,0,1,9.74,78
+4.2,0,0,1,1,2.25,0,"LCysteine tuning (±0.25 mL)",0,8,0,0,16.77,79
+3.8,0,0,1,1,1.75,0,"LCysteine tuning (±0.25 mL)",0,8,0,0,19.44,80
+4.6,0,0,1,1,2.25,0,"Fine-tune P10 & LCysteine near current best",0,9,0,0,16.98,81
+4.8,0,0,1,1,1.75,0,"Fine-tune P10 & LCysteine near current best",0,9,0,0,22.59,82
+4.6,0,0,1,0.5,2,0,"Test milder NaOH (0.5 mL) for stability trade-off",0,9,0,0,16.3,83
+4.4,0,0,0.5,0.5,2.25,0,"Test milder NaOH (0.5 mL) for stability trade-off",0,9,0,0,12.83,84
+4.6,0,0,0.25,1,2,0,"NaCl ionic-strength tuning (fine increments)",0,9,0,0,16.36,85
+4.6,0,0,1.25,1,2,0,"NaCl ionic-strength tuning (fine increments)",0,9,0,0,20,86
+4.6,0,0,1,0,2,0,"Sodium disilicate substitution for NaOH (surface probe)",0,9,0,1,8.8,87
+4,0,0,0.25,0,2.25,0,"Sodium disilicate substitution for NaOH (surface probe)",0,9,0,1,9.11,88
+4.6,0,0.25,1,1,2,0,"Small SDS perturbation to test dispersion benefit",0,9,0,0,13.4,89
+4.4,0,0.25,0.5,1,1.75,0,"Small SDS perturbation to test dispersion benefit",0,9,0,0,12.73,90
+4.8,0,0,0.25,1,1.75,0,"Local exploitation near current best (P10 & LCysteine)",0,10,0,0,16.96,91
+5,0,0,1,1,1.75,0,"Local exploitation near current best (P10 & LCysteine)",0,10,0,0,22.13,92
+4.6,0,0,1,1,1.5,0,"Local exploitation near current best (P10 & LCysteine)",0,10,0,0,22.27,93
+4.8,0,0,1.25,1,2.25,0,"NaCl ionic-strength fine scan at high P10",0,10,0,0,16.02,94
+4.8,0,0,1.25,0.5,1.75,0,"NaCl ionic-strength fine scan at high P10",0,10,0,0,16.91,95
+4.8,0,0,0.5,1.25,2,0,"NaOH level scan (milder and slightly stronger)",0,10,0,0,18.18,96
+4.6,0,0,0.5,1.25,1.75,0,"NaOH level scan (milder and slightly stronger)",0,10,0,0,18.14,97
+4.6,0,0,0.25,0.5,2.25,0,"Milder-NaOH checks at high LCysteine",0,10,0,0,11.24,98
+5,0,0,0.25,0.5,2.25,0,"Milder-NaOH checks at high LCysteine",0,10,0,0,10.69,99
+4.4,0,0,0.25,1,1.75,0,"Cross-check lower-P10 at moderate NaCl",0,10,0,0,16.33,100
+5,0,0,1,1,1.5,0,"Local exploitation: fine P10 & LCysteine tuning",0,11,0,0,21.46,101
+4.8,0,0,1,1,1.5,0,"Local exploitation: fine P10 & LCysteine tuning",0,11,0,0,22.06,102
+4.8,0,0,1,1.25,1.75,0,"Local exploitation: fine P10 & LCysteine tuning",0,11,0,0,20.39,103
+4.8,0,0,1.25,1,1.5,0,"Local exploitation: fine P10 & LCysteine tuning",0,11,0,0,22.39,104
+4.4,0,0,1,1,1.75,0,"Local exploitation: fine P10 & LCysteine tuning",0,11,0,0,22.27,105
+4.6,0,0,1.25,1,1.5,0,"Local exploitation: fine P10 & LCysteine tuning",0,11,0,0,22.76,106
+4.6,0,0.25,1,1,1.75,0,"Mechanistic checks: SDS / NaCl necessity / NaOH substitution",0,11,0,0,14.53,107
+4.8,0,0.25,1,1,1.75,0,"Mechanistic checks: SDS / NaCl necessity / NaOH substitution",0,11,0,0,14.41,108
+4.8,0,0,0,1,1.75,0,"Mechanistic checks: SDS / NaCl necessity / NaOH substitution",0,11,0,0,13.9,109
+4.8,0,0,1,0.5,1.75,0,"Mechanistic checks: SDS / NaCl necessity / NaOH substitution",0,11,0,0.5,17.82,110
+4.6,0,0,0.75,1,1.25,0,"Focused exploitation of the high-performing neighborhood",0,12,0,0,18.71,111
+4.8,0,0,0.75,1,1.5,0,"Focused exploitation of the high-performing neighborhood",0,12,0,0,20.64,112
+4.4,0,0,1.25,1.25,1.25,0,"Focused exploitation of the high-performing neighborhood",0,12,0,0,18.54,113
+4.6,0,0,1.25,0.75,1.75,0,"Focused exploitation of the high-performing neighborhood",0,12,0,0,21.4,114
+4.8,0,0,1,1.25,1.25,0,"Focused exploitation of the high-performing neighborhood",0,12,0,0,16.86,115
+5,0,0,1.25,0.75,1.5,0,"NaOH fine scan (0.75–1.25 mL) at high P10 to resolve pH effect",0,12,0,0,20.37,116
+4.6,0,0,1.5,0.75,1.5,0,"NaOH fine scan (0.75–1.25 mL) at high P10 to resolve pH effect",0,12,0,0,20.36,117
+4.2,0,0,1.25,1.25,1.5,0,"NaOH fine scan (0.75–1.25 mL) at high P10 to resolve pH effect",0,12,0,0,20.19,118
+4.6,0,0,1,0.5,1.5,0,"Mechanistic probe: partial NaOH ↔ sodium-disilicate substitution",0,12,0,0.5,18.11,119
+4.8,0,0,0.75,1.25,1.25,0,"Mechanistic probe: partial NaOH ↔ sodium-disilicate substitution",0,12,0,0,15.39,120
+4.6,0,0,1,1,1.25,0,"Local exploitation: fine scan around the high-performing neighbourhood",0,13,0,0,20.54,121
+4.8,0,0,1,0.75,1.25,0,"Local exploitation: fine scan around the high-performing neighbourhood",0,13,0,0,19.72,122
+4.6,0,0,0.75,1,1.75,0,"Local exploitation: fine scan around the high-performing neighbourhood",0,13,0,0,21.61,123
+4.4,0,0,1.25,1,1.5,0,"Local exploitation: fine scan around the high-performing neighbourhood",0,13,0,0,22.74,124
+5,0,0,0.75,1,1.5,0,"Local exploitation: fine scan around the high-performing neighbourhood",0,13,0,0,20.23,125
+4.2,0,0,1,1,1.5,0,"Local exploitation: fine scan around the high-performing neighbourhood",0,13,0,0,21.58,126
+4.8,0,0,0.5,1,1.5,0,"Local exploitation: fine scan around the high-performing neighbourhood",0,13,0,0,18.43,127
+4.8,0,0,1.25,1.25,1.5,0,"Local exploitation: fine scan around the high-performing neighbourhood",0,13,0,0,20.3,128
+4.6,0,0.25,1,1,1.5,0,"Mechanistic probes: small SDS and partial NaOH→sodium-disilicate substitution",0,13,0,0,14.42,129
+4.8,0,0,1.25,0.5,1.5,0,"Mechanistic probes: small SDS and partial NaOH→sodium-disilicate substitution",0,13,0,0.5,17.68,130
+4.6,0,0,1.25,1,1.25,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,21.41,131
+4.4,0,0,1.25,0.75,1.25,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,21.06,132
+4.8,0,0,1.25,1.25,1.25,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,17.77,133
+4.6,0,0,1.25,1,1.75,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,22.53,134
+4.8,0,0,1.5,1,1.5,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,21.49,135
+4.4,0,0,1,1.25,1.5,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,19.7,136
+4.6,0,0,1.5,1.25,1.5,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,20.29,137
+4.8,0,0,1.5,1,1.75,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,20.93,138
+4.4,0,0,1,1,1.5,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,22.1,139
+4.6,0,0,1,1.25,1.5,0,"Local exploitation around current best (P10/LCys/NaCl/NaOH)",0,14,0,0,19.84,140
+4.4,0,0,1.75,1,1.25,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,20.44,141
+4.6,0,0,1.75,1,1.25,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,19.82,142
+4.8,0,0,1.75,1,1.25,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,18.94,143
+5,0,0,1.75,1,1.25,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,17.84,144
+4.6,0,0,1.75,1,1.5,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,20.13,145
+4.6,0,0,1.75,1,1.75,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,19.22,146
+4.6,0,0,1.75,0.75,1.5,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,18.62,147
+4.4,0,0,1.75,1.25,1.75,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,17.62,148
+4.8,0,0,1.75,0.75,1.5,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,17.95,149
+4.2,0,0,1.75,1,1.5,0,"Fine local scan: test elevated ionic strength (NaCl=1.75 mL) with small P10/LCys/NaOH perturbations",0,15,0,0,20.54,150

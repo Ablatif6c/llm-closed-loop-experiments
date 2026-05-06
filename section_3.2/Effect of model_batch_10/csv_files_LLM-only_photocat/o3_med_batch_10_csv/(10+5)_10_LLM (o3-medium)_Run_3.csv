@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+2,0.5,0,0.5,0.25,1,0,"Neutral baseline no dye",0,1,0,0,4.49,1
+2.6,0.5,0,0.5,0.25,1,0,"Neutral baseline no dye",0,1,0,0,6.1,2
+3.2,0.5,0,0.5,0.25,1,0,"Neutral baseline no dye",0,1,0,0,8.07,3
+3.8,0.5,0,0.5,0.25,1,0,"Neutral baseline no dye",0,1,0,0,10.07,4
+4.4,0.5,0,0.5,0.25,1,0,"Neutral baseline no dye",0,1,0,0,11.39,5
+2,0.5,0,0.25,0.25,1,0,"Rhodamine dye sensitization",0.5,1,0,0,0.15,6
+2.6,0.5,0,0.25,0.25,1,0,"Rhodamine dye sensitization",0.5,1,0,0,0.16,7
+3.2,0.5,0,0.25,0.25,1,0,"Rhodamine dye sensitization",0.5,1,0,0,0.16,8
+3.8,0.5,0,0.25,0.25,1,0,"Rhodamine dye sensitization",0.5,1,0,0,0.15,9
+4.4,0.5,0,0.25,0.25,1,0,"Rhodamine dye sensitization",0.5,1,0,0,0.13,10
+2.4,0.5,0,1.5,0.25,1,0,"High ionic strength",0,2,0,0,5.08,11
+3,0.5,0,1.5,0.25,1,0,"High ionic strength",0,2,0,0,7.04,12
+3.6,0.5,0,1.5,0.25,1,0,"High ionic strength",0,2,0,0,9.22,13
+4.2,0.5,0,1.5,0.25,1,0,"High ionic strength",0,2,0,0,10.97,14
+4.8,0.5,0,1.5,0.25,1,0,"High ionic strength",0,2,0,0,11.39,15
+2.4,0.5,0,0,0.5,1,0,"Low salt, pH-tuned",0,2,0,0,5.84,16
+3,0.5,0,0,0.5,1,0,"Low salt, pH-tuned",0,2,0,0,7.73,17
+3.6,0.5,0,0,0.5,1,0,"Low salt, pH-tuned",0,2,0,0,9.71,18
+4.2,0.5,0,0,0.5,1,0,"Low salt, pH-tuned",0,2,0,0,11.17,19
+4.8,0.5,0,0,0.5,1,0,"Low salt, pH-tuned",0,2,0,0,11.39,20
+2,0.5,0,0.25,0.25,1,0,"Methylene blue relay",0,3,0.5,0,0.14,21
+2.6,0.5,0,0.25,0.25,1,0,"Methylene blue relay",0,3,0.5,0,0.22,22
+3.2,0.5,0,0.25,0.25,1,0,"Methylene blue relay",0,3,0.5,0,0.32,23
+3.8,0.5,0,0.25,0.25,1,0,"Methylene blue relay",0,3,0.5,0,0.43,24
+4.4,0.5,0,0.25,0.25,1,0,"Methylene blue relay",0,3,0.5,0,0.52,25
+2,1,0,0.5,0.25,1,0,"High PVP dispersion",0,3,0,0,4.07,26
+2.6,1,0,0.5,0.25,1,0,"High PVP dispersion",0,3,0,0,5.39,27
+3.2,1,0,0.5,0.25,1,0,"High PVP dispersion",0,3,0,0,6.73,28
+3.8,1,0,0.5,0.25,1,0,"High PVP dispersion",0,3,0,0,7.88,29
+4.4,1,0,0.5,0.25,1,0,"High PVP dispersion",0,3,0,0,8.46,30
+2,0.5,0.25,0.5,0.25,1,0,"Trace SDS inhibition test",0,4,0,0,3.49,31
+2.6,0.5,0.25,0.5,0.25,1,0,"Trace SDS inhibition test",0,4,0,0,4.65,32
+3.2,0.5,0.25,0.5,0.25,1,0,"Trace SDS inhibition test",0,4,0,0,5.97,33
+3.8,0.5,0.25,0.5,0.25,1,0,"Trace SDS inhibition test",0,4,0,0,7.22,34
+4.4,0.5,0.25,0.5,0.25,1,0,"Trace SDS inhibition test",0,4,0,0,7.96,35
+2,0.5,0,0.5,0.25,1,0,"Surfactant-free control",0,4,0,0,4.49,36
+2.6,0.5,0,0.5,0.25,1,0,"Surfactant-free control",0,4,0,0,6.1,37
+3.2,0.5,0,0.5,0.25,1,0,"Surfactant-free control",0,4,0,0,8.07,38
+3.8,0.5,0,0.5,0.25,1,0,"Surfactant-free control",0,4,0,0,10.07,39
+4.4,0.5,0,0.5,0.25,1,0,"Surfactant-free control",0,4,0,0,11.39,40
+2.2,0.5,0,0.5,0.5,1,0,"NaOH base optimisation",0,5,0,0,6.22,41
+2.8,0.5,0,0.5,0.5,1,0,"NaOH base optimisation",0,5,0,0,8.53,42
+3.4,0.5,0,0.5,0.5,1,0,"NaOH base optimisation",0,5,0,0,11.23,43
+4,0.5,0,0.5,0.5,1,0,"NaOH base optimisation",0,5,0,0,13.66,44
+4.6,0.5,0,0.5,0.5,1,0,"NaOH base optimisation",0,5,0,0,14.75,45
+2.2,0.5,0,0.5,0,1,0,"Sodium disilicate base",0,5,0,0.5,3.4,46
+2.8,0.5,0,0.5,0,1,0,"Sodium disilicate base",0,5,0,0.5,4.57,47
+3.4,0.5,0,0.5,0,1,0,"Sodium disilicate base",0,5,0,0.5,6.04,48
+4,0.5,0,0.5,0,1,0,"Sodium disilicate base",0,5,0,0.5,7.49,49
+4.6,0.5,0,0.5,0,1,0,"Sodium disilicate base",0,5,0,0.5,8.33,50
+4.6,0.5,0,0.5,0.75,1,0,"Higher base (NaOH 0.75 mL)",0,6,0,0,14.65,51
+4.8,0.5,0,0.5,0.75,1,0,"Higher base (NaOH 0.75 mL)",0,6,0,0,14.53,52
+4.8,0.5,0,0.5,0.5,1,0,"Higher catalyst loading (≥4.8 mg)",0,6,0,0,14.66,53
+5,0.5,0,0.5,0.5,1,0,"Higher catalyst loading (≥4.8 mg)",0,6,0,0,14.32,54
+4.6,0.25,0,0.5,0.5,1,0,"Lower PVP (0.25 mL)",0,6,0,0,13.48,55
+4.4,0.25,0,0.5,0.5,1,0,"Lower PVP (0.25 mL)",0,6,0,0,13.52,56
+4.6,0.5,0,0.5,0.5,1.25,0,"Higher hole scavenger (1.25 mL cysteine)",0,6,0,0,14.51,57
+4,0.5,0,0.5,0.5,1.25,0,"Higher hole scavenger (1.25 mL cysteine)",0,6,0,0,13.5,58
+4.6,0.5,0,0.75,0.5,1,0,"Higher ionic strength (NaCl 0.75 mL)",0,6,0,0,15.79,59
+4.8,0.5,0,0.75,0.5,1,0,"Higher ionic strength (NaCl 0.75 mL)",0,6,0,0,15.7,60
+4.6,0.5,0,1,0.75,1,0,"High salt + strong base",0,7,0,0,16.05,61
+4.8,0.5,0,1,0.75,1,0,"High salt + strong base",0,7,0,0,15.87,62
+4.6,0.5,0,0.75,0.75,1,0,"Peak salt (0.75 mL) with stronger base",0,7,0,0,15.66,63
+4.8,0.5,0,0.75,0.75,1,0,"Peak salt (0.75 mL) with stronger base",0,7,0,0,15.51,64
+4.6,0.5,0,0.75,0.5,1.25,0,"Enhanced hole scavenging",0,7,0,0,15.05,65
+4.2,0.5,0,0.75,0.5,1.25,0,"Enhanced hole scavenging",0,7,0,0,14.56,66
+4.6,0.25,0,0.75,0.5,1,0,"Reduced PVP dispersion",0,7,0,0,14.81,67
+4.8,0.25,0,0.75,0.5,1,0,"Reduced PVP dispersion",0,7,0,0,14.58,68
+4.6,0.5,0,1.25,0.75,1,0,"Very high salt frontier",0,7,0,0,15.67,69
+4.8,0.5,0,1.25,0.75,1,0,"Very high salt frontier",0,7,0,0,15.46,70
+5,0.5,0,1,0.75,1,0,"Catalyst saturation",0,8,0,0,15.43,71
+5,0.75,0,1,0.75,1,0,"Catalyst saturation",0,8,0,0,14.24,72
+4.6,0.5,0,1.5,0.75,1,0,"Very high salt",0,8,0,0,14.57,73
+5,0.5,0,1.5,0.75,1,0,"Very high salt",0,8,0,0,13.88,74
+4.6,0.75,0,1,0.75,1,0,"PVP optimisation",0,8,0,0,14.92,75
+4.6,1,0,1,0.75,1,0,"PVP optimisation",0,8,0,0,10.3,76
+4.6,0.5,0,1,0.75,0.75,0,"Reduced cysteine",0,8,0,0,15.74,77
+5,0.5,0,1,0.75,0.75,0,"Reduced cysteine",0,8,0,0,15.02,78
+4.6,0.5,0,1,0.75,1,0.25,"Acid Red co-sensitisation",0,8,0,0,7.62,79
+5,0.5,0,1,0.75,1,0.25,"Acid Red co-sensitisation",0,8,0,0,7.35,80
+4.6,0.5,0,1,1,1,0,"Stronger base at optimal salt",0,9,0,0,12.96,81
+4.6,0.5,0,1,1,0.75,0,"Stronger base at optimal salt",0,9,0,0,12.21,82
+4.2,0.5,0,1,1,1,0,"Stronger base at optimal salt",0,9,0,0,12.85,83
+4.6,0.5,0,0.75,1,1,0,"High base with lower salt",0,9,0,0,12.49,84
+4.2,0.5,0,0.75,1,1,0,"High base with lower salt",0,9,0,0,12.31,85
+4.6,0.5,0,1,0.75,1,0,"Mixed base (silicate + NaOH)",0,9,0,0.25,17.76,86
+4.6,0.5,0,1,0.5,1,0,"Mixed base (silicate + NaOH)",0,9,0,0.25,17.81,87
+4.6,0.25,0,1,1,1,0,"Dispersion & salt frontier",0,9,0,0,16.11,88
+4.6,0.5,0,1.25,1,1,0,"Dispersion & salt frontier",0,9,0,0,12.89,89
+4.8,0.5,0,1,1,1,0,"Dispersion & salt frontier",0,9,0,0,12.75,90
+4.6,0.5,0,1,0.5,1,0,"Silicate synergy window",0,10,0,0.5,18.38,91
+4.8,0.5,0,1,0.25,1,0,"Silicate synergy window",0,10,0,0.75,13.76,92
+4.6,0.5,0,1,0.25,1,0,"Silicate synergy window",0,10,0,0.25,13.89,93
+4.6,0.5,0,0.75,0.5,1,0,"Salt tuning with mixed base",0,10,0,0.5,18.42,94
+4.6,0.5,0,1.25,0.5,1,0,"Salt tuning with mixed base",0,10,0,0.5,17.52,95
+4.8,0.5,0,1,0.5,1.25,0,"Hole-scavenger optimisation",0,10,0,0.25,16.21,96
+4.4,0.5,0,1,0.5,0.75,0,"Hole-scavenger optimisation",0,10,0,0.5,17.98,97
+4.6,0.25,0,1,0.5,1,0,"Dispersion (PVP) tuning",0,10,0,0.25,17.71,98
+4.6,0.75,0,1,0.5,1,0,"Dispersion (PVP) tuning",0,10,0,0.25,17.81,99
+4.4,0.5,0,1,0.25,0.75,0,"Lower-base mixed system",0,10,0,0.5,13.86,100
+4.6,0.5,0,0.75,0.5,1,0,"Mixed-base fine scan",0,11,0,0.75,18.13,101
+4.6,0.5,0,0.75,0.25,1,0,"Mixed-base fine scan",0,11,0,0.75,13.86,102
+4.6,0.5,0,0.75,0.5,1,0,"Mixed-base fine scan",0,11,0,0.25,17.6,103
+4.6,0.25,0,0.75,0.5,1,0,"Mixed-base fine scan",0,11,0,0.5,18.03,104
+4.6,0.5,0,0.75,0.5,0.75,0,"Mixed-base fine scan",0,11,0,0.5,17.69,105
+4.4,0.5,0,0.75,0.5,1,0,"Mixed-base fine scan",0,11,0,0.5,18.18,106
+4.6,0.5,0,0.75,0.75,1,0,"Mixed-base fine scan",0,11,0,0.5,18.52,107
+4.6,0.5,0,0.5,0.5,1,0,"Mixed-base fine scan",0,11,0,0.5,17.79,108
+4.6,0.5,0,1.25,0.25,1,0,"Mixed-base fine scan",0,11,0,0.5,13.66,109
+4.6,0.75,0,0.75,0.5,1,0,"Mixed-base fine scan",0,11,0,0.5,18.07,110
+4.6,0.5,0,0.75,0.75,1,0,"Silicate ratio optimisation",0,12,0,0.25,17.53,111
+4.6,0.5,0,0.75,0.75,1,0,"Silicate ratio optimisation",0,12,0,0.75,18.41,112
+4.6,0.5,0,0.5,0.75,1,0,"Salt window confirmation",0,12,0,0.5,17.97,113
+4.6,0.5,0,1,0.75,1,0,"Salt window confirmation",0,12,0,0.5,18.48,114
+4.6,0.75,0,0.75,0.75,1,0,"Dispersion tuning (PVP)",0,12,0,0.5,17.14,115
+4.6,0.25,0,0.75,0.75,1,0,"Dispersion tuning (PVP)",0,12,0,0.5,20.17,116
+4.8,0.5,0,0.75,0.75,1,0,"Catalyst & scavenger fine-tune",0,12,0,0.5,18.32,117
+4.4,0.5,0,0.75,0.75,1,0,"Catalyst & scavenger fine-tune",0,12,0,0.5,18.39,118
+4.6,0.5,0,0.75,0.75,0.75,0,"Catalyst & scavenger fine-tune",0,12,0,0.5,17.6,119
+4.8,0.75,0,0.75,0.75,1,0,"Catalyst & scavenger fine-tune",0,12,0,0.5,16.83,120
+4.6,0,0,0.75,0.75,1,0,"Zero PVP Baseline",0,13,0,0.5,22.39,121
+4.6,0,0,1,0.75,1,0,"High NaCl, Zero PVP",0,13,0,0.5,24.49,122
+4.6,0,0,0.75,0.75,1,0,"Silicate Sweep",0,13,0,0.75,22.84,123
+4.6,0,0,0.75,0.75,1,0,"Silicate Sweep",0,13,0,0.25,20.36,124
+4.6,0.25,0,1,0.75,1,0,"PVP 0.25 with High NaCl",0,13,0,0.5,21.48,125
+4.8,0.25,0,0.75,0.75,1,0,"Higher Catalyst Loading",0,13,0,0.5,19.55,126
+4.8,0,0,0.75,0.75,1,0,"Higher Catalyst Loading",0,13,0,0.5,20.95,127
+4.6,0,0,0.75,0.5,1,0,"Lower Base with Zero PVP",0,13,0,0.5,18.07,128
+4.6,0,0,1,0.5,1,0,"Lower Base with Zero PVP",0,13,0,0.5,19.25,129
+4.6,0,0,0.5,0.75,1,0,"Low Salt Frontier",0,13,0,0.5,19.41,130
+4.6,0,0,1,0.75,1.25,0,"Hole-scavenger sweep",0,14,0,0.5,23.48,131
+4.6,0,0,1,0.75,0.75,0,"Hole-scavenger sweep",0,14,0,0.5,21.87,132
+4.8,0,0,1,0.75,1,0,"Catalyst loading fine-tune",0,14,0,0.5,22.88,133
+4.4,0,0,1,0.75,1,0,"Catalyst loading fine-tune",0,14,0,0.5,25.88,134
+4.6,0,0,1.25,0.75,1,0,"Salt intensity",0,14,0,0.5,24.86,135
+4.6,0,0.25,1,0.75,1,0,"Dispersion aid (SDS)",0,14,0,0.5,14.57,136
+4.6,0,0,1,1,1,0,"Base strength scan",0,14,0,0.5,21.61,137
+4.6,0,0,1,0.25,1,0,"Base strength scan",0,14,0,0.5,12.75,138
+4.6,0,0,1,0.75,1,0,"Silicate optimisation",0,14,0,0.25,22.3,139
+4.6,0,0,1,0.75,1,0,"Silicate optimisation",0,14,0,0.75,24.99,140
+4.4,0,0,1.25,0.75,1,0,"High silicate synergy",0,15,0,0.75,26.58,141
+4.4,0,0,1,0.75,1,0,"High silicate synergy",0,15,0,0.75,26.53,142
+4.4,0,0,1,0.5,1,0,"High silicate synergy",0,15,0,1,20.35,143
+4.6,0,0,1,0.75,1,0,"High silicate synergy",0,15,0,1,23.45,144
+4.4,0,0,1,0.75,1,0,"High silicate synergy",0,15,0,1,24.77,145
+4.2,0,0,1.25,0.75,1,0,"Higher ionic strength",0,15,0,0.5,26.99,146
+4.6,0,0,1.25,0.75,1,0,"Higher ionic strength",0,15,0,0.75,25.24,147
+4.4,0,0,1.5,0.75,1,0,"Higher ionic strength",0,15,0,0.5,24.48,148
+4.2,0,0,1,0.75,1,0,"Catalyst mass & scavenger tune",0,15,0,0.5,26.91,149
+4.4,0,0,1,0.5,1.25,0,"Catalyst mass & scavenger tune",0,15,0,0.75,18.46,150

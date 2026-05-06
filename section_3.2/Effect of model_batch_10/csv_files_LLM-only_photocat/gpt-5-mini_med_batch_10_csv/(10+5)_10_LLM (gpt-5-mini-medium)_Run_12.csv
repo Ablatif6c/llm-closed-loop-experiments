@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0,0.25,0,3,0,"High P10 + High L‑cysteine + Sodium disilicate boosts HER",0,1,0,1.75,10.19,1
+4.6,0,0,0.25,0,2.5,0,"High P10 + High L‑cysteine + Sodium disilicate boosts HER",0,1,0.5,1.5,0.19,2
+4.8,0,0,0.5,0,3.5,0,"High P10 + High L‑cysteine + Sodium disilicate boosts HER",0,1,0,1,10.13,3
+4.2,0,0,0,0.25,2.75,0,"High P10 + High L‑cysteine + Sodium disilicate boosts HER",0,1,0,1.25,10.83,4
+4,0,0,0.5,0,2,0.25,"High P10 + High L‑cysteine + Sodium disilicate boosts HER",0,1,0,2,4.36,5
+1,0,0,0,0,0,0,"P10‑only / baseline controls",0,1,0,0,1.18,6
+2,0,0,0,0,0,0,"P10‑only / baseline controls",0,1,0,0,1.73,7
+3,0,0,0,0,0,0,"P10‑only / baseline controls",0,1,0,0,1.93,8
+4,0,0,0,0,0,0,"P10‑only / baseline controls",0,1,0,0,1.92,9
+5,0,0,0,0,0,0,"P10‑only / baseline controls",0,1,0,0,1.93,10
+4,0,0,0,1,2,0,"NaOH pH tuning with moderate LCysteine",0,2,0,0,12.83,11
+4.6,0,0,0,1.5,1.5,0,"NaOH pH tuning with moderate LCysteine",0,2,0,0,13.95,12
+5,0,0,0,2,1,0,"NaOH pH tuning with moderate LCysteine",0,2,0,0,7.35,13
+3.8,0,0,0,0.5,2.5,0,"NaOH pH tuning with moderate LCysteine",0,2,0,0,10.09,14
+4.2,0,0,0,2.5,0.5,0,"NaOH pH tuning with moderate LCysteine",0,2,0,0,1.91,15
+4,0,0,0,0,2.5,0,"Sodium disilicate as primary pH modifier with LCysteine",0,2,0,0.5,7.16,16
+4.6,0,0,0,0,2,0,"Sodium disilicate as primary pH modifier with LCysteine",0,2,0,1,8.08,17
+5,0,0,0,0,1.5,0,"Sodium disilicate as primary pH modifier with LCysteine",0,2,0,1.5,9.21,18
+3.8,0,0,0,0,1,0,"Sodium disilicate as primary pH modifier with LCysteine",0,2,0,2,10.1,19
+4.2,0,0,0,0,0.5,0,"Sodium disilicate as primary pH modifier with LCysteine",0,2,0,2.5,8.68,20
+4,0,0,0,0,2,0,"Low dye loadings with LCysteine to probe sensitization vs decomposition",0,3,0.5,0.5,0.17,21
+4.4,0,0,0,0.5,2,0,"Low dye loadings with LCysteine to probe sensitization vs decomposition",0.5,3,0,0,0.14,22
+4.8,0,0,0.5,0,2,0.5,"Low dye loadings with LCysteine to probe sensitization vs decomposition",0,3,0,0,0.48,23
+3.6,0,0,0,0,2,0.25,"Low dye loadings with LCysteine to probe sensitization vs decomposition",0.25,3,0.25,0.5,0.28,24
+5,0,0,0,0,1.5,0.75,"Low dye loadings with LCysteine to probe sensitization vs decomposition",0,3,0.5,0.25,0.06,25
+4.6,0,0,0,0,3,0,"Dye‑free controls probing LCysteine/pH combinations",0,3,0,1.5,10.01,26
+4,0,0,0,1,2.5,0,"Dye‑free controls probing LCysteine/pH combinations",0,3,0,0,14.11,27
+4.2,0,0,1,0,1.5,0,"Dye‑free controls probing LCysteine/pH combinations",0,3,0,0.5,8.01,28
+3.8,0,0,0,2,0,0,"Dye‑free controls probing LCysteine/pH combinations",0,3,0,1,0.89,29
+5,0,0,0,0,2,0,"Dye‑free controls probing LCysteine/pH combinations",0,3,0,0,4.84,30
+5,0,0,0.5,0,3,0,"Low–medium NaCl with high LCysteine to probe ionic‑strength benefit",0,4,0,1,9.38,31
+4.6,0,0,1,0,2.5,0,"Low–medium NaCl with high LCysteine to probe ionic‑strength benefit",0,4,0,0.5,8.15,32
+4.8,0,0,1.5,0,2,0,"Low–medium NaCl with high LCysteine to probe ionic‑strength benefit",0,4,0,0.25,7.1,33
+4.2,0,0,2,0,1.5,0,"Low–medium NaCl with high LCysteine to probe ionic‑strength benefit",0,4,0,0.25,6.54,34
+4.4,0,0,0.75,0,2.75,0,"Low–medium NaCl with high LCysteine to probe ionic‑strength benefit",0,4,0,0.5,8.81,35
+3.8,1,1,0,0,2,0,"SDS/PVP present (test likely negative impact)",0,4,0,0,0.16,36
+4.2,0.5,2,0,0,1.5,0,"SDS/PVP present (test likely negative impact)",0,4,0,0,0.25,37
+4.6,2,0.5,0,0,1.5,0,"SDS/PVP present (test likely negative impact)",0,4,0,0,0.41,38
+3.6,1.5,1.5,0,0,1,0,"SDS/PVP present (test likely negative impact)",0,4,0,0,0.08,39
+4,0,2.5,0,0,1,0,"SDS/PVP present (test likely negative impact)",0,4,0,0,0.01,40
+5,0,0,0,0.25,3,0,"Combined pH modifiers + high LCysteine + high P10 (exploitation)",0,5,0,1,11.57,41
+4.8,0,0,0,0.5,2.5,0,"Combined pH modifiers + high LCysteine + high P10 (exploitation)",0,5,0,1,11.74,42
+4.6,0,0,0.25,0,3.5,0,"Combined pH modifiers + high LCysteine + high P10 (exploitation)",0,5,0,0.5,8.79,43
+4.4,0,0,0,0.5,2,0,"Combined pH modifiers + high LCysteine + high P10 (exploitation)",0,5,0,2,9.18,44
+5,0,0,0.5,0,3,0,"Combined pH modifiers + high LCysteine + high P10 (exploitation)",0,5,0,0.5,8.13,45
+4.8,0,0,0,0,3,0,"Small dyes + pH modifiers (probe conditional benefit)",0,5,0.25,1,1.69,46
+4.6,0,0,0,0.5,2.5,0.25,"Small dyes + pH modifiers (probe conditional benefit)",0,5,0,0.25,4.87,47
+4.4,0,0,0,0,2.5,0,"Small dyes + pH modifiers (probe conditional benefit)",0.5,5,0,0.5,0.21,48
+5,0,0,0,0,3,0.25,"Small dyes + pH modifiers (probe conditional benefit)",0.25,5,0.25,0.25,0.21,49
+4.2,0,0,0,1,2,0,"Small dyes + pH modifiers (probe conditional benefit)",0,5,0,1,16.52,50
+4.4,0,0,0,1.25,2,0,"Local exploitation around the current best (fine perturbations)",0,6,0,0.75,16.44,51
+4.6,0,0,0,1,1.75,0,"Local exploitation around the current best (fine perturbations)",0,6,0,1,18.58,52
+4.2,0,0,0,0.75,2.25,0,"Local exploitation around the current best (fine perturbations)",0,6,0,1,14.03,53
+4.8,0,0,0,0.25,2.5,0,"Local exploitation around the current best (fine perturbations)",0,6,0,1.25,9.82,54
+4,0,0,0,0.5,2,0,"Local exploitation around the current best (fine perturbations)",0,6,0,1.5,9.01,55
+4.6,0,0,0,1.75,2.5,0,"NaOH vs sodium disilicate tradeoff (hold LCysteine near 2.0–2.5 mL)",0,6,0,0,16.71,56
+4.4,0,0,0,0,2.5,0,"NaOH vs sodium disilicate tradeoff (hold LCysteine near 2.0–2.5 mL)",0,6,0,2,10.71,57
+4.2,0,0,0,0.75,2.25,0,"NaOH vs sodium disilicate tradeoff (hold LCysteine near 2.0–2.5 mL)",0,6,0,0.75,13.85,58
+4.8,0,0,0,0,1.75,0,"NaOH vs sodium disilicate tradeoff (hold LCysteine near 2.0–2.5 mL)",0,6,0,2,9.88,59
+4.6,0,0,0,1.25,2,0,"NaOH vs sodium disilicate tradeoff (hold LCysteine near 2.0–2.5 mL)",0,6,0,0.5,15.67,60
+4.6,0,0,0,1,1.5,0,"Local exploitation around current best",0,7,0,1.25,16.03,61
+4.8,0,0,0,1.25,1.75,0,"Local exploitation around current best",0,7,0,0.5,15.86,62
+4.2,0,0,0,1.5,1.75,0,"Local exploitation around current best",0,7,0,0.5,16.48,63
+5,0,0,0,1,1.75,0,"Local exploitation around current best",0,7,0,0.5,16.85,64
+4.4,0,0,0,1.5,2,0,"Local exploitation around current best",0,7,0,0,15.99,65
+4.8,0,0,0,1.75,2,0,"High-NaOH exploration (minimal silicate)",0,7,0,0,18.11,66
+5,0,0,0,2,1.5,0,"High-NaOH exploration (minimal silicate)",0,7,0,0,14.04,67
+4.6,0,0,0,2,2.25,0,"High-NaOH exploration (minimal silicate)",0,7,0,0,17.7,68
+4.4,0,0,0,2.25,1.5,0,"High-NaOH exploration (minimal silicate)",0,7,0,0,15.08,69
+5,0,0,0,1.75,2,0,"High-NaOH exploration (minimal silicate)",0,7,0,0.25,18.09,70
+4.6,0,0,0,1.75,2.25,0,"High‑NaOH, minimal silicate (exploit OH– driver)",0,8,0,0,17.1,71
+4.8,0,0,0,1.5,2.25,0,"High‑NaOH, minimal silicate (exploit OH– driver)",0,8,0,0,16.31,72
+5,0,0,0,1.5,2,0,"High‑NaOH, minimal silicate (exploit OH– driver)",0,8,0,0,16.1,73
+4.4,0,0,0,2,1.75,0,"High‑NaOH, minimal silicate (exploit OH– driver)",0,8,0,0,16.43,74
+4.6,0,0,0,2,1.5,0,"High‑NaOH, minimal silicate (exploit OH– driver)",0,8,0,0,14.49,75
+4.6,0,0,0,1.25,1.75,0,"NaOH : sodium‑disilicate tradeoff (local exploitation)",0,8,0,0.5,15.71,76
+4.6,0,0,0,1,1.5,0,"NaOH : sodium‑disilicate tradeoff (local exploitation)",0,8,0,1.5,14.99,77
+4.8,0,0,0,1,1.75,0,"NaOH : sodium‑disilicate tradeoff (local exploitation)",0,8,0,1.25,18.87,78
+5,0,0,0,1.25,1.75,0,"NaOH : sodium‑disilicate tradeoff (local exploitation)",0,8,0,0.5,15.97,79
+4.4,0,0,0,1,2,0,"NaOH : sodium‑disilicate tradeoff (local exploitation)",0,8,0,1,17.28,80
+4.8,0,0,0,1.5,1.75,0,"NaOH is primary OH– driver (silicate = 0)",0,9,0,0,15.82,81
+4.6,0,0,0.25,1.75,2,0,"NaOH is primary OH– driver (silicate = 0)",0,9,0,0,18.37,82
+4.4,0,0,0,2,1.5,0,"NaOH is primary OH– driver (silicate = 0)",0,9,0,0,14.52,83
+4.8,0,0,0.25,1,2.25,0,"NaOH is primary OH– driver (silicate = 0)",0,9,0,0,15.34,84
+4.6,0,0,0.5,1.25,1.75,0,"NaOH is primary OH– driver (silicate = 0)",0,9,0,0,18.14,85
+4.8,0,0,0,0,1.75,0,"Sodium disilicate drives HER (NaOH minimized)",0,9,0,1.25,8.74,86
+4.6,0,0,0.25,0.25,2,0,"Sodium disilicate drives HER (NaOH minimized)",0,9,0,1.5,10.52,87
+5,0,0,0,0.25,1.5,0,"Sodium disilicate drives HER (NaOH minimized)",0,9,0,1,11.73,88
+4.4,0,0,0,0,2.25,0,"Sodium disilicate drives HER (NaOH minimized)",0,9,0,2,10.31,89
+4.2,0,0,0,0.25,1.75,0,"Sodium disilicate drives HER (NaOH minimized)",0,9,0,1.75,9.85,90
+5,0,0,0,2,2.25,0,"NaOH is primary OH– driver; increasing NaOH to 1.25–2.0 mL increases HER",0,10,0,0,17.66,91
+4.6,0,0,0,2,1.5,0,"NaOH is primary OH– driver; increasing NaOH to 1.25–2.0 mL increases HER",0,10,0,0.25,14.92,92
+5,0,0,0.25,1.75,1.75,0,"NaOH is primary OH– driver; increasing NaOH to 1.25–2.0 mL increases HER",0,10,0,0,17.17,93
+4.8,0,0,0,1.5,2.25,0,"NaOH is primary OH– driver; increasing NaOH to 1.25–2.0 mL increases HER",0,10,0,0.5,17.86,94
+4.8,0,0,0.25,2,2,0,"NaOH is primary OH– driver; increasing NaOH to 1.25–2.0 mL increases HER",0,10,0,0,17.24,95
+4.4,0,0,0.25,2,1.75,0,"NaOH is primary OH– driver; increasing NaOH to 1.25–2.0 mL increases HER",0,10,0,0,15.99,96
+4.6,0,0,0,1.75,1.75,0,"NaOH vs sodium‑disilicate tradeoff — small silicate may help at moderate NaOH",0,10,0,0.5,17.06,97
+4.6,0,0,0,1.25,2.25,0,"NaOH vs sodium‑disilicate tradeoff — small silicate may help at moderate NaOH",0,10,0,0.5,17.05,98
+4.8,0,0,0,1.25,2,0,"NaOH vs sodium‑disilicate tradeoff — small silicate may help at moderate NaOH",0,10,0,1,17.06,99
+4.4,0,0,0.25,1.5,1.5,0,"NaOH vs sodium‑disilicate tradeoff — small silicate may help at moderate NaOH",0,10,0,0.75,15.55,100
+4.4,0,0,0,1,1.5,0,"P10 sweep at NaOH=1.0 mL, LC=1.5 mL",0,11,0,0,12.86,101
+4.6,0,0,0,1,1.5,0,"P10 sweep at NaOH=1.0 mL, LC=1.5 mL",0,11,0,0,13.06,102
+4.8,0,0,0,1,1.5,0,"P10 sweep at NaOH=1.0 mL, LC=1.5 mL",0,11,0,0,13.11,103
+5,0,0,0,1,1.5,0,"P10 sweep at NaOH=1.0 mL, LC=1.5 mL",0,11,0,0,13.01,104
+4.4,0,0,0,1,1.75,0,"P10 × LCysteine at NaOH=1.0 mL (LC=1.75)",0,11,0,0,13.47,105
+4.6,0,0,0,1,1.75,0,"P10 × LCysteine at NaOH=1.0 mL (LC=1.75)",0,11,0,0,13.75,106
+4.8,0,0,0.25,1,1.75,0,"Small silicate + NaCl probe (top neighborhood)",0,11,0,0.25,18.56,107
+4.6,0,0,0.25,1,1.75,0,"Small silicate + NaCl probe (top neighborhood)",0,11,0,0.25,18.29,108
+5,0,0,0.25,1,1.75,0,"Small silicate + NaCl probe (top neighborhood)",0,11,0,0.25,18.57,109
+4.8,0,0,0.25,1,2,0,"Higher LCysteine (2.0 mL) with small silicate/NaCl",0,11,0,0.25,17.99,110
+4.6,0,0,0.5,1.75,1.25,0,"NaOH is primary OH– driver (minimize silicate)",0,12,0,0,10.97,111
+4.4,0,0,0.5,1,1.5,0,"NaOH is primary OH– driver (minimize silicate)",0,12,0,0,18.11,112
+4.8,0,0,0,1.25,2.25,0,"NaOH is primary OH– driver (minimize silicate)",0,12,0,0,15.14,113
+5,0,0,0.25,1.5,1.5,0,"NaOH is primary OH– driver (minimize silicate)",0,12,0,0,14.65,114
+5,0,0,0,2,1.25,0,"NaOH is primary OH– driver (minimize silicate)",0,12,0,0,10.86,115
+4.8,0,0,0.25,1.25,1.25,0,"Small silicate + NaCl synergy (probe conditional benefit)",0,12,0,0.25,12.73,116
+5,0,0,0.25,0.75,2.25,0,"Small silicate + NaCl synergy (probe conditional benefit)",0,12,0,0.25,14.42,117
+4.6,0,0,0.25,0.75,2,0,"Small silicate + NaCl synergy (probe conditional benefit)",0,12,0,0.75,18.75,118
+4.4,0,0,0,1.5,2.25,0,"Small silicate + NaCl synergy (probe conditional benefit)",0,12,0,0.25,16.85,119
+4.6,0,0,0.25,1.25,1.25,0,"Small silicate + NaCl synergy (probe conditional benefit)",0,12,0,0.25,12.83,120
+4.6,0,0,0.25,1.25,1.5,0,"NaOH primary OH– driver (silicate = 0)",0,13,0,0,14.67,121
+5,0,0,0.25,1.5,1.75,0,"NaOH primary OH– driver (silicate = 0)",0,13,0,0,16.75,122
+4.8,0,0,0.25,1.75,2,0,"NaOH primary OH– driver (silicate = 0)",0,13,0,0,18.19,123
+4.6,0,0,0,1.25,2.25,0,"NaOH primary OH– driver (silicate = 0)",0,13,0,0,15.11,124
+4.8,0,0,0,2,1.5,0,"NaOH primary OH– driver (silicate = 0)",0,13,0,0,14.34,125
+4.8,0,0,0.25,1,1.75,0,"Small silicate + moderate NaOH synergy",0,13,0,0.75,21.3,126
+4.6,0,0,0.25,0.75,2,0,"Small silicate + moderate NaOH synergy",0,13,0,1.25,18.28,127
+5,0,0,0,1,2.25,0,"Small silicate + moderate NaOH synergy",0,13,0,0.5,15.69,128
+4.4,0,0,0.25,1,1.5,0,"Small silicate + moderate NaOH synergy",0,13,0,1,17.55,129
+4.8,0,0,0.25,0.75,2.25,0,"Small silicate + moderate NaOH synergy",0,13,0,1,17.45,130
+4.8,0,0,0,1,1.75,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,0.25,15.33,131
+4.6,0,0,0.5,1,1.75,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,0.25,21.02,132
+4.8,0,0,0.25,1,2,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,0,16.5,133
+4.6,0,0,0.25,0.75,2.25,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,1,16.98,134
+5,0,0,0.25,1.25,1.5,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,0.5,16.3,135
+4.4,0,0,0.25,1.25,1.75,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,0.75,18.71,136
+4.8,0,0,0.25,1.25,1.5,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,0.5,16.33,137
+4.6,0,0,0.25,1.75,1.5,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,0,15.19,138
+5,0,0,0.25,0.75,2,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,1.25,20.05,139
+4.8,0,0,0,1,2.25,0,"Local exploitation + NaOH vs silicate tradeoff",0,14,0,0.25,14.79,140
+4.6,0,0,0.25,0.75,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.25,17.46,141
+4.6,0,0,0.25,0.75,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.5,18.7,142
+4.6,0,0,0.25,0.75,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.75,19.18,143
+4.6,0,0,0.25,1,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.25,17.21,144
+4.6,0,0,0.25,1,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.5,18.18,145
+4.6,0,0,0.25,1,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.75,18.46,146
+4.6,0,0,0.25,1.25,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.25,15.64,147
+4.6,0,0,0.25,1.25,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.5,16.22,148
+4.6,0,0,0.25,1.25,1.5,0,"Small silicate + moderate NaOH synergy (LC=1.5 mL, P10=4.6 mg)",0,15,0,0.75,16.28,149
+4.6,0,0,0.25,0.75,1.75,0,"LCysteine sensitivity check (LC=1.75 mL)",0,15,0,0.25,17.85,150

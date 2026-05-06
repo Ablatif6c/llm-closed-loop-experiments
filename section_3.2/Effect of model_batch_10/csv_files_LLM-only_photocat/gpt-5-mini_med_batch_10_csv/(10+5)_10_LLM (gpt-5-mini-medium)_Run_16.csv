@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0.5,0.5,1,1,0,"High P10 + moderate LCysteine + moderate NaOH + SDS",0,1,0,0,3.7,1
+5,0,0.5,0.25,0.5,2.5,0,"High P10 + moderate LCysteine + moderate NaOH + SDS",0,1,0,0,2.8,2
+3,0,0.5,0,1.5,1,0,"High P10 + moderate LCysteine + moderate NaOH + SDS",0,1,0,0,2.23,3
+5,0,1,0.25,1.5,0.5,0,"High P10 + moderate LCysteine + moderate NaOH + SDS",0,1,0,0,0.22,4
+3.8,0,0.25,0,1,1.5,0,"High P10 + moderate LCysteine + moderate NaOH + SDS",0,1,0,0,8.48,5
+5,0,0,0.5,0.5,2.5,0,"High P10 + high LCysteine, no surfactant",0,1,0,0,10.66,6
+3,0,0,0,1,3,0,"High P10 + high LCysteine, no surfactant",0,1,0,0,15.27,7
+5,0,0,0.5,0,3,0,"High P10 + high LCysteine, no surfactant",0,1,0,0,6.26,8
+4.2,0,0,0.25,1,2,0,"High P10 + high LCysteine, no surfactant",0,1,0,0,15.58,9
+1,0,0,0.25,0.5,4,0,"High P10 + high LCysteine, no surfactant",0,1,0,0,7.17,10
+1,0,0.25,0,0.5,1,0,"Methylene Blue-sensitized low P10",0,2,0.25,0,0.59,11
+1,0,0,0,0.5,2.5,0,"Methylene Blue-sensitized low P10",0,2,0.5,0,0.07,12
+3,0,0,0.5,0,1,0,"Methylene Blue-sensitized low P10",0,2,0.25,0,1.07,13
+1,0,0.25,0,1.5,0.5,0,"Methylene Blue-sensitized low P10",0,2,0.25,0,0.34,14
+2,0,0,0,0.5,1.5,0,"Methylene Blue-sensitized low P10",0,2,0.5,0,0.11,15
+1,0,0.25,0,0.5,1,0,"Rhodamine B-sensitized low P10",0.25,2,0,0,0.73,16
+3,0,0,0.25,0,2.5,0,"Rhodamine B-sensitized low P10",0.5,2,0,0,0.13,17
+1,0,0.25,0,1.5,0.5,0,"Rhodamine B-sensitized low P10",0.25,2,0,0,0.42,18
+2,0,0,0,0.5,1,0,"Rhodamine B-sensitized low P10",0.5,2,0,0,0.1,19
+1.8,0,0,0,0.5,2,0,"Rhodamine B-sensitized low P10",0.25,2,0,0,1.52,20
+5,0,0.25,0,2,1,0,"High pH (NaOH or sodium disilicate) with moderate P10 & LCysteine",0,3,0,0,5,21
+3,0,0,0.25,1.5,2.5,0,"High pH (NaOH or sodium disilicate) with moderate P10 & LCysteine",0,3,0,0,17.52,22
+4,0,0.25,0,0,1,0,"High pH (NaOH or sodium disilicate) with moderate P10 & LCysteine",0,3,0,1.5,6.29,23
+2,0,0,0.25,2.5,0.5,0,"High pH (NaOH or sodium disilicate) with moderate P10 & LCysteine",0,3,0,0,1.03,24
+5,0,0,0,0,0.5,0,"High pH (NaOH or sodium disilicate) with moderate P10 & LCysteine",0,3,0,2,7.1,25
+3,0,1,2,0,0.5,0,"High NaCl + SDS (ionic strength + dispersion)",0,3,0,0,0.31,26
+5,0,0.5,2.5,0,0.5,0,"High NaCl + SDS (ionic strength + dispersion)",0,3,0,0,1.13,27
+4,0,1,1.5,0,0.5,0,"High NaCl + SDS (ionic strength + dispersion)",0,3,0,0,0.55,28
+3.8,0,0.25,2,0,1,0,"High NaCl + SDS (ionic strength + dispersion)",0,3,0,0,4.49,29
+2,0,1,3,0,0,0,"High NaCl + SDS (ionic strength + dispersion)",0,3,0,0,0.05,30
+5,1,0,0,0.5,1,0,"PVP as dispersant (no SDS)",0,4,0,0,7.07,31
+3,2,0,0.25,0,1.5,0,"PVP as dispersant (no SDS)",0,4,0,0,0.52,32
+4,1.5,0,0,1,0.5,0,"PVP as dispersant (no SDS)",0,4,0,0,1,33
+2,2.5,0,0,0.5,1,0,"PVP as dispersant (no SDS)",0,4,0,0,0.15,34
+3.4,1,0,0,0,2,0,"PVP as dispersant (no SDS)",0,4,0,0,2.88,35
+5,0,0,0.25,1,2,0,"Low ionic strength + moderate pH + LCysteine",0,4,0,0,16.44,36
+3,0,0,0,0.5,1.5,0,"Low ionic strength + moderate pH + LCysteine",0,4,0,0,9.22,37
+4,0,0,0.25,0.5,2.5,0,"Low ionic strength + moderate pH + LCysteine",0,4,0,0,11.36,38
+1,0,0,0,1.5,1,0,"Low ionic strength + moderate pH + LCysteine",0,4,0,0,3.42,39
+2.6,0,0,0,1,1.5,0,"Low ionic strength + moderate pH + LCysteine",0,4,0,0,8.18,40
+5,0,0,0,0,2.5,0,"Baseline: Only P10 + LCysteine (minimal additives)",0,5,0,0,4.83,41
+3,0,0,0,0,1,0,"Baseline: Only P10 + LCysteine (minimal additives)",0,5,0,0,5.36,42
+1,0,0,0,0,4,0,"Baseline: Only P10 + LCysteine (minimal additives)",0,5,0,0,5.66,43
+4,0,0,0,0,2,0,"Baseline: Only P10 + LCysteine (minimal additives)",0,5,0,0,5.69,44
+2,0,0,0,0,3,0,"Baseline: Only P10 + LCysteine (minimal additives)",0,5,0,0,4.84,45
+5,0,0.5,0,1,2.5,0,"Combinatorial extremes (high P10 + dyes + surfactant + pH)",0,5,0.5,0,0.06,46
+5,0.5,0,0,0,2.5,0,"Combinatorial extremes (high P10 + dyes + surfactant + pH)",0.5,5,0,1,0.15,47
+4.2,0,0.5,1,0,3,0,"Combinatorial extremes (high P10 + dyes + surfactant + pH)",0,5,0.25,0,0.33,48
+3,0,0.5,1,1.5,1,0,"Combinatorial extremes (high P10 + dyes + surfactant + pH)",0.25,5,0,0,0.75,49
+5,0,0,1,0.5,3,0.25,"Combinatorial extremes (high P10 + dyes + surfactant + pH)",0,5,0,0,4.84,50
+3.2,0,0,0.25,1.5,2.5,0,"Local exploitation around current optimum",0,6,0,0,17.08,51
+2.8,0,0,0.25,1.5,2.25,0,"Local exploitation around current optimum",0,6,0,0,17.59,52
+3,0,0,0.25,1.25,2.75,0,"Local exploitation around current optimum",0,6,0,0,14.86,53
+3.4,0,0,0,1.25,2.5,0,"Local exploitation around current optimum",0,6,0,0,15.25,54
+2.6,0,0,0.25,1.5,2,0,"Local exploitation around current optimum",0,6,0,0,13.51,55
+3,0,0,0,0,2.5,0,"Base identity exploration: NaOH vs sodium disilicate / mixed base",0,6,0,1.5,8.92,56
+3.2,0,0,0,0,2.25,0,"Base identity exploration: NaOH vs sodium disilicate / mixed base",0,6,0,1.25,8.18,57
+2.8,0,0,0,0,2.5,0,"Base identity exploration: NaOH vs sodium disilicate / mixed base",0,6,0,2,9.33,58
+3,0,0,0,0.75,2.5,0,"Base identity exploration: NaOH vs sodium disilicate / mixed base",0,6,0,0.75,13.12,59
+3.8,0,0,0.25,2,1.5,0,"Base identity exploration: NaOH vs sodium disilicate / mixed base",0,6,0,0,13.96,60
+3,0,0,0,1.5,2.25,0,"Local fine-grained refinement around best region",0,7,0,0,16.14,61
+2.6,0,0,0.25,1.25,2.25,0,"Local fine-grained refinement around best region",0,7,0,0,13.07,62
+3.2,0,0,0,1.25,2.25,0,"Local fine-grained refinement around best region",0,7,0,0,13.99,63
+3.4,0,0,0,1.25,2.75,0,"Local fine-grained refinement around best region",0,7,0,0,15.26,64
+2.8,0,0,0.25,1.25,2.5,0,"Local fine-grained refinement around best region",0,7,0,0,15.21,65
+3.6,0,0,0,0.75,2,0,"Base identity and loading exploration (NaOH ↔ silicate; higher P10)",0,7,0,0.75,12.87,66
+3.8,0,0,0.25,1.5,1.75,0,"Base identity and loading exploration (NaOH ↔ silicate; higher P10)",0,7,0,0,15.01,67
+3,0,0,0,0.5,2,0,"Base identity and loading exploration (NaOH ↔ silicate; higher P10)",0,7,0,1.5,8.34,68
+3.4,0,0,0,0.5,2.25,0,"Base identity and loading exploration (NaOH ↔ silicate; higher P10)",0,7,0,1,10.82,69
+3,0,0,0.25,2,1.5,0,"Base identity and loading exploration (NaOH ↔ silicate; higher P10)",0,7,0,0,13.62,70
+2.4,0,0,0.25,1.5,2.25,0,"Local fine-grained refinement",0,8,0,0,16.42,71
+3,0,0,0,1.25,2,0,"Local fine-grained refinement",0,8,0,0,11.31,72
+3.4,0,0,0.25,1.5,2.25,0,"Local fine-grained refinement",0,8,0,0,17.25,73
+2.8,0,0,0,1.25,2.5,0,"Local fine-grained refinement",0,8,0,0,14.94,74
+3.2,0,0,0,1.25,2.75,0,"Local fine-grained refinement",0,8,0,0,15.17,75
+3.8,0,0,0,0.5,2,0,"Base identity & higher-loading exploration",0,8,0,1,11.61,76
+4,0,0,0,0,2.25,0,"Base identity & higher-loading exploration",0,8,0,1.75,9.44,77
+3.6,0,0,0.25,1.25,1.75,0,"Base identity & higher-loading exploration",0,8,0,0,13.24,78
+4,0,0,0,0,2.5,0,"Base identity & higher-loading exploration",0,8,0,0.5,7.16,79
+3.2,0,0,0,0.25,2.25,0,"Base identity & higher-loading exploration",0,8,0,0.75,9.37,80
+2.6,0,0,0,1.5,2.5,0,"Local refinement around best region",0,9,0,0,16.83,81
+3,0,0,0.25,1.25,2.25,0,"Local refinement around best region",0,9,0,0,14.45,82
+3.2,0,0,0,1.5,2,0,"Local refinement around best region",0,9,0,0,14.12,83
+2.8,0,0,0,1.5,2.5,0,"Local refinement around best region",0,9,0,0,16.75,84
+3.4,0,0,0.25,1.25,2.75,0,"Local refinement around best region",0,9,0,0,14.83,85
+3.8,0,0,0,1,2.5,0,"Higher P10 with partial silicate substitution",0,9,0,0.5,15.92,86
+4,0,0,0,1,2.25,0,"Higher P10 with partial silicate substitution",0,9,0,0.25,14.51,87
+4.2,0,0,0,1,2,0,"Higher P10 with partial silicate substitution",0,9,0,0.5,15.27,88
+3.8,0,0,0,0.75,2.25,0,"Higher P10 with partial silicate substitution",0,9,0,0.5,12.77,89
+4,0,0,0,1.25,2.5,0,"Higher P10 with partial silicate substitution",0,9,0,0,15.58,90
+2.6,0,0,0,1.25,2.25,0,"Local refinement (exploit best band, avoid exact duplicates)",0,10,0,0,12.38,91
+3,0,0,0.25,1.25,2.5,0,"Local refinement (exploit best band, avoid exact duplicates)",0,10,0,0,15.36,92
+3.2,0,0,0,1,2.5,0,"Local refinement (exploit best band, avoid exact duplicates)",0,10,0,0,13.38,93
+3.4,0,0,0.25,1.5,2.75,0,"Local refinement (exploit best band, avoid exact duplicates)",0,10,0,0,14.69,94
+3.6,0,0,0,1.5,2.25,0,"Local refinement (exploit best band, avoid exact duplicates)",0,10,0,0,15.75,95
+3.8,0,0,0,1,2.25,0,"Base-speciation & modest higher P10 exploration",0,10,0,0.5,14.91,96
+3.6,0,0,0.25,1.5,2,0,"Base-speciation & modest higher P10 exploration",0,10,0,0,15.92,97
+4,0,0,0,0.5,2.25,0,"Base-speciation & modest higher P10 exploration",0,10,0,1,11.43,98
+4.2,0,0,0,0.5,2,0,"Base-speciation & modest higher P10 exploration",0,10,0,0.5,12.48,99
+3,0,0,0.25,1.25,1.75,0,"Base-speciation & modest higher P10 exploration",0,10,0,0.5,13.34,100
+2.6,0,0,0,1,2.25,0,"Local refinement near best ridge",0,11,0,0,10.37,101
+2.6,0,0,0.25,1,2.25,0,"Local refinement near best ridge",0,11,0,0,11.05,102
+2.6,0,0,0,1.5,2.25,0,"Local refinement near best ridge",0,11,0,0,15.64,103
+2.6,0,0,0.25,1.5,2.25,0,"Local refinement near best ridge",0,11,0,0,17.21,104
+2.6,0,0,0,1,2.5,0,"Local refinement near best ridge",0,11,0,0,12.63,105
+2.6,0,0,0.25,1,2.5,0,"Local refinement near best ridge",0,11,0,0,12.91,106
+2.6,0,0,0,1.25,2.5,0,"Local refinement near best ridge",0,11,0,0,14.75,107
+2.6,0,0,0.25,1.25,2.5,0,"Local refinement near best ridge",0,11,0,0,14.98,108
+3,0,0,0.25,1,2.25,0,"Mixed-base substitution and higher-loading probes",0,11,0,0.5,13.67,109
+3.4,0,0,0,1,2.75,0,"Mixed-base substitution and higher-loading probes",0,11,0,0.5,16.84,110
+3,0,0,0,1.25,2.5,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0.25,15.52,111
+3.4,0,0,0,1.25,2.25,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0.25,15.24,112
+3.8,0,0,0,1.25,2.5,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0,15.46,113
+2.4,0,0,0,1.5,2.25,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0,14.92,114
+3.2,0,0,0.25,1.5,2.75,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0,14.86,115
+4,0,0,0,1.25,2.25,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0,14.81,116
+2.6,0,0,0,1.25,2.75,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0,15.68,117
+3.6,0,0,0.25,1.25,2.25,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0,15.57,118
+3.8,0,0,0.25,1.25,2.25,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0,15.81,119
+3,0,0,0.25,1,2.5,0,"Local exploitation + catalyst-loading and base-identity probes",0,12,0,0.5,14.78,120
+2.8,0,0,0,1.5,2.5,0,"Tight exploitation of best ridge",0,13,0,0.5,15.02,121
+2.8,0,0,0,1.5,2.5,0,"Tight exploitation of best ridge",0,13,0,0.25,16.15,122
+3,0,0,0,1.5,2.5,0,"Tight exploitation of best ridge",0,13,0,0.5,15.07,123
+3,0,0,0,1.5,2.5,0,"Tight exploitation of best ridge",0,13,0,0.25,16,124
+3,0,0,0,1.5,2.5,0,"Tight exploitation of best ridge",0,13,0,0,16.45,125
+2.6,0,0,0,1.5,2.5,0,"Tight exploitation of best ridge",0,13,0,0.5,14.86,126
+2.6,0,0,0,1.5,2.5,0,"Mixed-base / P10-loading probes",0,13,0,0.25,16.14,127
+2.8,0,0,0.25,1.5,2.5,0,"Mixed-base / P10-loading probes",0,13,0,0.5,15.86,128
+2.8,0,0,0.25,1.5,2.5,0,"Mixed-base / P10-loading probes",0,13,0,0.25,17.2,129
+2.8,0,0,0.25,1.5,2.5,0,"Mixed-base / P10-loading probes",0,13,0,0,17.84,130
+2.2,0,0,0,1,2.25,0,"Local exploitation: LCysteine–NaOH ridge, P10 scan",0,14,0,0,9.04,131
+2.4,0,0,0,1,2.25,0,"Local exploitation: LCysteine–NaOH ridge, P10 scan",0,14,0,0,9.72,132
+2.6,0,0,0.25,1.5,2.5,0,"Local exploitation: LCysteine–NaOH ridge, P10 scan",0,14,0,0,17.89,133
+2.8,0,0,0,1,2.25,0,"Local exploitation: LCysteine–NaOH ridge, P10 scan",0,14,0,0,10.98,134
+3,0,0,0,1,2.25,0,"Local exploitation: LCysteine–NaOH ridge, P10 scan",0,14,0,0,11.54,135
+3.2,0,0,0,1,2.25,0,"Local exploitation: LCysteine–NaOH ridge, P10 scan",0,14,0,0,12.06,136
+2.2,0,0,0,1,2.25,0,"Mixed-base probes: small NaOH→sodium-disilicate substitutions",0,14,0,0.25,9.61,137
+2.2,0,0,0.25,1,2.25,0,"Mixed-base probes: small NaOH→sodium-disilicate substitutions",0,14,0,0.25,9.94,138
+2.2,0,0,0,1.25,2.25,0,"Mixed-base probes: small NaOH→sodium-disilicate substitutions",0,14,0,0.25,10.85,139
+3.2,0,0,0,1.5,2.5,0,"Mixed-base probes: small NaOH→sodium-disilicate substitutions",0,14,0,0,16.06,140
+2.4,0,0,0,1.5,2.5,0,"Tight ridge refinement — P10 sweep (no NaCl)",0,15,0,0,16.59,141
+3.4,0,0,0,1.5,2.5,0,"Tight ridge refinement — P10 sweep (no NaCl)",0,15,0,0,15.7,142
+3.6,0,0,0,1.5,2.5,0,"Tight ridge refinement — P10 sweep (no NaCl)",0,15,0,0,15.45,143
+2.6,0,0,0,1.5,2.75,0,"No NaCl — LCysteine upshift to probe ridge apex",0,15,0,0,15.86,144
+2.8,0,0,0,1.5,2.75,0,"No NaCl — LCysteine upshift to probe ridge apex",0,15,0,0,15.42,145
+3,0,0,0,1.5,2.75,0,"No NaCl — LCysteine upshift to probe ridge apex",0,15,0,0,14.98,146
+3.2,0,0,0,1.5,2.75,0,"No NaCl — LCysteine upshift to probe ridge apex",0,15,0,0,14.67,147
+2.8,0,0,0.25,1.25,2.5,0,"Mixed-base substitution (small NaOH→sodium-disilicate swaps)",0,15,0,0.25,15.52,148
+3.2,0,0,0.25,1,2.5,0,"Mixed-base substitution (small NaOH→sodium-disilicate swaps)",0,15,0,0.5,15.21,149
+2.6,0,0,0.25,1,2.5,0,"Mixed-base substitution (small NaOH→sodium-disilicate swaps)",0,15,0,0.75,14.22,150

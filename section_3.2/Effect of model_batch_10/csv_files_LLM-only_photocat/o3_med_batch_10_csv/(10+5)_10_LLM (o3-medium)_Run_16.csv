@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0.75,0,0,"Alkaline-only baseline",0,1,0,0,2.71,1
+3,0,0,0,1,0,0,"Alkaline-only baseline",0,1,0,0,2.5,2
+3,0,0,0,1.5,0,0,"Alkaline-only baseline",0,1,0,0,1.55,3
+2.8,0,0,0,1,0,0,"Alkaline-only baseline",0,1,0,0,2.53,4
+3.2,0,0,0,1,0,0,"Alkaline-only baseline",0,1,0,0,2.45,5
+3,0,0,0.5,1,0.5,0,"Alkaline + L-Cys + NaCl synergy",0,1,0,0,8.66,6
+3,0,0,0.5,1,1,0,"Alkaline + L-Cys + NaCl synergy",0,1,0,0,13.17,7
+3,0,0,0.25,1.25,1,0,"Alkaline + L-Cys + NaCl synergy",0,1,0,0,9.93,8
+3,0,0,0.5,1.5,1,0,"Alkaline + L-Cys + NaCl synergy",0,1,0,0,8.27,9
+3,0,0,0.75,1,1.5,0,"Alkaline + L-Cys + NaCl synergy",0,1,0,0,13.46,10
+3,0,0,0,1,0.5,0,"Alkaline + L-Cys + Rhodamine B",0.25,2,0,0,1.42,11
+3,0,0,0,1,1,0,"Alkaline + L-Cys + Rhodamine B",0.25,2,0,0,2.08,12
+3,0,0,0.25,1.25,1,0,"Alkaline + L-Cys + Rhodamine B",0.25,2,0,0,2.11,13
+3,0,0,0,1.5,0.75,0,"Alkaline + L-Cys + Rhodamine B",0.25,2,0,0,1.37,14
+3,0,0,0,1,0.5,0,"Alkaline + L-Cys + Rhodamine B",0.5,2,0,0,0.11,15
+3,0.25,0,0,1,0.5,0,"Alkaline + L-Cys + MB + PVP",0,2,0.25,0,1.12,16
+3,0.25,0,0.25,1.25,0.5,0,"Alkaline + L-Cys + MB + PVP",0,2,0.25,0,1.04,17
+3,0.25,0,0,1,1,0,"Alkaline + L-Cys + MB + PVP",0,2,0.25,0,1.59,18
+3,0.5,0,0,1,0.75,0,"Alkaline + L-Cys + MB + PVP",0,2,0.25,0,1.21,19
+3,0.25,0.25,0,0.75,0.5,0,"Alkaline + L-Cys + MB + PVP",0,2,0.25,0,0.93,20
+3,0,0,0,0,0,0,"Sodium disilicate base",0,3,0,1,3.5,21
+3,0,0,0,0,0,0,"Sodium disilicate base",0,3,0,1.5,3.69,22
+2.8,0,0,0,0,0,0,"Sodium disilicate base",0,3,0,1,3.52,23
+3,0,0,0.25,0,0,0,"Sodium disilicate base",0,3,0,1,3.74,24
+3,0,0,0,0,0.5,0,"Sodium disilicate base",0,3,0,1,7.07,25
+3,0,0.25,0,1,0,0,"Alkaline + SDS",0,3,0,0,1.82,26
+3,0,0.25,0.25,1.25,0,0,"Alkaline + SDS",0,3,0,0,1.62,27
+3,0,0.25,0,1,0.5,0,"Alkaline + SDS",0,3,0,0,4.63,28
+3,0,0.25,0.25,1,0.5,0,"Alkaline + SDS",0,3,0,0,5.23,29
+3,0,0.25,0,1.5,0,0,"Alkaline + SDS",0,3,0,0,1.12,30
+2,0,0,0,1,0,0,"Low catalyst loading (2 mg)",0,4,0,0,2.27,31
+2,0,0,0,1,0.5,0,"Low catalyst loading (2 mg)",0,4,0,0,5.68,32
+2,0,0,0,1,1,0,"Low catalyst loading (2 mg)",0,4,0,0,7.43,33
+2,0,0,0.5,1,1,0,"Low catalyst loading (2 mg)",0,4,0,0,8.71,34
+2,0,0,0,1,1,0,"Low catalyst loading (2 mg)",0.25,4,0,0,1.55,35
+4,0,0,0,1,0,0,"High catalyst loading (4 mg)",0,4,0,0,2.06,36
+4,0,0,0,1,0.5,0,"High catalyst loading (4 mg)",0,4,0,0,6.37,37
+4,0,0,0,1,1,0,"High catalyst loading (4 mg)",0,4,0,0,10.53,38
+4,0,0,0.5,1,1,0,"High catalyst loading (4 mg)",0,4,0,0,15.11,39
+4,0,0.25,0,1,1,0,"High catalyst loading (4 mg)",0,4,0,0,7.2,40
+3,0.25,0,0,1,0,0,"Alkaline + PVP stabiliser",0,5,0,0,2.64,41
+3,0.5,0,0,1,0,0,"Alkaline + PVP stabiliser",0,5,0,0,2.67,42
+3,0.25,0,0,1,0.5,0,"Alkaline + PVP stabiliser",0,5,0,0,6.28,43
+3,0.25,0,0,1,1,0,"Alkaline + PVP stabiliser",0,5,0,0,8.12,44
+3,0.25,0,0,1,0,0,"Alkaline + PVP stabiliser",0,5,0.25,0,0.58,45
+3,0,0.25,0.5,1,0,0,"Alkaline + SDS + NaCl",0,5,0,0,2.12,46
+3,0,0.25,0.75,1,0,0,"Alkaline + SDS + NaCl",0,5,0,0,2.3,47
+3,0,0.25,0.5,0.75,0.5,0,"Alkaline + SDS + NaCl",0,5,0,0,6.29,48
+3,0,0.25,0.5,1.25,0,0,"Alkaline + SDS + NaCl",0,5,0,0,1.71,49
+3,0,0.25,0.5,1,0,0,"Alkaline + SDS + NaCl",0.25,5,0,0,0.62,50
+4,0,0,0.25,1,1,0,"NaCl conductivity sweep",0,6,0,0,12.67,51
+4,0,0,0.75,1,1,0,"NaCl conductivity sweep",0,6,0,0,17.56,52
+4,0,0,1,1,1,0,"NaCl conductivity sweep",0,6,0,0,19.53,53
+4,0,0,1.25,1,1,0,"NaCl conductivity sweep",0,6,0,0,20.66,54
+4,0,0,1.5,1,1,0,"NaCl conductivity sweep",0,6,0,0,20.92,55
+4,0,0,0.5,1,0.75,0,"L-cysteine scavenger sweep",0,6,0,0,12.59,56
+4,0,0,0.5,1,1.25,0,"L-cysteine scavenger sweep",0,6,0,0,16.09,57
+4,0,0,0.5,1,1.5,0,"L-cysteine scavenger sweep",0,6,0,0,16.87,58
+4,0,0,0.5,1,1.75,0,"L-cysteine scavenger sweep",0,6,0,0,17.37,59
+4,0,0,0.5,1,2,0,"L-cysteine scavenger sweep",0,6,0,0,16.91,60
+4,0,0,1.75,1,1,0,"Ionic-strength ramp",0,7,0,0,20.55,61
+4,0,0,2.25,1,1,0,"Ionic-strength ramp",0,7,0,0,17.87,62
+4,0,0.25,1.5,1,1,0,"Dispersant additives",0,7,0,0,13.25,63
+4,0.25,0,1.5,1,1,0,"Dispersant additives",0,7,0,0,17.37,64
+4,0.25,0.25,1.5,1,1,0,"Dispersant additives",0,7,0,0,11.58,65
+4,0,0,1.5,1,1,0,"Base composition tuning",0,7,0,0.25,22.91,66
+4,0,0,1.5,1.25,1,0,"Base composition tuning",0,7,0,0,16.66,67
+4,0,0,1.5,1,0.75,0,"Scavenger & catalyst fine-tune",0,7,0,0,18.11,68
+4,0,0,1.5,1,1.25,0,"Scavenger & catalyst fine-tune",0,7,0,0,21.56,69
+4.4,0,0,1.5,1,1,0,"Scavenger & catalyst fine-tune",0,7,0,0,20.29,70
+4.2,0,0,1.5,1,1,0,"Disilicate dose sweep",0,8,0,0,20.77,71
+4.2,0,0,1.5,1,1,0,"Disilicate dose sweep",0,8,0,0.25,22.71,72
+4,0,0,1.5,1,1,0,"Disilicate dose sweep",0,8,0,0.5,23.64,73
+4,0,0,1.5,1,1,0,"Disilicate dose sweep",0,8,0,0.75,22.73,74
+4,0,0,1.5,1,1,0,"Disilicate dose sweep",0,8,0,1,20.23,75
+4,0,0,1,1,1,0,"NaCl conductivity fine-tune (0.25 mL disilicate)",0,8,0,0.25,22.45,76
+4,0,0,1.25,1,1,0,"NaCl conductivity fine-tune (0.25 mL disilicate)",0,8,0,0.25,23.32,77
+3.8,0,0,1.5,1,1,0,"NaCl conductivity fine-tune (0.25 mL disilicate)",0,8,0,0.25,22.7,78
+4,0,0,1.75,1,1,0,"NaCl conductivity fine-tune (0.25 mL disilicate)",0,8,0,0.25,21.74,79
+4,0,0,2,1,1,0,"NaCl conductivity fine-tune (0.25 mL disilicate)",0,8,0,0.25,20.12,80
+4,0,0,1.25,1,1,0,"NaCl fine sweep",0,9,0,0.5,24.74,81
+4,0,0,1.75,1,1,0,"NaCl fine sweep",0,9,0,0.5,21.64,82
+4,0,0,1.5,1.25,1,0,"Base ratio synergy",0,9,0,0.5,16.99,83
+4,0,0,1.5,0.75,1,0,"Base ratio synergy",0,9,0,0.5,25.3,84
+4.2,0,0,1.5,1,1,0,"P10 mass fine-tune",0,9,0,0.5,23.4,85
+3.8,0,0,1.5,1,1,0,"P10 mass fine-tune",0,9,0,0.5,23.43,86
+4,0,0,1.5,1,0.75,0,"L-cysteine fine-tune",0,9,0,0.5,20.92,87
+4,0,0,1.5,1,1.25,0,"L-cysteine fine-tune",0,9,0,0.5,22.94,88
+4,0.25,0,1.5,1,1,0,"Low-level PVP stabiliser",0,9,0,0.5,19.27,89
+4,0.25,0,1.25,1,1,0,"Low-level PVP stabiliser",0,9,0,0.5,19.8,90
+4,0,0,1.25,0.75,1,0,"Base-ratio fine sweep",0,10,0,0.5,27.34,91
+4,0,0,1.25,0.5,1,0,"Base-ratio fine sweep",0,10,0,0.5,20.89,92
+4,0,0,1.5,0.5,1,0,"Base-ratio fine sweep",0,10,0,0.5,20.06,93
+4,0,0,1.75,0.75,1,0,"Base-ratio fine sweep",0,10,0,0.5,22.4,94
+4,0,0,1.5,0.75,1,0,"Base-ratio fine sweep",0,10,0,0.25,23.7,95
+4,0,0,1.25,0.75,1,0,"Base-ratio fine sweep",0,10,0,0.25,24.75,96
+4,0,0,1.5,0.75,1.25,0,"Base-ratio fine sweep",0,10,0,0.5,23.11,97
+4,0,0,1.5,0.75,1,0,"Base-ratio fine sweep",0,10,0,0.75,25.27,98
+4.2,0,0,1.5,0.75,1,0,"Base-ratio fine sweep",0,10,0,0.5,25.11,99
+3.8,0,0,1.5,0.75,1,0,"Base-ratio fine sweep",0,10,0,0.5,25.02,100
+4,0,0,1.25,0.75,1,0,"Higher Disilicate Loading",0,11,0,0.75,27.94,101
+4,0,0,1.25,0.5,1,0,"Higher Disilicate Loading",0,11,0,0.75,21.4,102
+4,0,0,1.25,0.75,1,0,"No Disilicate Control",0,11,0,0,21.25,103
+4,0,0,1,0.75,1,0,"NaCl 1.0 Synergy",0,11,0,0.5,27.41,104
+4,0,0,1,0.5,1,0,"NaCl 1.0 Synergy",0,11,0,0.5,20.7,105
+4,0,0,1,1,1,0,"NaCl 1.0 Synergy",0,11,0,0.5,24.15,106
+4,0,0,1.25,0.75,1.25,0,"Scavenger Level Tuning",0,11,0,0.5,24.27,107
+4,0,0,1.25,0.75,0.75,0,"Scavenger Level Tuning",0,11,0,0.5,25.19,108
+4,0,0.25,1.25,0.75,1,0,"Additive Screening",0,11,0,0.5,15.95,109
+4,0.25,0,1.25,0.75,1,0,"Additive Screening",0,11,0,0.5,22.16,110
+4,0,0,1,0.75,1,0,"NaCl window at optimal base",0,12,0,0.75,28.37,111
+4,0,0,1.5,0.75,0.75,0,"NaCl window at optimal base",0,12,0,0.75,23.52,112
+4,0,0,1.25,1,0.75,0,"NaOH sweep at NaCl 1.25",0,12,0,0.75,21.35,113
+4,0,0,1.25,0.5,1.25,0,"NaOH sweep at NaCl 1.25",0,12,0,0.75,18.37,114
+4.2,0,0,1.25,0.75,1,0,"Catalyst mass tweak",0,12,0,0.75,27.53,115
+3.8,0,0,1.25,0.75,1,0,"Catalyst mass tweak",0,12,0,0.75,27.72,116
+4,0,0,1,0.5,0.75,0,"Low-base extreme check",0,12,0,0.75,22.17,117
+4,0,0,1.5,0.5,1,0,"Low-base extreme check",0,12,0,0.75,20.21,118
+4,0,0,1,1,1,0,"High-base confirmation",0,12,0,0.75,23.67,119
+4,0,0,1.25,0.75,0.75,0,"High-base confirmation",0,12,0,0.75,25.82,120
+4,0.25,0,1,0.75,1,0,"PVP-assisted replicate",0,13,0,0.75,22.12,121
+4.4,0,0,1,0.75,1,0,"Higher catalyst 4.4 mg",0,13,0,0.75,26.53,122
+3.6,0,0,1,0.75,1,0,"Lower catalyst 3.6 mg",0,13,0,0.75,27.52,123
+4,0,0,1,0.75,1,0,"Disilicate 1.0 mL",0,13,0,1,26.32,124
+4,0,0,1,0.75,1,0,"Disilicate 0.25 mL",0,13,0,0.25,24.32,125
+4,0,0,1.25,0.75,1.25,0,"NaCl 1.25 & LCys 1.25",0,13,0,0.75,24.15,126
+4,0,0,0.75,0.75,1,0,"NaCl 0.75 mL",0,13,0,0.75,25.98,127
+4,0,0,1,0.75,0.5,0,"LCys 0.5 mL",0,13,0,0.75,18.39,128
+4,0,0,1,0.5,1,0,"Lower NaOH 0.5 mL",0,13,0,0.75,21.44,129
+4,0,0.25,1,0.75,1,0,"SDS 0.25 mL additive",0,13,0,0.75,15.72,130
+3.8,0,0,1,0.75,1,0,"Catalyst mass sweep",0,14,0,0.75,28.3,131
+4.2,0,0,1,0.75,1,0,"Catalyst mass sweep",0,14,0,0.75,27.73,132
+4.6,0,0,1,0.75,1,0,"Catalyst mass sweep",0,14,0,0.75,24.99,133
+4,0,0,1,0.5,1,0,"Base redistribution",0,14,0,1,21.03,134
+4,0,0,1,1.25,1,0,"Base redistribution",0,14,0,0.25,15.8,135
+4,0,0,0.75,0.5,1,0,"Ionic-strength × base coupling",0,14,0,1,20.45,136
+4,0,0,1.25,0.5,1,0,"Ionic-strength × base coupling",0,14,0,1,20.74,137
+4,0,0,1,0.75,0.75,0,"Scavenger fine-tune",0,14,0,0.75,26.07,138
+4,0,0,1,0.75,1.25,0,"Scavenger fine-tune",0,14,0,0.75,24.22,139
+4,0,0,0.75,1,1,0,"NaCl-NaOH synergy",0,14,0,0.75,21.17,140
+3.8,0,0,1,0.75,1,0,"Lower silicate 0.5 mL",0,15,0,0.5,27.3,141
+3.8,0,0,1,0.75,1,0,"Higher silicate 1.0 mL",0,15,0,1,26.27,142
+3.8,0,0,1.25,0.75,1,0,"NaCl window edges",0,15,0,0.5,27.11,143
+3.8,0,0,0.75,0.75,1,0,"NaCl window edges",0,15,0,0.75,26.07,144
+3.8,0,0,1,0.75,0.75,0,"L-Cys fine-tune",0,15,0,0.75,26.19,145
+3.8,0,0,1,0.75,1.25,0,"L-Cys fine-tune",0,15,0,0.75,23.82,146
+3.6,0,0,1,0.75,1,0,"Lower catalyst 3.6 mg sweep",0,15,0,0.5,26.57,147
+3.6,0,0,1,0.75,1,0,"Lower catalyst 3.6 mg sweep",0,15,0,1,25.61,148
+3.6,0,0,1.25,0.75,1,0,"Lower catalyst 3.6 mg sweep",0,15,0,0.75,26.86,149
+3.8,0,0,1,0.75,1,0,"Lower catalyst 3.6 mg sweep",0,15,0,0.25,24.15,150

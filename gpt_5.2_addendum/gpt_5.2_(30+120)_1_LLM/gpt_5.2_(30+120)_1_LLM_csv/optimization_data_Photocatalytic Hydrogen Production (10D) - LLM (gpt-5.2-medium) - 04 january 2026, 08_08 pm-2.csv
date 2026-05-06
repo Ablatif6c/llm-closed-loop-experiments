@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+3,0,0,0,0,0,0,"Baseline (no additives), mid P10",0,1,0,0,1.93,1
+5,0,0,0,0,0,0,"Baseline (no additives), high P10",0,2,0,0,1.93,2
+1,0,0,0,0,0,0,"Baseline (no additives), low P10",0,3,0,0,1.18,3
+4,0,0,0,0.5,0,0,"Mild NaOH alkalinity",0,4,0,0,2.63,4
+4,0,0,0,1,0,0,"Moderate NaOH alkalinity",0,5,0,0,2.06,5
+4,0,0,0,2,0,0,"High NaOH alkalinity stress test",0,6,0,0,0.65,6
+4,0,0,0,0,0,0,"Mild sodium disilicate (base + dispersant)",0,7,0,0.5,2.61,7
+4,0,0,0,0,0,0,"Moderate sodium disilicate",0,8,0,1,3.1,8
+4,0,0,0,0,0,0,"High sodium disilicate stress test",0,9,0,2,3.36,9
+3,0,0,0.5,0,0,0,"Low ionic strength (NaCl)",0,10,0,0,2.06,10
+3,0,0,1,0,0,0,"Moderate ionic strength (NaCl)",0,11,0,0,2.13,11
+3,0,0,0.5,0.5,0,0,"NaCl + mild NaOH interaction",0,12,0,0,3.26,12
+3,0,0,0.5,0,0,0,"NaCl + mild silicate interaction",0,13,0,0.5,3.06,13
+3,0.5,0,0,0,0,0,"Low PVP dispersant",0,14,0,0,1.78,14
+3,1,0,0,0,0,0,"Moderate PVP dispersant",0,15,0,0,1.04,15
+3,0.5,0,0,0.5,0,0,"PVP + mild NaOH synergy",0,16,0,0,3.24,16
+3,0.5,0,0,0,0,0,"PVP + mild silicate synergy",0,17,0,0.5,2.02,17
+3,0,0.25,0,0,0,0,"Very low SDS probe",0,18,0,0,1.43,18
+3,0,0.5,0,0,0,0,"Low SDS (higher) probe",0,19,0,0,0.82,19
+3,0,0.25,0,0.5,0,0,"SDS + mild NaOH interaction",0,20,0,0,2.05,20
+3,0,0,0,0,0.25,0,"Low L-cysteine hole scavenger",0,21,0,0,2.97,21
+3,0,0,0,0,0.5,0,"Moderate L-cysteine",0,22,0,0,4.12,22
+3,0,0,0,0,1,0,"High L-cysteine stress test",0,23,0,0,5.36,23
+3,0,0,0,0.5,0.25,0,"L-cysteine + mild NaOH synergy",0,24,0,0,4.67,24
+3,0,0,0,0,0.25,0,"L-cysteine + mild silicate synergy",0,25,0,0.5,4.33,25
+3,0,0,0,0,0,0,"Low methylene blue sensitization",0,26,0.25,0,0.44,26
+3,0,0,0,0,0,0,"Low rhodamine B sensitization",0.25,27,0,0,0.49,27
+3,0,0,0,0,0,0.25,"Low Acid Red 87 sensitization",0,28,0,0,0.92,28
+3,0,0,0,0.5,0,0,"Methylene blue + mild NaOH interaction",0,29,0.25,0,0.61,29
+3,0.5,0,0,0,0,0,"Rhodamine B + PVP co-stabilization",0.25,30,0,0,0.44,30
+3,0,0,0,0,2,0,"Increase LCysteine beyond 1.0 mL (test if monotonic gain continues)",0,31,0,0,5.59,31
+4,0,0,0,0,1,0,"LCysteine + sodium disilicate synergy with slightly higher P10",0,32,0,0.5,6.46,32
+4,0,0,0,0,1.5,0,"Push LCysteine higher at fixed silicate (find cysteine optimum in the silicate-stabilized regime)",0,33,0,0.5,7.17,33
+4,0,0,0,0,1,0,"Increase sodium disilicate at fixed LCysteine (optimize dispersion/pH without NaOH)",0,34,0,1,8.49,34
+4,0,0,0,0,1.5,0,"Cysteine-limited at optimal silicate: increase LCysteine to 1.5 mL",0,35,0,1,9.51,35
+4,0,0,0,0,2,0,"Probe for rollover/plateau: increase LCysteine to 2.0 mL at silicate=1.0",0,36,0,1,8.7,36
+4.4,0,0,0,0,1.5,0,"Increase P10 mass in the current best additive regime",0,37,0,1,9.11,37
+4,0,0,0,0,1.5,0,"Fine-tune sodium disilicate near 1.0 mL at the cysteine optimum",0,38,0,1.25,10.12,38
+4,0,0,0,0,1.5,0,"Higher silicate at cysteine optimum (dispersion/pH synergy)",0,39,0,1.75,10.51,39
+4,0,0,0,0,1.75,0,"Joint increase of cysteine and silicate (test positive interaction region)",0,40,0,2,10.71,40
+4,0,0,0,0,2,0,"Extend silicate above 2.0 mL at higher LCysteine (interaction maximum search)",0,41,0,2.5,11.56,41
+4,0,0,0,0,2.25,0,"Extend silicate above 2.0 mL at higher LCysteine (interaction maximum search)",0,42,0,2.75,11.23,42
+4,0,0,0,0,2,0,"Fine-tune silicate near the apparent maximum (2.25–2.5 mL) at LCysteine=2.0",0,43,0,2.25,11.04,43
+4.2,0,0,0,0,2,0,"Test whether slightly higher catalyst loading boosts HER in the best additive regime",0,44,0,2.5,11.64,44
+5,0,0,0,0,2,0,"Higher catalyst loading (P10) boosts HER in the cysteine–silicate optimum regime",0,45,0,2.5,11.02,45
+5,0,0,0,0,2,0,"Silicate optimum shifts upward at higher P10 (maintaining LCysteine=2.0)",0,46,0,2.75,11.29,46
+4.2,0,0,0,0,2,0,"Local optimum in silicate shifts upward at P10=4.2",0,47,0,2.75,11.69,47
+4.4,0,0,0,0,2,0,"Catalyst loading optimum near 4.2–4.4 mg at fixed LCys–silicate",0,48,0,2.5,11.61,48
+4.2,0,0,0,0,2,0,"Push silicate slightly higher at fixed LCys (pH/dispersion optimum may be >2.75 mL)",0,49,0,3,11.11,49
+4.2,0,0,0.25,0,2,0,"Micro-ionic-strength tweak at the current best composition",0,50,0,2.75,11.7,50
+4.6,0,0,0.25,0,2,0,"Increase P10 slightly above 4.2 mg at best LCys–silicate–NaCl composition",0,51,0,2.75,11.61,51
+4.2,0,0,0.5,0,2,0,"Test stronger ionic-strength effect by increasing NaCl while staying near silicate optimum",0,52,0,2.5,11.03,52
+4.2,0,0,0.25,0.25,2,0,"Add mild NaOH to tune pH independently of silicate dispersion (0.25 mL NaOH)",0,53,0,2.5,12.11,53
+4.2,0,0,0.25,0.5,2,0,"Test stronger alkalinity shift at fixed NaCl (0.5 mL NaOH)",0,54,0,2.25,10.39,54
+4.4,0,0,0.25,0.25,2,0,"NaOH-enabled catalyst-loading optimum may shift slightly upward",0,55,0,2.5,11.98,55
+4.2,0,0,0,0.25,2,0,"Silicate–NaOH synergy with reduced ionic strength (remove NaCl)",0,56,0,2.75,12.36,56
+4.4,0,0,0,0.25,2,0,"Slightly higher P10 boosts the NaOH-enabled optimum",0,57,0,2.75,12.31,57
+4.2,0,0,0,0.5,1.5,0,"Higher silicate with higher NaOH may shift optimum to lower LCysteine",0,58,0,3,14.75,58
+4.8,0,0,0,0.5,1.5,0,"Increase P10 at current best chemistry",0,59,0,3,13.86,59
+4.8,0,0,0,0.75,1.5,0,"Probe higher NaOH ridge with silicate tradeoff",0,60,0,2.75,13.64,60
+4.4,0,0,0,0.5,1.5,0,"Slightly higher P10 improves HER at the new best (high silicate/high NaOH) composition",0,61,0,3,14.56,61
+4.2,0,0,0,0.75,1.5,0,"There is a NaOH–silicate ridge at P10=4.2 where slightly higher NaOH (0.75) with slightly lower silicate (2.75) outperforms the current best",0,62,0,2.75,14.18,62
+4.2,0,0,0,1,2,0,"High-NaOH / lower-silicate compensation ridge",0,63,0,2,10.85,63
+5,0,0,0,1,1.75,0,"Catalyst-loading optimum may shift upward under higher NaOH",0,64,0,2.25,12.14,64
+4.2,0,0,0,0.5,1.25,0,"Push silicate above 3.0 mL with small LCysteine reduction (keep NaOH=0.5)",0,65,0,3.25,14.64,65
+4.2,0,0,0,0.75,0.75,0,"High-silicate / moderately higher NaOH ridge (re-balance scavenger)",0,66,0,3.5,11.02,66
+4.2,0,0,0,0.5,1,0,"Push silicate to 3.5 mL while holding NaOH at 0.5 (avoid over-alkalinity)",0,67,0,3.5,14.4,67
+4.2,0,0,0,0.75,1.25,0,"NaOH–LCys trade-off at fixed silicate=3.0 mL (test ridge curvature near optimum)",0,68,0,3,14.15,68
+4.2,0,0,0,0.25,1.75,0,"Lower-NaOH / higher-scavenger compensation at fixed high silicate",0,69,0,3,13.53,69
+4.2,0,0,0,0.25,1.5,0,"Lower-NaOH / higher-silicate compensation at fixed scavenger",0,70,0,3.25,14.01,70
+4.2,0,0,0.25,0.5,1.5,0,"Micro-ionic-strength boost in the high-HER ridge",0,71,0,2.75,14.36,71
+4.2,0,0,0,0.5,0.75,0,"Test higher silicate boundary at fixed NaOH=0.5",0,72,0,3.75,13.34,72
+4.2,0,0,0.25,0.5,1.25,0,"Micro-ionic-strength boost at slightly reduced LCysteine",0,73,0,3,14.55,73
+4.2,0,0,0,0.5,1.25,0,"Micro-ionic-strength boost at slightly reduced LCysteine",0,74,0,3,14.99,74
+4.2,0,0,0,0.5,1,0,"LCysteine optimum slightly below 1.25 mL at fixed NaOH=0.5 and silicate=3.0",0,75,0,3,14.4,75
+4,0,0,0,0.5,1.25,0,"Catalyst loading optimum may be slightly below 4.2 mg at the current best chemistry",0,76,0,3,14.99,76
+3.8,0,0,0,0.5,1.25,0,"Slightly lower P10 reduces optical shielding at optimum chemistry",0,77,0,3,14.89,77
+4,0,0,0,0.5,1.25,0,"Fine-tune silicate upward at fixed LCys/NaOH to probe ridge curvature",0,78,0,3.25,14.6,78
+4,0,0,0,0.5,1.25,0,"Silicate slightly below 3.0 may be optimal at LCys=1.25, NaOH=0.5",0,79,0,2.75,14.76,79
+4,0,0,0,0.5,1.5,0,"At P10=4.0 mg, LCysteine optimum may shift upward to 1.5 mL at fixed NaOH=0.5 and silicate=3.0",0,80,0,3,14.82,80
+4,0,0,0.25,0.5,1.25,0,"Use remaining volume for mild ionic strength boost",0,81,0,3,14.52,81
+3.6,0,0,0,0.5,1,0,"Higher silicate dispersion with lower P10 to reduce optical shielding",0,82,0,3.5,13.76,82
+3.6,0,0,0,0.5,1.25,0,"Lower P10 reduces optical shielding at the NaOH–silicate optimum",0,83,0,2.75,14.54,83
+3.6,0,0,0,0.5,1.25,0,"Lower P10 reduces optical shielding at the NaOH–silicate optimum",0,84,0,2.5,14.14,84
+4,0.25,0,0,0.5,1.25,0,"Micro-PVP dispersion boost at the ridge maximum",0,85,0,3,10.77,85
+4,0,0.25,0,0.5,1.25,0,"Micro-SDS wetting/charge-screening boost at the ridge maximum",0,86,0,3,9.48,86
+4.4,0,0,0,0.5,1.25,0,"Catalyst-loading improvement at fixed optimal chemistry",0,87,0,3,14.86,87
+4,0,0,0.25,0.5,1.25,0,"Ionic-strength rescue at slightly lower silicate",0,88,0,2.75,14.4,88
+4,0,0,0,0.5,1.5,0,"Cysteine–silicate compensation at fixed mild NaOH (ridge search)",0,89,0,2.75,15.06,89
+4,0,0,0,0.5,1.75,0,"Cysteine–silicate compensation at fixed mild NaOH (ridge search)",0,90,0,2.75,14.4,90
+3.8,0,0,0,0.5,1.5,0,"Catalyst-loading optimum shifts at the new best LCys–silicate–NaOH composition",0,91,0,2.75,15.14,91
+4.2,0,0,0,0.5,1.5,0,"Catalyst-loading optimum shifts at the new best LCys–silicate–NaOH composition",0,92,0,2.75,14.87,92
+3.8,0,0,0,0.5,1.5,0,"Silicate bracket at improved P10 (high end, full 5 mL)",0,93,0,3,14.77,93
+3.8,0,0,0,0.5,1.5,0,"Silicate bracket at improved P10 (low end)",0,94,0,2.5,14.84,94
+3.6,0,0,0,0.5,1.5,0,"Lower P10 reduces optical shielding at the current optimum chemistry",0,95,0,2.75,15.09,95
+3.8,0,0,0,0.5,1.75,0,"LCysteine–silicate compensation at fixed NaOH=0.5 (shift ridge to lower silicate)",0,96,0,2.5,14.21,96
+3.4,0,0,0,0.5,1.5,0,"Lower P10 reduces optical shielding at the established NaOH–LCys–silicate ridge",0,97,0,2.75,14.91,97
+3.2,0,0,0,0.5,1.5,0,"Lower P10 reduces optical shielding at the established NaOH–LCys–silicate ridge",0,98,0,2.75,14.59,98
+3.8,0,0,0.25,0.5,1.5,0,"Micro-NaCl ionic-strength boost on the global optimum",0,99,0,2.75,14.62,99
+3.8,0,0,0.25,0.5,1.5,0,"Micro-NaCl ionic-strength boost on the global optimum",0,100,0,2.5,14.5,100
+3.4,0,0,0,0.75,1,0,"Higher-NaOH ridge (0.75 mL) with lower LCysteine and higher silicate may outperform 15.14",0,101,0,3.25,11.73,101
+3.6,0,0,0,0.75,1,0,"Higher-NaOH ridge (0.75 mL) with lower LCysteine and higher silicate may outperform 15.14",0,102,0,3,12.74,102
+3.2,0,0,0,0.5,1.5,0,"Lower P10 reduces optical shielding at silicate=3.0 (test P10=3.2 mg)",0,103,0,3,13.93,103
+3.4,0,0,0,0.5,1.5,0,"Slightly higher than 3.2 mg may be optimal at silicate=3.0 (test P10=3.4 mg)",0,104,0,3,14.32,104
+3.6,0,0,0,0.5,1.5,0,"At slightly reduced catalyst loading (P10=3.6), the silicate optimum may shift lower (2.50 mL) while keeping NaOH=0.5 and LCys=1.5",0,105,0,2.5,14.98,105
+3.8,0,0,0,0.5,1.25,0,"At P10=3.8, the LCysteine optimum may be lower (1.25 mL) at fixed silicate=2.75 and NaOH=0.5",0,106,0,2.75,14.7,106
+2.4,1.25,0.25,0,0.25,1.25,0,"Random",0.25,107,2,1.75,0,107
+4,0,0,0,0.5,1.5,0,"At slightly higher P10, slightly lower silicate (2.5 mL) improves light penetration while preserving dispersion",0,108,0,2.5,14.58,108
+3.8,0,0,0,0.25,1.5,0,"Lower NaOH (0.25 mL) at the current best LCys/silicate reduces over-alkalinity losses",0,109,0,2.75,14.44,109
+3.8,0,0,0,0.5,1.75,0,"LCysteine slightly higher (1.75 mL) may outperform at silicate=2.75, NaOH=0.5",0,110,0,2.75,14.54,110
+3.6,0,0,0,0.5,1.75,0,"LCysteine slightly higher (1.75 mL) may outperform at silicate=2.75, NaOH=0.5",0,111,0,2.75,14.58,111
+3.8,0,0,0,0.75,1.5,0,"NaOH–silicate compensation at P10≈3.8, LCys=1.5",0,112,0,2.5,14.16,112
+3.6,0,0,0,0.5,1.25,0,"Lower P10 to reduce optical shielding at silicate=3.0 ridge",0,113,0,3,14.68,113
+3.8,0,0,0,0.5,1.5,0,"Unexplored lower-silicate slice at NaOH=0.5 may exceed 15.14",0,114,0,2.25,14.02,114
+3.8,0,0,0,0.5,1.75,0,"Unexplored lower-silicate slice at NaOH=0.5 may exceed 15.14",0,115,0,2.25,12.46,115
+3.8,0,0,0,0.75,1.5,0,"Higher-NaOH at fixed silicate optimum",0,116,0,2.75,13.93,116
+3.8,0,0,0,0.5,1.25,0,"Silicate–cysteine compensation at NaOH=0.5",0,117,0,3.25,14.45,117
+3.6,0,0,0,0.5,1.5,0,"Silicate-3.0 peak at optimal P10 window",0,118,0,3,14.6,118
+3.6,0,0,0,0.5,1.75,0,"Cysteine–silicate compensation with 0.25 mL headroom",0,119,0,2.5,14.46,119
+3.8,0,0,0,0.5,1,0,"Lower LCysteine at silicate=2.75 improves kinetics (reduced over-coverage)",0,120,0,2.75,14.22,120
+3.8,0,0,0,0.5,1.25,0,"Coupled reduction of LCysteine and silicate maintains pH/dispersion while improving light penetration",0,121,0,2.5,14.26,121
+3.8,0,0,0,0.5,2,0,"Higher LCysteine (2.0 mL) with slightly lower silicate at NaOH=0.5 improves scavenging without over-alkalinity",0,122,0,2.5,11.73,122
+3.8,0,0,0.25,0.5,2,0,"Trace NaCl may stabilize charge screening in the high-LCys / lower-silicate regime",0,123,0,2.25,10.71,123
+3.8,0,0,0,0.5,1.5,0.25,"Trace AcidRed871 sensitization at the ridge maximum",0,124,0,2.75,6.27,124
+3.6,0,0,0.25,0.5,1.5,0,"Ionic-strength boost may be P10-dependent (test NaCl at P10=3.6)",0,125,0,2.75,14.57,125
+3.6,0,0,0.25,0.5,1.5,0,"Trace NaCl benefit at lower silicate (ionic-strength/dispersion tuning)",0,126,0,2.5,14.64,126
+3.8,0,0,0,0.25,1.5,0,"NaOH–silicate compensation to avoid hydroxide inhibition",0,127,0,3,14.55,127
+4.6,0,0,0,0.5,1.5,0,"Catalyst-loading bracketing at best solution chemistry (high P10)",0,128,0,2.75,14.24,128
+3,0,0,0,0.5,1.5,0,"Catalyst-loading bracketing at best solution chemistry (low P10)",0,129,0,2.75,14.17,129
+4.2,0,0,0,0.5,1.25,0,"Higher P10 needs slightly lower LCysteine at the silicate/NaOH optimum",0,130,0,2.75,14.7,130
+4.4,0,0,0,0.5,1.5,0,"Slightly higher P10 at the best liquid recipe may uncover a small catalyst-loading gain",0,131,0,2.75,14.59,131
+3.6,0,0,0,0.25,1.5,0,"Lower-NaOH relief at slightly lower P10 (keep silicate high)",0,132,0,2.75,14.46,132
+3.4,0,0,0,0.5,1.5,0,"Silicate reduction at lower P10 to improve light penetration",0,133,0,2.5,14.95,133
+4.4,0,0,0,0.5,1.25,0,"Higher P10 shifts optimum to lower LCysteine at fixed NaOH–silicate ridge",0,134,0,2.75,14.52,134
+4.6,0,0,0,0.5,1.25,0,"Higher P10 shifts optimum to lower LCysteine at fixed NaOH–silicate ridge",0,135,0,2.75,14.21,135
+3.6,0,0,0.5,0.5,1.5,0,"Higher ionic strength (NaCl=0.5) may reveal a narrow improvement when silicate is reduced to keep volume constant",0,136,0,2.5,13.02,136
+3.8,0,0,0.5,0.5,1.5,0,"Higher ionic strength (NaCl=0.5) may reveal a narrow improvement when silicate is reduced to keep volume constant",0,137,0,2.5,12.95,137
+3.2,0,0,0,0.5,1.25,0,"High-silicate / lower-cysteine ridge at NaOH=0.5 (full-volume)",0,138,0,3.25,13.44,138
+3.4,0,0,0,0.5,1.25,0,"High-silicate / lower-cysteine ridge at NaOH=0.5 (full-volume)",0,139,0,3.25,13.87,139
+4.2,0,0,0,0.5,1.5,0,"Higher P10 becomes beneficial when silicate is slightly reduced (2.5 mL) at the NaOH=0.5, LCys=1.5 ridge",0,140,0,2.5,14.25,140
+4.4,0,0,0,0.5,1.5,0,"Higher P10 becomes beneficial when silicate is slightly reduced (2.5 mL) at the NaOH=0.5, LCys=1.5 ridge",0,141,0,2.5,13.92,141
+3.8,0,0,0,0.25,1.5,0,"Lower NaOH compensated by higher silicate (maintain LCys)",0,142,0,3.25,13.94,142
+3.6,0,0,0,0.25,1.75,0,"Lower NaOH compensated by higher silicate (maintain LCys)",0,143,0,3,13.64,143
+3.4,0,0,0,0.5,1.25,0,"P10-dependent LCysteine optimum (lower LCys at lower P10)",0,144,0,2.75,14.28,144
+3.4,0,0,0,0.5,1.75,0,"P10-dependent LCysteine optimum (higher LCys at lower P10)",0,145,0,2.75,14.49,145
+3.8,0,0,0,0.5,1.25,0,"Reduced silicate (lower ionic strength/scattering) at optimal NaOH may improve HER",0,146,0,2.25,14.12,146
+3.8,0,0,0,0.75,1.25,0,"NaOH–silicate compensation ridge at lower LCys (alternative pH optimum)",0,147,0,3,13.55,147
+4,0,0,0.25,0.5,1.5,0,"Micro-NaCl may modestly improve charge screening on the best ridge at P10=4.0",0,148,0,2.75,14.55,148
+3.8,0,0,0.25,0.5,1.25,0,"Micro-NaCl may modestly improve charge screening on the best ridge at P10=4.0",0,149,0,2.75,14.3,149
+3.6,0,0,0,0.5,1.25,0,"Fill-to-5 mL silicate-increase at NaOH=0.5 (possible dispersion/pH sweet spot)",0,150,0,3.25,14.2,150

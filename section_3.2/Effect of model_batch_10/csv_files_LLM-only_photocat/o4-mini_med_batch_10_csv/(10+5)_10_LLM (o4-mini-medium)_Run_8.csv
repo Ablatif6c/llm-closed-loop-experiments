@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0,2,2,0,0,"High P10 + Medium Base/Salt",0,1,0,0,0.62,1
+4.8,0,0,2.5,1.5,0,0,"High P10 + Medium Base/Salt",0,1,0,0,1.61,2
+4.6,0,0,1.5,2.5,0,0,"High P10 + Medium Base/Salt",0,1,0,0,0.3,3
+4.8,0,0,2,2.5,0,0,"High P10 + Medium Base/Salt",0,1,0,0,0.22,4
+5,0,0,1,3,0,0,"High P10 + Medium Base/Salt",0,1,0,0,0.31,5
+3,0,0.5,0,0,1,0,"Dye + Scavenger Synergy",1,1,1,0,0,6
+3.2,0,0.5,0,0,1.25,0,"Dye + Scavenger Synergy",1,1,1,0,0,7
+3.4,0,0.5,0,0,1,0,"Dye + Scavenger Synergy",1,1,1.25,0,0,8
+3.6,0,0.5,0,0,1,0,"Dye + Scavenger Synergy",1.25,1,1,0,0,9
+3.8,0,0.5,0,0,1.25,0,"Dye + Scavenger Synergy",1,1,1.25,0,0,10
+3,0,0,0,0,0,0,"High Dye Sensitization",2,2,2,0,0,11
+3.2,0,0,0,0,0,0,"High Dye Sensitization",2,2,2,0,0,12
+3.4,0,0,0,0,0,0,"High Dye Sensitization",1.5,2,2.5,0,0,13
+3.6,0,0,0,0,0,0,"High Dye Sensitization",2.5,2,1.5,0,0,14
+3.8,0,0,0,0,0,0,"High Dye Sensitization",2,2,2,0,0,15
+3,0,1.5,0,2.5,0,0,"Surfactant + Base Synergy",0,2,0,0,0,16
+3.2,0,2,0,2,0,0,"Surfactant + Base Synergy",0,2,0,0,0,17
+3.4,0,1.5,0,2,0,0,"Surfactant + Base Synergy",0,2,0,0,0.01,18
+3.6,0,1,0,3,0,0,"Surfactant + Base Synergy",0,2,0,0,0.02,19
+3.8,0,2,0,1.5,0,0,"Surfactant + Base Synergy",0,2,0,0,0,20
+3,0,0,3,0,0,0,"High Ionic Strength",0,3,0,0,0.91,21
+3.2,0,0,3.5,0,0,0,"High Ionic Strength",0,3,0,0,0.76,22
+3.4,0,0,4,0,0,0,"High Ionic Strength",0,3,0,0,0.75,23
+3.6,0,0.5,3,0,0,0,"High Ionic Strength",0,3,0,0,0.43,24
+3.8,0,0.5,3.5,0,0,0,"High Ionic Strength",0,3,0,0,0.31,25
+3,0,0,0,3,0,0,"Strong Base Conditions",0,3,0,1,0.26,26
+3.2,0,0,0,3.5,0,0,"Strong Base Conditions",0,3,0,0.5,0.23,27
+3.4,0,0,0,4,0,0,"Strong Base Conditions",0,3,0,0,0.27,28
+3.6,0,0,0,2.5,0,0,"Strong Base Conditions",0,3,0,1,0.5,29
+3.8,0,0,0,3,0,0,"Strong Base Conditions",0,3,0,1.5,0.24,30
+3,0,0,0.75,0.75,0.75,0,"Balanced Mid-Range",0.75,4,0.75,0,0,31
+3.2,0,0,1,0.5,0.5,0,"Balanced Mid-Range",1,4,1,0,0,32
+3.4,0,0,0.5,1,1,0,"Balanced Mid-Range",0.5,4,0.5,0,0.03,33
+3.6,0,0,0.75,0.5,0.75,0,"Balanced Mid-Range",1,4,1,0,0,34
+3.8,0,0,0.75,1,1,0,"Balanced Mid-Range",0.5,4,0.75,0,0.01,35
+2,0,0.5,0,0,3,0,"Extreme Scavenger Dominance",0,4,0,0,0.94,36
+2.2,0,0.5,0,0,2.5,0,"Extreme Scavenger Dominance",0,4,0,0,1.03,37
+2.4,0,0,0,0,3,0,"Extreme Scavenger Dominance",0,4,0,0,5.28,38
+2.6,0,0,0,0,2.75,0,"Extreme Scavenger Dominance",0,4,0,0,5.22,39
+2.8,0,0.5,0,0,3,0,"Extreme Scavenger Dominance",0,4,0,0,1.09,40
+1,0,0,0,0,0,0,"Low P10 + High Dyes",2,5,2,0,0,41
+1.2,0,0,0,0,0,0,"Low P10 + High Dyes",2,5,2,0,0,42
+1.4,0,0,0,0,0,0,"Low P10 + High Dyes",2,5,2.5,0,0,43
+1.6,0,0,0,0,0,0,"Low P10 + High Dyes",2.5,5,2,0,0,44
+1.8,0,0,0,0,0,0,"Low P10 + High Dyes",2.25,5,2.25,0,0,45
+1,0,0.5,2.5,2,0,0,"Low Dyes + High Salt/Base",0,5,0,0,0.11,46
+1.2,0,0.5,2,2.5,0,0,"Low Dyes + High Salt/Base",0,5,0,0,0.1,47
+1.4,0,0,2.5,2.5,0,0,"Low Dyes + High Salt/Base",0,5,0,0,0.11,48
+1.6,0,1,2,2,0,0,"Low Dyes + High Salt/Base",0,5,0,0,0.03,49
+1.8,0,1,2.5,1.5,0,0,"Low Dyes + High Salt/Base",0,5,0,0,0.05,50
+2.2,0,0,0,0,2.5,0,"Fine‐Tune LCysteine–P10",0,6,0,0,4.74,51
+2.2,0,0,0,0,2.75,0,"Fine‐Tune LCysteine–P10",0,6,0,0,4.75,52
+2.2,0,0,0,0,3,0,"Fine‐Tune LCysteine–P10",0,6,0,0,5.05,53
+2.6,0,0,0,0,2.5,0,"Fine‐Tune LCysteine–P10",0,6,0,0,5.26,54
+2.6,0,0,0,0,3,0,"Fine‐Tune LCysteine–P10",0,6,0,0,5.53,55
+2.4,0,0,0,0.5,2.75,0,"Scavenger + Mild Alkalinity",0,6,0,0,9.42,56
+2.4,0,0,0,0.5,3,0,"Scavenger + Mild Alkalinity",0,6,0,0,10.23,57
+2.2,0,0,0,1,3,0,"Scavenger + Mild Alkalinity",0,6,0,0,15.77,58
+2.6,0,0,0,1,2.75,0,"Scavenger + Mild Alkalinity",0,6,0,0,14.32,59
+2.4,0,0,0,1,2.5,0,"Scavenger + Mild Alkalinity",0,6,0,0,12.44,60
+2.2,0,0,0,1.25,3,0,"Adjusted Alkalinity & Catalyst",0,7,0,0,16.27,61
+2,0,0,0,1.5,3,0,"Adjusted Alkalinity & Catalyst",0,7,0,0,14.61,62
+2.4,0,0,0,1.5,3,0,"Adjusted Alkalinity & Catalyst",0,7,0,0,14.31,63
+2.2,0,0,0,1.75,3,0,"Adjusted Alkalinity & Catalyst",0,7,0,0,12.1,64
+2.2,0,0,0,2,3,0,"Adjusted Alkalinity & Catalyst",0,7,0,0,10.2,65
+2.2,0,0,0,1,3,0,"Trace Dye & Dispersant Doping",0,7,0.25,0,1.72,66
+2.2,0.25,0,0,1,3,0,"Trace Dye & Dispersant Doping",0,7,0,0,11.34,67
+2.2,0,0.25,0,1,3,0,"Trace Dye & Dispersant Doping",0,7,0,0,10.06,68
+2.2,0,0,0,1,3,0,"Trace Dye & Dispersant Doping",0.25,7,0,0,2.68,69
+2.2,0,0,0,1,3,0.25,"Trace Dye & Dispersant Doping",0,7,0,0,6.98,70
+2.2,0,0,0,1,3,0,"Mixed Base Composition",0,8,0,0.25,16.56,71
+2.2,0,0,0,0.75,3,0,"Mixed Base Composition",0,8,0,0.5,14.27,72
+2.2,0,0,0,0.5,3,0,"Mixed Base Composition",0,8,0,0.75,12.16,73
+2.2,0,0,0,0.25,3,0,"Mixed Base Composition",0,8,0,1,10.03,74
+2.2,0,0,0,0,3,0,"Mixed Base Composition",0,8,0,1.25,7.68,75
+1.8,0,0,0,1.25,3,0,"Catalyst Loading Sweep",0,8,0,0,17.15,76
+2,0,0,0,1.25,3,0,"Catalyst Loading Sweep",0,8,0,0,16.77,77
+2.4,0,0,0,1.25,3,0,"Catalyst Loading Sweep",0,8,0,0,15.8,78
+2.6,0,0,0,1.25,3,0,"Catalyst Loading Sweep",0,8,0,0,15.46,79
+2.8,0,0,0,1.25,3,0,"Catalyst Loading Sweep",0,8,0,0,15.32,80
+1.8,0,0.25,0,1.25,3,0,"Surfactant/Ionic Additives",0,9,0,0,10.23,81
+1.8,0,0.5,0,1.25,3,0,"Surfactant/Ionic Additives",0,9,0,0,3.22,82
+1.8,0,0.75,0,1.25,3,0,"Surfactant/Ionic Additives",0,9,0,0,0.75,83
+1.8,0.25,0,0,1.25,3,0,"Surfactant/Ionic Additives",0,9,0,0,12.11,84
+1.8,0.5,0,0,1.25,3,0,"Surfactant/Ionic Additives",0,9,0,0,5.95,85
+1.8,0,0,0,1,3,0,"pH Fine-Tuning & Mixed-Base",0,9,0,0,17.44,86
+1.8,0,0,0,1.5,3,0,"pH Fine-Tuning & Mixed-Base",0,9,0,0,14.52,87
+1.8,0,0,0,1.75,3,0,"pH Fine-Tuning & Mixed-Base",0,9,0,0,11.76,88
+1.8,0,0,0,2,3,0,"pH Fine-Tuning & Mixed-Base",0,9,0,0,9.86,89
+1.8,0,0,0,1,3,0,"pH Fine-Tuning & Mixed-Base",0,9,0,0.5,18.33,90
+1.8,0,0.5,0,1,3,0,"SDS–Disilicate Synergy",0,10,0,0.5,3.28,91
+1.8,0,0.25,0,1,3,0,"SDS–Disilicate Synergy",0,10,0,0.75,10.01,92
+1.8,0,0.75,0,1,3,0,"SDS–Disilicate Synergy",0,10,0,0.25,0.76,93
+1.8,0,0.25,0,1.25,3,0,"SDS–Disilicate Synergy",0,10,0,0.5,10.15,94
+2,0,0.5,0,1,3,0,"SDS–Disilicate Synergy",0,10,0,0.5,3.36,95
+1.6,0,0,0,1,3,0,"SDS–Disilicate Synergy",0,10,0,0.5,18.9,96
+2,0,0,0,1.25,3,0,"SDS–Disilicate Synergy",0,10,0,0.5,16.58,97
+1.8,0,0,0,1,2.75,0,"SDS–Disilicate Synergy",0,10,0,0.5,17.26,98
+1.8,0,0,0,1,3.25,0,"SDS–Disilicate Synergy",0,10,0,0.5,15.43,99
+1.8,0,0,0,1,3,0,"SDS–Disilicate Synergy",0,10,0.25,0.5,1.77,100
+1.4,0,0,0,0.75,2.75,0,"Local Grid Around Optimum",0,11,0,0.5,14.56,101
+1.4,0,0,0,1,2.75,0,"Local Grid Around Optimum",0,11,0,0.5,17.3,102
+1.4,0,0,0,1,3,0,"Local Grid Around Optimum",0,11,0,0.5,19,103
+1.6,0,0,0,0.75,2.75,0,"Local Grid Around Optimum",0,11,0,0.5,14.69,104
+1.6,0,0,0,1.25,2.75,0,"Local Grid Around Optimum",0,11,0,0.5,16.26,105
+1.4,0,0,0,1,3.25,0,"Local Grid Around Optimum",0,11,0,0.5,15.57,106
+2,0,0,0,0.75,2.75,0,"Local Grid Around Optimum",0,11,0,0.5,14.26,107
+2,0,0,0,1,3,0,"Local Grid Around Optimum",0,11,0,0.5,17.48,108
+2,0,0,0,1,2.75,0,"Local Grid Around Optimum",0,11,0,0.5,16.81,109
+1.6,0,0,0,1.25,3,0,"Local Grid Around Optimum",0,11,0,0.5,17.26,110
+1,0,0,0,1,3,0,"Lower Catalyst Loading",0,12,0,0.5,17.58,111
+1.2,0,0,0,1,3,0,"Lower Catalyst Loading",0,12,0,0.5,18.55,112
+1.4,0,0,0,1,3.5,0,"Fine-Tune Scavenger",0,12,0,0.5,11.1,113
+1.4,0,0,0,0.75,3,0,"Slightly Lower pH",0,12,0,0.5,15.67,114
+1.4,0.25,0,0,1,3,0,"Trace Dispersant Doping",0,12,0,0.5,13.23,115
+1.4,0.5,0,0,1,3,0,"Trace Dispersant Doping",0,12,0,0.5,6.45,116
+1.4,0,0,0.5,1,3,0,"Minimal Ionic Strength",0,12,0,0.5,15.8,117
+1.4,0.25,0,0.25,1,3,0,"Combined Dispersant and Salt",0,12,0,0.5,13.06,118
+1.4,0,0,0,1,3,0,"Increased Disilicate",0,12,0,0.75,16.9,119
+1.4,0,0,0,1,3,0,"Increased Disilicate",0,12,0,1,14.36,120
+1.4,0,0,0,1,3,0,"Mixed‐Base Ratio Optimization",0,13,0,0,18.19,121
+1.4,0,0,0,1,3,0,"Mixed‐Base Ratio Optimization",0,13,0,0.25,19.62,122
+1.2,0,0,0,1,3,0,"Catalyst Loading Sweep",0,13,0,0.25,19.2,123
+1.6,0,0,0,1,3,0,"Catalyst Loading Sweep",0,13,0,0.25,19.4,124
+1.2,0,0,0,1,3,0,"Catalyst Loading Sweep",0,13,0,0.75,16.4,125
+1.6,0,0,0,1,3,0,"Catalyst Loading Sweep",0,13,0,0.75,17.02,126
+1.4,0,0,0,0.5,3,0,"Edge pH Extremes",0,13,0,0.5,11.21,127
+1.4,0,0,0,1.5,3,0,"Edge pH Extremes",0,13,0,0.5,12.92,128
+1.4,0,0,0,1.25,3,0,"Edge pH Extremes",0,13,0,0.5,17.12,129
+1.4,0,0,0,0.25,3,0,"Edge pH Extremes",0,13,0,0.75,7.88,130
+1.2,0,0,0,0.5,3,0,"P10–pH Fine Grid",0,14,0,0.25,10.68,131
+1.2,0,0,0,1.5,3,0,"P10–pH Fine Grid",0,14,0,0.25,13.22,132
+1.4,0,0,0,0.5,3,0,"P10–pH Fine Grid",0,14,0,0.25,10.97,133
+1.4,0,0,0,1.5,3,0,"P10–pH Fine Grid",0,14,0,0.25,13.82,134
+1.6,0,0,0,0.5,3,0,"P10–pH Fine Grid",0,14,0,0.25,11.1,135
+1.6,0,0,0,1.5,3,0,"P10–pH Fine Grid",0,14,0,0.25,14.22,136
+1.4,0,0,0,0.75,2.75,0,"LCysteine–pH Interaction",0,14,0,0.25,14.38,137
+1.4,0,0,0,1.25,2.75,0,"LCysteine–pH Interaction",0,14,0,0.25,16.46,138
+1.4,0,0,0,0.75,3.25,0,"LCysteine–pH Interaction",0,14,0,0.25,14,139
+1.4,0,0,0,1.25,3.25,0,"LCysteine–pH Interaction",0,14,0,0.25,14.98,140
+1.2,0,0,0,0.75,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,15.49,141
+1.2,0,0,0,1.25,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,17.36,142
+1.6,0,0,0,0.75,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,15.6,143
+1.6,0,0,0,1.25,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,18.05,144
+1.8,0,0,0,1,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,18.66,145
+1,0,0,0,1,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,18.21,146
+2,0,0,0,1,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,17.62,147
+1.4,0,0,0.25,1,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,18.94,148
+1.4,0,0.25,0,1,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,10.62,149
+1.4,0.25,0,0,1,3,0,"Final Fine-Tuning & Trace Additives",0,15,0,0.25,13.44,150

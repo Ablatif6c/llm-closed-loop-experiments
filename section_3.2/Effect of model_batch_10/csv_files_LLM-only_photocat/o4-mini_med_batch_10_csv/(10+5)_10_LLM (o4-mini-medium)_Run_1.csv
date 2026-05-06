@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4.8,0.25,0,0.25,0.25,0.25,1,"High P10 & Dye-Heavy",1,1,1,0.25,0,1
+4.8,0.5,0.25,0.25,0.25,0.25,1,"High P10 & Dye-Heavy",0.5,1,1,0.25,0.01,2
+4.8,0.25,0.25,0.25,0.25,0.5,0.5,"High P10 & Dye-Heavy",1,1,1,0,0,3
+4.8,0.25,0.25,0.5,0.25,0.25,1,"High P10 & Dye-Heavy",1,1,0.5,0,0,4
+4.8,0,0.5,0,0.5,0,1,"High P10 & Dye-Heavy",1,1,1,0,0,5
+4.8,1,1,0.25,0.25,1,0.25,"High P10 & Donor-Rich",0,1,0,0.25,0.47,6
+4.8,0.5,1,0.25,0.25,1.5,0,"High P10 & Donor-Rich",0,1,0,0,0.59,7
+4.8,0.5,0.5,0.5,0.5,1,0.5,"High P10 & Donor-Rich",0.5,1,0,0,0.08,8
+4.8,0.5,1,0.5,0.25,1,0,"High P10 & Donor-Rich",0,1,0,0.25,1.29,9
+4.8,1,1.5,0.25,0.5,0.5,0.25,"High P10 & Donor-Rich",0,1,0,0,0.11,10
+3,0,0.25,0.25,2.5,0.25,0.5,"Moderate P10 & Alkaline",0,2,0.5,0.5,0,11
+3,0.25,0,0.5,2,0.5,0,"Moderate P10 & Alkaline",0.5,2,0,0.5,0.05,12
+3,0.5,0.25,0.25,1.5,0,0.5,"Moderate P10 & Alkaline",0.5,2,0.5,0,0.01,13
+3,0.5,0.25,0.5,2.5,0.5,0,"Moderate P10 & Alkaline",0,2,0.5,0.25,0.01,14
+3,0.5,0,0.25,1,0.25,0.5,"Moderate P10 & Alkaline",0.5,2,0,0.5,0.09,15
+3,0.25,0.25,1.5,0.25,0.5,0.25,"Moderate P10 & Ionic Strength",0.25,2,0.25,0,0.24,16
+3,0.25,0.25,0.5,0.5,0,1,"Moderate P10 & Ionic Strength",0,2,0,0.5,0.15,17
+3,0,0,1,0.25,1,0,"Moderate P10 & Ionic Strength",1,2,0.5,0,0,18
+3,0.25,0,1,0.5,0.25,0.5,"Moderate P10 & Ionic Strength",0.25,2,0.5,0.25,0.09,19
+3,0.25,0.5,0.5,0.5,0,0,"Moderate P10 & Ionic Strength",0.5,2,1,0,0.01,20
+2,0.5,0,0.5,0.5,0.5,0.5,"Low P10 & Balanced Mix",0.5,3,0.5,0,0.07,21
+2,1,0,0,0.5,1,1,"Low P10 & Balanced Mix",0,3,0,1,0.07,22
+2,1,0,0.5,0.5,0.5,0,"Low P10 & Balanced Mix",0.5,3,1,0,0.01,23
+2,0.5,0.5,0,1,0.5,0.5,"Low P10 & Balanced Mix",0.5,3,0.5,0.5,0.02,24
+2,0.5,0.5,0.5,0,1,0,"Low P10 & Balanced Mix",0.5,3,0.5,0,0.01,25
+3,0.5,0.5,0.5,0.5,0.5,0.5,"Balanced Multi-Factor",0.5,3,0.5,0,0.03,26
+3,1,0.5,0,1,1,0,"Balanced Multi-Factor",0.5,3,0.5,0.5,0.01,27
+3,0.5,0.5,0.5,1,0,0.5,"Balanced Multi-Factor",0,3,0.5,0.5,0.04,28
+3,0.5,1,0.5,0.5,0.5,0,"Balanced Multi-Factor",0.5,3,0,0.5,0.08,29
+3,0,0.5,1,0.5,0.5,0.5,"Balanced Multi-Factor",0.5,3,0,1,0.1,30
+4.8,0,0.25,0.25,3,0.25,0,"High P10 & High pH",0.25,4,0,0,0.17,31
+4.8,0,0.25,0,2.5,0,0.25,"High P10 & High pH",0,4,0.25,0,0.07,32
+4.8,0.25,0.25,0.25,3,0,0,"High P10 & High pH",0,4,0,0,0.3,33
+4.8,0.25,0,0.25,2,0,0.25,"High P10 & High pH",0.25,4,0.25,0,0.06,34
+4.8,0.25,0,0,2.5,0.25,0,"High P10 & High pH",0,4,0.25,0,0.22,35
+4.8,0.25,0.25,2,0.25,0.25,0.25,"High P10 & Ionic Strength",0.25,4,0.25,0,0.17,36
+4.8,0,0.5,2.5,0,0.25,0,"High P10 & Ionic Strength",0,4,0,0,0.93,37
+4.8,0.25,0.25,1.5,0.25,0,0.5,"High P10 & Ionic Strength",0,4,0.5,0,0.1,38
+4.8,0,0.25,2,0.25,0,0.25,"High P10 & Ionic Strength",0.25,4,0,0,0.39,39
+4.8,0.25,0.25,1,0.25,0,0,"High P10 & Ionic Strength",0.5,4,0.5,0,0.01,40
+1,0,0,0.25,0,0,1,"Low P10 & Dye-Heavy",1,5,1,0,0,41
+1,0,0,0,0.25,0,1,"Low P10 & Dye-Heavy",1,5,1,0,0,42
+1,0,0,0.5,0.25,0,0.5,"Low P10 & Dye-Heavy",1,5,1,0,0,43
+1,0,0,0.25,0.25,0,1,"Low P10 & Dye-Heavy",1,5,0.5,0,0,44
+1,0,0,0.25,0,0,0.5,"Low P10 & Dye-Heavy",1,5,0.75,0,0.01,45
+1,0.5,1,0.25,0.25,1.5,0,"Low P10 & Donor-Rich",0,5,0,0,0.25,46
+1,0.5,1,0.5,0.25,1,0,"Low P10 & Donor-Rich",0,5,0,0,0.38,47
+1,0.25,1,0.25,0.5,1.5,0.25,"Low P10 & Donor-Rich",0,5,0,0,0.22,48
+1,0.25,1,0.5,0,1,0,"Low P10 & Donor-Rich",0,5,0.25,0,0.14,49
+1,0,1,0.25,0,2,0,"Low P10 & Donor-Rich",0,5,0,0,0.11,50
+4.8,0.5,1,0.5,0,1,0,"pH Fine-Tuning",0,6,0,0.25,0.96,51
+4.8,0.5,1,0.5,0.5,1,0,"pH Fine-Tuning",0,6,0,0.25,1.43,52
+4.8,0.5,1,0.5,0.75,1,0,"pH Fine-Tuning",0,6,0,0.25,1.29,53
+4.8,0.5,1,0.5,1,1,0,"pH Fine-Tuning",0,6,0,0.25,0.96,54
+4.8,0.5,1,0.5,1.25,1,0,"pH Fine-Tuning",0,6,0,0.25,0.62,55
+4.8,0.5,1,0,0.25,1,0,"Ionic Strength Tuning",0,6,0,0.25,0.98,56
+4.8,0.5,1,0.25,0.25,1,0,"Ionic Strength Tuning",0,6,0,0.25,1.16,57
+4.8,0.5,1,0.75,0.25,1,0,"Ionic Strength Tuning",0,6,0,0.25,1.34,58
+4.8,0.5,1,1,0.25,1,0,"Ionic Strength Tuning",0,6,0,0.25,1.29,59
+4.8,0.5,1,1.25,0.25,1,0,"Ionic Strength Tuning",0,6,0,0.25,1.16,60
+4.8,0.5,1,0.75,0.5,1,0,"MethyleneBlue Sensitization",0,7,0.25,0.25,0.25,61
+4.8,0.5,1,0.75,0.5,1,0,"MethyleneBlue Sensitization",0,7,0.5,0.25,0.03,62
+4.8,0.5,1,0.75,0.5,1,0,"MethyleneBlue Sensitization",0,7,0.75,0.25,0.01,63
+4.8,0.5,1,0.75,0.5,1,0,"MethyleneBlue Sensitization",0,7,1,0.25,0,64
+4.8,0.5,1,0.75,0.5,1,0,"MethyleneBlue Sensitization",0,7,1.25,0,0,65
+4.8,0.5,1,0.75,0.5,1,0,"RhodamineB1 Sensitization",0.25,7,0,0.25,0.36,66
+4.8,0.5,1,0.75,0.5,1,0,"RhodamineB1 Sensitization",0.5,7,0,0.25,0.05,67
+4.8,0.5,1,0.75,0.5,1,0,"RhodamineB1 Sensitization",0.75,7,0,0.25,0.1,68
+4.8,0.5,1,0.75,0.5,1,0,"RhodamineB1 Sensitization",1,7,0,0.25,0.03,69
+4.8,0.5,1,0.75,0.5,1,0,"RhodamineB1 Sensitization",1.25,7,0,0,0,70
+4.8,0.5,1,0.75,0.5,1,0,"Synergistic pH-Ionic Optimization",0,8,0,0.25,1.49,71
+4.8,0.5,1,1,0.5,1,0,"Synergistic pH-Ionic Optimization",0,8,0,0.25,1.43,72
+4.8,0.5,1,0.75,0.75,1,0,"Synergistic pH-Ionic Optimization",0,8,0,0.25,1.33,73
+4.8,0.5,1,1,0.75,1,0,"Synergistic pH-Ionic Optimization",0,8,0,0.25,1.29,74
+4.8,0.5,0.5,0.75,0.5,1,0,"Surfactant Tuning",0,8,0,0.25,5.32,75
+4.8,0.5,0.75,0.75,0.5,1,0,"Surfactant Tuning",0,8,0,0.25,3.16,76
+4.8,0.5,1,0.75,0.5,1,0,"Surfactant Tuning",0,8,0,0.25,1.49,77
+4.8,0.5,1.25,0.75,0.5,1,0,"Surfactant Tuning",0,8,0,0.25,0.48,78
+4.8,0.5,1.5,0.75,0.5,1,0,"Surfactant Tuning",0,8,0,0.25,0.23,79
+4.8,0.5,1.75,0.75,0.5,1,0,"Surfactant Tuning",0,8,0,0.25,0.21,80
+4.6,0.5,0.5,0.75,0.5,1,0,"P10 Variation",0,9,0,0.25,5.48,81
+5,0.5,0.5,0.75,0.5,1,0,"P10 Variation",0,9,0,0.25,5.11,82
+4.8,0.5,0.5,0.75,0.5,1.25,0,"LCysteine Enhancement",0,9,0,0.25,5.06,83
+4.8,0.5,0.5,0.75,0.5,1.5,0,"LCysteine Enhancement",0,9,0,0.25,4.66,84
+4.8,1,0.5,0.75,0.5,1,0,"PVP Enhancement",0,9,0,0.25,3.58,85
+4.8,1.5,0.5,0.75,0.5,1,0,"PVP Enhancement",0,9,0,0.25,1.28,86
+4.8,0.5,0.5,1,0.5,1,0,"Ionic Strength Increase",0,9,0,0.25,5.33,87
+4.8,0.5,0.5,1.25,0.5,1,0,"Ionic Strength Increase",0,9,0,0.25,5.08,88
+4.8,0.5,0.5,0.75,0,1,0,"NaOH Replacement with Silicate",0,9,0,0.5,3.22,89
+4.8,0.5,0.5,0.75,0,1,0,"NaOH Replacement with Silicate",0,9,0,1,2.87,90
+4.2,0.5,0.5,0.75,0.5,1,0,"P10 Fine Tuning",0,10,0,0.25,5.61,91
+4.4,0.5,0.5,0.75,0.5,1,0,"P10 Fine Tuning",0,10,0,0.25,5.58,92
+4.6,0.5,0.25,0.75,0.5,1,0,"Surfactant Tuning",0,10,0,0.25,11.62,93
+4.6,0.5,0.75,0.75,0.5,1,0,"Surfactant Tuning",0,10,0,0.25,3.36,94
+4.6,0.5,0.5,0.5,0.5,1,0,"Ionic Strength Refinement",0,10,0,0.25,5.18,95
+4.6,0.5,0.5,1,0.5,1,0,"Ionic Strength Refinement",0,10,0,0.25,5.5,96
+4.6,0.5,0.5,0.75,0.25,1,0,"pH Fine Tuning",0,10,0,0.25,4.65,97
+4.6,0.5,0.5,0.75,0.75,1,0,"pH Fine Tuning",0,10,0,0.25,5.35,98
+4.6,0.5,0.5,0.75,0.5,0.75,0,"Hole Scavenger Concentration",0,10,0,0.25,5.55,99
+4.6,0.5,0.5,0.75,0.5,1.25,0,"Hole Scavenger Concentration",0,10,0,0.25,5.19,100
+4.6,0.5,0,0.75,0.5,1,0,"Local Fine Tuning",0,11,0,0.25,17.6,101
+4.6,0.5,0.25,0.25,0.5,1,0,"Local Fine Tuning",0,11,0,0.25,9.93,102
+4.6,0.5,0.25,1.25,0.5,1,0,"Local Fine Tuning",0,11,0,0.25,11.42,103
+4.6,0.5,0.25,0.75,1,1,0,"Local Fine Tuning",0,11,0,0.25,9.58,104
+4.6,0.5,0.25,0.75,0,1,0,"Local Fine Tuning",0,11,0,0.25,6.06,105
+4.6,0.5,0.25,0.75,0.5,1.5,0,"Local Fine Tuning",0,11,0,0.25,10.9,106
+4.6,0.5,0.5,0.25,0.5,1,0,"Local Fine Tuning",0,11,0,0.25,4.65,107
+4.6,0.5,0.5,1.25,0.5,1,0,"Local Fine Tuning",0,11,0,0.25,5.23,108
+4.6,0.5,0,0.75,0.25,1.5,0,"Local Fine Tuning",0,11,0,0.25,12.4,109
+4.6,0.5,1,0.75,0.5,1,0,"Local Fine Tuning",0,11,0,0.25,1.58,110
+4.6,0.5,0,1,0.5,1,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,17.81,111
+4.6,0.5,0,1.25,0.5,1,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,17.12,112
+4.6,0.5,0,0.5,0.5,1,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,16.66,113
+4.6,0.5,0,0.75,0.25,1,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,13.67,114
+4.6,0.5,0,0.75,0.75,1,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,17.53,115
+4.6,0.5,0,1,0.25,1.5,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,11.75,116
+4.6,0.5,0,0.5,0.75,1.5,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,16.58,117
+4.6,0.5,0,1.25,0.25,1,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,13.43,118
+4.6,0.5,0,0.75,0.5,1,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0.25,0.25,2.4,119
+4.6,0.5,0,1,0.5,1.5,0,"Local fine-tuning of ionic strength, pH, hole scavenger, and sensitizer",0,12,0,0.25,15.22,120
+4.6,0.25,0,1,0.5,1,0,"Baseline Replication",0,13,0,0.25,17.71,121
+4.6,0.75,0,1,0.5,1,0,"PVP Variation",0,13,0,0.25,17.81,122
+4.6,1,0,1,0.5,1,0,"PVP Variation",0,13,0,0.25,12.14,123
+4.6,0.5,0,1,0.5,0.75,0,"Hole Scavenger Variation",0,13,0,0.25,17.8,124
+4.6,0.5,0,1,0.5,1.25,0,"Hole Scavenger Variation",0,13,0,0.25,16.33,125
+4.6,0.5,0,1,0.5,1,0,"Silicate Base Variation",0,13,0,0,16.14,126
+4.6,0.5,0,1,0.5,1,0,"Silicate Base Variation",0,13,0,0.5,18.38,127
+4.6,0.75,0,1,0.5,0.75,0,"Combined Moderate Variation",0,13,0,0.25,18.25,128
+4.6,0.75,0,1,0.5,1.25,0,"Combined Moderate Variation",0,13,0,0.25,15.23,129
+4.6,1,0,1,0.5,1.25,0,"Combined Moderate Variation",0,13,0,0.25,10.35,130
+5,0.5,0,1,0.5,1,0,"Max P10 & Scan Sodium Disilicate",0,14,0,0.5,17.82,131
+5,0.5,0,1,0.5,1,0,"Max P10 & Scan Sodium Disilicate",0,14,0,0.75,17.28,132
+5,0.5,0,1,0.5,1,0,"Trace Dye Sensitization",0,14,0.25,0.5,2.38,133
+5,0.5,0,1,0.5,1,0.25,"Trace Dye Sensitization",0,14,0,0.5,7.99,134
+5,0.25,0,1,0.5,1,0,"PVP Concentration Sweep",0,14,0,0.75,18.12,135
+5,0.75,0,1,0.5,1,0,"PVP Concentration Sweep",0,14,0,0.75,16.02,136
+5,0.5,0.25,1,0.5,1,0,"Low SDS Reintroduction",0,14,0,0.5,11.64,137
+5,0.5,0,1.25,0.5,1,0,"Fine‐Tune Electrolyte & Scavenger",0,14,0,0.5,16.94,138
+5,0.5,0,0.75,0.75,1,0,"Fine‐Tune Electrolyte & Scavenger",0,14,0,0.5,17.82,139
+5,0.5,0,1,0.5,1.25,0,"Fine‐Tune Electrolyte & Scavenger",0,14,0,0.5,16.44,140
+5,0.5,0,1,0.5,1.5,0,"Max LCysteine at Full P10",0,15,0,0.5,15.09,141
+5,0.5,0.5,1,0.5,1,0,"Surfactant Boost at Full P10",0,15,0,0.5,5.13,142
+5,0.5,0.25,1,0.5,1,0.25,"AcidRed Sensitizer Test",0,15,0,0.5,5.97,143
+5,0.5,0.25,1,0.5,1,0,"MethyleneBlue Sensitizer",0,15,0.25,0.5,1.82,144
+5,0.5,0.25,1,0.5,1,0,"RhodamineB1 Probe",0.25,15,0,0.5,2.38,145
+4.8,0.5,0,1.25,1,1,0,"High Alkalinity & Salt",0,15,0,0.5,14.02,146
+4.8,0.5,0.25,1.25,0.75,1,0,"Salt & Disilicate Increase",0,15,0,0.75,11.15,147
+4.6,0,0,1,0.5,1,0,"No PVP Control",0,15,0,0.5,19.25,148
+4.6,1,0.5,1,0.5,1,0,"High PVP Dispersion",0,15,0,0.5,3.47,149
+5,0,1,1.5,0.5,1,0,"High Surf & Salt Extremes",0,15,0,0,0.63,150

@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+1,0,0,0.25,1,2.5,0,"High pH + LCysteine (varying P10)",0,1,0,0,9.31,1
+2,0,0,0.25,1,2.5,0,"High pH + LCysteine (varying P10)",0,1,0,0,12.04,2
+3,0,0,0.5,0.5,2.5,0,"High pH + LCysteine (varying P10)",0,1,0,0.5,12.66,3
+4,0,0,0.5,1,1.5,0,"High pH + LCysteine (varying P10)",0,1,0,0,16.87,4
+5,0,0,0.25,0,2.5,0,"High pH + LCysteine (varying P10)",0,1,0,1,8.17,5
+1.4,1.5,0,0.25,0.25,1,0,"Surfactant-stabilized dispersions (PVP or SDS)",0,1,0,0,1.6,6
+2,0,1.5,0.25,0.25,1,0,"Surfactant-stabilized dispersions (PVP or SDS)",0,1,0,0,0.09,7
+3.4,1,0.5,0,0.5,1,0,"Surfactant-stabilized dispersions (PVP or SDS)",0,1,0,0,2.63,8
+4.4,1.5,0,0.5,0.25,0.5,0,"Surfactant-stabilized dispersions (PVP or SDS)",0,1,0,0,2.21,9
+2,0.5,1,0.5,0,1,0,"Surfactant-stabilized dispersions (PVP or SDS)",0,1,0,0,0.58,10
+1,0.5,0,0.25,0.5,1,0,"Dye photosensitization with LCysteine",0,2,0.25,0,0.64,11
+2,0.5,0,0.25,0.5,1,0,"Dye photosensitization with LCysteine",0.25,2,0,0,1.19,12
+3,0.5,0,0.25,0.5,1,0.25,"Dye photosensitization with LCysteine",0,2,0,0,4.35,13
+4,0.5,0,0,0.5,1,0,"Dye photosensitization with LCysteine",0,2,1,0,0.02,14
+5,0.5,0,0,0.5,1,0,"Dye photosensitization with LCysteine",1,2,0,0,0.02,15
+1.2,0.25,0,2,0.5,1,0,"High ionic strength (NaCl) with LCysteine",0,2,0,0,3.67,16
+2.4,0.25,0,2.5,0.5,0.5,0,"High ionic strength (NaCl) with LCysteine",0,2,0,0,4.46,17
+3.6,0,0,2,0.25,2,0,"High ionic strength (NaCl) with LCysteine",0,2,0,0,10.25,18
+4.8,0,0,1.5,0.5,2.5,0,"High ionic strength (NaCl) with LCysteine",0,2,0,0,10.82,19
+2,0.25,0,2,0,1,0,"High ionic strength (NaCl) with LCysteine",0,2,0,0.5,3.02,20
+1,0,0,0.5,1,2.5,0,"Literature-inspired combo: LCysteine + base + NaCl",0,3,0,0,8.35,21
+2,0,0,0.5,0,2.5,0,"Literature-inspired combo: LCysteine + base + NaCl",0,3,0,1,6.99,22
+3,0,0,0.5,0.5,2.5,0,"Literature-inspired combo: LCysteine + base + NaCl",0,3,0,0.5,12.66,23
+4,0,0,1,1,2,0,"Literature-inspired combo: LCysteine + base + NaCl",0,3,0,0,19.02,24
+5,0,0,1,0,1.5,0,"Literature-inspired combo: LCysteine + base + NaCl",0,3,0,1,8.46,25
+1,0,0,0,0,0,0,"P10-only baseline (no additives)",0,3,0,0,1.18,26
+2,0,0,0,0,0,0,"P10-only baseline (no additives)",0,3,0,0,1.73,27
+3,0,0,0,0,0,0,"P10-only baseline (no additives)",0,3,0,0,1.93,28
+4,0,0,0,0,0,0,"P10-only baseline (no additives)",0,3,0,0,1.92,29
+5,0,0,0,0,0,0,"P10-only baseline (no additives)",0,3,0,0,1.93,30
+1.4,1.5,0,0,0.25,1,0,"Surf.+dye synergy (PVP/SDS + dye + LCysteine)",0,4,0.25,0,0.28,31
+2.6,0,1.5,0,0.25,1,0,"Surf.+dye synergy (PVP/SDS + dye + LCysteine)",0,4,0.25,0,0.08,32
+3.8,1,0,0.5,0,1,0,"Surf.+dye synergy (PVP/SDS + dye + LCysteine)",0.25,4,0,0,1.35,33
+4,1.5,0,0.5,0,0.5,0.25,"Surf.+dye synergy (PVP/SDS + dye + LCysteine)",0,4,0,0,1.17,34
+5,0,1,0.5,0,1,0,"Surf.+dye synergy (PVP/SDS + dye + LCysteine)",1,4,0,0,0.04,35
+1,0.5,0,0.5,0,1,0,"Sodium disilicate as base (vs NaOH)",0,4,0,1,1.58,36
+2,0,0,0.5,0,1,0,"Sodium disilicate as base (vs NaOH)",0,4,0,1.5,6.36,37
+3,0,0,0.5,0,2,0,"Sodium disilicate as base (vs NaOH)",0,4,0,1,9.7,38
+4,0,0,1,0,2.5,0,"Sodium disilicate as base (vs NaOH)",0,4,0,0.5,9.13,39
+5,0.5,0,0,0,2.5,0,"Sodium disilicate as base (vs NaOH)",0,4,0,1,4.29,40
+1,0,0,0,0.5,2,0,"Low P10, high dye & LCysteine (sensitizer-driven)",0,5,1,0,0.01,41
+1.2,0,0,0,0.5,2,0,"Low P10, high dye & LCysteine (sensitizer-driven)",1,5,0,0,0.02,42
+1.4,0,0,0,0.5,2,1,"Low P10, high dye & LCysteine (sensitizer-driven)",0,5,0,0,0.02,43
+1.6,0,0,0,0.5,1.5,0,"Low P10, high dye & LCysteine (sensitizer-driven)",0,5,1.5,0,0,44
+1.8,0,0,0,0.5,1.5,0,"Low P10, high dye & LCysteine (sensitizer-driven)",1.5,5,0,0,0.01,45
+3,1,0,0.5,0.5,1,0,"High P10 balanced with surfactant/base/LCysteine",0,5,0,0,7.47,46
+3.2,0,1,0.5,0,1,0,"High P10 balanced with surfactant/base/LCysteine",0,5,0,0.5,0.65,47
+3.4,1.5,0,0,0.5,1,0,"High P10 balanced with surfactant/base/LCysteine",0,5,0,0,2.2,48
+3.6,1,0,0.5,0,2,0,"High P10 balanced with surfactant/base/LCysteine",0,5,0,0,3.32,49
+3.8,0,1,0.5,0.5,1.5,0,"High P10 balanced with surfactant/base/LCysteine",0,5,0,0,0.65,50
+3.8,0,0,1,1,2.25,0,"Local refinement (NaOH base)",0,6,0,0,15.94,51
+4,0,0,1,1,2.5,0,"Local refinement (NaOH base)",0,6,0,0,13.6,52
+4.2,0,0,1.25,1,2,0,"Local refinement (NaOH base)",0,6,0,0,19.61,53
+3.8,0,0,0.5,1,2.75,0,"Local refinement (NaOH base)",0,6,0,0,13.65,54
+4,0,0,1.5,1,1.75,0,"Local refinement (NaOH base)",0,6,0,0,20.6,55
+4,0,0,1,0,2.5,0,"Sodium disilicate base & higher LCysteine",0,6,0,1,8.95,56
+4.2,0,0,0.5,0,3,0,"Sodium disilicate base & higher LCysteine",0,6,0,0.5,9.42,57
+3.8,0,0,0.25,0,3.25,0,"Sodium disilicate base & higher LCysteine",0,6,0,0.5,9.17,58
+4.4,0,0,0.5,0,3,0,"Sodium disilicate base & higher LCysteine",0,6,0,0.25,8.54,59
+4,0,0,0.25,0,2.75,0,"Sodium disilicate base & higher LCysteine",0,6,0,1,9.21,60
+3.6,0,0,1.75,1,1.75,0,"Local refinement (NaOH=1.00 mL)",0,7,0,0,18.06,61
+3.8,0,0,1.5,1,2,0,"Local refinement (NaOH=1.00 mL)",0,7,0,0,17.78,62
+4,0,0,1,1,2.25,0,"Local refinement (NaOH=1.00 mL)",0,7,0,0,16.42,63
+4.4,0,0,1,1,1.5,0,"Local refinement (NaOH=1.00 mL)",0,7,0,0,22.1,64
+4.2,0,0,1.75,1,1.5,0,"Local refinement (NaOH=1.00 mL)",0,7,0,0,20.54,65
+4,0,0,0.5,0.5,3,0,"Base-identity & LCysteine saturation (mixed/disilicate)",0,7,0,0.5,15.31,66
+3.8,0,0,0.25,0.25,3.25,0,"Base-identity & LCysteine saturation (mixed/disilicate)",0,7,0,0.5,14.33,67
+4.2,0,0,0.75,0,2.5,0,"Base-identity & LCysteine saturation (mixed/disilicate)",0,7,0,1,9.48,68
+3.6,0,0,0.5,0,2.75,0,"Base-identity & LCysteine saturation (mixed/disilicate)",0,7,0,0.75,9.21,69
+4.4,0,0,0.25,0,2.25,0,"Base-identity & LCysteine saturation (mixed/disilicate)",0,7,0,0.5,7.97,70
+4.4,0,0,1,1,1.25,0,"Local exploitation around current optimum (NaOH=1.00 mL)",0,8,0,0,20.8,71
+4.6,0,0,1,1,1.5,0,"Local exploitation around current optimum (NaOH=1.00 mL)",0,8,0,0,22.27,72
+4.8,0,0,0.75,1,1.5,0,"Local exploitation around current optimum (NaOH=1.00 mL)",0,8,0,0,20.64,73
+4.2,0,0,1.5,1,1.25,0,"Local exploitation around current optimum (NaOH=1.00 mL)",0,8,0,0,21.76,74
+4,0,0,1.25,1,1.75,0,"Local exploitation around current optimum (NaOH=1.00 mL)",0,8,0,0,21.04,75
+4.4,0,0,0.5,1.25,2,0,"Higher-base + donor saturation (NaOH=1.25 mL)",0,8,0,0,17.78,76
+4.6,0,0,0.25,1.25,2.25,0,"Higher-base + donor saturation (NaOH=1.25 mL)",0,8,0,0,16.51,77
+4.2,0,0,0.75,1.25,2.25,0,"Higher-base + donor saturation (NaOH=1.25 mL)",0,8,0,0,16.55,78
+4,0,0,1,1.25,2,0,"Higher-base + donor saturation (NaOH=1.25 mL)",0,8,0,0,17.65,79
+3.6,0,0,1.25,1.25,2.25,0,"Higher-base + donor saturation (NaOH=1.25 mL)",0,8,0,0,13.65,80
+4.6,0,0,1,0.75,1.5,0,"Exploit current optimum with slightly reduced NaOH (0.75 mL)",0,9,0,0,21.38,81
+4.4,0,0,1.25,0.75,1.25,0,"Exploit current optimum with slightly reduced NaOH (0.75 mL)",0,9,0,0,21.06,82
+4.8,0,0,0.75,0.75,1.25,0,"Exploit current optimum with slightly reduced NaOH (0.75 mL)",0,9,0,0,18.39,83
+5,0,0,1,0.75,1.25,0,"Exploit current optimum with slightly reduced NaOH (0.75 mL)",0,9,0,0,18.93,84
+4.2,0,0,1.25,0.75,1.75,0,"Exploit current optimum with slightly reduced NaOH (0.75 mL)",0,9,0,0,20.93,85
+4.6,0,0,1,0.75,1.5,0,"Base-identity probing: partial NaOH → sodium disilicate substitution",0,9,0,0.25,22.59,86
+4.4,0,0,1,0.5,1.5,0,"Base-identity probing: partial NaOH → sodium disilicate substitution",0,9,0,0.5,17.99,87
+4.8,0,0,1.25,0.75,1.25,0,"Base-identity probing: partial NaOH → sodium disilicate substitution",0,9,0,0.25,21.92,88
+4.2,0,0,0.75,0.5,1.5,0,"Base-identity probing: partial NaOH → sodium disilicate substitution",0,9,0,0.5,17.63,89
+5,0,0,1,0.5,1.75,0,"Base-identity probing: partial NaOH → sodium disilicate substitution",0,9,0,0.5,17.54,90
+4.6,0,0,1,0.5,1.5,0,"Base-identity fine-tuning (partial NaOH↔sodium-disilicate)",0,10,0,0.5,18.11,91
+4.6,0,0,1.25,1,1.25,0,"Base-identity fine-tuning (partial NaOH↔sodium-disilicate)",0,10,0,0,21.41,92
+4.6,0,0,0.75,0.75,1.25,0,"Base-identity fine-tuning (partial NaOH↔sodium-disilicate)",0,10,0,0.5,22.05,93
+4.4,0,0,1,0.75,1.25,0,"Base-identity fine-tuning (partial NaOH↔sodium-disilicate)",0,10,0,0.5,24.03,94
+4.6,0,0,1.5,0.5,1.75,0,"Lower NaOH compensated by higher ionic strength or donor",0,10,0,0.25,16.87,95
+4.4,0,0,1.5,0.5,1.75,0,"Lower NaOH compensated by higher ionic strength or donor",0,10,0,0.25,17.2,96
+4.2,0,0,1,0.5,1.5,0,"Lower NaOH compensated by higher ionic strength or donor",0,10,0,0.75,17.24,97
+5,0,0,1,1,1.25,0,"Higher P10 loading (test catalyst-loading nonlinearity)",0,10,0,0,19.12,98
+5,0,0,1,0.75,1.5,0,"Higher P10 loading (test catalyst-loading nonlinearity)",0,10,0,0.25,21.86,99
+4.8,0,0,1.25,1,1,0,"Higher P10 loading (test catalyst-loading nonlinearity)",0,10,0,0,18.46,100
+4.6,0,0,1,0.75,1.25,0,"Partial NaOH → sodium-disilicate substitution around current optimum",0,11,0,0.5,23.48,101
+4.4,0,0,1.25,0.75,1.25,0,"Partial NaOH → sodium-disilicate substitution around current optimum",0,11,0,0.25,23.12,102
+4.4,0,0,0.75,1,1,0,"Partial NaOH → sodium-disilicate substitution around current optimum",0,11,0,0.5,20.4,103
+4.6,0,0,1.5,0.5,1.25,0,"Partial NaOH → sodium-disilicate substitution around current optimum",0,11,0,0.25,17.41,104
+4.8,0,0,1,0.75,1,0,"Partial NaOH → sodium-disilicate substitution around current optimum",0,11,0,0.5,22.88,105
+4.6,0,0,1,0.5,1.5,0,"Partial NaOH → sodium-disilicate substitution around current optimum",0,11,0,0.25,17.96,106
+4.2,0,0,1.25,0.75,1.5,0,"Probe P10 nonlinearity and NaCl/LCysteine trade-offs",0,11,0,0,21,107
+5,0,0,1,0.5,1.25,0,"Probe P10 nonlinearity and NaCl/LCysteine trade-offs",0,11,0,0.25,16.64,108
+3.8,0,0,1.5,0.75,1.5,0,"Probe P10 nonlinearity and NaCl/LCysteine trade-offs",0,11,0,0,19.74,109
+4,0,0,1.25,0.5,1.75,0,"Probe P10 nonlinearity and NaCl/LCysteine trade-offs",0,11,0,0.25,17.67,110
+4.4,0,0,1.25,0.5,1.5,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0.25,17.78,111
+4.6,0,0,1.25,0.5,1.25,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0.25,17.75,112
+4.2,0,0,1,0.75,1.5,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0.25,21.94,113
+4.8,0,0,1,0.75,1.25,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0,19.72,114
+4,0,0,1,0.75,1.25,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0.5,24.13,115
+4.6,0,0,1.25,0.5,1.75,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0,17.27,116
+4.2,0,0,0.75,1,1.25,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0.5,21.23,117
+3.8,0,0,1.25,1,1.25,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0,20.86,118
+4.4,0,0,1.5,1,1,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0,20.29,119
+5,0,0,1.25,0.5,1.25,0,"Local exploitation + targeted NaOH↔sodium-disilicate probing",0,12,0,0,15.42,120
+4,0,0,1,0.5,1.25,0,"Partial NaOH → sodium-disilicate substitution",0,13,0,0.75,18.25,121
+4.4,0,0,1,0.5,1.25,0,"Partial NaOH → sodium-disilicate substitution",0,13,0,0.75,18.46,122
+4,0,0,1,0.25,1.5,0,"Partial NaOH → sodium-disilicate substitution",0,13,0,1,12.23,123
+4.6,0,0,1,0.75,1.25,0,"Partial NaOH → sodium-disilicate substitution",0,13,0,0.25,22.36,124
+4,0,0,1.5,0.5,1.75,0,"Reduced NaOH compensated by higher NaCl & LCysteine",0,13,0,0,16.99,125
+4.2,0,0,1.25,0.5,1.5,0,"Reduced NaOH compensated by higher NaCl & LCysteine",0,13,0,0,16.91,126
+3.8,0,0,1.75,0.5,1.5,0,"Reduced NaOH compensated by higher NaCl & LCysteine",0,13,0,0,16.15,127
+3.6,0,0,1,0.75,1.25,0,"Probe P10 loading nonlinearity around optimum",0,13,0,0.5,22.8,128
+4.8,0,0,1,0.75,1.25,0,"Probe P10 loading nonlinearity around optimum",0,13,0,0.5,22.66,129
+5,0,0,1,0.75,1.25,0,"Probe P10 loading nonlinearity around optimum",0,13,0,0.25,20.73,130
+3.8,0,0,1,0.75,1.5,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0.25,20.23,131
+4.2,0,0,1,0.75,1.25,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0.25,22.83,132
+4.6,0,0,1.25,0.75,1.25,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0,20.72,133
+4,0,0,1,1,1.25,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0,20.41,134
+3.6,0,0,1.25,0.75,1.25,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0.25,21.65,135
+4.4,0,0,1,0.5,1.25,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0.25,17.56,136
+4,0,0,1.5,0.75,1.25,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0,20.78,137
+4.8,0,0,1,0.75,1.25,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0.25,21.67,138
+4.2,0,0,1.25,1,1.25,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0,21.79,139
+4.6,0,0,0.5,0.75,1.75,0,"Local exploitation + targeted base-identity and donor/ionic strength probes",0,14,0,0.5,21.14,140
+4.4,0,0,1,0.75,1.25,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,22.75,141
+4.4,0,0,1,0.75,1,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,23.33,142
+4.4,0,0,1,0.75,1.5,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,22.42,143
+4.4,0,0,0.75,0.75,1.25,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,21.25,144
+4.4,0,0,1,0.75,1.25,0,"Local exploitation around current best + base-identity probing",0,15,0,0,20.49,145
+4.4,0,0,1,1,1.25,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,22.56,146
+4.6,0,0,1,0.75,1,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,22.3,147
+4.4,0,0,1,0.75,1.75,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,22.2,148
+4.2,0,0,1,0.75,1,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,24.03,149
+4,0,0,1,0.75,1.25,0,"Local exploitation around current best + base-identity probing",0,15,0,0.25,22.58,150

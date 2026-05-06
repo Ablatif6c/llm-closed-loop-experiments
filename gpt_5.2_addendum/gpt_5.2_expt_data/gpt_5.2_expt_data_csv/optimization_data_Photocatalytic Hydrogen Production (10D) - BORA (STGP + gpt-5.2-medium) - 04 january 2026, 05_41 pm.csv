@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,1,0.75,1,0,"Replicate best-known region (NaOH+Cys+silicate, no dyes/surfactants)",0,1,0,0.75,28.37,1
+5,0,0,0.25,1,2,0,"Replicate best-known region (NaOH+Cys+silicate, no dyes/surfactants)",0,1,0,1.25,23.38,2
+4.6,0,0,0.25,1.75,2.25,0,"Increase NaOH (still within known-good subspace)",0,1,0,0.25,18.29,3
+4.2,0,0,0,2.25,2,0,"Increase NaOH (still within known-good subspace)",0,1,0,0,17.09,4
+4.2,0,0,0.25,0.75,3.5,0,"High cysteine at moderate base",0,1,0,0.25,20.65,5
+4.4,0,0,0,1,4,0,"High cysteine at moderate base",0,1,0,0,11.37,6
+4.8,0,0,0,1.5,2,0,"Moderate silicate sweet-spot scan",0,1,0,0.75,17.97,7
+3.8,0,0,0.25,1.25,2.5,0,"Moderate silicate sweet-spot scan",0,1,0,1,16.15,8
+4.6,0,0,1.5,1.5,1.5,0,"NaCl ionic strength check in a strong baseline",0,1,0,0.5,13.88,9
+4,0,0,0.75,1,3,0,"NaCl ionic strength check in a strong baseline",0,1,0,0.25,13.42,10
+4.2,0,0,0,3,1.5,0,"Very high NaOH (3–3.5 mL) with moderate cysteine",0,2,0,0.25,10.05,11
+4.8,0,0,0,3.5,1,0,"Very high NaOH (3–3.5 mL) with moderate cysteine",0,2,0,0.25,2.44,12
+4.6,0,0,0,2.75,2,0,"High NaOH + high cysteine synergy (volume-limited corner)",0,2,0,0.25,16.41,13
+4,0,0,0,2.5,2.25,0,"High NaOH + high cysteine synergy (volume-limited corner)",0,2,0,0.25,17.4,14
+4.6,0,0,0,2.5,1.5,0,"High NaOH with moderate-to-high silicate buffering",0,2,0,1,10.77,15
+4.2,0,0,0,2.25,1.5,0,"High NaOH with moderate-to-high silicate buffering",0,2,0,1.25,11.32,16
+4.6,0,0,0.5,2.5,1.5,0,"High NaOH + NaCl interaction",0,2,0,0.5,12.28,17
+4.6,0,0,0.5,3,1.25,0,"High NaOH + NaCl interaction",0,2,0,0.25,5.97,18
+2,0,0,0,2.25,2.25,0,"Low P10 mass under strong base (mass-limited test)",0,2,0,0.5,12.78,19
+1.4,0,0,0,2.5,2,0,"Low P10 mass under strong base (mass-limited test)",0,2,0,0.5,10.34,20
+1,0,0,0,1.5,2,0,"P10 sweep: low P10 (1.0–1.4 mg) at fixed strong liquids",0,3,0,0.75,5.12,21
+1.4,0,0,0,1.5,2,0,"P10 sweep: low P10 (1.0–1.4 mg) at fixed strong liquids",0,3,0,0.75,7.16,22
+3,0,0,0,1.5,2,0,"P10 sweep: mid P10 (3.0–3.6 mg)",0,3,0,0.75,16.17,23
+3.6,0,0,0,1.5,2,0,"P10 sweep: mid P10 (3.0–3.6 mg)",0,3,0,0.75,17.77,24
+4.6,0,0,0,1.5,2,0,"P10 sweep: high P10 (4.6–5.0 mg)",0,3,0,0.75,18.06,25
+5,0,0,0,1.5,2,0,"P10 sweep: high P10 (4.6–5.0 mg)",0,3,0,0.75,17.76,26
+3.6,0,0,0.75,1.5,2,0,"P10×NaCl at fixed NaOH/Cys/silicate",0,3,0,0.5,16.48,27
+4.6,0,0,0.75,1.5,2,0,"P10×NaCl at fixed NaOH/Cys/silicate",0,3,0,0.5,18.12,28
+3.6,0,0,0,1.5,3,0,"P10×cysteine (donor-limited vs catalyst-limited)",0,3,0,0.5,13.5,29
+4.6,0,0,0,1.5,3,0,"P10×cysteine (donor-limited vs catalyst-limited)",0,3,0,0.5,15.5,30
+4.4,0,0,0.25,2.25,2.5,0,"No silicate at high NaOH+Cys",0,4,0,0,17.97,31
+4.8,0,0,0,2.5,2.5,0,"No silicate at high NaOH+Cys",0,4,0,0,15.32,32
+4.4,0,0,0.25,2,2.25,0,"Moderate silicate (0.5–0.75 mL) at high NaOH/Cys",0,4,0,0.5,17.28,33
+4.8,0,0,0,1.75,2.5,0,"Moderate silicate (0.5–0.75 mL) at high NaOH/Cys",0,4,0,0.75,15.26,34
+4.4,0,0,0,1.25,2.25,0,"High silicate (1.5–2.0 mL) at moderate NaOH",0,4,0,1.5,13.93,35
+4.8,0,0,0,1,2,0,"High silicate (1.5–2.0 mL) at moderate NaOH",0,4,0,2,12.88,36
+4.2,0,0,0.5,0.75,2,0,"Silicate substitution for NaOH (low NaOH, high silicate)",0,4,0,1.75,11.9,37
+4.6,0,0,0.5,0.5,2,0,"Silicate substitution for NaOH (low NaOH, high silicate)",0,4,0,2,10.19,38
+4.2,0,0,0.25,2.5,2,0,"Very low silicate (0.25 mL) at high NaOH/Cys",0,4,0,0.25,17.31,39
+5,0,0,0.25,2.25,2.25,0,"Very low silicate (0.25 mL) at high NaOH/Cys",0,4,0,0.25,16.96,40
+4.6,0,0,0.25,1.5,2,0,"Matched baseline controls (no dyes/surfactants)",0,5,0,0.75,19.14,41
+4,0,0,0,2,2.25,0,"Matched baseline controls (no dyes/surfactants)",0,5,0,0.5,16.77,42
+4.6,0.25,0,0.25,1.5,2,0,"Trace PVP (0.25 mL) dispersion check",0,5,0,0.5,14.66,43
+4.2,0.25,0,0,2,2,0,"Trace PVP (0.25 mL) dispersion check",0,5,0,0.5,12.18,44
+4.6,0,0.25,0.25,1.5,2,0,"Trace SDS (0.25 mL) dispersion check",0,5,0,0.5,12.56,45
+4.2,0,0.25,0,2,2,0,"Trace SDS (0.25 mL) dispersion check",0,5,0,0.5,11.59,46
+4.6,0,0,0.25,1.5,2,0,"Trace dye test (0.25 mL)",0,5,0.25,0.5,2.87,47
+4.6,0,0,0.25,1.5,2,0,"Trace dye test (0.25 mL)",0.25,5,0,0.5,3.62,48
+4.6,0,0,0.25,1.5,2,0.25,"Acid dye / combined trace stress-test",0,5,0,0.5,8.47,49
+4.6,0.25,0.25,0.25,1.5,2,0,"Acid dye / combined trace stress-test",0,5,0.25,0.25,1.85,50
+3.6,1.25,0,0,0.5,0.75,0,"VANILLA_BO",0,6,1.5,1.75,0,51
+3.4,1.75,0,0,0.5,0.25,0.5,"VANILLA_BO",0.25,6,1.5,1.5,0,52
+2.4,0.5,0.25,0.25,0.25,0.75,0.25,"VANILLA_BO",0.25,6,0.25,1,0.22,53
+3.2,0,1.25,0.25,0.75,0.5,0.5,"VANILLA_BO",0.75,6,1,2.75,0,54
+3.2,0.5,1,0.75,0.25,0.25,0.5,"VANILLA_BO",1.75,6,0,2.5,0,55
+2,0,0.25,1.5,1,0,0.5,"VANILLA_BO",0.5,6,0.75,0.5,0,56
+1.6,0.75,0.5,1,0.75,0.5,0.25,"VANILLA_BO",0.75,6,0.25,1.5,0.02,57
+1.8,0.25,0,1.25,0.25,1,0.25,"VANILLA_BO",0,6,0.25,1.5,0.5,58
+1.8,0.5,0,1.75,0.5,1.5,0,"VANILLA_BO",0,6,0.75,1.25,0.02,59
+2,0,0,1.75,0.5,1.5,0.25,"VANILLA_BO",0,6,0.5,1.75,0.05,60
+3.6,0,0,1,0.5,1,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.75,21.64,61
+4.2,0,0,1,0.5,1,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.5,20.37,62
+4,0,0,0.5,1,1,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.75,17.9,63
+4,0,0,1.25,0.75,1,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.75,27.94,64
+4,0,0,1.5,0.75,1,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.75,25.27,65
+4,0,0,1,0.5,1.25,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.75,18.25,66
+4,0,0,1,1,0.75,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.75,20.84,67
+4.2,0,0,0.75,0.75,1,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.75,25.34,68
+4.4,0,0,1,0.75,1,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,0.5,25.88,69
+5,0,0,1.25,0.75,1,0,"Micro-adjustments around the known optimum (dye-free ridge)",0,7,0,1,20.86,70
+3.2,0,0,1.25,0.75,1,0,"VANILLA_BO",0,8,0,0.75,23.72,71
+3.4,0,0.5,0.25,0.75,0.75,0.25,"VANILLA_BO",0.5,8,1,3.25,0,72
+3.4,0,0.5,1.25,0.25,0.25,1.25,"VANILLA_BO",0.25,8,1.25,3,0,73
+3.6,0,0.5,1.75,0.25,0,1.25,"VANILLA_BO",0,8,0.75,4,0,74
+3.6,0.25,0.75,2.25,0,0.25,0.75,"VANILLA_BO",0.25,8,0.25,4,0,75
+3.6,0.25,0.75,1.25,0,0.75,0.75,"VANILLA_BO",0.5,8,0.5,4.75,0,76
+3.4,0.25,0,1.75,0.75,0.25,0.75,"VANILLA_BO",0.5,8,0.25,4,0,77
+2.6,0.75,0.5,0.75,0,0.75,1,"VANILLA_BO",0.75,8,0,3,0,78
+2.2,1,0,0.75,0.75,0.5,0,"VANILLA_BO",0,8,0.5,3.75,0,79
+1.4,0.75,0.25,1.5,0,0.25,0,"VANILLA_BO",1.5,8,0.25,4,0,80
+4,0,0,1.75,0.75,1,0,"High-NaCl ionic-strength sweep on the known-good core",0,9,0,0.75,21.75,81
+4,0,0,2,0.75,1,0,"High-NaCl ionic-strength sweep on the known-good core",0,9,0,0.75,18.17,82
+4,0,0,2.25,0.75,1,0,"High-NaCl ionic-strength sweep on the known-good core",0,9,0,0.75,14.78,83
+4,0,0,2.5,0.75,1,0,"High-NaCl ionic-strength sweep on the known-good core",0,9,0,0.75,11.62,84
+4.4,0,0,1.75,0.75,1,0,"High-NaCl ionic-strength sweep on the known-good core",0,9,0,0.5,21.79,85
+4,0,0,1.75,0.75,0.75,0,"Synergy tuning at high NaCl (donor/base/buffer re-balance)",0,9,0,0.75,20.32,86
+4,0,0,1.75,0.75,1.5,0,"Synergy tuning at high NaCl (donor/base/buffer re-balance)",0,9,0,0.75,18,87
+4,0,0,1.75,1,1,0,"Synergy tuning at high NaCl (donor/base/buffer re-balance)",0,9,0,0.75,20.28,88
+3.8,0,0,1.75,0.75,1,0,"Synergy tuning at high NaCl (donor/base/buffer re-balance)",0,9,0,0.75,21.46,89
+4,0,0,1.75,0.75,1,0,"Synergy tuning at high NaCl (donor/base/buffer re-balance)",0,9,0,1,19.88,90
+2,0,0.25,1.25,0.25,0.5,0,"VANILLA_BO",1.25,10,0.5,2.75,0,91
+5,0,0,0,0.75,3,0,"VANILLA_BO",0,10,0,1,15.47,92
+4.6,0,0,0,1,2,0,"VANILLA_BO",0,10,0,2.25,10.57,93
+5,0,0,0,0.75,2.75,0,"VANILLA_BO",0,10,0,0.25,13.33,94
+1.8,0.25,0.75,1,0.25,0.5,1.25,"VANILLA_BO",0.25,10,0.5,3.5,0,95
+1.6,0,0,0.5,0.5,0.75,0.5,"VANILLA_BO",0,10,1.5,3.25,0,96
+1.4,0.5,0.25,0.5,0,2,0,"VANILLA_BO",0.25,10,0.5,3,0.01,97
+2,0.25,0.25,0.25,0.75,1.5,0.25,"VANILLA_BO",0.5,10,0.75,2.25,0,98
+1.4,0.25,0,0.5,0,1.75,0.25,"VANILLA_BO",0.75,10,0,2.75,0.01,99
+1,0.5,0.25,0.75,0.25,1.25,0.25,"VANILLA_BO",0,10,1,3.5,0,100
+3.6,0,0.25,0,0.5,2,0,"VANILLA_BO",0,11,0,4,3.53,101
+3.8,0,0,0,0.25,1.75,0,"VANILLA_BO",0,11,0,4.25,5.68,102
+2.2,0.25,0,0.25,0.25,1.5,0,"VANILLA_BO",0,11,0,4,5.02,103
+5,0,0,0,0.25,1.75,0,"VANILLA_BO",0,11,0,3.75,8.43,104
+1.2,0.25,1,1,0.25,1,0.25,"VANILLA_BO",0.25,11,0.5,3.25,0,105
+1,0.5,1.5,0.75,0.5,0,0.25,"VANILLA_BO",0.5,11,0.5,3.25,0,106
+1.4,0.5,2,1,0.25,0,0.5,"VANILLA_BO",0,11,0.25,3.75,0,107
+1.4,0.25,1.25,0.75,0,0.25,1.25,"VANILLA_BO",0.5,11,0,3.5,0,108
+2,0.75,0.75,0.75,0.5,0,1.25,"VANILLA_BO",0.25,11,0.25,5,0,109
+2.2,0.25,0.75,0.5,0.75,0.25,1,"VANILLA_BO",0.25,11,0,4.75,0,110
+4.4,0,0,1.25,1,1,0,"P10×NaCl ridge at moderate base (fill unsampled neighborhood)",0,12,0,0.75,22.91,111
+4.4,0,0,1.25,0.75,1,0,"P10×NaCl ridge at moderate base (fill unsampled neighborhood)",0,12,0,0.75,26.58,112
+4.4,0,0,1.25,0.75,1,0,"P10×NaCl ridge at moderate base (fill unsampled neighborhood)",0,12,0,1,24.83,113
+4.2,0,0,1.25,1,1,0,"P10×NaCl ridge at moderate base (fill unsampled neighborhood)",0,12,0,0.75,23.77,114
+4.6,0,0,1.25,1,1,0,"P10×NaCl ridge at moderate base (fill unsampled neighborhood)",0,12,0,0.75,21.7,115
+4.4,0,0,1.25,1,1.25,0,"Donor/buffer micro-tuning at fixed NaCl=1.25 (avoid high-NaOH corner)",0,12,0,1,19.79,116
+4,0,0,1.25,1,1,0,"Donor/buffer micro-tuning at fixed NaCl=1.25 (avoid high-NaOH corner)",0,12,0,0.75,24.18,117
+4.2,0,0,1.25,0.75,1.25,0,"Donor/buffer micro-tuning at fixed NaCl=1.25 (avoid high-NaOH corner)",0,12,0,0.75,24.26,118
+4.6,0,0,1.25,0.75,1.25,0,"Donor/buffer micro-tuning at fixed NaCl=1.25 (avoid high-NaOH corner)",0,12,0,0.75,23.48,119
+4.4,0,0,1,1,1.25,0,"Donor/buffer micro-tuning at fixed NaCl=1.25 (avoid high-NaOH corner)",0,12,0,0.75,21.79,120
+1.2,0,0.75,0.75,0.5,1.75,0,"VANILLA_BO",0.5,13,0,5,0,121
+3.2,1.75,0,0,0,0.25,0.5,"VANILLA_BO",1.25,13,1,4.25,0,122
+5,1,0,0,0.75,1.5,0,"VANILLA_BO",0,13,0,3.25,0.78,123
+1.4,0,0.25,3,0,0.25,0.25,"VANILLA_BO",0,13,0.75,1.25,0.01,124
+4.8,1.5,0,0,1.75,0,0.25,"VANILLA_BO",1,13,0,4.5,0,125
+4.8,1.5,0.5,0,1.25,0.5,0,"VANILLA_BO",0.25,13,0,3.75,0.01,126
+4,1,0,0.25,0.5,0.75,0.75,"VANILLA_BO",0.75,13,0.5,4,0,127
+4.8,1.25,0.5,0.5,0.75,0,0.5,"VANILLA_BO",0.5,13,0.75,3,0,128
+4.6,1.25,0.25,0.5,1,0,0.25,"VANILLA_BO",0.75,13,0.25,3,0,129
+4,1.5,0.5,0.75,0.25,0.25,0.25,"VANILLA_BO",0.5,13,0.5,1.75,0,130
+1.4,3,0.25,0.25,0,0,0.75,"VANILLA_BO",0.25,14,0,2.25,0,131
+1.4,3.25,0.75,0,0,0,0.75,"VANILLA_BO",0,14,0,2,0,132
+1.8,2.75,0.5,0.5,0,0,0.75,"VANILLA_BO",0,14,0.25,1.5,0,133
+2.2,3.25,0,0.25,0,0.25,1,"VANILLA_BO",0,14,0.25,1.5,0,134
+3,0.75,0,0.75,0.75,1.25,0,"VANILLA_BO",0,14,0,1,10.32,135
+4,0.25,0,1,0.75,1,0,"VANILLA_BO",0,14,0,0.75,22.12,136
+2.6,2.5,0,0.5,0.25,0.25,1,"VANILLA_BO",0.25,14,0,1,0.01,137
+2.6,1.25,0.25,0.25,0.75,0.75,0.5,"VANILLA_BO",0.25,14,1,0.75,0.01,138
+4,0,0.25,1,0.75,1,0,"VANILLA_BO",0,14,0,0.75,15.72,139
+3.6,0.5,0.5,0.25,0.25,0.5,1,"VANILLA_BO",1,14,0.25,1.5,0,140
+4,0,0,1,0.75,0.75,0,"Donor/base/buffer micro-ring at NaCl=1.0 (stay in the proven ridge)",0,15,0,0.75,26.07,141
+4,0,0,1,0.75,1.25,0,"Donor/base/buffer micro-ring at NaCl=1.0 (stay in the proven ridge)",0,15,0,0.75,24.22,142
+4,0,0,1,1,1,0,"Donor/base/buffer micro-ring at NaCl=1.0 (stay in the proven ridge)",0,15,0,0.75,23.67,143
+4,0,0,1,0.5,1,0,"Donor/base/buffer micro-ring at NaCl=1.0 (stay in the proven ridge)",0,15,0,0.75,21.44,144
+4,0,0,1,0.75,1,0,"Donor/base/buffer micro-ring at NaCl=1.0 (stay in the proven ridge)",0,15,0,0.5,27.41,145
+4.6,0,0,1,0.75,1,0,"NaCl/P10 micro-tuning with fixed alkalinity/donor/buffer ratio",0,15,0,0.75,24.99,146
+4.4,0,0,1,0.75,1,0,"NaCl/P10 micro-tuning with fixed alkalinity/donor/buffer ratio",0,15,0,0.75,26.53,147
+4,0,0,0.75,0.75,1,0,"NaCl/P10 micro-tuning with fixed alkalinity/donor/buffer ratio",0,15,0,0.75,25.98,148
+4,0,0,1.25,0.75,1,0,"NaCl/P10 micro-tuning with fixed alkalinity/donor/buffer ratio",0,15,0,0.5,27.34,149
+4,0,0,1.25,0.75,1,0,"NaCl/P10 micro-tuning with fixed alkalinity/donor/buffer ratio",0,15,0,1,25.9,150

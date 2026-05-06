@@ -1,0 +1,27 @@
+Derived data extraction log
+run_level_summary rows: 420
+run_trajectories_long rows: 63000
+proposed_points_long rows: 63000
+
+Messages:
+3.1.1 bo_only: discovered 20 files
+3.1.1 o4_mini_bo_hybrid: discovered 20 files
+3.1.1 gemini_2_5_flash_bo_hybrid: discovered 20 files
+3.1.1 gpt_5_mini_bo_hybrid: discovered 20 files
+3.1.1 gpt_5_bo_hybrid: discovered 20 files
+3.1.1 o3_bo_hybrid: discovered 20 files
+3.1.2 bo_only: discovered 20 files
+3.1.2 o3_bo_hybrid: discovered 20 files
+3.2 gpt_5_only: discovered 20 files
+3.2 gpt_5_mini_only: discovered 20 files
+3.2 o3_only: discovered 20 files
+3.2 o4_mini_only: discovered 20 files
+3.2 o3_only: discovered 20 files
+3.3.1 prompt_bad_o3_bo: discovered 20 files
+3.3.1 prompt_mixed_o3_bo: discovered 20 files
+3.3.1 prompt_good_o3_bo: discovered 20 files
+3.4 bo_only: discovered 20 files
+3.4 saas_bo_only: discovered 20 files
+3.4 o3_bo_hybrid: discovered 20 files
+3.4 o3_saas_bo_hybrid: discovered 20 files
+3.4 o3_only: discovered 20 files

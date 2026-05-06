@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+4,0,0,1,0.75,1,0,"Balanced-base + buffer + modest NaCl (no additives)",0,1,0,0.75,28.37,1
+4.4,0,0,0.75,0.75,1.5,0,"Balanced-base + buffer + modest NaCl (no additives)",0,1,0,0.75,21.28,2
+4.2,0,0,0.75,0.75,2,0,"Balanced-base + buffer + modest NaCl (no additives)",0,1,0,0.5,19.33,3
+4.6,0,0,0.5,1,1.75,0,"Balanced-base + buffer + modest NaCl (no additives)",0,1,0,0.5,21.95,4
+3.8,0,0,1,0.5,1.25,0,"Balanced-base + buffer + modest NaCl (no additives)",0,1,0,1,17.69,5
+4.2,0,0,0.25,1.75,2.25,0,"High NaOH, no disilicate (no additives)",0,1,0,0,17.26,6
+4.6,0,0,0,2.25,2,0,"High NaOH, no disilicate (no additives)",0,1,0,0,17.9,7
+4,0,0,0,2.5,1.75,0,"High NaOH, no disilicate (no additives)",0,1,0,0,18.48,8
+3.6,0,0,0.25,2,2.5,0,"High NaOH, no disilicate (no additives)",0,1,0,0,17.07,9
+4.8,0,0,0.5,2,1.5,0,"High NaOH, no disilicate (no additives)",0,1,0,0,12.8,10
+4.2,0,0,0.25,1.25,1.5,0,"Cysteine sweet-spot scan at moderate base+buffer",0,2,0,0.5,15.69,11
+4.6,0,0,0.25,1.25,1.75,0,"Cysteine sweet-spot scan at moderate base+buffer",0,2,0,0.5,18.13,12
+4,0,0,0.25,1.25,2,0,"Cysteine sweet-spot scan at moderate base+buffer",0,2,0,0.5,17.59,13
+4.4,0,0,0.25,1.25,2.25,0,"Cysteine sweet-spot scan at moderate base+buffer",0,2,0,0.5,18.68,14
+4.8,0,0,0.25,1.25,2.5,0,"Cysteine sweet-spot scan at moderate base+buffer",0,2,0,0.5,18.15,15
+4.2,0,0,0.25,0.75,3,0,"High-cysteine regime under controlled alkalinity",0,2,0,0.5,18.13,16
+4.6,0,0,0.25,0.75,3.25,0,"High-cysteine regime under controlled alkalinity",0,2,0,0.25,18.89,17
+4,0,0,0,0.75,3.5,0,"High-cysteine regime under controlled alkalinity",0,2,0,0.25,15.94,18
+4.4,0,0,0,0.5,3.75,0,"High-cysteine regime under controlled alkalinity",0,2,0,0.5,15.95,19
+4.8,0,0,0,0.5,4,0,"High-cysteine regime under controlled alkalinity",0,2,0,0.25,16.6,20
+4,0,0,0,0.75,2,0,"NaCl titration at balanced base/buffer",0,3,0,0.75,14.3,21
+4.2,0,0,0.25,0.75,2,0,"NaCl titration at balanced base/buffer",0,3,0,0.75,17.16,22
+4.4,0,0,0.75,0.75,2,0,"NaCl titration at balanced base/buffer",0,3,0,0.75,19.77,23
+4.6,0,0,1.25,0.75,2,0,"NaCl titration at balanced base/buffer",0,3,0,0.75,18.75,24
+4.8,0,0,1.5,0.75,2,0,"NaCl titration at balanced base/buffer",0,3,0,0.75,16.95,25
+4.4,0,0,1,2,1.5,0,"Higher ionic strength with high NaOH (no disilicate)",0,3,0,0,9.59,26
+4.2,0,0,1,2.25,1.25,0,"Higher ionic strength with high NaOH (no disilicate)",0,3,0,0,6.61,27
+4.6,0,0,2,2,1,0,"Higher ionic strength with high NaOH (no disilicate)",0,3,0,0,3.34,28
+4,0,0,1.75,1.75,1.5,0,"Higher ionic strength with high NaOH (no disilicate)",0,3,0,0,8.72,29
+4.8,0,0,1.5,2,1.25,0,"Higher ionic strength with high NaOH (no disilicate)",0,3,0,0,5.53,30
+4.6,0,0,0.25,1.25,2,0,"High P10 loading near strong liquid conditions",0,4,0,0.5,18.43,31
+4.8,0,0,0.25,1.25,2,0,"High P10 loading near strong liquid conditions",0,4,0,0.5,18.62,32
+5,0,0,0.25,1.25,2,0,"High P10 loading near strong liquid conditions",0,4,0,0.5,18.74,33
+4.8,0,0,0,1.25,2.25,0,"High P10 loading near strong liquid conditions",0,4,0,0.5,16.97,34
+5,0,0,0.25,1.5,1.75,0,"High P10 loading near strong liquid conditions",0,4,0,0.5,17.92,35
+1,0,0,0.25,2.25,2.25,0,"Low P10 with aggressive donor/base",0,4,0,0,12.38,36
+1.4,0,0,0.25,2.5,2,0,"Low P10 with aggressive donor/base",0,4,0,0,11.64,37
+1.8,0,0,0.25,2,2.5,0,"Low P10 with aggressive donor/base",0,4,0,0,14.54,38
+2,0,0,0.25,2.25,2,0,"Low P10 with aggressive donor/base",0,4,0,0.25,15.33,39
+1.2,0,0,0,2.5,1.75,0,"Low P10 with aggressive donor/base",0,4,0,0.5,8.02,40
+4.4,0.25,0,0.25,1.5,2,0,"Micro-PVP dispersion probe (no dyes/SDS)",0,5,0,0.5,14.66,41
+4.6,0.5,0,0.25,1.5,2,0,"Micro-PVP dispersion probe (no dyes/SDS)",0,5,0,0.5,8.36,42
+4.8,0.75,0,0.25,1.5,2,0,"Micro-PVP dispersion probe (no dyes/SDS)",0,5,0,0.5,4.21,43
+4.2,0.5,0,0.25,1.25,2.25,0,"Micro-PVP dispersion probe (no dyes/SDS)",0,5,0,0.5,8.97,44
+4.6,0.5,0,0.25,1.75,1.75,0,"Micro-PVP dispersion probe (no dyes/SDS)",0,5,0,0.25,7.26,45
+4.4,0,0,0.25,1.25,2,0,"Tiny dye dose control (quantify penalty)",0,5,0.25,0.5,3.11,46
+4.4,0,0,0.25,1.25,2,0,"Tiny dye dose control (quantify penalty)",0.25,5,0,0.5,3.73,47
+4.4,0,0,0.25,1.25,2,0.25,"Tiny dye dose control (quantify penalty)",0,5,0,0.5,8.23,48
+4.6,0,0,0.25,2,1.75,0,"Tiny dye dose control (quantify penalty)",0,5,0.25,0,2.3,49
+4.2,0,0,0.25,2,1.5,0,"Tiny dye dose control (quantify penalty)",0.25,5,0,0,2.73,50
+1,0.25,1,0.75,0.5,0.25,0,"VANILLA_BO",0,6,1.25,4.5,0,51
+1.2,0.25,0.75,1,0,0.25,0.5,"VANILLA_BO",0.75,6,1.25,3.75,0,52
+1,0.75,0.5,2,0,0.25,0,"VANILLA_BO",0.5,6,0.75,2.25,0,53
+1.4,0,0.5,2.5,0.5,0.5,0,"VANILLA_BO",0,6,0.5,2.25,0.01,54
+1.6,0,0.25,2.5,0.5,0.25,0.25,"VANILLA_BO",0.25,6,0.5,2.75,0,55
+1.4,0.5,0.75,2.25,0.75,0.25,0,"VANILLA_BO",0.25,6,0,2,0.06,56
+1.8,0.25,0,3.25,0,0,0.5,"VANILLA_BO",0,6,0.5,2,0,57
+1.6,0,0.25,3,0.5,0.25,0,"VANILLA_BO",0.25,6,0,2.25,0.12,58
+2,0,0,2.5,0.25,0.25,0.75,"VANILLA_BO",0.25,6,0.75,1,0,59
+2.2,0,0,2.25,0.5,0.25,0.5,"VANILLA_BO",0.75,6,0.5,0.5,0,60
+4.2,0,0,1,0.75,1,0,"Local refinement around incumbent balanced-base point (no additives)",0,7,0,0.75,27.73,61
+4,0,0,1,0.75,0.75,0,"Local refinement around incumbent balanced-base point (no additives)",0,7,0,0.75,26.07,62
+4,0,0,0.75,1,1,0,"Local refinement around incumbent balanced-base point (no additives)",0,7,0,0.75,21.17,63
+4.2,0,0,0.75,0.75,1.25,0,"Local refinement around incumbent balanced-base point (no additives)",0,7,0,1,21.41,64
+3.8,0,0,1.25,0.5,1,0,"Local refinement around incumbent balanced-base point (no additives)",0,7,0,1,20.57,65
+5,0,0,0.25,1,1.75,0,"Higher disilicate + moderate NaOH regime (no additives)",0,7,0,1.25,21.41,66
+4.8,0,0,0,1,2,0,"Higher disilicate + moderate NaOH regime (no additives)",0,7,0,1.25,19.26,67
+4.6,0,0,0,1,2.25,0,"Higher disilicate + moderate NaOH regime (no additives)",0,7,0,1.5,15.38,68
+5,0,0,0.5,1.25,1.5,0,"Higher disilicate + moderate NaOH regime (no additives)",0,7,0,1.25,13.67,69
+4.8,0,0,0.25,0.75,2,0,"Higher disilicate + moderate NaOH regime (no additives)",0,7,0,1.75,14.42,70
+2,0,0.25,0.75,0.75,0,0.75,"VANILLA_BO",0.5,8,1.5,0.25,0,71
+3.4,0.5,0.75,0.25,0.5,0.25,0.5,"VANILLA_BO",0.25,8,1,0.25,0.02,72
+3,0.75,0.75,0.75,0.75,0,0.25,"VANILLA_BO",0.5,8,0.75,0.25,0.02,73
+4.2,0,0,1.5,0.75,0.75,0,"VANILLA_BO",0,8,0,0.5,23.24,74
+2,1.25,0.5,1.5,1.25,0.25,0,"VANILLA_BO",0,8,0,1,0.19,75
+1.8,0.75,0.25,1.5,0.25,0.75,0.75,"VANILLA_BO",0,8,0,1,0.13,76
+1.2,0.25,0.75,1.75,0.5,0.5,0.25,"VANILLA_BO",0.25,8,0.25,1.25,0.05,77
+1.6,0.5,0,2.75,0,1,0.25,"VANILLA_BO",0,8,0,1.25,0.47,78
+1.8,0,0.75,1.5,0.25,1,0.5,"VANILLA_BO",0.75,8,0,1,0.06,79
+1.2,0.25,0.25,1.5,0.5,0,0.75,"VANILLA_BO",0.5,8,0.75,1.25,0,80
+4.4,0,0,1,0.75,1,0,"Incumbent ridge microgrid (P10/NaOH/Cys/NaCl tweaks, no additives)",0,9,0,0.75,26.53,81
+4.2,0,0,1,0.5,1,0,"Incumbent ridge microgrid (P10/NaOH/Cys/NaCl tweaks, no additives)",0,9,0,0.75,21.08,82
+3.8,0,0,1,0.75,1,0,"Incumbent ridge microgrid (P10/NaOH/Cys/NaCl tweaks, no additives)",0,9,0,0.75,28.3,83
+4,0,0,1,0.75,1.25,0,"Incumbent ridge microgrid (P10/NaOH/Cys/NaCl tweaks, no additives)",0,9,0,0.75,24.22,84
+4,0,0,1.25,0.75,1,0,"Incumbent ridge microgrid (P10/NaOH/Cys/NaCl tweaks, no additives)",0,9,0,0.75,27.94,85
+4.2,0,0,1.5,0.75,1,0,"Higher ionic-strength neighborhood around the incumbent (no additives)",0,9,0,0.75,25.1,86
+4,0,0,1.5,0.75,1,0,"Higher ionic-strength neighborhood around the incumbent (no additives)",0,9,0,0.5,25.3,87
+4.4,0,0,1.5,0.5,1,0,"Higher ionic-strength neighborhood around the incumbent (no additives)",0,9,0,0.75,20.05,88
+4.2,0,0,1.75,0.75,1.25,0,"Higher ionic-strength neighborhood around the incumbent (no additives)",0,9,0,0.5,21.03,89
+4,0,0,1.75,0.75,0.75,0,"Higher ionic-strength neighborhood around the incumbent (no additives)",0,9,0,0.75,20.32,90
+4.8,0,0.5,0.25,0.75,0.5,1.25,"VANILLA_BO",0.75,10,0.25,2,0,91
+4.6,0.25,1.25,1,0.5,0,1.5,"VANILLA_BO",0,10,0.5,1.5,0,92
+5,0.25,0.75,0.25,0.5,0.75,0.75,"VANILLA_BO",0,10,0.75,1.75,0.01,93
+4.4,0.25,0,0.75,1.25,0.75,0.5,"VANILLA_BO",1.25,10,0.25,2,0,94
+4.6,0,0,0.75,0.75,1.5,0,"VANILLA_BO",0,10,0,0.75,21.44,95
+3.8,0.25,0,0.25,0.5,0,1.25,"VANILLA_BO",0.75,10,0,1.5,0.01,96
+4.8,0,0.25,0,1.25,0,0,"VANILLA_BO",1.25,10,0,2,0.01,97
+4.4,0.5,0,0.25,2,0,0.5,"VANILLA_BO",1.25,10,0.25,1.75,0,98
+4.2,0,0.25,0.5,2,0.25,0.25,"VANILLA_BO",1.5,10,0.25,1.75,0,99
+4,0.25,0,0.5,1.25,0.25,0,"VANILLA_BO",1.5,10,0.25,1.75,0,100
+2.8,1.25,0,0.25,2.5,0,0.25,"VANILLA_BO",0,11,0.75,3.75,0,101
+2.4,0.25,0.5,1.5,0.75,0.5,0,"VANILLA_BO",0,11,0,0.5,2.92,102
+2.6,0,0,1,0.75,1,0,"VANILLA_BO",0,11,0,0.5,17.7,103
+3.2,0,0.75,0.25,0.25,0.25,0.25,"VANILLA_BO",0.75,11,0.75,4.75,0,104
+2.6,0.25,0.5,1,0,0.25,0.25,"VANILLA_BO",0.5,11,0.25,4.75,0,105
+3.2,0,0.5,1,0.75,1,0,"VANILLA_BO",0,11,0,0.5,5.58,106
+3,0.25,0,1,0.75,1,0,"VANILLA_BO",0,11,0,0.5,16.48,107
+2.6,0.5,0.25,0.25,0.75,1,0.25,"VANILLA_BO",1,11,0.25,3.75,0,108
+2.8,0,0,1,0.75,1,0,"VANILLA_BO",0,11,0,0.5,19.74,109
+1.6,1.25,0.75,0.5,0,0.25,0.5,"VANILLA_BO",0.5,11,0.5,3,0,110
+4,0,0,1,0.75,1,0,"Disilicate boost at incumbent ridge (no additives)",0,12,0,1,26.32,111
+4.2,0,0,1,0.75,1,0,"Disilicate boost at incumbent ridge (no additives)",0,12,0,1.25,22.07,112
+4,0,0,1.25,0.75,1,0,"Disilicate boost at incumbent ridge (no additives)",0,12,0,1,25.9,113
+4.4,0,0,1.25,0.75,1,0,"Disilicate boost at incumbent ridge (no additives)",0,12,0,1.25,21.5,114
+4.6,0,0,1,0.75,1,0,"Disilicate boost at incumbent ridge (no additives)",0,12,0,1.5,17.17,115
+4,0,0,1,1,1,0,"Coupled NaOH/disilicate rebalance (no additives)",0,12,0,0.75,23.67,116
+4.2,0,0,1.25,1,1,0,"Coupled NaOH/disilicate rebalance (no additives)",0,12,0,0.75,23.77,117
+4.4,0,0,1,1,1,0,"Coupled NaOH/disilicate rebalance (no additives)",0,12,0,1,19.31,118
+4.2,0,0,1,0.5,1,0,"Coupled NaOH/disilicate rebalance (no additives)",0,12,0,1.25,19.35,119
+4,0,0,1,1,0.75,0,"Coupled NaOH/disilicate rebalance (no additives)",0,12,0,1.25,15.16,120
+2,0.25,0.75,0,0.75,1.25,0.75,"VANILLA_BO",0.25,13,0.5,4.25,0,121
+2.6,0.25,1,0,1.25,0,1,"VANILLA_BO",0.75,13,0.5,5,0,122
+1.4,0,0.75,0.25,0.5,0.5,0,"VANILLA_BO",2,13,0.75,4.75,0,123
+2.4,1,0.25,0.25,0,0.25,0.5,"VANILLA_BO",1.75,13,0.25,4.25,0,124
+3,1.75,0,0.5,0.25,0.25,0.5,"VANILLA_BO",0.5,13,0.75,3.5,0,125
+3.8,0.5,2,0.25,0.5,0.5,0,"VANILLA_BO",0.5,13,0,3.5,0,126
+4,0.5,2,0.5,0.25,0.25,0,"VANILLA_BO",0.5,13,0,3.5,0,127
+4.6,0.25,1.75,0.25,0.25,0.25,1.25,"VANILLA_BO",0.25,13,0.25,4.5,0,128
+5,0.25,1.75,0.5,0.5,0,1,"VANILLA_BO",0.25,13,0.5,4.5,0,129
+4.4,0.75,1,0.25,0.25,0.25,0.75,"VANILLA_BO",0.75,13,0.5,4,0,130
+3.2,0.75,0.75,1,0.25,1.25,0.5,"VANILLA_BO",0,14,0,3.25,0.06,131
+2.4,0.75,0.75,0.5,0.5,0.25,0.25,"VANILLA_BO",0.25,14,0.25,4,0.01,132
+3,0.5,0,0.75,0.25,1,0,"VANILLA_BO",0.25,14,1.5,4.25,0,133
+2.8,0.5,0,0,0.25,2,0,"VANILLA_BO",0.25,14,1.5,4.25,0,134
+2.6,0.75,0,0.25,0.5,0.75,0,"VANILLA_BO",0.25,14,1.5,4.25,0,135
+3.4,0,0,0.75,0,0.75,1.75,"VANILLA_BO",1.75,14,0,3.5,0,136
+4,0,0,2.25,0.25,0.5,0,"VANILLA_BO",0.25,14,1.75,4,0,137
+4,0.5,0,1.5,0.25,0.75,0.25,"VANILLA_BO",0.25,14,0.25,3.5,0.1,138
+4,0,0,1.5,0,1.5,0,"VANILLA_BO",0.25,14,1.5,4.25,0,139
+4.6,0,0.25,2.75,0.25,0.25,0,"VANILLA_BO",0,14,0.25,4,0.09,140
+4.6,0,0,1,0.75,1,0,"High-P10 scaling at incumbent liquid recipe (no additives)",0,15,0,0.75,24.99,141
+4.8,0,0,1,0.75,1,0,"High-P10 scaling at incumbent liquid recipe (no additives)",0,15,0,0.75,23.26,142
+5,0,0,1,0.75,1,0,"High-P10 scaling at incumbent liquid recipe (no additives)",0,15,0,0.75,21.46,143
+4.6,0,0,1.25,0.75,1,0,"High-P10 scaling at incumbent liquid recipe (no additives)",0,15,0,0.75,25.24,144
+4.8,0,0,1.25,0.75,1,0,"High-P10 scaling at incumbent liquid recipe (no additives)",0,15,0,0.75,23.65,145
+5,0,0,0.75,0.75,1,0,"High-P10 with ionic strength/buffer microgrid (no additives)",0,15,0,0.75,19.69,146
+5,0,0,1,0.75,1,0,"High-P10 with ionic strength/buffer microgrid (no additives)",0,15,0,0.5,21.16,147
+5,0,0,1,0.75,1,0,"High-P10 with ionic strength/buffer microgrid (no additives)",0,15,0,1,20.38,148
+5,0,0,1.25,0.75,1,0,"High-P10 with ionic strength/buffer microgrid (no additives)",0,15,0,0.5,21.65,149
+4.8,0,0,0.75,0.75,1,0,"High-P10 with ionic strength/buffer microgrid (no additives)",0,15,0,1,20.15,150

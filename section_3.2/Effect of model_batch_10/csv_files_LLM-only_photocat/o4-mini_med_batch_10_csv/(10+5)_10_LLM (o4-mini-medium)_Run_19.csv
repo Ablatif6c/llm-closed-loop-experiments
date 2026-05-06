@@ -1,0 +1,151 @@
+P10,PVP,SDS,NaCl,NaOH,LCysteine,AcidRed871,Hypothesis,RhodamineB1,Batch Number,MethyleneBlue,Sodium disilicate,Hydrogen Evolution Rate,Sample Number
+5,0,0,0,0,0,0,"High P10 Loading",0,1,0,0,1.93,1
+5,0,0,0,0,0.25,0,"High P10 Loading",0,1,0,0,2.81,2
+5,0,0,0,0,0.5,0,"High P10 Loading",0,1,0,0,3.34,3
+5,0,0,0,0,0.75,0,"High P10 Loading",0,1,0,0,3.28,4
+5,0,0,0,0,1,0,"High P10 Loading",0,1,0,0,3.29,5
+3,0,0,2,0,0.5,0,"Balanced SED & Ionic Strength",0,1,0,0,3.9,6
+3,0,0,1.5,0,1,0,"Balanced SED & Ionic Strength",0,1,0,0,5.9,7
+3,0,0,1,0,1.5,0,"Balanced SED & Ionic Strength",0,1,0,0,6.36,8
+3,0,0,0.5,0,2,0,"Balanced SED & Ionic Strength",0,1,0,0,7.58,9
+3,0,0,0,0,2.5,0,"Balanced SED & Ionic Strength",0,1,0,0,5.7,10
+3,0,0,0.25,0.25,1,0,"Acidic pH Regime",0,2,0,0.25,10.46,11
+3,0,0,0.25,0.25,1.5,0,"Acidic pH Regime",0,2,0,0.25,9.58,12
+3,0,0,0.25,0.25,2,0,"Acidic pH Regime",0,2,0,0.25,9.77,13
+3,0,0,0.25,0.25,2.5,0,"Acidic pH Regime",0,2,0,0.25,9.85,14
+3,0,0,0.25,0.25,3,0,"Acidic pH Regime",0,2,0,0.25,10.54,15
+3,0,0,0.5,1.5,0.5,0,"Basic pH Regime",0,2,0,1.5,3.04,16
+3,0,0,0.5,1.5,1,0,"Basic pH Regime",0,2,0,1.5,5.27,17
+3,0,0,0.5,1.5,1.5,0,"Basic pH Regime",0,2,0,1.5,10.49,18
+3,0,0,0.5,1.5,2,0,"Basic pH Regime",0,2,0,1.5,12.16,19
+3,0,0,0.5,1.5,2.5,0,"Basic pH Regime",0,2,0,1.5,9.68,20
+3,0,1,0,0,1,0,"High SDS Dispersion",0,3,0,0,0.47,21
+3,0,1.5,0,0,1,0,"High SDS Dispersion",0,3,0,0,0.12,22
+3,0,2,0,0,1,0,"High SDS Dispersion",0,3,0,0,0.07,23
+3,0,2.5,0,0,1,0,"High SDS Dispersion",0,3,0,0,0.02,24
+3,0,3,0,0,1,0,"High SDS Dispersion",0,3,0,0,0,25
+3,0,0,1,0,2,0,"No SDS Baseline",0,3,0,0,8.32,26
+3,0.5,0,1,0,2,0,"No SDS Baseline",0,3,0,0,5.19,27
+3,1,0,1,0,2,0,"No SDS Baseline",0,3,0,0,2.88,28
+3,1.5,0,1,0,2,0,"No SDS Baseline",0,3,0,0,1.06,29
+3,2,0,1,0,2,0,"No SDS Baseline",0,3,0,0,0.25,30
+3,0,0.5,1,0,1,0,"Dual Dye Co-Sensitization",0.5,4,0.5,0,0.01,31
+3,0,0.5,1,0,1,0,"Dual Dye Co-Sensitization",0.5,4,1,0,0.01,32
+3,0,0.5,1,0,1,0,"Dual Dye Co-Sensitization",1,4,0.5,0,0,33
+3,0,0.5,1,0,1,0,"Dual Dye Co-Sensitization",0.5,4,1.5,0,0,34
+3,0,0.5,1,0,1,0,"Dual Dye Co-Sensitization",1.5,4,0.5,0,0,35
+3,0,0.5,1,0,1,0,"Single Dye (Methylene Blue)",0,4,0.5,0,0.1,36
+3,0,0.5,1,0,1,0,"Single Dye (Methylene Blue)",0,4,1,0,0.03,37
+3,0,0.5,1,0,1,0,"Single Dye (Methylene Blue)",0,4,1.5,0,0,38
+3,0,0.5,1,0,1,0,"Single Dye (Methylene Blue)",0,4,2,0,0,39
+3,0,0.5,1,0,1,0,"Single Dye (Methylene Blue)",0,4,2.5,0,0,40
+3,0,0.5,0.5,0,1,0,"Organic SED Focus",0,5,0,0,2.37,41
+3,0,0.5,0.5,0,1.5,0,"Organic SED Focus",0,5,0,0,2.48,42
+3,0,0.5,0.5,0,2,0,"Organic SED Focus",0,5,0,0,2.07,43
+3,0,0.5,0.5,0,2.5,0,"Organic SED Focus",0,5,0,0,1.57,44
+3,0,0.5,0.5,0,3,0,"Organic SED Focus",0,5,0,0,1.42,45
+3,0,0.5,0.5,0.5,0,0,"Inorganic SED Focus",0,5,0,0.5,1.71,46
+3,0,0.5,0.5,1,0,0,"Inorganic SED Focus",0,5,0,0.5,1.37,47
+3,0,0.5,0.5,0.5,0,0,"Inorganic SED Focus",0,5,0,1,1.69,48
+3,0,0.5,0.5,1.5,0,0,"Inorganic SED Focus",0,5,0,0.5,0.71,49
+3,0,0.5,0.5,0.5,0,0,"Inorganic SED Focus",0,5,0,1.5,1.45,50
+3,0,0,0.5,2,2,0,"Base Ratio Optimization",0,6,0,0.5,16.06,51
+3,0,0,0.5,1.75,2,0,"Base Ratio Optimization",0,6,0,0.75,15.89,52
+3,0,0,0.5,1.5,2,0,"Base Ratio Optimization",0,6,0,1,15.18,53
+3,0,0,0.5,1.25,2,0,"Base Ratio Optimization",0,6,0,1.25,13.69,54
+3,0,0,0.5,1,2,0,"Base Ratio Optimization",0,6,0,1.5,12.15,55
+2.8,0,0,0.5,1.25,2,0,"P10 Loading Fine-Tuning",0,6,0,1.25,12.97,56
+3,0,0,0.5,1.25,2,0,"P10 Loading Fine-Tuning",0,6,0,1.25,13.69,57
+3.2,0,0,0.5,1.25,2,0,"P10 Loading Fine-Tuning",0,6,0,1.25,14.38,58
+3.4,0,0,0.5,1.25,2,0,"P10 Loading Fine-Tuning",0,6,0,1.25,15.08,59
+3.6,0,0,0.5,1.25,2,0,"P10 Loading Fine-Tuning",0,6,0,1.25,15.79,60
+3,0,0,0,2,2.5,0,"LCysteine–NaCl Fine‐Tuning",0,7,0,0.5,13.76,61
+3,0,0,0.25,2,2.25,0,"LCysteine–NaCl Fine‐Tuning",0,7,0,0.5,16.45,62
+3,0,0,0.75,2,1.75,0,"LCysteine–NaCl Fine‐Tuning",0,7,0,0.5,12.8,63
+3,0,0,1,2,1.5,0,"LCysteine–NaCl Fine‐Tuning",0,7,0,0.5,8.82,64
+3,0,0,1.25,2,1.25,0,"LCysteine–NaCl Fine‐Tuning",0,7,0,0.5,5.62,65
+3,0,0,0.5,2,1.75,0,"LCysteine–NaCl Fine‐Tuning",0,7,0,0.5,15.36,66
+3,0,0,0.25,2,2,0,"LCysteine–NaCl Fine‐Tuning",0,7,0,0.5,17.38,67
+3,0,0,0.75,2,1.5,0,"LCysteine–NaCl Fine‐Tuning",0,7,0,0.5,11,68
+3,0,0,0.5,2.5,2,0,"Pushing Base Ratio",0,7,0,0,13.24,69
+3,0,0,0.5,2.25,2,0,"Pushing Base Ratio",0,7,0,0.25,15.11,70
+3.8,0,0,0.25,2,2,0,"P10 Loading Fine-Tuning",0,8,0,0.5,17.02,71
+4,0,0,0.25,2,2,0,"P10 Loading Fine-Tuning",0,8,0,0.5,17.08,72
+4.2,0,0,0.25,2,2,0,"P10 Loading Fine-Tuning",0,8,0,0.5,17.16,73
+4.4,0,0,0.25,2,2,0,"P10 Loading Fine-Tuning",0,8,0,0.5,17.2,74
+4.6,0,0,0.25,2,2,0,"P10 Loading Fine-Tuning",0,8,0,0.5,17.15,75
+3,0,0,0.75,2.25,2,0,"pH/Ionic Strength Refinement",0,8,0,0,12.45,76
+3,0,0,0.75,2,2,0,"pH/Ionic Strength Refinement",0,8,0,0.25,14.34,77
+3,0,0,0.25,1.25,2,0,"pH/Ionic Strength Refinement",0,8,0,1.5,13,78
+3,0,0,0.25,1,2,0,"pH/Ionic Strength Refinement",0,8,0,1.75,11.33,79
+3,0,0,0,1,2,0,"pH/Ionic Strength Refinement",0,8,0,2,10.2,80
+3,0.25,0,0.25,2,1.75,0,"PVP Dispersant Synergy",0,9,0,0.5,12.52,81
+3,0.5,0,0.25,2,1.5,0,"PVP Dispersant Synergy",0,9,0,0.5,6.02,82
+3,0.75,0,0.25,2,1.25,0,"PVP Dispersant Synergy",0,9,0,0.5,2.32,83
+3,0,0,0,2,2,0,"Ionic Strength Removal",0,9,0,0.5,17.33,84
+3,0,0,0.25,2,2,0,"Disilicate Ratio Variation",0,9,0,0.25,17.88,85
+3,0,0,0.25,2,2,0,"Disilicate Ratio Variation",0,9,0,0.75,16.26,86
+3,0,0,0,2,1.75,0,"No-Salt Donor Sweep",0,9,0,0.5,18.07,87
+3,0,0,0,2,2.25,0,"No-Salt Donor Sweep",0,9,0,0.5,15.6,88
+3,0,0,0.25,2,1.75,0.25,"Acid Red 871 Co-Sensitization",0,9,0,0.5,7.41,89
+3,0,0,0.25,2,1.5,0.5,"Acid Red 871 Co-Sensitization",0,9,0,0.5,1.06,90
+3,0,0,0,1.75,1.5,0,"pH–Donor Fine-Tuning",0,10,0,0.5,15.26,91
+3,0,0,0,2,1.5,0,"pH–Donor Fine-Tuning",0,10,0,0.5,16.07,92
+3,0,0,0,2.25,1.5,0,"pH–Donor Fine-Tuning",0,10,0,0.5,14.95,93
+3,0,0,0,1.75,1.75,0,"pH–Donor Fine-Tuning",0,10,0,0.5,16.75,94
+3,0,0,0,2.25,1.75,0,"pH–Donor Fine-Tuning",0,10,0,0.5,17.53,95
+3,0,0,0,1.75,2,0,"pH–Donor Fine-Tuning",0,10,0,0.5,16.81,96
+3,0,0,0,2.25,2,0,"pH–Donor Fine-Tuning",0,10,0,0.5,16.83,97
+3,0,0,0,2,1.75,0,"Silicate Variation at Optimum",0,10,0,0.75,17.6,98
+3,0,0,0,2,1.75,0,"Silicate Variation at Optimum",0,10,0,1,16.21,99
+3,0,0,0,2,1.75,0,"Silicate Variation at Optimum",0,10,0,1.25,14.1,100
+3,0,0,0,2,1.75,0,"Base-Donor Identity & Catalyst Loading",0,11,0,0,16.53,101
+3,0,0,0,2,1.5,0,"Base-Donor Identity & Catalyst Loading",0,11,0,0,14.24,102
+3,0,0,0,2,2,0,"Base-Donor Identity & Catalyst Loading",0,11,0,0,17.42,103
+3,0,0,0,2.5,1.75,0,"Base-Donor Identity & Catalyst Loading",0,11,0,0.25,15.52,104
+3,0,0,0,1.5,1.75,0,"Base-Donor Identity & Catalyst Loading",0,11,0,0.5,14.6,105
+3,0,0,0,1,1.75,0,"Base-Donor Identity & Catalyst Loading",0,11,0,1,12.86,106
+3,0,0,0,0,1.75,0,"Base-Donor Identity & Catalyst Loading",0,11,0,2,9.73,107
+3,0,0,0,0,1.5,0,"Base-Donor Identity & Catalyst Loading",0,11,0,2,9.81,108
+3,0,0,0,0,2,0,"Base-Donor Identity & Catalyst Loading",0,11,0,2,9.28,109
+2.6,0,0,0,2,1.75,0,"Base-Donor Identity & Catalyst Loading",0,11,0,0.5,17.32,110
+3.2,0,0,0,2,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,0.75,17.93,111
+3.2,0,0,0,2.25,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,0.5,17.79,112
+3.2,0,0,0,2,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,1,16.68,113
+3.6,0,0,0,2,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,0.75,18.03,114
+3.6,0,0,0,2.25,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,0.5,17.87,115
+3.6,0,0,0,2,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,1,17.04,116
+4,0,0,0,2,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,0.75,17.49,117
+4,0,0,0,2.25,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,0.5,17.67,118
+4,0,0,0,2,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,1,16.62,119
+4.4,0,0,0,2,1.75,0,"Boost P10 and tweak base/disilicate",0,12,0,0.75,16.54,120
+3.6,0,0,0,1.75,1.5,0,"pH–Silicate Synergy at Optimal P10",0,13,0,0.25,15.01,121
+3.6,0,0,0,2.25,1.5,0,"pH–Silicate Synergy at Optimal P10",0,13,0,0.25,15.62,122
+3.6,0,0,0,1.75,2,0,"pH–Silicate Synergy at Optimal P10",0,13,0,0.25,17.45,123
+3.6,0,0,0,2.25,2,0,"pH–Silicate Synergy at Optimal P10",0,13,0,0.25,17.24,124
+3.6,0,0,0,1.75,1.5,0,"pH–Silicate Synergy at Optimal P10",0,13,0,0.75,16.88,125
+3.6,0,0,0,2.25,1.5,0,"pH–Silicate Synergy at Optimal P10",0,13,0,0.75,14.98,126
+3.6,0,0,0,1.75,2,0,"pH–Silicate Synergy at Optimal P10",0,13,0,0.75,17.83,127
+3.6,0,0,0,2.25,2,0,"pH–Silicate Synergy at Optimal P10",0,13,0,0.75,15.8,128
+3.6,0,0,0,2,1.5,0,"pH–Silicate Synergy at Optimal P10",0,13,0,1.25,14.17,129
+3.6,0,0,0,2,2,0,"pH–Silicate Synergy at Optimal P10",0,13,0,1.25,13.52,130
+4,0,0.5,0,2,1.75,0,"High P10 Loading",0,14,0,0.5,3.96,131
+4,0,0.75,0,2,1.75,0,"High P10 Loading",0,14,0,0.5,0.97,132
+5,0,0.5,0,2,1.75,0,"High P10 Loading",0,14,0,0.5,3.67,133
+5,0,0.75,0,2,1.75,0,"High P10 Loading",0,14,0,0.5,0.9,134
+4,0,0,0,2,1.75,0,"Surfactant and Dye Sensitization",0,14,0.5,0.5,0.05,135
+4,0,0.25,0,2,1.75,0,"Surfactant and Dye Sensitization",0,14,0.5,0.5,0.04,136
+5,0,0,0,2,1.75,0,"Surfactant and Dye Sensitization",0,14,0.5,0.5,0.05,137
+5,0,0.25,0,2,1.75,0,"Surfactant and Dye Sensitization",0,14,0.5,0.5,0.04,138
+4,0,0.75,0,1.75,2,0,"Scavenger Stoichiometry Adjustment",0,14,0,0.5,1.08,139
+5,0,0.5,0,1.75,2,0,"Scavenger Stoichiometry Adjustment",0,14,0,0.5,4.01,140
+3,0,0,0.25,2,1.75,0,"Low NaCl Addition",0,15,0,0.5,17.38,141
+3,0,0.25,0,2,1.75,0,"Low SDS Addition",0,15,0,0.5,11.18,142
+3,0.25,0,0,2,1.75,0,"Low PVP Addition",0,15,0,0.5,12.86,143
+3,0,0,0,2,1.75,0,"Trace Methylene Blue",0,15,0.25,0.5,2.12,144
+3,0,0,0,2,1.75,0,"Trace Rhodamine B",0.25,15,0,0.5,2.97,145
+3,0,0,0,2,1.75,0.25,"Trace Acid Red 871",0,15,0,0.5,7.53,146
+3,0.25,0.25,0,2,1.75,0,"SDS + PVP Synergy",0,15,0,0.5,8.43,147
+3,0,0,0,2,1.75,0,"Dual‐Dye Co-Sensitization",0.25,15,0.25,0.5,0.62,148
+2.8,0,0,0,2,1.75,0,"P10 at 2.8 mg",0,15,0,0.5,17.81,149
+3.2,0,0,0,2,1.75,0,"P10 at 3.2 mg",0,15,0,0.5,18.14,150

@@ -1,0 +1,12 @@
+Formal statistical analysis log
+timestamp_utc=2026-05-06T18:02:15.159183+00:00
+script=analysis/scripts/run_pairwise_statistics.py
+input=derived/run_level_summary.csv
+comparison_family_size=7
+endpoint=metric_at_150
+pairing_rule=default to unpaired unless genuine one-to-one pairing is demonstrated from extracted structure
+unpaired_test=scipy.stats.mannwhitneyu(two-sided, method=asymptotic)
+paired_test=scipy.stats.wilcoxon(two-sided, zero_method=wilcox, method=auto)
+multiple_comparison_correction=Holm across the 7 pre-specified comparisons
+bootstrap_ci=95% percentile bootstrap on median difference, 5000 resamples, seed=20260506
+outputs=analysis\results\pairwise_tests.csv, analysis\results\test_selection_log.csv, analysis\results\effect_sizes.csv, analysis\figures\significance_forestplot.png, analysis\figures\significance_forestplot.pdf

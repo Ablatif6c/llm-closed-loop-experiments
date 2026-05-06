@@ -1,0 +1,36 @@
+section,paper_table,problem,condition,model,method,batch_size,n_runs,metric_name,avg_at_25_expt,std_at_25_expt,avg_at_150_expt,std_at_150_expt,n_times_reached_max,notes
+3.1.1,Table 1,photocatalysis_10D,bo_only,none,BO,10,20,HER,0.6,1.2,11.6,4.4,0,Vanilla BO baseline; reused in Tables 3 and 6 baseline
+3.1.1,Table 1,photocatalysis_10D,o4_mini_bo_hybrid,o4-mini,hybrid,10,20,HER,7.5,5.1,20.2,4.4,1,
+3.1.1,Table 1,photocatalysis_10D,gemini_2_5_flash_bo_hybrid,gemini-2.5-flash,hybrid,10,20,HER,11.3,5.1,20.7,4.9,2,
+3.1.1,Table 1,photocatalysis_10D,gpt_5_mini_bo_hybrid,gpt-5-mini,hybrid,10,20,HER,12.5,4.5,21.5,2.8,0,
+3.1.1,Table 1,photocatalysis_10D,gpt_5_bo_hybrid,gpt-5,hybrid,10,20,HER,7.5,3.5,25.1,4.2,9,
+3.1.1,Table 1,photocatalysis_10D,o3_bo_hybrid,o3,hybrid,10,20,HER,10.5,3.6,25.3,2.9,4,
+3.1.2,Table 2,petanque_7D,bo_only,none,BO,10,20,score,9.3,17.2,52.6,26.8,,Table 2 has no times-reached-max column
+3.1.2,Table 2,petanque_7D,o4_mini_bo_hybrid,o4-mini,hybrid,10,20,score,66.2,27.6,94.1,11.7,,Table 2 has no times-reached-max column
+3.1.2,Table 2,petanque_7D,o3_bo_hybrid,o3,hybrid,10,20,score,59.9,31.0,98.2,2.8,,Table 2 has no times-reached-max column
+3.1.2,Table 2,petanque_7D,gpt_5_bo_hybrid,gpt-5,hybrid,10,20,score,63.9,35.1,99.2,0.9,,Table 2 has no times-reached-max column
+3.2,Table 3,photocatalysis_10D,o4_mini_bo_hybrid,o4-mini,hybrid,10,20,HER,,,20.2,4.4,0,Table 3 reports at-150 only; hybrid rows are same data as Table 1
+3.2,Table 3,photocatalysis_10D,o4_mini_only,o4-mini,LLM-only,10,20,HER,,,19.6,5.2,0,Paper-reported value; deposited CSVs give mean best-so-far@150=20.893 and should be treated as source of truth for rebuttal statistics
+3.2,Table 3,photocatalysis_10D,gpt_5_mini_bo_hybrid,gpt-5-mini,hybrid,10,20,HER,,,21.5,2.8,0,Table 3; same data as Table 1
+3.2,Table 3,photocatalysis_10D,gpt_5_mini_only,gpt-5-mini,LLM-only,10,20,HER,,,21.2,3.4,1,
+3.2,Table 3,photocatalysis_10D,gpt_5_bo_hybrid,gpt-5,hybrid,10,20,HER,,,25.1,4.2,9,Table 3; same data as Table 1
+3.2,Table 3,photocatalysis_10D,gpt_5_only,gpt-5,LLM-only,10,20,HER,,,21.3,4.6,1,
+3.2,Table 3,photocatalysis_10D,o3_bo_hybrid,o3,hybrid,10,20,HER,,,25.3,2.9,4,Table 3; same data as Table 1
+3.2,Table 3,photocatalysis_10D,o3_only,o3,LLM-only,10,20,HER,11.0,5.1,26.2,2.9,9,at-25 from Table 5 (batch=10 row)
+3.2,Table 3,photocatalysis_10D,bo_only,none,BO,10,20,HER,,,11.6,4.4,0,Table 3; same data as Table 1
+3.2,Table 3,petanque_7D,o3_bo_hybrid,o3,hybrid,10,20,score,,,98.2,2.8,0,Table 3; same data as Table 2
+3.2,Table 3,petanque_7D,o3_only,o3,LLM-only,10,20,score,,,99.5,1.2,0,
+3.2,Table 3,petanque_7D,bo_only,none,BO,10,20,score,,,52.6,26.8,0,Table 3; same data as Table 2
+3.2,Table 5,photocatalysis_10D,o3_only (batch=5),o3,LLM-only,5,20,HER,9.3,2.6,26.3,3.3,12,Section 3.2.2; not a separate condition in the extractor
+3.2,Table 5,photocatalysis_10D,bo_only (batch=5),none,BO,5,20,HER,0.2,0.3,16.6,5.5,0,Section 3.2.2; not a separate condition in the extractor
+3.2,Table 5,photocatalysis_10D,o3_only (batch=3),o3,LLM-only,3,20,HER,16.2,5.0,26.6,2.5,13,Section 3.2.2; not a separate condition in the extractor
+3.2,Table 5,photocatalysis_10D,bo_only (batch=3),none,BO,3,20,HER,3.3,4.8,18.4,4.7,0,Section 3.2.2; not a separate condition in the extractor
+3.3.1,Table 6,photocatalysis_10D,o3_bo_hybrid,o3,hybrid,10,20,HER,10.5,3.6,25.3,2.9,4,No-prompt baseline; same data as Table 1 / section 3.1.1 o3_bo_hybrid
+3.3.1,Table 6,photocatalysis_10D,prompt_bad_o3_bo,o3,hybrid,10,20,HER,2.0,2.3,20.8,7.0,4,Prompt 1 (bad hypotheses)
+3.3.1,Table 6,photocatalysis_10D,prompt_mixed_o3_bo,o3,hybrid,10,20,HER,5.0,3.2,21.6,3.6,0,Prompt 2 (mixed hypotheses)
+3.3.1,Table 6,photocatalysis_10D,prompt_good_o3_bo,o3,hybrid,10,20,HER,18.0,1.2,25.8,4.4,2,Prompt 3 (good hypotheses)
+3.4,Table 9,photocatalysis_10D,bo_only,none,BO,1,20,HER,1.1,1.4,19.1,5.9,0,Batch=1; different from Table 1 BO-only (batch=10); deposited CSVs give mean best-so-far@150=10.875 and should be treated as source of truth for rebuttal statistics
+3.4,Table 9,photocatalysis_10D,saas_bo_only,none,SAAS_BO,1,20,HER,0.4,0.4,9.8,6.7,0,
+3.4,Table 9,photocatalysis_10D,o3_bo_hybrid,o3,hybrid,1,20,HER,10.4,4.8,24.9,2.7,2,Batch=1; different from Table 1 o3_bo_hybrid (batch=10)
+3.4,Table 9,photocatalysis_10D,o3_saas_bo_hybrid,o3,hybrid (SAAS BO),1,20,HER,10.4,3.2,24.0,2.4,3,
+3.4,Table 9,photocatalysis_10D,o3_only,o3,LLM-only,1,20,HER,10.3,3.9,27.0,2.5,15,Batch=1; best overall result in the paper
