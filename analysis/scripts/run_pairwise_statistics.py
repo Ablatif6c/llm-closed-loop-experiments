@@ -18,14 +18,12 @@ from nonparametric_tests import (
 from pairwise_comparisons import PRIMARY_COMPARISONS, ComparisonSpec
 from pairing_logic import decide_pairing
 from render_significance_forestplot_v2 import render_forestplot
-from render_statistical_report import render_html_report
 
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-RUN_LEVEL_PATH = REPO_ROOT / "derived" / "run_level_summary.csv"
-RESULTS_DIR = REPO_ROOT / "results"
-FIGURES_DIR = REPO_ROOT / "figures"
-REPORT_DIR = REPO_ROOT / "report"
+RUN_LEVEL_PATH = REPO_ROOT / "analysis" / "derived" / "run_level_summary.csv"
+RESULTS_DIR = REPO_ROOT /  "analysis" / "results"
+FIGURES_DIR = REPO_ROOT /  "analysis" / "figures"
 
 
 def load_run_level_summary() -> pd.DataFrame:
@@ -172,7 +170,6 @@ def safe_write_csv(frame: pd.DataFrame, path: Path) -> str:
 def main() -> int:
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
     summary_df = load_run_level_summary()
     test_rows: list[dict[str, object]] = []
@@ -214,13 +211,12 @@ def main() -> int:
     log_path = RESULTS_DIR / "statistical_analysis_log.txt"
     png_path = FIGURES_DIR / "significance_forestplot.png"
     pdf_path = FIGURES_DIR / "significance_forestplot.pdf"
-    report_path = REPORT_DIR / "pairwise_statistics_report.html"
 
     pairwise_write_status = safe_write_csv(test_df, pairwise_path)
     selection_write_status = safe_write_csv(selection_df, selection_path)
     effect_write_status = safe_write_csv(effect_df, effect_path)
     render_forestplot(effect_df, png_path=png_path, pdf_path=pdf_path)
-    render_html_report(test_df, selection_df, png_path, report_path)
+
 
     log_lines = [
         "Formal statistical analysis log",
@@ -234,7 +230,7 @@ def main() -> int:
         "paired_test=scipy.stats.wilcoxon(two-sided, zero_method=wilcox, method=auto)",
         "multiple_comparison_correction=Holm across the 7 pre-specified comparisons",
         "bootstrap_ci=95% percentile bootstrap on median difference, 5000 resamples, seed=20260506",
-        f"outputs={pairwise_path.relative_to(REPO_ROOT)}, {selection_path.relative_to(REPO_ROOT)}, {effect_path.relative_to(REPO_ROOT)}, {png_path.relative_to(REPO_ROOT)}, {pdf_path.relative_to(REPO_ROOT)}, {report_path.relative_to(REPO_ROOT)}",
+        f"outputs={pairwise_path.relative_to(REPO_ROOT)}, {selection_path.relative_to(REPO_ROOT)}, {effect_path.relative_to(REPO_ROOT)}, {png_path.relative_to(REPO_ROOT)}, {pdf_path.relative_to(REPO_ROOT)}",
     ]
     log_path.write_text("\n".join(log_lines) + "\n", encoding="utf-8")
     print("Wrote statistical analysis outputs:")
@@ -243,7 +239,6 @@ def main() -> int:
     print(f"- {effect_path.relative_to(REPO_ROOT).as_posix()}")
     print(f"- {png_path.relative_to(REPO_ROOT).as_posix()}")
     print(f"- {pdf_path.relative_to(REPO_ROOT).as_posix()}")
-    print(f"- {report_path.relative_to(REPO_ROOT).as_posix()}")
     print(f"- {log_path.relative_to(REPO_ROOT).as_posix()}")
     return 0
 

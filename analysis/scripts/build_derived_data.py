@@ -19,8 +19,8 @@ def ensure_parent(path: Path) -> None:
 
 def main() -> int:
     root = repo_root()
-    derived_dir = root / "derived"
-    results_dir = root / "results"
+    derived_dir = root / "analysis" / "derived"
+    results_dir = root / "analysis" / "results"
 
     summary_df, trajectory_df, point_df, warnings = build_all_datasets()
     quality_df = compute_quality_checks(summary_df, point_df)
